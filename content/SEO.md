@@ -8,15 +8,19 @@ keywords, fabricated ratings, empty doorway pages, or mass-generated thin lesson
 
 ## Implemented
 
-- /sitemap.xml is generated from published file manifests. It includes the home
-  page, readable /site-map directory, nonempty free lesson files, and paid-course
-  public entry pages. Drafts, private lessons, API/auth/admin/account pages and
-  duplicate free course entry URLs are excluded. Database-only legacy courses
-  are not included: author current courses in content/courses.
+- /sitemap.xml is generated from canonical public routes. It includes the
+  Academy landing pages, published school syllabus lessons, available BECE/WAEC
+  papers, and published library resources whose uploaded files exist. Public
+  document files (including PDFs) are also listed so search engines can discover
+  the file as well as its reader page. Empty library categories, drafts, private
+  pages, and duplicate free-course entry URLs are excluded. Database-only
+  legacy courses are not included: author current courses in content/courses.
 - lastmod uses actual manifest/lesson/example modification times, not the current
   request time. No meaningless priority or changefreq promises are included.
-- /site-map lists actual courses and free lesson links, including nested topics,
-  as server-rendered HTML. Links appear in home/course footers.
+- /site-map is a server-rendered HTML directory for coding courses, school
+  syllabuses, available past question papers, and published library resources.
+  Empty lessons and inactive course topics are omitted. Links appear in
+  home/course footers.
 - Lesson pages have topic-specific titles, descriptions, canonical links,
   Open Graph metadata, LearningResource and breadcrumb structured data. Metadata
   updates after AJAX topic navigation too. The directory has Course/ItemList

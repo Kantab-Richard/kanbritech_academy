@@ -46,8 +46,29 @@ function kb_sitemap_entries(): array
     require_once __DIR__ . '/education.php';
     require_once __DIR__ . '/exams.php';
     require_once __DIR__ . '/learning-library.php';
-    $entries = [kb_app_url('/') => null, kb_app_url('/site-map') => null, kb_app_url('/coding') => null, kb_app_url('/tuition') => null, kb_app_url('/tutorials') => null, kb_app_url('/past-questions') => null, kb_app_url('/documents') => null, kb_app_url('/presentations') => null, kb_app_url('/ebooks') => null, kb_app_url('/audiobooks') => null, kb_app_url('/about') => null, kb_app_url('/contact') => null, kb_app_url('/privacy') => null];
-    foreach (kb_library_resources() as $resource) $entries[kb_app_url('/resource?slug=' . rawurlencode($resource['slug']))] = strtotime((string) ($resource['updated_at'] ?? '')) ?: null;
+    $entries = [kb_app_url('/') => null, kb_app_url('/site-map') => null, kb_app_url('/coding') => null, kb_app_url('/tuition') => null, kb_app_url('/tutorials') => null, kb_app_url('/past-questions') => null, kb_app_url('/about') => null, kb_app_url('/contact') => null, kb_app_url('/privacy') => null];
+    $libraryCategories = [];
+    foreach (kb_library_resources() as $resource) {
+        // Published catalogue rows can outlive a manually removed upload. Keep
+        // broken resources out of the sitemap until their file is restored.
+        try {
+            $mediaPath = kb_library_media_path($resource);
+        } catch (Throwable) {
+            continue;
+        }
+        $category = (string) ($resource['category'] ?? '');
+        if (isset(kb_library_categories()[$category])) $libraryCategories[$category] = true;
+        $modified = strtotime((string) ($resource['updated_at'] ?? '')) ?: null;
+        $mediaModified = filemtime($mediaPath) ?: null;
+        if ($mediaModified) $modified = max($modified ?? 0, $mediaModified);
+        $entries[kb_app_url('/resource?slug=' . rawurlencode($resource['slug']))] = $modified ?: null;
+        $extension = strtolower(pathinfo($mediaPath, PATHINFO_EXTENSION));
+        if (in_array($extension, ['pdf', 'docx', 'odt', 'txt', 'pptx', 'odp', 'epub'], true)) {
+            // These public document files can be indexed in their own right.
+            $entries[kb_app_url('/resource-file?slug=' . rawurlencode($resource['slug']))] = $modified ?: null;
+        }
+    }
+    foreach (array_keys($libraryCategories) as $category) $entries[kb_app_url('/' . $category)] = null;
     foreach (is_file(kb_content_path('school-subjects.json')) ? kb_school_groups() : [] as $group) {
         foreach ($group['classes'] as $class) {
             $entries[kb_app_url('/tutorials?class=' . $class['slug'])] = filemtime(kb_content_path('school-subjects.json'));
@@ -79,7 +100,18 @@ function kb_sitemap_entries(): array
             $entries[kb_seo_course_url($course, $sections)] = filemtime($manifest);
             continue;
         }
-        foreach (kb_course_flatten_topics($sections) as $topic) {
+        $activeTopics = [];
+        $collectActiveTopics = static function (array $topics) use (&$collectActiveTopics, &$activeTopics): void {
+            foreach ($topics as $topic) {
+                if (!is_array($topic) || (int) ($topic['is_active'] ?? 1) !== 1) continue;
+                $activeTopics[] = $topic;
+                if (!empty($topic['children']) && is_array($topic['children'])) $collectActiveTopics($topic['children']);
+            }
+        };
+        foreach ($sections as $section) {
+            if ((int) ($section['is_active'] ?? 1) === 1) $collectActiveTopics($section['topics'] ?? []);
+        }
+        foreach ($activeTopics as $topic) {
             $path = $topic['content_path'] ?? null;
             if (!$path || !is_file($path) || filesize($path) === 0) continue;
             $modified = filemtime($manifest);
