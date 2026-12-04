@@ -1,0 +1,11 @@
+<p id="item" draggable="true">HTML lesson</p>
+<button type="button" id="move">Move lesson to completed</button>
+<section id="drop" style="border: 2px dashed #64748b; padding: 1rem;"><h2>Completed</h2></section>
+<script>
+const item = document.querySelector("#item"), target = document.querySelector("#drop");
+const move = () => target.append(item);
+item.addEventListener("dragstart", e => e.dataTransfer.setData("text/plain", item.id));
+target.addEventListener("dragover", e => e.preventDefault());
+target.addEventListener("drop", e => { e.preventDefault(); if (e.dataTransfer.getData("text/plain") === item.id) move(); });
+document.querySelector("#move").addEventListener("click", move);
+</script>

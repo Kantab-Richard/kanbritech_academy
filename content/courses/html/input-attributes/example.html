@@ -1,0 +1,6 @@
+<form id="code-form">
+<label for="member-code">Member code: three uppercase letters</label>
+<input id="member-code" name="member_code" pattern="[A-Z]{3}" minlength="3" maxlength="3" required aria-describedby="code-help">
+<p id="code-help">For example, ABC.</p><button type="submit">Check code</button>
+</form><p id="code-result" role="status"></p>
+<script>document.querySelector("#code-form").addEventListener("submit", e => { e.preventDefault(); document.querySelector("#code-result").textContent = "The code matches the requested format."; });</script>

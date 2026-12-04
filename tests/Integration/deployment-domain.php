@@ -1,0 +1,36 @@
+<?php
+declare(strict_types=1);
+$root = dirname(__DIR__, 2);
+$localEnvironmentHash = hash_file('sha256', $root . '/.env');
+require $root . '/public/includes/app.php';
+$assert = static function (bool $ok, string $message): void { if (!$ok) throw new RuntimeException($message); };
+$origin = 'https://kanbritech.com';
+$template = (string) file_get_contents($root . '/.env.example');
+$assert(in_array('APP_URL=' . $origin, preg_split('/\r\n|\n|\r/', $template), true), 'Production origin in environment template');
+$assert(str_contains($template, 'GOOGLE_REDIRECT_URI=' . $origin . '/auth/google/callback/'), 'Google callback domain');
+$vhost = (string) file_get_contents($root . '/deployment/apache-vhost.conf');
+$assert(substr_count($vhost, 'ServerName kanbritech.com') === 2, 'Both virtual hosts use the root domain');
+$assert(str_contains($vhost, 'Redirect permanent / ' . $origin . '/'), 'HTTPS redirect uses the root domain');
+putenv('APP_ENV=production'); putenv('APP_URL=' . $origin);
+$entries = kb_sitemap_entries();
+$assert(count($entries) >= 111, 'Published lesson sitemap exists');
+foreach (array_keys($entries) as $url) $assert(str_starts_with($url, $origin . '/'), 'Every sitemap URL uses the root-domain origin');
+$course = kb_file_course_find_by_slug('html');
+$sections = kb_file_course_outline_payload($course);
+$seo = kb_lesson_seo($course, $sections, kb_course_find_topic_by_slug($sections, 'introduction'));
+$assert(str_starts_with($seo['canonical'], $origin . '/'), 'Lesson canonical domain');
+$assert(kb_app_url('/login.php') === $origin . '/login', 'Authentication links use the root-domain origin');
+// The installer must stop before opening a database when its origin is wrong.
+$environment = getenv();
+$environment['APP_ENV'] = 'production';
+$environment['APP_URL'] = 'https://wrong.example';
+$environment['DB_HOST'] = ''; $environment['DB_USER'] = '';
+$process = proc_open([PHP_BINARY, $root . '/deployment/setup.php'], [['pipe', 'r'], ['pipe', 'w'], ['pipe', 'w']], $pipes, $root, $environment, ['bypass_shell' => true]);
+$assert(is_resource($process), 'Installer guard test process starts');
+fclose($pipes[0]);
+$output = stream_get_contents($pipes[1]); fclose($pipes[1]);
+$error = stream_get_contents($pipes[2]); fclose($pipes[2]);
+$exit = proc_close($process);
+$assert($exit === 1 && str_contains($error, 'Set APP_URL=' . $origin), 'Wrong-origin installer rejected before database setup');
+$assert(hash_file('sha256', $root . '/.env') === $localEnvironmentHash, 'Local environment preserved');
+echo 'PASS: deployment domain, OAuth callback, HTTPS host configuration, ' . count($entries) . " sitemap origins, canonical/auth links, installer guard and unchanged local environment.\n";

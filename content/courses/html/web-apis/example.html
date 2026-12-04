@@ -1,0 +1,2 @@
+<button type="button" id="feature">Check browser support</button><p id="support" role="status"></p>
+<script>document.querySelector("#feature").addEventListener("click", () => { document.querySelector("#support").textContent = "Geolocation API available: " + ("geolocation" in navigator); });</script>

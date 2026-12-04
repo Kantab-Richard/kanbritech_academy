@@ -1,0 +1,40 @@
+const { chromium } = require(process.argv[2]);
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+(async () => {
+  const root = process.argv[3], base = 'http://127.0.0.1:8002';
+  const browser = await chromium.launch({ headless: true, channel: 'chrome' });
+  const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
+  context.setDefaultTimeout(120000); context.setDefaultNavigationTimeout(120000);
+  await context.route('https://fonts.googleapis.com/**', route => route.fulfill({ body: '' }));
+  const page = await context.newPage(), errors = [], requests = [];
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('request', request => requests.push(request.url()));
+  const shots = path.join(root, 'storage/qa/hosting'); fs.mkdirSync(shots, { recursive: true });
+  try {
+    await page.goto(base + '/', { waitUntil: 'domcontentloaded' });
+    await page.locator('link[href="assets/css/tailwind.css"]').waitFor({ state: 'attached' });
+    assert.ok(await page.evaluate(() => [...document.styleSheets].some(sheet => sheet.href?.endsWith('/assets/css/tailwind.css') && sheet.cssRules.length > 100)));
+    await page.screenshot({ path: path.join(shots, 'home-desktop.png') });
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.screenshot({ path: path.join(shots, 'home-mobile.png') });
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+    await page.goto(base + '/course?course=html&topic=elements', { waitUntil: 'domcontentloaded' });
+    await page.getByRole('heading', { level: 1, name: /elements/i }).waitFor();
+    assert.ok((await page.frameLocator('.kb-course-preview-frame').locator('body').innerText()).trim().length > 0);
+    await page.getByRole('button', { name: 'Try Coding', exact: true }).click();
+    await page.getByRole('dialog').waitFor();
+    await page.keyboard.press('Escape');
+    assert.ok((await page.frameLocator('.kb-course-preview-frame').locator('body').innerText()).trim().length > 0);
+    await page.screenshot({ path: path.join(shots, 'lesson-mobile.png') });
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+    await page.setViewportSize({ width: 1440, height: 1000 });
+    await page.screenshot({ path: path.join(shots, 'lesson-desktop.png') });
+    await page.goto(base + '/login', { waitUntil: 'domcontentloaded' });
+    await page.getByRole('button', { name: /sign in/i }).waitFor();
+    assert.ok(!requests.some(url => url.includes('cdn.tailwindcss.com')));
+    assert.deepEqual(errors, []);
+    console.log('PASS: local production CSS, desktop/mobile layouts, lesson rendering, Try Coding, login, and no Tailwind CDN dependency.');
+  } finally { await browser.close(); }
+})().catch(error => { console.error(error); process.exitCode = 1; });

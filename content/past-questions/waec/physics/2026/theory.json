@@ -1,0 +1,386 @@
+{
+  "title": "WASSCE 2026 Physics - Theory",
+  "instructions": "1½ hours. Answer eight questions in all: five questions from Part I and three questions from Part II.",
+  "source_note": "All 12 essay questions and subparts in the supplied booklet are included. The duplicated objective page in the scan has not been imported twice. Source wording and data are retained; suspected errors are identified rather than silently corrected.",
+  "sections": {
+    "I": {
+      "marks": 15,
+      "instructions": "Answer any five questions from this part. All questions carry equal marks."
+    },
+    "II": {
+      "marks": 45,
+      "instructions": "Answer three questions from this part. All questions carry equal marks."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Determine the physical quantities that would be obtained from the products of each of the following dimensions: [3 marks]",
+      "parts": [
+        {
+          "label": "(i)",
+          "text": "[M⁻¹L³T⁻¹] [M²] [L⁻²]"
+        },
+        {
+          "label": "(ii)",
+          "text": "[M] [L⁻³] [LT⁻²] [L]"
+        },
+        {
+          "label": "(iii)",
+          "text": "[M] [L²] [T⁻²]"
+        }
+      ],
+      "section": "I"
+    },
+    {
+      "number": 2,
+      "prompt": "A goal keeper strikes a ball from a level ground at an angle, θ with the horizontal. Given that the time, t for the ball to reach its maximum height (Hₘₐₓ) is t = \\frac{u sin θ}{g}, where g is the acceleration due to gravity, u, the initial velocity and θ is the angle of projection, show that Hₘₐₓ = \\frac{u² sin² θ}{2g}. [3 marks]",
+      "section": "I"
+    },
+    {
+      "number": 3,
+      "prompt": "In a tabular form, state three differences between rockets and satellites. [3 marks]",
+      "section": "I"
+    },
+    {
+      "number": 4,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Define the term electron diffraction."
+        },
+        {
+          "label": "(b)",
+          "text": "Mention one condition where light behaves like a particle. [3 marks]"
+        }
+      ],
+      "section": "I"
+    },
+    {
+      "number": 5,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Sketch the current–voltage characteristics of a p–n junction diode."
+        },
+        {
+          "label": "(b)",
+          "text": "State two characteristics of a p–n junction diode. [3 marks]"
+        }
+      ],
+      "section": "I"
+    },
+    {
+      "number": 6,
+      "prompt": "A wire is stretched 1.0 mm by a certain load. The load is applied to stretch another wire of the same material but twice the length and radius of the first wire. Calculate the new extension of the wire. [3 marks]",
+      "section": "I"
+    },
+    {
+      "number": 7,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Define the term hologram."
+        },
+        {
+          "label": "(b)",
+          "text": "Mention two safety measures that should be applied in using a laser. [3 marks]"
+        }
+      ],
+      "section": "I"
+    },
+    {
+      "number": 8,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "A uniform half-meter rule, AB is balanced horizontally on a pivot placed 15 cm from B. A mass of 30 g is hung at B. With the aid of a suitable diagram, calculate the: [6 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "mass of the meter rule;"
+            },
+            {
+              "label": "(ii)",
+              "text": "magnitude of the force, F exerted on the rule by the pivot."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "A 5 kg object is pulled from rest over a rough horizontal surface by a 100 N force directed at an angle of 14° with the surface. The coefficient of kinetic friction between the object and the surface is 0.40. It took the object 2.0 seconds to reach its destination. With the aid of a suitable diagram, calculate the: [7 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "acceleration of the object;"
+            },
+            {
+              "label": "(ii)",
+              "text": "distance covered by the object;"
+            },
+            {
+              "label": "(iii)",
+              "text": "final velocity."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "State two differences between static friction and kinetic friction. [2 marks]"
+        }
+      ],
+      "section": "II"
+    },
+    {
+      "number": 9,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "An aluminium cup of mass 250.0 g contains 50.0 g of water at 25.0 °C. A 75.0 g piece of iron initially at a temperature of 350.0 °C is dropped into the water. Calculate the final equilibrium temperature of the system, assuming no heat loss to the surrounding. [Specific heat capacity of aluminium = 900 J kg⁻¹ K⁻¹, water = 4200 J kg⁻¹ K⁻¹, iron = 460 J kg⁻¹ K⁻¹.] [4 marks]"
+        },
+        {
+          "label": "(b)",
+          "text": "State one: [2 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "advantage of using a pyrometer in measuring temperature;"
+            },
+            {
+              "label": "(ii)",
+              "text": "disadvantage of using a pyrometer in measuring temperature."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "State the function of each of the following parts of a vacuum flask: [3 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "vacuum;"
+            },
+            {
+              "label": "(ii)",
+              "text": "silver wall;"
+            },
+            {
+              "label": "(iii)",
+              "text": "cork."
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "text": "",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "State the relationship between the coefficient of volume expansion and coefficient of linear expansion for solids."
+            },
+            {
+              "label": "(ii)",
+              "text": "Distinguish between heat capacity and specific heat capacity."
+            },
+            {
+              "label": "(iii)",
+              "text": "During a cooling process, 100 g of steam at 100 °C condenses to water at the same temperature. Calculate the quantity of heat liberated. [6 marks]"
+            }
+          ]
+        }
+      ],
+      "section": "II"
+    },
+    {
+      "number": 10,
+      "prompt": "",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/physics/2026/theory-10.png",
+        "alt": "Figure 1.0, the supplied displacement-time wave graph with labels 2.0 m, 0.70 m and 0.10 s."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Fig. 1.0 illustrates the displacement-time graph of the motion of a periodic wave travelling in a string. Using Fig. 1.0, calculate the: [4 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "period;"
+            },
+            {
+              "label": "(ii)",
+              "text": "frequency;"
+            },
+            {
+              "label": "(iii)",
+              "text": "amplitude;"
+            },
+            {
+              "label": "(iv)",
+              "text": "speed of the wave."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "An open pipe is 20 cm long. Calculate the: [speed of sound in air = 340 m s⁻¹] [4 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "fundamental note;"
+            },
+            {
+              "label": "(ii)",
+              "text": "second overtone."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "An object, 5.0 cm high is placed 35.0 cm in front of a diverging lens of focal length 10.0 cm. Calculate the image: [3 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "location;"
+            },
+            {
+              "label": "(ii)",
+              "text": "magnification;"
+            },
+            {
+              "label": "(iii)",
+              "text": "size."
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "text": "Define the following terms as it relates to light waves: [4 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "principal focus;"
+            },
+            {
+              "label": "(ii)",
+              "text": "focal length."
+            }
+          ]
+        }
+      ],
+      "section": "II"
+    },
+    {
+      "number": 11,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "In a tabular form, state two differences between resistance and impedance in circuit theory."
+            },
+            {
+              "label": "(ii)",
+              "text": "A 5.0 μF capacitor is in series with an a.c. voltage source which supplies r.m.s. voltage of 320.0 V. If the frequency of the source is 60 Hz, calculate the root mean square current. [5 marks]"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Define the following terms as they relate to alternating current: [6 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "capacitive reactance;"
+            },
+            {
+              "label": "(ii)",
+              "text": "inductive reactance;"
+            },
+            {
+              "label": "(iii)",
+              "text": "pure resistive circuit."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "A transformer with turn ratio 1:150 has a primary voltage of 4500 V and consumes a power of 45 W. Calculate the: (α) voltage in the secondary coil; (β) current in the primary coil; (γ) current in the secondary coil."
+            },
+            {
+              "label": "(ii)",
+              "text": "Identify the type of transformer described in (c)(i). [4 marks]"
+            }
+          ]
+        }
+      ],
+      "section": "II"
+    },
+    {
+      "number": 12,
+      "prompt": "",
+      "note": "The wavelength exponent in 12(c)(iii) is printed as −1 in the scan. It is retained, but gives an inconsistent photoelectric calculation and requires source clarification.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Tritium is an isotope of hydrogen with one proton and two neutrons and has atomic mass of 3.01649 u. Calculate the: [Mass of proton = 1.007276 u, mass of neutron = 1.008665 u, 1 u = 931.5 MeV.] [3 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "mass defect;"
+            },
+            {
+              "label": "(ii)",
+              "text": "binding energy in MeV."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "The nuclear equation below shows the decay of Thorium: ²³⁴₉₀Th → \\sup{x}\\sub{y}Pa + ⁰₋₁e + Energy. [2 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Complete the equation by calculating the values of x and y."
+            },
+            {
+              "label": "(ii)",
+              "text": "Identify the decay process that has taken place during the transformation."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Draw a graph to illustrate the half-life of an object of mass, m that undergoes three half-life in a given time, t."
+            },
+            {
+              "label": "(ii)",
+              "text": "The activity of a certain isotope is found to be 400 Bq. The isotope has a half-life of 30 minutes. How much of the isotope remains after 2 hours?"
+            },
+            {
+              "label": "(iii)",
+              "text": "Light of wavelength 4.8 × 10⁻¹ m emits electrons from the surface of a metal with a kinetic energy of 3.0 × 10⁻¹⁹ J. Calculate the: (α) work function of the metal; (β) largest wavelength which will emit photoelectrons. [Speed of light, c = 3.0 × 10⁸ m s⁻¹; Planck's constant, h = 6.6 × 10⁻³⁴ J s.] [10 marks]"
+            }
+          ]
+        }
+      ],
+      "section": "II"
+    }
+  ]
+}

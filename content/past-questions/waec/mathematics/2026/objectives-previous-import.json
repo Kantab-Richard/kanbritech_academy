@@ -1,0 +1,632 @@
+{
+  "title": "WASSCE 2026 Core Mathematics — Objectives",
+  "instructions": "Answer all questions. Choose one answer, A, B, C or D. Mathematical tables and a non-programmable, silent, cordless calculator may be used.",
+  "source_note": "50 objective questions. Worked explanations are independently prepared, not an official marking scheme. Questions 6 and 16 contain inconsistent or duplicate answers; questions 45 and 46 lack their required diagram. These four questions are not automatically marked. No theory paper was included.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "A cylindrical flask of radius 6 cm and height 12 cm has a hemispherical cover. What is the total volume of the flask.",
+      "options": {
+        "A": "576π cm³",
+        "B": "108π cm³",
+        "C": "216π cm³",
+        "D": "720π cm³"
+      },
+      "solution": "Cylinder volume = π × 6² × 12 = 432π cm³. Hemisphere volume = (2/3)π × 6³ = 144π cm³. Total = 576π cm³.",
+      "answer": "A"
+    },
+    {
+      "number": 2,
+      "prompt": "The sum of three consecutive positive integers is 87. Find the largest of the integers.",
+      "options": {
+        "A": "31",
+        "B": "29",
+        "C": "28",
+        "D": "30"
+      },
+      "solution": "The middle integer is 87 ÷ 3 = 29. The integers are 28, 29 and 30, so the largest is 30.",
+      "answer": "D"
+    },
+    {
+      "number": 3,
+      "prompt": "Given that \\frac{p}{k} = \\frac{dt}{r+k}, make k the subject.",
+      "options": {
+        "A": "k = \\frac{dt−p}{pr}",
+        "B": "k = \\frac{pr}{dt+k}",
+        "C": "k = \\frac{dt+p}{pr}",
+        "D": "k = \\frac{pr}{dt−p}"
+      },
+      "solution": "Cross-multiply: p(r + k) = dtk. Hence pr = k(dt − p), so k = pr/(dt − p), provided dt − p ≠ 0.",
+      "answer": "D"
+    },
+    {
+      "number": 4,
+      "prompt": "The exterior angles of a polygon are (2x)°, (3x)°, (3x)°, (2x)° and (5x)°. Find the value of x.",
+      "options": {
+        "A": "15",
+        "B": "36",
+        "C": "30",
+        "D": "24"
+      },
+      "solution": "Exterior angles sum to 360°. Therefore 15x = 360 and x = 24.",
+      "answer": "D"
+    },
+    {
+      "number": 5,
+      "prompt": "The mean of six children whose ages are 4, 6, 7, x, 10 and 12 is 8 years. Find the standard deviation.",
+      "options": {
+        "A": "2.83",
+        "B": "2.65",
+        "C": "2.94",
+        "D": "3.11"
+      },
+      "solution": "The total is 6 × 8 = 48, so x = 9. Squared deviations from 8 sum to 16 + 4 + 1 + 1 + 4 + 16 = 42. Population standard deviation = √(42/6) = √7 ≈ 2.65 years.",
+      "answer": "B"
+    },
+    {
+      "number": 6,
+      "prompt": "The pie chart shows the distribution of the favourite meal of 600 students in a school. The sectors are: Rice 45°, Banku 85°, Yam 60°, Konkonte 160°, Plantain 50°. Use the information to answer the question. How many students has Konkonte as their favourite meal?",
+      "options": {
+        "A": "400",
+        "B": "200",
+        "C": "120",
+        "D": "240"
+      },
+      "solution": "The stated angles total 400°, which is inconsistent with a pie chart. Using the stated Konkonte angle gives (160/360) × 600 = 266⅔, absent from the options. The diagram leaves Konkonte unlabelled; the remaining angles imply 120°, giving 200 students (B). The source needs correction before a unique answer can be marked.",
+      "marking_unavailable": "The stated sector angles conflict with the diagram and answer choices. Automatic marking is unavailable.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2026/objective-6.svg",
+        "alt": "Clear geometry diagram for question 6, not drawn to scale."
+      }
+    },
+    {
+      "number": 7,
+      "prompt": "The pie chart shows the distribution of the favourite meal of 600 students in a school. The sectors are: Rice 45°, Banku 85°, Yam 60°, Konkonte 160°, Plantain 50°. Use the information to answer the question. What percentage of the students has rice as their favourite meal?",
+      "options": {
+        "A": "18.75%",
+        "B": "37.50%",
+        "C": "43.75%",
+        "D": "12.50%"
+      },
+      "solution": "Using the Rice sector of 45°, the percentage is (45/360) × 100 = 12.50%. The unrelated Konkonte angle in the source is inconsistent with the full circle.",
+      "answer": "D",
+      "note": "The stated sector angles total 400°. The Rice angle remains 45° in both the text and diagram.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2026/objective-6.svg",
+        "alt": "Clear geometry diagram for question 7, not drawn to scale."
+      }
+    },
+    {
+      "number": 8,
+      "prompt": "Alieu, Bonsu and Charles share USD 170.00 in the ratio 19 : 27 : 37 respectively. How much more does Bonsu get than Alieu?",
+      "options": {
+        "A": "USD 16.39",
+        "B": "USD 20.00",
+        "C": "USD 38.00",
+        "D": "USD 36.39"
+      },
+      "solution": "Total ratio units = 83. Bonsu receives 8 more units than Alieu: (8/83) × USD 170 = USD 16.39 to the nearest cent.",
+      "answer": "A"
+    },
+    {
+      "number": 9,
+      "prompt": "Evaluate: 92 (modulo 5).",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "1"
+      },
+      "solution": "92 = 5 × 18 + 2. The remainder is 2.",
+      "answer": "B"
+    },
+    {
+      "number": 10,
+      "prompt": "Form the quadratic equation whose roots are −8 and 7.",
+      "options": {
+        "A": "x² + x − 56 = 0",
+        "B": "x² + x + 56 = 0",
+        "C": "x² − x + 56 = 0",
+        "D": "x² − x − 56 = 0"
+      },
+      "solution": "(x + 8)(x − 7) = 0 expands to x² + x − 56 = 0.",
+      "answer": "A"
+    },
+    {
+      "number": 11,
+      "prompt": "If log₂(5x − 2) − log₂(2x − 5) = 2, find the value of x.",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "6",
+        "D": "4"
+      },
+      "solution": "(5x − 2)/(2x − 5) = 2² = 4. Thus 5x − 2 = 8x − 20, giving x = 6. Both logarithm arguments are positive at x = 6.",
+      "answer": "C"
+    },
+    {
+      "number": 12,
+      "prompt": "In the diagram PQR is a triangle with ST ∥ PQ, ∠RQP = 80° and ∠QRP = 70°. Find ∠RST.",
+      "options": {
+        "A": "55°",
+        "B": "80°",
+        "C": "70°",
+        "D": "30°"
+      },
+      "solution": "The third angle ∠RPQ = 180° − 80° − 70° = 30°. Since ST is parallel to PQ, the corresponding angle ∠RST is 30°.",
+      "answer": "D",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2026/objective-12.svg",
+        "alt": "Clear geometry diagram for question 12, not drawn to scale."
+      }
+    },
+    {
+      "number": 13,
+      "prompt": "Arrange \\frac{1}{4}, \\frac{2}{3}, \\frac{5}{6}, \\frac{3}{5} in ascending order.",
+      "options": {
+        "A": "\\frac{1}{4}, \\frac{3}{5}, \\frac{2}{3}, \\frac{5}{6}",
+        "B": "\\frac{2}{3}, \\frac{1}{4}, \\frac{5}{6}, \\frac{3}{5}",
+        "C": "\\frac{1}{4}, \\frac{5}{6}, \\frac{3}{5}, \\frac{2}{3}",
+        "D": "\\frac{1}{4}, \\frac{2}{3}, \\frac{5}{6}, \\frac{3}{5}"
+      },
+      "solution": "The decimal values are 0.25, 0.666…, 0.833… and 0.6. In increasing order: 1/4, 3/5, 2/3, 5/6.",
+      "answer": "A"
+    },
+    {
+      "number": 14,
+      "prompt": "Which of the following is not a measure of central tendency?",
+      "options": {
+        "A": "Range",
+        "B": "Mean",
+        "C": "Median",
+        "D": "Mode"
+      },
+      "solution": "Mean, median and mode describe central tendency. Range measures spread.",
+      "answer": "A"
+    },
+    {
+      "number": 15,
+      "prompt": "A man walks 8 km due North and then 6 km due East. Find the bearing of his final position from his starting point.",
+      "options": {
+        "A": "053°",
+        "B": "037°",
+        "C": "127°",
+        "D": "323°"
+      },
+      "solution": "Bearings are measured clockwise from north. tan θ = 6/8, so θ ≈ 36.87°, giving the bearing 037°.",
+      "answer": "B"
+    },
+    {
+      "number": 16,
+      "prompt": "If vector PQ = (3, −4) and vector QR = (−1, 2), find |vector PR|.",
+      "options": {
+        "A": "2√2",
+        "B": "5",
+        "C": "√8",
+        "D": "√20"
+      },
+      "solution": "Vector PR = (3, −4) + (−1, 2) = (2, −2). Its magnitude is √(2² + (−2)²) = √8 = 2√2. Both A and C are mathematically identical, so the source has two correct options.",
+      "marking_unavailable": "Options A and C are equivalent correct answers. Automatic marking is unavailable."
+    },
+    {
+      "number": 17,
+      "prompt": "Evaluate log₁₀ 8 + log₁₀ 125.",
+      "options": {
+        "A": "5",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "solution": "log₁₀ 8 + log₁₀ 125 = log₁₀(8 × 125) = log₁₀ 1000 = 3.",
+      "answer": "C"
+    },
+    {
+      "number": 18,
+      "prompt": "The gradient of a line passing through the points M(p, 3) and N(p − 2, 1) is",
+      "options": {
+        "A": "2",
+        "B": "−2",
+        "C": "1",
+        "D": "−1"
+      },
+      "solution": "Gradient = (1 − 3)/((p − 2) − p) = (−2)/(−2) = 1.",
+      "answer": "C"
+    },
+    {
+      "number": 19,
+      "prompt": "From the top of a building 125 m high, the angle of depression of an object is 22°. The foot of the building and the object are on the same horizontal. Find, correct to the nearest whole number, the distance of the object from the foot of the building.",
+      "options": {
+        "A": "349 m",
+        "B": "309 m",
+        "C": "259 m",
+        "D": "229 m"
+      },
+      "solution": "The angle of elevation from the object is 22°. If d is the horizontal distance, tan 22° = 125/d, so d = 125/tan 22° ≈ 309 m.",
+      "answer": "B"
+    },
+    {
+      "number": 20,
+      "prompt": "Given that cos k = \\frac{4}{5}, where k is acute, find the value of (tan k − sin k).",
+      "options": {
+        "A": "\\frac{7}{20}",
+        "B": "\\frac{13}{20}",
+        "C": "\\frac{11}{20}",
+        "D": "\\frac{3}{20}"
+      },
+      "solution": "For an acute angle with cos k = 4/5, sin k = 3/5 and tan k = 3/4. Hence tan k − sin k = 3/4 − 3/5 = 3/20.",
+      "answer": "D"
+    },
+    {
+      "number": 21,
+      "prompt": "It takes 3 technicians 8 days to install 36 solar panels in a factory. How many working days will it take 4 technicians to install the same number of solar panels in the same factory, working at the same rate?",
+      "options": {
+        "A": "4 days",
+        "B": "6 days",
+        "C": "5 days",
+        "D": "3 days"
+      },
+      "solution": "The job requires 3 × 8 = 24 technician-days. Four technicians take 24/4 = 6 days.",
+      "answer": "B"
+    },
+    {
+      "number": 22,
+      "prompt": "Consider the statements: p: There is no Chief who is not wise; q: Every Baba is a chief. Which of the following statements is a valid conclusion from p and q?",
+      "options": {
+        "A": "Every Chief is Baba.",
+        "B": "Every wise person is a Baba.",
+        "C": "Every wise person is a Chief.",
+        "D": "Every Baba is wise."
+      },
+      "solution": "All chiefs are wise, and all Babas are chiefs. Therefore every Baba is wise.",
+      "answer": "D"
+    },
+    {
+      "number": 23,
+      "prompt": "Find the interior angle of a 12-sided regular polygon.",
+      "options": {
+        "A": "210°",
+        "B": "60°",
+        "C": "30°",
+        "D": "150°"
+      },
+      "solution": "Each interior angle = ((12 − 2) × 180°)/12 = 150°.",
+      "answer": "D"
+    },
+    {
+      "number": 24,
+      "prompt": "Solve: \\frac{x−1}{2} + 3x = 10.",
+      "options": {
+        "A": "x = 4.25",
+        "B": "x = 3",
+        "C": "x = 2",
+        "D": "x = 5.25"
+      },
+      "solution": "Multiply by 2: x − 1 + 6x = 20. Therefore 7x = 21 and x = 3.",
+      "answer": "B"
+    },
+    {
+      "number": 25,
+      "prompt": "The bearing of P from Q is 162°. What is the bearing of Q from P?",
+      "options": {
+        "A": "018°",
+        "B": "322°",
+        "C": "342°",
+        "D": "248°"
+      },
+      "solution": "The reverse bearing differs by 180°. 162° + 180° = 342°.",
+      "answer": "C"
+    },
+    {
+      "number": 26,
+      "prompt": "A bag contains 5 red, 3 green and 2 blue balls all of the same size. If a ball is picked at random, what is the probability that it is either red or blue?",
+      "options": {
+        "A": "0.5",
+        "B": "0.8",
+        "C": "0.7",
+        "D": "0.6"
+      },
+      "solution": "There are 10 balls. Red or blue outcomes total 5 + 2 = 7, so the probability is 7/10 = 0.7.",
+      "answer": "C"
+    },
+    {
+      "number": 27,
+      "prompt": "A learner compares two data sets i.e. X and Y, both having the same mean. X has a standard deviation 0.95 and Y has a standard deviation 0.55. What does this imply about the distribution of X and Y?",
+      "options": {
+        "A": "X has values more spread out from the mean compared to Y.",
+        "B": "Both X and Y are identically distributed.",
+        "C": "X has more values closer to mean compared to Y.",
+        "D": "X has no variation in values."
+      },
+      "solution": "A larger standard deviation indicates greater spread around the mean. Since 0.95 > 0.55, X is more spread out.",
+      "answer": "A"
+    },
+    {
+      "number": 28,
+      "prompt": "A variable F varies directly as the square root of L and inversely as the square root of T. Given that F = 2.1 when L = 9 and T = 25, express L in terms of F and T.",
+      "options": {
+        "A": "L = \\frac{49F²}{T}",
+        "B": "L = \\frac{4T}{49F²}",
+        "C": "L = \\frac{49T}{4F²}",
+        "D": "L = \\frac{4TF²}{49}"
+      },
+      "solution": "Write F = k√L/√T. Substitution gives 2.1 = 3k/5, so k = 3.5 = 7/2. Squaring: F² = 49L/(4T). Therefore L = 4TF²/49.",
+      "answer": "D"
+    },
+    {
+      "number": 29,
+      "prompt": "A car depreciates in value at a rate of 20% each year. If the value of the car is USD 25,000.00, find the value after 3 years.",
+      "options": {
+        "A": "USD 16,000.00",
+        "B": "USD 15,625.00",
+        "C": "USD 12,000.00",
+        "D": "USD 12,800.00"
+      },
+      "solution": "Each year retains 80% of the previous value. After three years: USD 25,000 × 0.8³ = USD 12,800.",
+      "answer": "D"
+    },
+    {
+      "number": 30,
+      "prompt": "By how much is the sum of 3x, (6x − 5), 9x and (4x + 1) less than 30x?",
+      "options": {
+        "A": "4x + 8",
+        "B": "4x − 8",
+        "C": "8x + 4",
+        "D": "8x − 4"
+      },
+      "solution": "The sum is 22x − 4. Subtract it from 30x: 30x − (22x − 4) = 8x + 4.",
+      "answer": "C"
+    },
+    {
+      "number": 31,
+      "prompt": "In the diagram, |PQ| = |QR|, ∠PQR = 50° and ∠PRN = (4x − 5)°. Find the value of x.",
+      "options": {
+        "A": "80",
+        "B": "60",
+        "C": "30",
+        "D": "40"
+      },
+      "solution": "The equal sides give equal angles at P and R, each (180° − 50°)/2 = 65°. Exterior angle PRN = 115°, so 4x − 5 = 115, giving x = 30.",
+      "answer": "C",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2026/objective-31.svg",
+        "alt": "Clear geometry diagram for question 31, not drawn to scale."
+      }
+    },
+    {
+      "number": 32,
+      "prompt": "Given that 4x − 2y = 1 and 3x − 4y = −0.5, find the value of (x + y).",
+      "options": {
+        "A": "−1",
+        "B": "1",
+        "C": "2",
+        "D": "0.25"
+      },
+      "solution": "Double the first equation: 8x − 4y = 2. Subtract the second: 5x = 2.5, so x = 0.5. Then 2 − 2y = 1, so y = 0.5 and x + y = 1.",
+      "answer": "B"
+    },
+    {
+      "number": 33,
+      "prompt": "In the diagram, PQRS is a circle, centre O and ∠RQS = 40°. Find ∠PRS.",
+      "options": {
+        "A": "40°",
+        "B": "45°",
+        "C": "90°",
+        "D": "50°"
+      },
+      "solution": "PR passes through O and is a diameter, so ∠PQR = 90°. Hence ∠PQS = 90° − 40° = 50°. Angles PQS and PRS subtend the same chord PS, so ∠PRS = 50°.",
+      "answer": "D",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2026/objective-33.svg",
+        "alt": "Clear geometry diagram for question 33, not drawn to scale."
+      }
+    },
+    {
+      "number": 34,
+      "prompt": "In a class, there are 20 boys and 15 girls. Two are selected at random one after the other without replacement from the class. What is the probability that they are both boys or both girls?",
+      "options": {
+        "A": "\\frac{59}{119}",
+        "B": "\\frac{57}{119}",
+        "C": "\\frac{67}{119}",
+        "D": "\\frac{63}{119}"
+      },
+      "solution": "P(both boys or both girls) = (20/35)(19/34) + (15/35)(14/34) = (380 + 210)/1190 = 59/119.",
+      "answer": "A"
+    },
+    {
+      "number": 35,
+      "prompt": "The height of an equilateral triangle is √3 cm. Find the perimeter of the triangle.",
+      "options": {
+        "A": "3√3 cm",
+        "B": "2 cm",
+        "C": "6 cm",
+        "D": "3 cm"
+      },
+      "solution": "For side s, height = s√3/2. Thus s = 2 cm, and perimeter = 3 × 2 = 6 cm.",
+      "answer": "C"
+    },
+    {
+      "number": 36,
+      "prompt": "When the sum of 84 and a certain number is divided by 3, the result is five times the number. Find the number.",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "10",
+        "D": "8"
+      },
+      "solution": "(84 + n)/3 = 5n. Hence 84 + n = 15n, giving n = 6.",
+      "answer": "B"
+    },
+    {
+      "number": 37,
+      "prompt": "In the diagram, PR is a tangent to the circle at Q, ∠TQS = 49° and ∠TSQ = 52°. Find ∠SQR.",
+      "options": {
+        "A": "90°",
+        "B": "49°",
+        "C": "79°",
+        "D": "52°"
+      },
+      "solution": "In triangle TQS, ∠QTS = 180° − 49° − 52° = 79°. By the tangent–chord theorem, the angle between QS and tangent QR equals ∠QTS, so ∠SQR = 79°.",
+      "answer": "C",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2026/objective-37.svg",
+        "alt": "Clear geometry diagram for question 37, not drawn to scale."
+      }
+    },
+    {
+      "number": 38,
+      "prompt": "The fifth term of a Geometric Progression is 16 times the third term. Find the positive value of the common ratio.",
+      "options": {
+        "A": "8",
+        "B": "4",
+        "C": "1",
+        "D": "2"
+      },
+      "solution": "For a nonzero third term, ar⁴ = 16ar² implies r² = 16. The positive common ratio is 4.",
+      "answer": "B"
+    },
+    {
+      "number": 39,
+      "prompt": "Find the distance between P(6, −5) and Q(−2, 1).",
+      "options": {
+        "A": "20 units",
+        "B": "10 units",
+        "C": "5 units",
+        "D": "15 units"
+      },
+      "solution": "Distance = √((−2 − 6)² + (1 + 5)²) = √(64 + 36) = 10 units.",
+      "answer": "B"
+    },
+    {
+      "number": 40,
+      "prompt": "In an examination, 32 candidates passed Economics while 36 passed Government. If 18 candidates passed both subjects and 10 failed both subjects, how many candidates sat for the examination?",
+      "options": {
+        "A": "60",
+        "B": "86",
+        "C": "58",
+        "D": "40"
+      },
+      "solution": "Candidates passing at least one subject = 32 + 36 − 18 = 50. Including the 10 who failed both gives 60.",
+      "answer": "A"
+    },
+    {
+      "number": 41,
+      "prompt": "Find the value(s) of x for which \\frac{2+x}{x−3} is not defined.",
+      "options": {
+        "A": "3",
+        "B": "−2, 3",
+        "C": "−3, 2",
+        "D": "−3"
+      },
+      "solution": "The denominator is zero when x − 3 = 0, so x = 3 is excluded.",
+      "answer": "A"
+    },
+    {
+      "number": 42,
+      "prompt": "Factorize: 35 − 2b − b².",
+      "options": {
+        "A": "(7 + b)(5 − b)",
+        "B": "(35 − b)(3b + 7)",
+        "C": "(3 + 7b)(5 − b)",
+        "D": "(35 − 2b)(b − 1)"
+      },
+      "solution": "(7 + b)(5 − b) = 35 − 7b + 5b − b² = 35 − 2b − b².",
+      "answer": "A"
+    },
+    {
+      "number": 43,
+      "prompt": "The scores obtained by some learners are: 23, 27, 27, 32, 35, 36 and 52. Find the range.",
+      "options": {
+        "A": "23",
+        "B": "32",
+        "C": "29",
+        "D": "33"
+      },
+      "solution": "Range = largest − smallest = 52 − 23 = 29.",
+      "answer": "C"
+    },
+    {
+      "number": 44,
+      "prompt": "A man gives USD 7,800.00 to be shared among his three sons and two daughters. The sons receives equal share of the amount and each daughter receives two-thirds of what a son received. How much did each son receive?",
+      "options": {
+        "A": "USD 5,400.00",
+        "B": "USD 2,500.00",
+        "C": "USD 5,000.00",
+        "D": "USD 1,800.00"
+      },
+      "solution": "Let each son receive s. Then 3s + 2(2s/3) = 7800, so 13s/3 = 7800 and s = USD 1800.",
+      "answer": "D"
+    },
+    {
+      "number": 45,
+      "prompt": "In the diagram, |PS| = 20 cm, |PQ| = 6 cm, |QR| = x cm and ∠SPR = 60°. Use this information to answer questions 45 and 46. Find the value of x.",
+      "options": {
+        "A": "13",
+        "B": "4",
+        "C": "6",
+        "D": "10"
+      },
+      "solution": "The supplied paper refers to a diagram but does not include it. The stated lengths and angle alone do not define the positions of Q and R or the other needed geometric relations. A reliable answer requires the missing diagram.",
+      "marking_unavailable": "The required diagram is absent from the supplied paper. Automatic marking is unavailable."
+    },
+    {
+      "number": 46,
+      "prompt": "In the diagram, |PS| = 20 cm, |PQ| = 6 cm, |QR| = x cm and ∠SPR = 60°. Use this information to answer questions 45 and 46. Find |SR|.",
+      "options": {
+        "A": "17.3 cm",
+        "B": "19.1 cm",
+        "C": "22.4 cm",
+        "D": "19.6 cm"
+      },
+      "solution": "The diagram shared by questions 45 and 46 is missing. Without the additional geometric relations shown there, |SR| cannot be uniquely determined from the supplied text.",
+      "marking_unavailable": "The required diagram is absent from the supplied paper. Automatic marking is unavailable."
+    },
+    {
+      "number": 47,
+      "prompt": "Simplify \\frac{4−x²}{2x−x²}, where x ≠ 0, 2.",
+      "options": {
+        "A": "\\frac{2}{x}",
+        "B": "\\frac{2−x}{x}",
+        "C": "\\frac{x−2}{x}",
+        "D": "\\frac{2+x}{x}"
+      },
+      "solution": "Factor the numerator as (2 − x)(2 + x) and denominator as x(2 − x). Since x ≠ 0, 2, cancel (2 − x) to get (2 + x)/x.",
+      "answer": "D"
+    },
+    {
+      "number": 48,
+      "prompt": "Solve: 53ₓ = 1121₍three₎.",
+      "options": {
+        "A": "x = 7",
+        "B": "x = 6",
+        "C": "x = 8",
+        "D": "x = 9"
+      },
+      "solution": "1121 in base three = 27 + 9 + 6 + 1 = 43 in decimal. Also 53 in base x = 5x + 3. Thus 5x + 3 = 43, giving x = 8, a valid base for digits 5 and 3.",
+      "answer": "C"
+    },
+    {
+      "number": 49,
+      "prompt": "A rectangle 10 cm by 9 cm is equal in area to a triangle. If the height of the triangle is 15 cm, find the length of the base.",
+      "options": {
+        "A": "6 cm",
+        "B": "14 cm",
+        "C": "15 cm",
+        "D": "12 cm"
+      },
+      "solution": "The rectangle has area 90 cm². For the triangle, (1/2) × base × 15 = 90, so base = 12 cm.",
+      "answer": "D"
+    },
+    {
+      "number": 50,
+      "prompt": "Find the truth set of \\frac{1}{2}(3x − 5) < 3x + 2.",
+      "options": {
+        "A": "{x: x > −3}",
+        "B": "{x: x < −3}",
+        "C": "{x: x > −1}",
+        "D": "{x: x > 3}"
+      },
+      "solution": "Multiply by 2: 3x − 5 < 6x + 4. Hence −9 < 3x, so x > −3.",
+      "answer": "A"
+    }
+  ]
+}

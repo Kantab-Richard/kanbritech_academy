@@ -1,0 +1,13 @@
+/.env
+/.env.*
+!/.env.example
+/storage/*
+!/storage/.gitkeep
+/node_modules/
+/deployment/node_modules/
+/deployment/package-lock.json
+*.zip
+/.tools/
+/.htacess
+.DS_Store
+Thumbs.db

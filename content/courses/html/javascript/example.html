@@ -1,0 +1,8 @@
+<button type="button" id="count">Add one</button>
+<output id="total" aria-live="polite">0</output>
+<script>
+let total = 0;
+document.querySelector("#count").addEventListener("click", () => {
+  document.querySelector("#total").textContent = String(++total);
+});
+</script>

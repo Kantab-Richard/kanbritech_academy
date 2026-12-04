@@ -1,0 +1,43 @@
+/* Keep exam controls and the responsive ad rail aligned with the lesson layout. */
+.exam-learning .kb-course-topic-toggle {
+    width: 100%;
+    border-top: 0;
+    border-right: 0;
+    border-bottom: 0;
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+.exam-learning .kb-course-topic-toggle[aria-expanded="false"] .kb-course-topic-caret { transform: rotate(-90deg); }
+.exam-learning .kb-course-topic-children[hidden] { display: none; }
+.exam-learning .kb-course-lesson {
+    width: 100%;
+    min-width: 0;
+    justify-self: center;
+}
+.exam-learning .kb-course-ad-slot-wrapper {
+    width: 100%;
+    max-width: 100%;
+}
+.exam-learning .kb-course-ad-slot-wrapper ins.adsbygoogle {
+    display: block;
+    width: 100%;
+}
+.exam-learning .kb-course-rail-inner {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+@media (min-width: 1201px) {
+    .exam-learning .kb-course-layout {
+        grid-template-columns: 220px minmax(0, 1fr) 320px;
+    }
+    .exam-learning .kb-course-layout.no-right-rail {
+        grid-template-columns: 220px minmax(0, 1fr);
+    }
+}
+@media (max-width: 1200px) {
+    .exam-learning .kb-course-rail {
+        min-width: 0;
+    }
+}

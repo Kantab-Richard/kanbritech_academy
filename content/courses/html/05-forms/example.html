@@ -1,0 +1,13 @@
+<form id="join">
+  <label for="full-name">Full name</label>
+  <input id="full-name" name="full_name" autocomplete="name" required>
+  <button type="submit">Preview registration</button>
+</form>
+<p id="result" role="status"></p>
+<script>
+document.querySelector("#join").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const data = new FormData(event.currentTarget);
+  document.querySelector("#result").textContent = "Welcome, " + data.get("full_name") + ". This is a preview.";
+});
+</script>

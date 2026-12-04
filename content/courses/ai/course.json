@@ -1,0 +1,71 @@
+{
+  "title": "AI",
+  "slug": "ai",
+  "icon": "AI",
+  "color": "from-fuchsia-500 to-purple-600",
+  "category": "Specialization",
+  "description": "Learn practical AI concepts, tools, prompts, and integrations.",
+  "estimated_hours": 24,
+  "difficulty": "Advanced",
+  "position": 9,
+  "sections": [
+    {
+      "title": "AI Basics",
+      "slug": "ai-basics",
+      "description": "Start with AI concepts and practical workflows.",
+      "position": 1,
+      "topics": [
+        {
+          "title": "Introduction to AI",
+          "slug": "introduction",
+          "summary": "Learn what AI is and how modern AI tools are used.",
+          "position": 1,
+          "lesson": "01-introduction/lesson.php",
+          "html": "01-introduction/example.html",
+          "css": "01-introduction/example.css",
+          "js": "01-introduction/example.js"
+        },
+        {
+          "title": "Prompting Basics",
+          "slug": "prompting-basics",
+          "summary": "Write clearer prompts with role, task, context, and output instructions.",
+          "position": 2,
+          "lesson": "02-prompting-basics/lesson.php",
+          "html": "02-prompting-basics/example.html",
+          "css": "02-prompting-basics/example.css",
+          "js": "02-prompting-basics/example.js"
+        },
+        {
+          "title": "AI Workflows",
+          "slug": "ai-workflows",
+          "summary": "Use AI as part of research, writing, coding, and review workflows.",
+          "position": 3,
+          "lesson": "03-ai-workflows/lesson.php",
+          "html": "03-ai-workflows/example.html",
+          "css": "03-ai-workflows/example.css",
+          "js": "03-ai-workflows/example.js"
+        },
+        {
+          "title": "Using AI APIs",
+          "slug": "using-ai-apis",
+          "summary": "Understand the basic shape of sending prompts and reading responses in code.",
+          "position": 4,
+          "lesson": "04-using-ai-apis/lesson.php",
+          "html": "04-using-ai-apis/example.html",
+          "css": "04-using-ai-apis/example.css",
+          "js": "04-using-ai-apis/example.js"
+        },
+        {
+          "title": "Responsible AI",
+          "slug": "responsible-ai",
+          "summary": "Check AI output, protect private data, and use AI tools responsibly.",
+          "position": 5,
+          "lesson": "05-responsible-ai/lesson.php",
+          "html": "05-responsible-ai/example.html",
+          "css": "05-responsible-ai/example.css",
+          "js": "05-responsible-ai/example.js"
+        }
+      ]
+    }
+  ]
+}

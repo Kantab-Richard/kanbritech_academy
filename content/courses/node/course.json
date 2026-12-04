@@ -1,0 +1,71 @@
+{
+  "title": "NODE",
+  "slug": "node",
+  "icon": "ND",
+  "color": "from-lime-500 to-green-600",
+  "category": "Backend",
+  "description": "Build backend services and APIs with JavaScript on the server.",
+  "estimated_hours": 20,
+  "difficulty": "Intermediate",
+  "position": 7,
+  "sections": [
+    {
+      "title": "Node Basics",
+      "slug": "node-basics",
+      "description": "Start with server-side JavaScript and simple API concepts.",
+      "position": 1,
+      "topics": [
+        {
+          "title": "Introduction to Node.js",
+          "slug": "introduction",
+          "summary": "Learn what Node.js is and why it is used for backend development.",
+          "position": 1,
+          "lesson": "01-introduction/lesson.php",
+          "html": "01-introduction/example.html",
+          "css": "01-introduction/example.css",
+          "js": "01-introduction/example.js"
+        },
+        {
+          "title": "Modules and NPM",
+          "slug": "modules-and-npm",
+          "summary": "Organize code with modules and understand package management.",
+          "position": 2,
+          "lesson": "02-modules-and-npm/lesson.php",
+          "html": "02-modules-and-npm/example.html",
+          "css": "02-modules-and-npm/example.css",
+          "js": "02-modules-and-npm/example.js"
+        },
+        {
+          "title": "Creating a Server",
+          "slug": "creating-a-server",
+          "summary": "Build a simple HTTP server and return responses to the browser.",
+          "position": 3,
+          "lesson": "03-creating-a-server/lesson.php",
+          "html": "03-creating-a-server/example.html",
+          "css": "03-creating-a-server/example.css",
+          "js": "03-creating-a-server/example.js"
+        },
+        {
+          "title": "Routes and APIs",
+          "slug": "routes-and-apis",
+          "summary": "Design route handlers that return pages or JSON data.",
+          "position": 4,
+          "lesson": "04-routes-and-apis/lesson.php",
+          "html": "04-routes-and-apis/example.html",
+          "css": "04-routes-and-apis/example.css",
+          "js": "04-routes-and-apis/example.js"
+        },
+        {
+          "title": "Environment Variables",
+          "slug": "environment-variables",
+          "summary": "Keep app settings outside code and prepare projects for deployment.",
+          "position": 5,
+          "lesson": "05-environment-variables/lesson.php",
+          "html": "05-environment-variables/example.html",
+          "css": "05-environment-variables/example.css",
+          "js": "05-environment-variables/example.js"
+        }
+      ]
+    }
+  ]
+}

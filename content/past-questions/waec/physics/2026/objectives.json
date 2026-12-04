@@ -1,0 +1,686 @@
+{
+  "title": "WASSCE 2026 Physics - Objectives",
+  "instructions": "Choose one answer, A, B, C or D, for each question.",
+  "source_note": "Questions checked against the supplied scanned paper. Answers and explanations are independently prepared study aids, not an official WAEC marking scheme. Handwritten selections in the scan are not used as the answer key.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Which of the following units is fundamental?",
+      "options": {
+        "A": "Watt",
+        "B": "Volt",
+        "C": "Kelvin",
+        "D": "Pascal"
+      },
+      "answer": "C",
+      "solution": "The kelvin is an SI base unit of thermodynamic temperature. Watt, volt and pascal are derived units."
+    },
+    {
+      "number": 2,
+      "prompt": "Waves are classified on the basis of the following characteristics except",
+      "options": {
+        "A": "source of generation.",
+        "B": "vibration of particles.",
+        "C": "amplitude of wave.",
+        "D": "necessity of medium."
+      },
+      "answer": "C",
+      "solution": "Common classifications distinguish mechanical/electromagnetic waves and transverse/longitudinal waves. Amplitude describes a wave's size rather than these classes."
+    },
+    {
+      "number": 3,
+      "prompt": "Which of the following instruments is suitable for the detection of thermal radiation?",
+      "options": {
+        "A": "Thermopile",
+        "B": "Thermistor",
+        "C": "Thermostat",
+        "D": "Thermometer"
+      },
+      "answer": "A",
+      "solution": "A thermopile converts absorbed thermal radiation into an electrical signal."
+    },
+    {
+      "number": 4,
+      "prompt": "The angle which the earth's magnetic field makes with the horizontal is known as",
+      "options": {
+        "A": "angle of variation.",
+        "B": "angle of dip.",
+        "C": "angle of elevation.",
+        "D": "angle of declination."
+      },
+      "answer": "B",
+      "solution": "Magnetic dip, or inclination, is the angle of the Earth's magnetic field to the horizontal."
+    },
+    {
+      "number": 5,
+      "prompt": "Droplets of water appear spherical due to the effect of",
+      "options": {
+        "A": "surface tension.",
+        "B": "capillarity.",
+        "C": "adhesive forces.",
+        "D": "viscosity."
+      },
+      "answer": "A",
+      "solution": "Surface tension tends to minimise surface area; a sphere has the least surface area for a given volume."
+    },
+    {
+      "number": 6,
+      "prompt": "The limiting stress on a material represents its",
+      "options": {
+        "A": "tensile strain.",
+        "B": "yield point.",
+        "C": "maximum stress.",
+        "D": "tensile stress."
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "The term limiting stress is not defined here. It may refer to an elastic or allowable limit, while maximum stress can mean ultimate strength. The intended convention needs confirmation before marking."
+    },
+    {
+      "number": 7,
+      "prompt": "A space craft accelerating vertically upwards at 10 m s⁻² near the surface of the earth drops an object. The acceleration of the object is",
+      "options": {
+        "A": "10 m s⁻² up.",
+        "B": "10 m s⁻² down.",
+        "C": "20 m s⁻² down.",
+        "D": "0"
+      },
+      "answer": "B",
+      "solution": "After release, neglecting air resistance, gravity is the only force and gives a downward acceleration of about 10 m s⁻² relative to the Earth."
+    },
+    {
+      "number": 8,
+      "prompt": "The half-life, T½ and the decay constant λ are related by",
+      "options": {
+        "A": "T½ = 2λ",
+        "B": "T½ = 0.693λ",
+        "C": "T½ = λ/0.693",
+        "D": "T½ = 0.693/λ"
+      },
+      "answer": "D",
+      "solution": "Radioactive decay gives T½ = ln 2/λ ≈ 0.693/λ."
+    },
+    {
+      "number": 9,
+      "prompt": "The maximum range of a projectile is 360 m. Calculate the maximum height attained by the projectile. [g = 10 m s⁻²]",
+      "options": {
+        "A": "720 m",
+        "B": "360 m",
+        "C": "180 m",
+        "D": "90 m"
+      },
+      "answer": "D",
+      "solution": "For the trajectory giving maximum range, the launch angle is 45°. R = u²/g and H = u²/(4g), so H = R/4 = 90 m."
+    },
+    {
+      "number": 10,
+      "prompt": "In a potentiometer circuit, a standard cell of emf 2.0 V is balanced at the 20 cm mark. A cell of unknown e.m.f. is balanced at the 35 cm mark. Calculate the e.m.f.",
+      "options": {
+        "A": "1.1 V",
+        "B": "2.0 V",
+        "C": "3.5 V",
+        "D": "4.0 V"
+      },
+      "answer": "C",
+      "solution": "For a uniform potential gradient, E₂/E₁ = l₂/l₁. E₂ = 2.0 × 35/20 = 3.5 V."
+    },
+    {
+      "number": 11,
+      "prompt": "The angle of minimum deviation, Dₘ is expressed in terms of the angle of incidence, i and the refracting angle of the prism, A by",
+      "options": {
+        "A": "Dₘ = 2i − A.",
+        "B": "Dₘ = 2i + A.",
+        "C": "Dₘ = i − A/2.",
+        "D": "Dₘ = i + A/2."
+      },
+      "answer": "A",
+      "solution": "Deviation is i + e − A. At minimum deviation i = e, so Dₘ = 2i − A."
+    },
+    {
+      "number": 12,
+      "prompt": "A stone is dropped from the roof of a tower of height 400 m into a pool of water. Calculate the time interval between the drop of the stone and the hearing of splash of the water. [g = 10 m s⁻²; the speed of sound in air = 320 m s⁻¹]",
+      "options": {
+        "A": "7.7 s",
+        "B": "15.4 s",
+        "C": "10.2 s",
+        "D": "20.4 s"
+      },
+      "answer": "C",
+      "solution": "Fall time = √(2h/g) = √80 ≈ 8.94 s. Sound travel time = 400/320 = 1.25 s. Total ≈ 10.19 s, or 10.2 s."
+    },
+    {
+      "number": 13,
+      "prompt": "Which of the following sources of energy is renewable?",
+      "options": {
+        "A": "Wind",
+        "B": "Nuclear",
+        "C": "Natural gas",
+        "D": "Coal"
+      },
+      "answer": "A",
+      "solution": "Wind is replenished naturally. The other options depend on finite fuel resources."
+    },
+    {
+      "number": 14,
+      "prompt": "The count rates of a radioactive substance are given in the table below. Determine the half-life of the substance.",
+      "options": {
+        "A": "2 days",
+        "B": "3 days",
+        "C": "4 days",
+        "D": "5 days"
+      },
+      "answer": "A",
+      "solution": "The count falls from 200 on day 1 to 100 on day 3, and from 100 on day 3 to 50 on day 5. Each halving takes two days.",
+      "table": {
+        "headers": [
+          "Time",
+          "Count rate"
+        ],
+        "rows": [
+          [
+            "Day 1",
+            "200"
+          ],
+          [
+            "Day 2",
+            "150"
+          ],
+          [
+            "Day 3",
+            "100"
+          ],
+          [
+            "Day 4",
+            "75"
+          ],
+          [
+            "Day 5",
+            "50"
+          ]
+        ]
+      }
+    },
+    {
+      "number": 15,
+      "prompt": "Which of the following properties is not correct about matter? Matter",
+      "options": {
+        "A": "possesses constituents.",
+        "B": "constituents reproduce.",
+        "C": "exhibits dual nature.",
+        "D": "has wavelength."
+      },
+      "answer": "B",
+      "solution": "Reproduction is not a general property of matter's particles. Matter can exhibit wave-particle duality."
+    },
+    {
+      "number": 16,
+      "prompt": "The pressure due to water at a depth of 20 cm below the surface is P. If the density of a liquid is 0.8 times the density of water, determine the pressure due to the liquid at a depth, 50 cm below the surface.",
+      "options": {
+        "A": "P",
+        "B": "P/5",
+        "C": "2P/5",
+        "D": "2P"
+      },
+      "answer": "D",
+      "solution": "Hydrostatic pressure is ρgh. The ratio is (0.8 × 50)/20 = 2, so the new pressure is 2P."
+    },
+    {
+      "number": 17,
+      "prompt": "The temperature of an iron bar of length 1.0 m and cross-sectional area 2.0 cm² was raised from 0 °C to 120 °C. Calculate the magnitude of the force developed, ignoring area and cubic expansions in the bar. [Linear expansivity of iron = 1.0 × 10⁻⁵ K⁻¹; Young's Modulus of iron = 1.0 × 10¹¹ Pa].",
+      "options": {
+        "A": "2.4 × 10⁷ N",
+        "B": "2.4 × 10⁴ N",
+        "C": "6.0 × 10⁸ N",
+        "D": "6.0 × 10¹² N"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "If the bar is fully restrained, F = YAαΔT = 10¹¹ × 2 × 10⁻⁴ × 10⁻⁵ × 120 = 2.4 × 10⁴ N, option B. A freely expanding bar develops no such restraining force. The question omits the restraint condition, so marking is withheld."
+    },
+    {
+      "number": 18,
+      "prompt": "The diagram below illustrates two spherically shaped bodies of masses m₁ and m₂. Which of the following equations represents the gravitational force, F between the two bodies? [G = Universal Gravitational constant]",
+      "options": {
+        "A": "F = Gm₁m₂/(d + a)²",
+        "B": "F = Gm₁m₂/d²",
+        "C": "F = Gm₁m₂/(d − a)²",
+        "D": "F = Gm₁m₂/(a − d)²"
+      },
+      "answer": "A",
+      "solution": "Gravitational force uses centre-to-centre separation. In the supplied drawing, d runs from the first sphere's surface to the second sphere's centre, and a is the first sphere's radius. The separation is d + a.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/physics/2026/objective-18.png",
+        "alt": "Two spheres m1 and m2; a is the first radius and d runs from its right surface to the second centre."
+      }
+    },
+    {
+      "number": 19,
+      "prompt": "A vehicle negotiates a road banked at 15° to the horizontal. If the radius of the bend is 150 m, calculate the maximum safety velocity consistent with the road. [g = 10 m s⁻²]",
+      "options": {
+        "A": "30.0 m s⁻¹",
+        "B": "28.4 m s⁻¹",
+        "C": "19.7 m s⁻¹",
+        "D": "20.0 m s⁻¹"
+      },
+      "answer": "D",
+      "solution": "For the ideal banked-road speed with friction neglected, v = √(rg tan θ) = √(150 × 10 × tan 15°) ≈ 20.0 m s⁻¹."
+    },
+    {
+      "number": 20,
+      "prompt": "A 1200 W electric iron is operated for 1.5 hours each day. Calculate the cost of operating the electric iron in four weeks. [1 kWhr = ₵0.50]",
+      "options": {
+        "A": "₵25.20",
+        "B": "₵11.20",
+        "C": "₵18.00",
+        "D": "₵3.60"
+      },
+      "answer": "A",
+      "solution": "Energy = 1.2 kW × 1.5 h × 28 = 50.4 kWh. At the stated rate, cost = 50.4 × ₵0.50 = ₵25.20."
+    },
+    {
+      "number": 21,
+      "prompt": "Which of the following statements is correct about displacement? It: I. can be zero; II. is path dependent; III. is always positive.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I and III only"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Only I is true. Displacement depends on endpoints, not the path, and a component can be positive, negative or zero. The correct combination, I only, is missing from the choices."
+    },
+    {
+      "number": 22,
+      "prompt": "Which of the following statements correctly defines inertia. It is the tendency of a body to: I. accelerate; II. remain at rest; III. remain in motion; IV. maintain its mass.",
+      "options": {
+        "A": "II only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I, II and IV only"
+      },
+      "answer": "C",
+      "solution": "Inertia is resistance to changes in rest or uniform straight-line motion. Statements II and III express this tendency."
+    },
+    {
+      "number": 23,
+      "prompt": "Which of the following thermometers is suitable for use in a furnace?",
+      "options": {
+        "A": "Galinstan",
+        "B": "Pyrometer",
+        "C": "Infrared ear",
+        "D": "Alcohol-in-glass"
+      },
+      "answer": "B",
+      "solution": "A pyrometer measures high temperatures, often from emitted radiation, without the limitations of ordinary liquid thermometers."
+    },
+    {
+      "number": 24,
+      "prompt": "In which scenario would a material with high specific heat capacity be most beneficial?",
+      "options": {
+        "A": "Quick-cooling metal used in manufacturing",
+        "B": "Thermal mass in a building to stabilize indoor temperatures",
+        "C": "Lightweight materials for aerospace applications",
+        "D": "Fast-heating element in an electric stove"
+      },
+      "answer": "B",
+      "solution": "High specific heat capacity allows a material to absorb or release substantial energy with a relatively small temperature change."
+    },
+    {
+      "number": 25,
+      "prompt": "The diagram below illustrates a device used to study charge distribution in a body. Which point has the highest distribution of electric charges.",
+      "options": {
+        "A": "P",
+        "B": "Q",
+        "C": "X",
+        "D": "Y"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Surface charge density is greatest at regions of greatest curvature. P and Y appear to be the equivalent ends of a symmetric oval in this scan, while Q is inside. The diagram does not clearly distinguish a unique sharper end, so marking needs review.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/physics/2026/objective-25.png",
+        "alt": "Oval conductor with surface points P, X and Y and interior point Q on an insulating stand."
+      }
+    },
+    {
+      "number": 26,
+      "prompt": "The device that produces electrical energy by a reversible chemical reaction is a",
+      "options": {
+        "A": "dynamo.",
+        "B": "nuclear plant.",
+        "C": "primary cell.",
+        "D": "secondary cell."
+      },
+      "answer": "D",
+      "solution": "A secondary cell can be recharged by reversing its chemical reaction."
+    },
+    {
+      "number": 27,
+      "prompt": "The radius of curvature of a converging lens is 10 cm. Determine its power.",
+      "options": {
+        "A": "−20.0 D",
+        "B": "−0.20 D",
+        "C": "+0.20 D",
+        "D": "+20.0 D"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "A lens's power depends on its refractive index and both surface curvatures. Radius alone is insufficient. Option D would follow f = R/2 for a concave mirror, but that relation is not generally valid for the stated lens."
+    },
+    {
+      "number": 28,
+      "prompt": "The time rate of flow of electric charges is",
+      "options": {
+        "A": "power.",
+        "B": "voltage.",
+        "C": "current.",
+        "D": "capacitance."
+      },
+      "answer": "C",
+      "solution": "Electric current is I = dQ/dt, the rate of charge flow."
+    },
+    {
+      "number": 29,
+      "prompt": "Two notes have the frequencies 198 Hz and 200 Hz respectively. What is the beat period?",
+      "options": {
+        "A": "0.2 s",
+        "B": "0.3 s",
+        "C": "0.4 s",
+        "D": "0.5 s"
+      },
+      "answer": "D",
+      "solution": "Beat frequency = 200 − 198 = 2 Hz. Beat period = 1/2 = 0.5 s."
+    },
+    {
+      "number": 30,
+      "prompt": "The table below represents data for four liquids; W, X, Y and Z. When all four liquids are placed in the same container, they are immersible and settle to form four distinct layers. Which of the following statements is correct?",
+      "options": {
+        "A": "W forms the layer below X.",
+        "B": "X forms the top layer.",
+        "C": "Y forms the bottom layer.",
+        "D": "Z forms the layers below Y."
+      },
+      "answer": "D",
+      "solution": "Interpreting the printed word immersible as immiscible, densities are W = 1.0, X = 1.33, Y = 0.60 and Z = 0.80 g cm⁻³. From top to bottom the order is Y, Z, W, X, so Z lies below Y.",
+      "note": "The printed word 'immersible' is retained. The stated four layers imply that 'immiscible' was intended.",
+      "table": {
+        "headers": [
+          "Liquid",
+          "Mass / g",
+          "Volume / cm³"
+        ],
+        "rows": [
+          [
+            "W",
+            "10",
+            "10"
+          ],
+          [
+            "X",
+            "20",
+            "15"
+          ],
+          [
+            "Y",
+            "30",
+            "50"
+          ],
+          [
+            "Z",
+            "40",
+            "50"
+          ]
+        ]
+      }
+    },
+    {
+      "number": 31,
+      "prompt": "The secondary cell: I. has a high internal resistance; II. has a low internal resistance; III. can be recharged. Which of the following statements above is true?",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "C",
+      "solution": "Secondary cells are rechargeable and typically have low internal resistance."
+    },
+    {
+      "number": 32,
+      "prompt": "The diagram below illustrates a standing wave produced by a string when it is set in vibration by a source producing 60 complete oscillations per second. If the source is altered such that the standing waves has two more notes, calculate the new frequency.",
+      "options": {
+        "A": "60 Hz",
+        "B": "80 Hz",
+        "C": "100 Hz",
+        "D": "120 Hz"
+      },
+      "answer": "C",
+      "solution": "The drawing has three loops, corresponding to the third harmonic. Two additional nodes give five loops. For unchanged length and tension, frequency scales as harmonic number: 60 × 5/3 = 100 Hz.",
+      "note": "The source prints 'notes'. The worked answer interprets this as 'nodes' in the standing-wave pattern.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/physics/2026/objective-32.png",
+        "alt": "Standing wave in a string of length 4.5 metres, with three loops, passing over a pulley to a hanging mass."
+      }
+    },
+    {
+      "number": 33,
+      "prompt": "In an experiment where a stone tied to a string is whirled in a vertical circle, where is the tension in the string the greatest?",
+      "options": {
+        "A": "At the top of the circle",
+        "B": "At the bottom of the circle",
+        "C": "At the midpoint of the circle",
+        "D": "Tension remains constant throughout"
+      },
+      "answer": "B",
+      "solution": "At the bottom, tension must supply the centripetal force and balance the weight: T = mv²/r + mg. The speed is also greatest there for free motion under gravity."
+    },
+    {
+      "number": 34,
+      "prompt": "Which of the following groups of energy sources is renewable?",
+      "options": {
+        "A": "Biofuel, geothermal and coal.",
+        "B": "Geothermal, tides and water waves.",
+        "C": "Tides, water waves and nuclear fuel.",
+        "D": "Nuclear fuel, biofuel and water waves."
+      },
+      "answer": "B",
+      "solution": "Geothermal energy, tides and water waves are renewable sources; coal and nuclear fuel are finite resources."
+    },
+    {
+      "number": 35,
+      "prompt": "In a car engine, 2 kg of coolant passes through a radiator every second with a 15 °C drop in its temperature. Calculate the energy transferred by the coolant to the radiator every second. [Specific Heat Capacity of coolant = 3800 J kg⁻¹ K⁻¹]",
+      "options": {
+        "A": "1.9 kJ",
+        "B": "114.0 kJ",
+        "C": "2180.0 kJ",
+        "D": "6840.0 kJ"
+      },
+      "answer": "B",
+      "solution": "Energy released each second = mcΔT = 2 × 3800 × 15 = 114000 J = 114.0 kJ."
+    },
+    {
+      "number": 36,
+      "prompt": "A radioactive material has only 5 g remaining from its original 80 g after 48 years. What is the half life of the material?",
+      "options": {
+        "A": "16 yrs",
+        "B": "14 yrs",
+        "C": "12 yrs",
+        "D": "10 yrs"
+      },
+      "answer": "C",
+      "solution": "80 → 40 → 20 → 10 → 5 is four half-lives. Each lasts 48/4 = 12 years."
+    },
+    {
+      "number": 37,
+      "prompt": "Which of the following statements is not correct about shunt? It",
+      "options": {
+        "A": "protects the galvanometer coil from burning.",
+        "B": "decreases the sensitivity of the galvanometer.",
+        "C": "is connected in series with the galvanometer.",
+        "D": "has a very low resistance."
+      },
+      "answer": "C",
+      "solution": "A shunt is a low resistance connected in parallel with a galvanometer to divert most of the current."
+    },
+    {
+      "number": 38,
+      "prompt": "A cylinder of base radius 10 cm has a height of 50 cm. If the mass of the cylinder is 44 kg, calculate the density of the material of the cylinder. [π = 3.14]",
+      "options": {
+        "A": "0.80 g cm⁻³",
+        "B": "1.80 g cm⁻³",
+        "C": "2.80 g cm⁻³",
+        "D": "3.41 g cm⁻³"
+      },
+      "answer": "C",
+      "solution": "Volume = 3.14 × 10² × 50 = 15700 cm³. Mass = 44000 g. Density = 44000/15700 ≈ 2.80 g cm⁻³."
+    },
+    {
+      "number": 39,
+      "prompt": "A simple pendulum performs 20 oscillations in 36 seconds. Calculate the angular frequency of the simple pendulum. [π = 3.14]",
+      "options": {
+        "A": "6.28 rad s⁻¹",
+        "B": "3.49 rad s⁻¹",
+        "C": "1.80 rad s⁻¹",
+        "D": "0.56 rad s⁻¹"
+      },
+      "answer": "B",
+      "solution": "Frequency = 20/36 Hz. Angular frequency = 2πf = 2 × 3.14 × 20/36 ≈ 3.49 rad s⁻¹."
+    },
+    {
+      "number": 40,
+      "prompt": "A student intends to measure the density of oil using the set up shown below. If the height of the water and oil columns are measured as 80 cm and 106.7 cm respectively, how dense is the oil?",
+      "options": {
+        "A": "1.0 g cm⁻³",
+        "B": "80.0 kg m⁻³",
+        "C": "106.7 g cm⁻³",
+        "D": "750.0 kg m⁻³"
+      },
+      "answer": "D",
+      "solution": "Equal pressures at the same level give ρₒᵢₗ × 106.7 = 1000 × 80. Thus ρₒᵢₗ ≈ 750 kg m⁻³.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/physics/2026/objective-40.png",
+        "alt": "U-tube with oil column 106.7 centimetres and water column 80.0 centimetres measured from a common horizontal level."
+      }
+    },
+    {
+      "number": 41,
+      "prompt": "Which row correctly differentiates a converging lens from a diverging lens?",
+      "options": {
+        "A": "Converging: always produces inverted images; diverging: always produces erect images.",
+        "B": "Converging: can be used as headlamp; diverging: can be used as magnifying lens.",
+        "C": "Converging: can be used to correct short sightedness; diverging: can be used to correct long sightedness.",
+        "D": "Converging: can produce real and virtual images; diverging: can produce virtual images."
+      },
+      "answer": "D",
+      "solution": "For real objects, a converging lens can give real or virtual images depending on object distance. A diverging lens produces a virtual image."
+    },
+    {
+      "number": 42,
+      "prompt": "An object is projected from a height of 60 m above the ground with a velocity of 40 m s⁻¹ at an angle of 30° to the horizontal. Calculate the time taken to reach the ground.",
+      "options": {
+        "A": "2 s",
+        "B": "4 s",
+        "C": "6 s",
+        "D": "8 s"
+      },
+      "answer": "C",
+      "solution": "Taking g = 10 m s⁻² and upward as positive: 0 = 60 + (40 sin 30°)t − 5t² = 60 + 20t − 5t². The positive root is t = 6 s."
+    },
+    {
+      "number": 43,
+      "prompt": "The current, I in an a.c. circuit is represented by the equation I = 2 sin(10πt). Calculate the root mean square (r.m.s.) current.",
+      "options": {
+        "A": "2.0 A",
+        "B": "2.8 A",
+        "C": "0.7 A",
+        "D": "1.4 A"
+      },
+      "answer": "D",
+      "solution": "For a sinusoidal current, Iᵣₘₛ = I₀/√2 = 2/√2 ≈ 1.4 A."
+    },
+    {
+      "number": 44,
+      "prompt": "The least count on a measuring instrument is its",
+      "options": {
+        "A": "precision.",
+        "B": "range.",
+        "C": "degree of error.",
+        "D": "degree of accuracy."
+      },
+      "answer": "A",
+      "solution": "Least count is the smallest readable increment, related to the instrument's resolution or precision rather than its full range."
+    },
+    {
+      "number": 45,
+      "prompt": "A progressive wave of amplitude 0.02 m and frequency 50 Hz travels with a speed of 2 m s⁻¹ in the positive x direction. The displacement, y of the wave is given by the equation",
+      "options": {
+        "A": "y = 0.02 sin(100πt + 50πx)",
+        "B": "y = 0.02 sin(100πt − 50πx)",
+        "C": "y = 0.02 sin(100πt + 25πx)",
+        "D": "y = 0.02 sin(100πt − 25πx)"
+      },
+      "answer": "B",
+      "solution": "ω = 2πf = 100π rad s⁻¹ and k = ω/v = 50π rad m⁻¹. A wave travelling in +x has phase ωt − kx."
+    },
+    {
+      "number": 46,
+      "prompt": "A parallel plate capacitor of a dielectric has a thickness of 2.25 × 10⁻⁴ m and permittivity 8.00 × 10⁻⁹ F m⁻¹. Calculate the capacitance of the capacitor if the area of each plate is 9.5 × 10⁻³ m².",
+      "options": {
+        "A": "3.4 × 10⁻⁷ F",
+        "B": "4.2 × 10⁻¹² F",
+        "C": "3.8 × 10⁻¹⁰ F",
+        "D": "1.9 × 10⁻⁸ F"
+      },
+      "answer": "A",
+      "solution": "C = εA/d = (8.00 × 10⁻⁹ × 9.5 × 10⁻³)/(2.25 × 10⁻⁴) ≈ 3.4 × 10⁻⁷ F."
+    },
+    {
+      "number": 47,
+      "prompt": "At a given temperature and volume, the pressure of an ideal gas is",
+      "options": {
+        "A": "directly proportional to its mass.",
+        "B": "inversely proportional to its mass.",
+        "C": "directly proportional to the square of its mass.",
+        "D": "independent of its mass."
+      },
+      "answer": "A",
+      "solution": "For a fixed gas species, PV = (m/M)RT. With V and T constant, P is proportional to mass m."
+    },
+    {
+      "number": 48,
+      "prompt": "Which of the following parameters would determine the sensitivity of a clinical thermometer?",
+      "options": {
+        "A": "Length of the tube",
+        "B": "Kink in the tube",
+        "C": "Thickness of the glass tube",
+        "D": "Diameter of the bore"
+      },
+      "answer": "D",
+      "solution": "A narrower bore gives a greater rise in liquid-column length for a given volume expansion, increasing sensitivity."
+    },
+    {
+      "number": 49,
+      "prompt": "In the given nuclear reaction below: ²³³₉₂U + Q → ⁹⁴₃₈Sr + ¹³⁷₅₄Xe + 3Q. What does Q represent?",
+      "options": {
+        "A": "⁰₁e",
+        "B": "³₂He",
+        "C": "¹₀n",
+        "D": "⁰₋₁e"
+      },
+      "answer": "C",
+      "solution": "Conserving mass number gives 233 + A = 94 + 137 + 3A, so A = 1. Conserving charge gives 92 + Z = 38 + 54 + 3Z, so Z = 0. Q is a neutron."
+    },
+    {
+      "number": 50,
+      "prompt": "The circuit diagram below illustrates the arrangement of resistors and a battery such that the current through the circuit is 1.2 A. Assuming the battery has a negligible internal resistance, calculate X.",
+      "options": {
+        "A": "2 Ω",
+        "B": "3 Ω",
+        "C": "4 Ω",
+        "D": "5 Ω"
+      },
+      "answer": "B",
+      "solution": "Total resistance = V/I = 6/1.2 = 5 Ω. The resistors are in series, so X + 2 = 5 and X = 3 Ω.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/physics/2026/objective-50.png",
+        "alt": "6 volt battery, ammeter, unknown resistor X and 2 ohm resistor in a series circuit."
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="32" fill="url(#paint0_linear)"/>
+  <path d="M31 44H49L63 84H46L31 44Z" fill="white"/>
+  <path d="M50 44H68L80 66L68 84H50L62 66L50 44Z" fill="#D1FAE5"/>
+  <path d="M81 44H98L83 84H66L81 44Z" fill="white"/>
+  <path d="M94 27H108L101 39H109L88 70L94 48H86L94 27Z" fill="#FDE68A"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="12" y1="8" x2="110" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10B981"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+</svg>

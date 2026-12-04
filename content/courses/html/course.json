@@ -1,0 +1,1019 @@
+{
+    "title": "HTML",
+    "slug": "html",
+    "icon": "HT",
+    "color": "from-orange-500 to-amber-500",
+    "category": "Frontend",
+    "description": "A complete practical HTML course: document structure, accessible content, forms, graphics, media, browser APIs, projects, and references.",
+    "estimated_hours": 45,
+    "difficulty": "Beginner",
+    "position": 1,
+    "sections": [
+        {
+            "title": "HTML Tutorial",
+            "slug": "html-tutorial",
+            "position": 1,
+            "topics": [
+                {
+                    "title": "HTML Introduction",
+                    "slug": "introduction",
+                    "summary": "Create an index.html file about yourself with one heading and two paragraphs. Open it in your browser.",
+                    "position": 1,
+                    "lesson": "01-introduction/lesson.php"
+                },
+                {
+                    "title": "HTML Editors",
+                    "slug": "editors",
+                    "summary": "Create this folder structure and save a page containing your name. Change the paragraph, save, and refresh.",
+                    "position": 2,
+                    "lesson": "editors/lesson.php"
+                },
+                {
+                    "title": "HTML Basic",
+                    "slug": "basic",
+                    "summary": "Add a second paragraph explaining who can join the class.",
+                    "position": 3,
+                    "lesson": "basic/lesson.php",
+                    "html": "basic/example.html",
+                    "css": "basic/example.css"
+                },
+                {
+                    "title": "HTML Elements",
+                    "slug": "elements",
+                    "summary": "Write a paragraph with an emphasized phrase using em.",
+                    "position": 4,
+                    "lesson": "elements/lesson.php",
+                    "html": "elements/example.html",
+                    "css": "elements/example.css"
+                },
+                {
+                    "title": "HTML Attributes",
+                    "slug": "attributes",
+                    "summary": "Create an email input that must be filled in and give it a label.",
+                    "position": 5,
+                    "lesson": "attributes/lesson.php",
+                    "html": "attributes/example.html",
+                    "css": "attributes/example.css"
+                },
+                {
+                    "title": "HTML Headings",
+                    "slug": "headings",
+                    "summary": "Outline a page about transport with sections for buses and trains, and a subsection for bus fares.",
+                    "position": 6,
+                    "lesson": "headings/lesson.php",
+                    "html": "headings/example.html",
+                    "css": "headings/example.css"
+                },
+                {
+                    "title": "HTML Paragraphs",
+                    "slug": "paragraphs",
+                    "summary": "Create two paragraphs about a hobby and put the meeting address on three lines.",
+                    "position": 7,
+                    "lesson": "paragraphs/lesson.php",
+                    "html": "paragraphs/example.html",
+                    "css": "paragraphs/example.css"
+                },
+                {
+                    "title": "HTML Styles",
+                    "slug": "styles",
+                    "summary": "Style a paragraph with dark text, a pale background, and a visible border.",
+                    "position": 8,
+                    "lesson": "styles/lesson.php",
+                    "html": "styles/example.html",
+                    "css": "styles/example.css"
+                },
+                {
+                    "title": "HTML Formatting",
+                    "slug": "formatting",
+                    "summary": "Mark the important deadline in a sentence and write the formula CO2 with a subscript.",
+                    "position": 9,
+                    "lesson": "formatting/lesson.php",
+                    "html": "formatting/example.html",
+                    "css": "formatting/example.css"
+                },
+                {
+                    "title": "HTML Quotations",
+                    "slug": "quotations",
+                    "summary": "Quote a short original sentence of your own and provide a visible attribution.",
+                    "position": 10,
+                    "lesson": "quotations/lesson.php",
+                    "html": "quotations/example.html",
+                    "css": "quotations/example.css"
+                },
+                {
+                    "title": "HTML Comments",
+                    "slug": "comments",
+                    "summary": "Add a comment explaining who updates a contact address.",
+                    "position": 11,
+                    "lesson": "comments/lesson.php",
+                    "html": "comments/example.html",
+                    "css": "comments/example.css"
+                },
+                {
+                    "title": "HTML Colors",
+                    "slug": "colors",
+                    "summary": "Create a notice using a named text color and a numeric background color.",
+                    "position": 12,
+                    "lesson": "colors/lesson.php",
+                    "html": "colors/example.html",
+                    "css": "colors/example.css",
+                    "topics": [
+                        {
+                            "title": "RGB",
+                            "slug": "rgb",
+                            "summary": "Write RGB values for white, black, and a middle gray.",
+                            "position": 1,
+                            "lesson": "rgb/lesson.php",
+                            "html": "rgb/example.html",
+                            "css": "rgb/example.css"
+                        },
+                        {
+                            "title": "HEX",
+                            "slug": "hex",
+                            "summary": "Expand #abc into six digits and write the hex value for pure red.",
+                            "position": 2,
+                            "lesson": "hex/lesson.php",
+                            "html": "hex/example.html",
+                            "css": "hex/example.css"
+                        },
+                        {
+                            "title": "HSL",
+                            "slug": "hsl",
+                            "summary": "Write a blue HSL color and a paler background with the same hue.",
+                            "position": 3,
+                            "lesson": "hsl/lesson.php",
+                            "html": "hsl/example.html",
+                            "css": "hsl/example.css"
+                        }
+                    ]
+                },
+                {
+                    "title": "HTML CSS",
+                    "slug": "css",
+                    "summary": "Create a reusable class for two announcement paragraphs.",
+                    "position": 13,
+                    "lesson": "css/lesson.php",
+                    "html": "css/example.html",
+                    "css": "css/example.css"
+                },
+                {
+                    "title": "HTML Links",
+                    "slug": "links",
+                    "summary": "Write a link to an about.html page and a separate link to your contact section.",
+                    "position": 14,
+                    "lesson": "links/lesson.php",
+                    "html": "links/example.html",
+                    "css": "links/example.css",
+                    "topics": [
+                        {
+                            "title": "Link Colors",
+                            "slug": "link-colors",
+                            "summary": "Give keyboard focus a visible outline without removing the underline.",
+                            "position": 1,
+                            "lesson": "link-colors/lesson.php",
+                            "html": "link-colors/example.html",
+                            "css": "link-colors/example.css"
+                        },
+                        {
+                            "title": "Link Bookmarks",
+                            "slug": "link-bookmarks",
+                            "summary": "Link to the schedule section on events.html.",
+                            "position": 2,
+                            "lesson": "link-bookmarks/lesson.php",
+                            "html": "link-bookmarks/example.html",
+                            "css": "link-bookmarks/example.css"
+                        }
+                    ]
+                },
+                {
+                    "title": "HTML Images",
+                    "slug": "images",
+                    "summary": "Write markup for a decorative border image and explain its alternative text.",
+                    "position": 15,
+                    "lesson": "images/lesson.php",
+                    "html": "images/example.html",
+                    "css": "images/example.css",
+                    "topics": [
+                        {
+                            "title": "Image Map",
+                            "slug": "image-map",
+                            "summary": "Write a circular area centred at 50,50 with radius 20 and a useful alternative.",
+                            "position": 1,
+                            "lesson": "image-map/lesson.php",
+                            "html": "image-map/example.html",
+                            "css": "image-map/example.css"
+                        },
+                        {
+                            "title": "Background Images",
+                            "slug": "background-images",
+                            "summary": "Set a non-repeating decorative background image at the top right of a header.",
+                            "position": 2,
+                            "lesson": "background-images/lesson.php",
+                            "html": "background-images/example.html",
+                            "css": "background-images/example.css"
+                        },
+                        {
+                            "title": "The Picture Element",
+                            "slug": "picture-element",
+                            "summary": "Write a picture using wide.jpg above 800 pixels and narrow.jpg as the fallback.",
+                            "position": 3,
+                            "lesson": "picture-element/lesson.php",
+                            "html": "picture-element/example.html",
+                            "css": "picture-element/example.css"
+                        }
+                    ]
+                },
+                {
+                    "title": "HTML Project",
+                    "slug": "project",
+                    "summary": "Add a venue section, a date marked with time, and a link to that section from the header.",
+                    "position": 16,
+                    "lesson": "project/lesson.php",
+                    "html": "project/example.html",
+                    "css": "project/example.css"
+                },
+                {
+                    "title": "HTML Favicon",
+                    "slug": "favicon",
+                    "summary": "Add a PNG favicon named icon.png stored beside your page.",
+                    "position": 17,
+                    "lesson": "favicon/lesson.php"
+                },
+                {
+                    "title": "HTML Page Title",
+                    "slug": "page-title",
+                    "summary": "Write a title for a contact page on a community library website.",
+                    "position": 18,
+                    "lesson": "page-title/lesson.php"
+                },
+                {
+                    "title": "HTML Tables",
+                    "slug": "tables",
+                    "summary": "Add a JavaScript row with six available places.",
+                    "position": 19,
+                    "lesson": "tables/lesson.php",
+                    "html": "tables/example.html",
+                    "css": "tables/example.css",
+                    "topics": [
+                        {
+                            "title": "Table Borders",
+                            "slug": "table-borders",
+                            "summary": "Give all cells a thin solid border and collapse shared edges.",
+                            "position": 1,
+                            "lesson": "table-borders/lesson.php",
+                            "html": "table-borders/example.html",
+                            "css": "table-borders/example.css"
+                        },
+                        {
+                            "title": "Table Sizes",
+                            "slug": "table-sizes",
+                            "summary": "Make a table fill its container without giving the page a fixed pixel width.",
+                            "position": 2,
+                            "lesson": "table-sizes/lesson.php",
+                            "html": "table-sizes/example.html",
+                            "css": "table-sizes/example.css"
+                        },
+                        {
+                            "title": "Table Headers",
+                            "slug": "table-headers",
+                            "summary": "Write a row header for a course named Python.",
+                            "position": 3,
+                            "lesson": "table-headers/lesson.php",
+                            "html": "table-headers/example.html",
+                            "css": "table-headers/example.css"
+                        },
+                        {
+                            "title": "Padding & Spacing",
+                            "slug": "table-padding-spacing",
+                            "summary": "Write CSS for eight pixels of cell padding with no gap between shared borders.",
+                            "position": 4,
+                            "lesson": "table-padding-spacing/lesson.php",
+                            "html": "table-padding-spacing/example.html",
+                            "css": "table-padding-spacing/example.css"
+                        },
+                        {
+                            "title": "Colspan & Rowspan",
+                            "slug": "table-colspan-rowspan",
+                            "summary": "Write a data cell that spans three columns.",
+                            "position": 5,
+                            "lesson": "table-colspan-rowspan/lesson.php",
+                            "html": "table-colspan-rowspan/example.html",
+                            "css": "table-colspan-rowspan/example.css"
+                        },
+                        {
+                            "title": "Table Styling",
+                            "slug": "table-styling",
+                            "summary": "Apply a pale background to alternate body rows only.",
+                            "position": 6,
+                            "lesson": "table-styling/lesson.php",
+                            "html": "table-styling/example.html",
+                            "css": "table-styling/example.css"
+                        },
+                        {
+                            "title": "Table Colgroup",
+                            "slug": "table-colgroup",
+                            "summary": "Group the first two columns of a three-column table.",
+                            "position": 7,
+                            "lesson": "table-colgroup/lesson.php",
+                            "html": "table-colgroup/example.html",
+                            "css": "table-colgroup/example.css"
+                        }
+                    ]
+                },
+                {
+                    "title": "HTML Lists",
+                    "slug": "lists",
+                    "summary": "Write a list of three required materials for a workshop.",
+                    "position": 20,
+                    "lesson": "lists/lesson.php",
+                    "html": "lists/example.html",
+                    "css": "lists/example.css",
+                    "topics": [
+                        {
+                            "title": "Unordered Lists",
+                            "slug": "unordered-lists",
+                            "summary": "Create a shopping list with a Fruit item containing Mango and Orange.",
+                            "position": 1,
+                            "lesson": "unordered-lists/lesson.php",
+                            "html": "unordered-lists/example.html",
+                            "css": "unordered-lists/example.css"
+                        },
+                        {
+                            "title": "Ordered Lists",
+                            "slug": "ordered-lists",
+                            "summary": "Create a countdown of three tasks using a reversed ordered list.",
+                            "position": 2,
+                            "lesson": "ordered-lists/lesson.php",
+                            "html": "ordered-lists/example.html",
+                            "css": "ordered-lists/example.css"
+                        },
+                        {
+                            "title": "Other Lists",
+                            "slug": "other-lists",
+                            "summary": "Write a glossary entry explaining URL.",
+                            "position": 3,
+                            "lesson": "other-lists/lesson.php",
+                            "html": "other-lists/example.html",
+                            "css": "other-lists/example.css"
+                        }
+                    ]
+                },
+                {
+                    "title": "HTML Block & Inline",
+                    "slug": "block-inline",
+                    "summary": "Highlight only a person name inside a paragraph using span and a class.",
+                    "position": 21,
+                    "lesson": "block-inline/lesson.php",
+                    "html": "block-inline/example.html",
+                    "css": "block-inline/example.css"
+                },
+                {
+                    "title": "HTML Div",
+                    "slug": "div",
+                    "summary": "Group two address paragraphs in a div with a reusable class.",
+                    "position": 22,
+                    "lesson": "div/lesson.php",
+                    "html": "div/example.html",
+                    "css": "div/example.css"
+                },
+                {
+                    "title": "HTML Classes",
+                    "slug": "classes",
+                    "summary": "Give a paragraph both notice and featured classes.",
+                    "position": 23,
+                    "lesson": "classes/lesson.php",
+                    "html": "classes/example.html",
+                    "css": "classes/example.css"
+                },
+                {
+                    "title": "HTML Id",
+                    "slug": "id",
+                    "summary": "Create a heading with an id and a link that jumps to it.",
+                    "position": 24,
+                    "lesson": "id/lesson.php",
+                    "html": "id/example.html",
+                    "css": "id/example.css"
+                },
+                {
+                    "title": "HTML Buttons",
+                    "slug": "buttons",
+                    "summary": "Write a button that cannot accidentally submit its containing form.",
+                    "position": 25,
+                    "lesson": "buttons/lesson.php",
+                    "html": "buttons/example.html",
+                    "css": "buttons/example.css"
+                },
+                {
+                    "title": "HTML Iframes",
+                    "slug": "iframes",
+                    "summary": "Write an iframe for help.html with a descriptive title and a sandbox.",
+                    "position": 26,
+                    "lesson": "iframes/lesson.php",
+                    "html": "iframes/example.html",
+                    "css": "iframes/example.css"
+                },
+                {
+                    "title": "HTML JavaScript",
+                    "slug": "javascript",
+                    "summary": "Write a deferred script reference to an app.js file.",
+                    "position": 27,
+                    "lesson": "javascript/lesson.php",
+                    "html": "javascript/example.html",
+                    "css": "javascript/example.css"
+                },
+                {
+                    "title": "HTML File Paths",
+                    "slug": "file-paths",
+                    "summary": "From pages/about.html, reference an image in assets/photo.jpg at the project root.",
+                    "position": 28,
+                    "lesson": "file-paths/lesson.php",
+                    "html": "file-paths/example.html",
+                    "css": "file-paths/example.css"
+                },
+                {
+                    "title": "HTML Head",
+                    "slug": "head",
+                    "summary": "Write head metadata for a page called Library Membership.",
+                    "position": 29,
+                    "lesson": "head/lesson.php"
+                },
+                {
+                    "title": "HTML Layout",
+                    "slug": "layout",
+                    "summary": "Create a main region with two independently headed sections.",
+                    "position": 30,
+                    "lesson": "layout/lesson.php",
+                    "html": "layout/example.html",
+                    "css": "layout/example.css"
+                },
+                {
+                    "title": "HTML Responsive",
+                    "slug": "responsive",
+                    "summary": "Write CSS that keeps images within their container without distorting them.",
+                    "position": 31,
+                    "lesson": "responsive/lesson.php",
+                    "html": "responsive/example.html",
+                    "css": "responsive/example.css"
+                },
+                {
+                    "title": "HTML Computercode",
+                    "slug": "computercode",
+                    "summary": "Display the literal HTML <h1>Welcome</h1> in a code block.",
+                    "position": 32,
+                    "lesson": "computercode/lesson.php",
+                    "html": "computercode/example.html",
+                    "css": "computercode/example.css"
+                },
+                {
+                    "title": "HTML Semantics",
+                    "slug": "semantics",
+                    "summary": "Mark up an event date using time and a valid machine-readable date.",
+                    "position": 33,
+                    "lesson": "semantics/lesson.php",
+                    "html": "semantics/example.html",
+                    "css": "semantics/example.css"
+                },
+                {
+                    "title": "HTML Style Guide",
+                    "slug": "style-guide",
+                    "summary": "Rewrite a cramped fragment with lowercase tags, quotes, and readable indentation.",
+                    "position": 34,
+                    "lesson": "style-guide/lesson.php",
+                    "html": "style-guide/example.html",
+                    "css": "style-guide/example.css"
+                },
+                {
+                    "title": "HTML Entities",
+                    "slug": "entities",
+                    "summary": "Display the literal text A < B & C.",
+                    "position": 35,
+                    "lesson": "entities/lesson.php",
+                    "html": "entities/example.html",
+                    "css": "entities/example.css"
+                },
+                {
+                    "title": "HTML Symbols",
+                    "slug": "symbols",
+                    "summary": "Write a temperature of 30 degrees Celsius using a character reference.",
+                    "position": 36,
+                    "lesson": "symbols/lesson.php",
+                    "html": "symbols/example.html",
+                    "css": "symbols/example.css"
+                },
+                {
+                    "title": "HTML Emojis",
+                    "slug": "emojis",
+                    "summary": "Add a decorative celebration emoji before the words Course completed.",
+                    "position": 37,
+                    "lesson": "emojis/lesson.php",
+                    "html": "emojis/example.html",
+                    "css": "emojis/example.css"
+                },
+                {
+                    "title": "HTML Charsets",
+                    "slug": "charsets",
+                    "summary": "Write the character encoding declaration for a UTF-8 document.",
+                    "position": 38,
+                    "lesson": "charsets/lesson.php"
+                },
+                {
+                    "title": "HTML URL Encode",
+                    "slug": "url-encode",
+                    "summary": "Build query parameters for a name value of Ama Mensah using URLSearchParams.",
+                    "position": 39,
+                    "lesson": "url-encode/lesson.php"
+                },
+                {
+                    "title": "HTML vs. XHTML",
+                    "slug": "html-vs-xhtml",
+                    "summary": "Explain whether <br /> in a text/html document makes it XHTML.",
+                    "position": 40,
+                    "lesson": "html-vs-xhtml/lesson.php"
+                }
+            ]
+        },
+        {
+            "title": "HTML Forms",
+            "slug": "html-forms",
+            "position": 2,
+            "topics": [
+                {
+                    "title": "HTML Forms",
+                    "slug": "forms",
+                    "summary": "Add a required email field with an associated label and an email autocomplete value.",
+                    "position": 1,
+                    "lesson": "05-forms/lesson.php",
+                    "html": "05-forms/example.html",
+                    "css": "05-forms/example.css",
+                    "example_allow_forms": true
+                },
+                {
+                    "title": "HTML Form Attributes",
+                    "slug": "form-attributes",
+                    "summary": "Write the opening form tag for a POST upload to /uploads.",
+                    "position": 2,
+                    "lesson": "form-attributes/lesson.php"
+                },
+                {
+                    "title": "HTML Form Elements",
+                    "slug": "form-elements",
+                    "summary": "Add a checkbox requesting a reminder, with a submitted value of yes.",
+                    "position": 3,
+                    "lesson": "form-elements/lesson.php",
+                    "html": "form-elements/example.html",
+                    "css": "form-elements/example.css"
+                },
+                {
+                    "title": "HTML Input Types",
+                    "slug": "input-types",
+                    "summary": "Choose an input type for a telephone number and explain why number is usually unsuitable.",
+                    "position": 4,
+                    "lesson": "input-types/lesson.php",
+                    "html": "input-types/example.html",
+                    "css": "input-types/example.css"
+                },
+                {
+                    "title": "HTML Input Attributes",
+                    "slug": "input-attributes",
+                    "summary": "Create a required integer quantity from one to ten.",
+                    "position": 5,
+                    "lesson": "input-attributes/lesson.php",
+                    "html": "input-attributes/example.html",
+                    "css": "input-attributes/example.css",
+                    "example_allow_forms": true
+                },
+                {
+                    "title": "Input Form Attributes",
+                    "slug": "input-form-attributes",
+                    "summary": "Write a submit button outside a form whose id is registration.",
+                    "position": 6,
+                    "lesson": "input-form-attributes/lesson.php"
+                }
+            ]
+        },
+        {
+            "title": "HTML Graphics",
+            "slug": "html-graphics",
+            "position": 3,
+            "topics": [
+                {
+                    "title": "HTML Canvas",
+                    "slug": "canvas",
+                    "summary": "Write a red rectangle at coordinate 10,20 with width 80 and height 40.",
+                    "position": 1,
+                    "lesson": "canvas/lesson.php",
+                    "html": "canvas/example.html",
+                    "css": "canvas/example.css"
+                },
+                {
+                    "title": "HTML SVG",
+                    "slug": "svg",
+                    "summary": "Write a circle centred at 50,50 with radius 20 and a green fill.",
+                    "position": 2,
+                    "lesson": "svg/lesson.php",
+                    "html": "svg/example.html",
+                    "css": "svg/example.css"
+                }
+            ]
+        },
+        {
+            "title": "HTML Media",
+            "slug": "html-media",
+            "position": 4,
+            "topics": [
+                {
+                    "title": "HTML Media",
+                    "slug": "media",
+                    "summary": "List the accessible alternatives needed for a spoken instructional video.",
+                    "position": 1,
+                    "lesson": "media/lesson.php"
+                },
+                {
+                    "title": "HTML Video",
+                    "slug": "video",
+                    "summary": "Write a minimal WebVTT caption cue lasting from zero to two seconds.",
+                    "position": 2,
+                    "lesson": "video/lesson.php"
+                },
+                {
+                    "title": "HTML Audio",
+                    "slug": "audio",
+                    "summary": "Write an audio element for interview.mp3 and include a visible transcript link.",
+                    "position": 3,
+                    "lesson": "audio/lesson.php"
+                },
+                {
+                    "title": "HTML Plug-ins",
+                    "slug": "plug-ins",
+                    "summary": "Name native replacements for a plug-in video player and a vector diagram.",
+                    "position": 4,
+                    "lesson": "plug-ins/lesson.php"
+                },
+                {
+                    "title": "HTML YouTube",
+                    "slug": "youtube",
+                    "summary": "Explain why a watch?v= URL should not be used as the iframe embed URL.",
+                    "position": 5,
+                    "lesson": "youtube/lesson.php"
+                }
+            ]
+        },
+        {
+            "title": "Web APIs",
+            "slug": "web-apis",
+            "position": 5,
+            "topics": [
+                {
+                    "title": "Web APIs",
+                    "slug": "web-apis",
+                    "summary": "Write a feature check for Worker.",
+                    "position": 1,
+                    "lesson": "web-apis/lesson.php",
+                    "html": "web-apis/example.html",
+                    "css": "web-apis/example.css"
+                },
+                {
+                    "title": "Geolocation API",
+                    "slug": "geolocation-api",
+                    "summary": "Explain how the interface should behave if the visitor denies permission.",
+                    "position": 2,
+                    "lesson": "geolocation-api/lesson.php"
+                },
+                {
+                    "title": "Drag and Drop API",
+                    "slug": "drag-and-drop-api",
+                    "summary": "Which event normally needs preventDefault to make a drop target accept a drop?",
+                    "position": 3,
+                    "lesson": "drag-and-drop-api/lesson.php",
+                    "html": "drag-and-drop-api/example.html",
+                    "css": "drag-and-drop-api/example.css"
+                },
+                {
+                    "title": "Popover API",
+                    "slug": "popover-api",
+                    "summary": "Write a button that explicitly hides a popover with id tips.",
+                    "position": 4,
+                    "lesson": "popover-api/lesson.php",
+                    "html": "popover-api/example.html",
+                    "css": "popover-api/example.css"
+                },
+                {
+                    "title": "Web Storage API",
+                    "slug": "web-storage-api",
+                    "summary": "Remove only the html-study-plan key without erasing other application preferences.",
+                    "position": 5,
+                    "lesson": "web-storage-api/lesson.php"
+                },
+                {
+                    "title": "Web Workers API",
+                    "slug": "web-workers-api",
+                    "summary": "Explain which thread should update a paragraph after a worker returns a result.",
+                    "position": 6,
+                    "lesson": "web-workers-api/lesson.php"
+                },
+                {
+                    "title": "Server-Sent Events API",
+                    "slug": "server-sent-events-api",
+                    "summary": "Name the response media type and message boundary required by an SSE endpoint.",
+                    "position": 7,
+                    "lesson": "server-sent-events-api/lesson.php"
+                }
+            ]
+        },
+        {
+            "title": "HTML Assessment",
+            "slug": "html-assessment",
+            "position": 6,
+            "topics": [
+                {
+                    "title": "HTML Completion Assessment",
+                    "slug": "certificate",
+                    "summary": "Complete the HTML Website project, answer the HTML Quiz, and ask another person to review your markup.",
+                    "position": 1,
+                    "lesson": "certificate/lesson.php",
+                    "html": "certificate/example.html",
+                    "css": "certificate/example.css"
+                }
+            ]
+        },
+        {
+            "title": "HTML Examples and Practice",
+            "slug": "html-examples-and-practice",
+            "position": 7,
+            "topics": [
+                {
+                    "title": "HTML Examples",
+                    "slug": "examples",
+                    "summary": "Add a second disclosure answering whether prior coding experience is required.",
+                    "position": 1,
+                    "lesson": "examples/lesson.php",
+                    "html": "examples/example.html",
+                    "css": "examples/example.css"
+                },
+                {
+                    "title": "HTML Editor",
+                    "slug": "editor",
+                    "summary": "Add a heading, an unordered list, and a details element in the editor. Run the result and test the disclosure.",
+                    "position": 2,
+                    "lesson": "editor/lesson.php",
+                    "html": "editor/example.html",
+                    "css": "editor/example.css"
+                },
+                {
+                    "title": "HTML Quiz",
+                    "slug": "quiz",
+                    "summary": "Take the quiz, then explain why an id and a name serve different purposes.",
+                    "position": 3,
+                    "lesson": "quiz/lesson.php",
+                    "html": "quiz/example.html",
+                    "css": "quiz/example.css",
+                    "example_allow_forms": true
+                },
+                {
+                    "title": "HTML Exercises",
+                    "slug": "exercises",
+                    "summary": "Complete all five tasks. Reveal the answer only after testing your own version.",
+                    "position": 4,
+                    "lesson": "exercises/lesson.php",
+                    "html": "exercises/example.html",
+                    "css": "exercises/example.css"
+                },
+                {
+                    "title": "HTML Challenges",
+                    "slug": "challenges",
+                    "summary": "Build the page, then write down three problems you found through keyboard or mobile testing.",
+                    "position": 5,
+                    "lesson": "challenges/lesson.php",
+                    "html": "challenges/example.html",
+                    "css": "challenges/example.css"
+                },
+                {
+                    "title": "HTML Website",
+                    "slug": "website",
+                    "summary": "Complete the three pages and review them using the completion assessment checklist.",
+                    "position": 6,
+                    "lesson": "website/lesson.php"
+                },
+                {
+                    "title": "HTML Syllabus",
+                    "slug": "syllabus",
+                    "summary": "Identify one project you can build after the foundations and one after forms.",
+                    "position": 7,
+                    "lesson": "syllabus/lesson.php",
+                    "html": "syllabus/example.html",
+                    "css": "syllabus/example.css"
+                },
+                {
+                    "title": "HTML Study Plan",
+                    "slug": "study-plan",
+                    "summary": "Schedule three study sessions and give each a concrete deliverable.",
+                    "position": 8,
+                    "lesson": "study-plan/lesson.php",
+                    "html": "study-plan/example.html",
+                    "css": "study-plan/example.css"
+                },
+                {
+                    "title": "HTML Interview Prep",
+                    "slug": "interview-prep",
+                    "summary": "Explain the difference between decorative and informative image alternatives.",
+                    "position": 9,
+                    "lesson": "interview-prep/lesson.php",
+                    "html": "interview-prep/example.html",
+                    "css": "interview-prep/example.css"
+                },
+                {
+                    "title": "HTML Summary",
+                    "slug": "summary",
+                    "summary": "Review your first page and improve three structural or accessibility details.",
+                    "position": 10,
+                    "lesson": "summary/lesson.php",
+                    "html": "summary/example.html",
+                    "css": "summary/example.css"
+                },
+                {
+                    "title": "HTML Accessibility",
+                    "slug": "accessibility",
+                    "summary": "Navigate your project using Tab, Shift+Tab, Enter, and Space. Check that every action is reachable and the focus is visible.",
+                    "position": 11,
+                    "lesson": "accessibility/lesson.php",
+                    "html": "accessibility/example.html",
+                    "css": "accessibility/example.css"
+                }
+            ]
+        },
+        {
+            "title": "Additional Overviews",
+            "slug": "additional-overviews",
+            "position": 8,
+            "topics": [
+                {
+                    "title": "Document Structure",
+                    "slug": "document-structure",
+                    "position": 1,
+                    "lesson": "02-document-structure/lesson.php"
+                },
+                {
+                    "title": "Text and Links",
+                    "slug": "text-and-links",
+                    "position": 2,
+                    "lesson": "03-text-and-links/lesson.php"
+                },
+                {
+                    "title": "Images and Media",
+                    "slug": "images-and-media",
+                    "position": 3,
+                    "lesson": "04-images-and-media/lesson.php"
+                }
+            ]
+        },
+        {
+            "title": "HTML References",
+            "slug": "html-references",
+            "position": 9,
+            "topics": [
+                {
+                    "title": "HTML Tag List",
+                    "slug": "tag-list",
+                    "summary": "Choose elements for a glossary, a main navigation region, and an expandable answer.",
+                    "position": 1,
+                    "lesson": "tag-list/lesson.php",
+                    "html": "tag-list/example.html",
+                    "css": "tag-list/example.css"
+                },
+                {
+                    "title": "HTML Attributes",
+                    "slug": "attributes-reference",
+                    "summary": "Which attributes connect a label to a control and identify its submitted value?",
+                    "position": 2,
+                    "lesson": "attributes-reference/lesson.php",
+                    "html": "attributes-reference/example.html",
+                    "css": "attributes-reference/example.css"
+                },
+                {
+                    "title": "HTML Global Attributes",
+                    "slug": "global-attributes",
+                    "summary": "Give an article a course identifier through a custom data attribute.",
+                    "position": 3,
+                    "lesson": "global-attributes/lesson.php",
+                    "html": "global-attributes/example.html",
+                    "css": "global-attributes/example.css"
+                },
+                {
+                    "title": "HTML Browser Support",
+                    "slug": "browser-support",
+                    "summary": "Plan a fallback for a browser without the popover feature.",
+                    "position": 4,
+                    "lesson": "browser-support/lesson.php",
+                    "html": "browser-support/example.html",
+                    "css": "browser-support/example.css"
+                },
+                {
+                    "title": "HTML Events",
+                    "slug": "events-reference",
+                    "summary": "Name an appropriate event for live typing feedback and one for handling a completed form submission.",
+                    "position": 5,
+                    "lesson": "events-reference/lesson.php",
+                    "html": "events-reference/example.html",
+                    "css": "events-reference/example.css"
+                },
+                {
+                    "title": "HTML Colors",
+                    "slug": "colors-reference",
+                    "summary": "Write a reusable CSS custom property for a dark green text color.",
+                    "position": 6,
+                    "lesson": "colors-reference/lesson.php",
+                    "html": "colors-reference/example.html",
+                    "css": "colors-reference/example.css"
+                },
+                {
+                    "title": "HTML Canvas",
+                    "slug": "canvas-reference",
+                    "summary": "Write the commands to draw a filled circle with a radius of 20.",
+                    "position": 7,
+                    "lesson": "canvas-reference/lesson.php",
+                    "html": "canvas-reference/example.html",
+                    "css": "canvas-reference/example.css"
+                },
+                {
+                    "title": "HTML Audio/Video",
+                    "slug": "audio-video-reference",
+                    "summary": "Write code that pauses playback and reduces the audio volume to one half.",
+                    "position": 8,
+                    "lesson": "audio-video-reference/lesson.php"
+                },
+                {
+                    "title": "HTML Doctypes",
+                    "slug": "doctypes",
+                    "summary": "Write the doctype used for a modern HTML document.",
+                    "position": 9,
+                    "lesson": "doctypes/lesson.php",
+                    "html": "doctypes/example.html",
+                    "css": "doctypes/example.css"
+                },
+                {
+                    "title": "HTML Character Sets",
+                    "slug": "character-sets-reference",
+                    "summary": "Distinguish a Unicode code point from the bytes used to save it.",
+                    "position": 10,
+                    "lesson": "character-sets-reference/lesson.php",
+                    "html": "character-sets-reference/example.html",
+                    "css": "character-sets-reference/example.css"
+                },
+                {
+                    "title": "HTML URL Encode",
+                    "slug": "url-encode-reference",
+                    "summary": "Encode the value A+B as one query parameter with URLSearchParams.",
+                    "position": 11,
+                    "lesson": "url-encode-reference/lesson.php",
+                    "html": "url-encode-reference/example.html",
+                    "css": "url-encode-reference/example.css"
+                },
+                {
+                    "title": "HTML Lang Codes",
+                    "slug": "language-codes",
+                    "summary": "Write the root element for an English page and a French paragraph within it.",
+                    "position": 12,
+                    "lesson": "language-codes/lesson.php",
+                    "html": "language-codes/example.html",
+                    "css": "language-codes/example.css"
+                },
+                {
+                    "title": "HTTP Messages",
+                    "slug": "http-messages",
+                    "summary": "Find the request for a lesson in the Network panel and identify its status and Content-Type.",
+                    "position": 13,
+                    "lesson": "http-messages/lesson.php"
+                },
+                {
+                    "title": "HTTP Methods",
+                    "slug": "http-methods",
+                    "summary": "Choose a method for a search form and explain why a delete action should not be a normal GET link.",
+                    "position": 14,
+                    "lesson": "http-methods/lesson.php",
+                    "html": "http-methods/example.html",
+                    "css": "http-methods/example.css"
+                },
+                {
+                    "title": "PX to EM Converter",
+                    "slug": "px-to-em",
+                    "summary": "Convert a 20px font size with a 16px parent, and explain what changes if the parent becomes 20px.",
+                    "position": 15,
+                    "lesson": "px-to-em/lesson.php",
+                    "html": "px-to-em/example.html",
+                    "css": "px-to-em/example.css",
+                    "example_allow_forms": true
+                },
+                {
+                    "title": "Keyboard Shortcuts",
+                    "slug": "keyboard-shortcuts",
+                    "summary": "Test your final project without a mouse and record any action you cannot complete.",
+                    "position": 16,
+                    "lesson": "keyboard-shortcuts/lesson.php",
+                    "html": "keyboard-shortcuts/example.html",
+                    "css": "keyboard-shortcuts/example.css"
+                }
+            ]
+        }
+    ],
+    "manual_content": true
+}

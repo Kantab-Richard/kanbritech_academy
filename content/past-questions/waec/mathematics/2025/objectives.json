@@ -1,0 +1,306 @@
+{
+  "title": "WASSCE June 2025 Mathematics — Objectives",
+  "instructions": "Choose one answer, A, B, C or D, for each question.",
+  "source_note": "This import contains all 23 objective questions present in the supplied PDF. Mathematical expressions and five diagrams missing from the PDF have been checked against the matching source page.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The last term of the sequence: 7, 11, 15, ... is 115. Find the number of terms in the sequence.",
+      "options": {
+        "A": "28",
+        "B": "29",
+        "C": "27",
+        "D": "26"
+      },
+      "answer": "A",
+      "solution": "The common difference is 4. Use aₙ = a₁ + (n − 1)d:\n115 = 7 + 4(n − 1) = 4n + 3.\nTherefore n = (115 − 3) ÷ 4 = 28."
+    },
+    {
+      "number": 2,
+      "prompt": "Find the mean deviation of 2, 5, 7, 9 and 15.",
+      "options": {
+        "A": "3.52",
+        "B": "2.45",
+        "C": "4.14",
+        "D": "5.23"
+      },
+      "answer": "A",
+      "solution": "The mean is (2 + 5 + 7 + 9 + 15) ÷ 5 = 7.6.\nThe absolute deviations are 5.6, 2.6, 0.6, 1.4 and 7.4.\nTheir sum is 17.6, so the mean deviation is 17.6 ÷ 5 = 3.52."
+    },
+    {
+      "number": 3,
+      "prompt": "The locus, L is such that |PM| = |PN|. Which of the following best describes L?",
+      "options": {
+        "A": "It is the locus of points parallel to line MN.",
+        "B": "It is the locus of points perpendicular to the line MN.",
+        "C": "It is the locus of points equidistant from M and N.",
+        "D": "It is the circle centre P, radius MN."
+      },
+      "answer": "C",
+      "solution": "The condition |PM| = |PN| says that P is equally distant from M and N. The locus is the perpendicular bisector of MN; option C states the required equal-distance property."
+    },
+    {
+      "number": 4,
+      "prompt": "A train is moving at 60 miles per hour. If it passes a sign post in 15 seconds, find, in yards, the length of the train.\n[Take 1 mile = 1760 yards]",
+      "options": {
+        "A": "420 yards",
+        "B": "440 yards",
+        "C": "400 yards",
+        "D": "360 yards"
+      },
+      "answer": "B",
+      "solution": "The train travels its own length while passing the sign post.\nLength = speed × time = 60 × 1760 × (15 ÷ 3600) = 440 yards."
+    },
+    {
+      "number": 5,
+      "prompt": "Kwaku is 2 years older than Atanga and 6 years younger than Esi. The sum of their ages is 70. If they decide to share $153.00 in the ratio of their ages, how much will the eldest person receive?",
+      "options": {
+        "A": "$51.00",
+        "B": "$61.20",
+        "C": "$48.09",
+        "D": "$43.71"
+      },
+      "answer": "B",
+      "solution": "Let Kwaku's age be k. Atanga is k − 2 and Esi is k + 6.\nk + (k − 2) + (k + 6) = 70, so 3k + 4 = 70 and k = 22.\nTheir ages are 20, 22 and 28. Esi is eldest and receives (28 ÷ 70) × $153.00 = $61.20."
+    },
+    {
+      "number": 6,
+      "prompt": "Solve: \\frac{log₃(2x − 1)}{log₃(243)} = \\frac{2}{5}.",
+      "options": {
+        "A": "x = 4",
+        "B": "x = 3",
+        "C": "x = 5",
+        "D": "x = 6"
+      },
+      "answer": "C",
+      "solution": "Since 243 = 3⁵, log₃(243) = 5.\nThe equation gives log₃(2x − 1) = 2.\nThus 2x − 1 = 3² = 9, so x = 5."
+    },
+    {
+      "number": 7,
+      "prompt": "The sum of the ages of Esi and Amina is 24 years and the difference in their ages is 6 years. If Amina is older than Esi, find Esi's age.",
+      "options": {
+        "A": "12",
+        "B": "9",
+        "C": "13",
+        "D": "15"
+      },
+      "answer": "B",
+      "solution": "Let Esi's age be e. Amina's age is e + 6.\ne + (e + 6) = 24, so 2e = 18 and e = 9."
+    },
+    {
+      "number": 8,
+      "prompt": "Solve: 4x + 1 = 3 (mod 11)",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "D",
+      "solution": "4x + 1 ≡ 3 (mod 11), so 4x ≡ 2 (mod 11).\nThe inverse of 4 modulo 11 is 3, since 4 × 3 = 12 ≡ 1.\nThus x ≡ 6 (mod 11). Indeed, 4(6) + 1 = 25 leaves remainder 3 when divided by 11."
+    },
+    {
+      "number": 9,
+      "prompt": "In the diagram, |PQ| = 6.7 cm, |QR| = 5.5 cm and |RT| = 3.3 cm. Find the area.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2025/objective-9.png",
+        "alt": "The labelled PQRS figure with point T, showing PQ = 6.7 cm, QR = 5.5 cm and RT = 3.3 cm."
+      },
+      "options": {
+        "A": "36.74 cm²",
+        "B": "45.93 cm²",
+        "C": "27.56 cm²",
+        "D": "26.40 cm²"
+      },
+      "answer": "A",
+      "solution": "In right-angled triangle QTR, QT² = QR² − RT² = 5.5² − 3.3² = 19.36. Thus QT = 4.4 cm.\nThe parallel sides of the trapezium are PQ = 6.7 cm and SR = 6.7 + 3.3 = 10 cm.\nArea = ½ × (6.7 + 10) × 4.4 = 36.74 cm²."
+    },
+    {
+      "number": 10,
+      "prompt": "In the diagram, ∆OMN is similar to ∆OPQ. Find |MQ|.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2025/objective-10.png",
+        "alt": "Similar triangles OMN and OPQ, with their side lengths labelled for finding MQ."
+      },
+      "options": {
+        "A": "3.5 cm",
+        "B": "4.0 cm",
+        "C": "3.0 cm",
+        "D": "2.5 cm"
+      },
+      "answer": "D",
+      "solution": "The corresponding sides of the similar triangles give OM ÷ OQ = MN ÷ PQ = 6 ÷ 8.\nSince OQ = 10 cm, OM = 10 × 6 ÷ 8 = 7.5 cm.\nMQ = OQ − OM = 10 − 7.5 = 2.5 cm."
+    },
+    {
+      "number": 11,
+      "prompt": "A scientific sensor records air pollution levels in base 3. If the highest recorded pollution level for a week was 2120\\sub{3}, what is the decimal equivalent?",
+      "options": {
+        "A": "65",
+        "B": "62",
+        "C": "69",
+        "D": "72"
+      },
+      "answer": "C",
+      "solution": "Expand using powers of 3:\n2120₃ = 2 × 3³ + 1 × 3² + 2 × 3 + 0\n= 54 + 9 + 6 = 69."
+    },
+    {
+      "number": 12,
+      "prompt": "Factorize 5p² + 4pq − 15pr − 12qr.",
+      "options": {
+        "A": "(p + 3r)(5p + 4q)",
+        "B": "(p − 3r)(5p + 4q)",
+        "C": "(p + 3r)(5p + 4q)",
+        "D": "(p − 3r)(5p − 4q)"
+      },
+      "note": "Options A and C are identical in the supplied document and have been preserved.",
+      "answer": "B",
+      "solution": "Group the terms:\n5p² + 4pq − 15pr − 12qr\n= p(5p + 4q) − 3r(5p + 4q)\n= (p − 3r)(5p + 4q).\nThe duplicated A and C choices in the supplied document do not affect the correct choice B."
+    },
+    {
+      "number": 13,
+      "prompt": "A school has a total population of 1,800 students. Out of this number \\frac{4}{9} are in SHS 1, \\frac{13}{36} are in SHS 2 and the rest are in SHS 3. Calculate the number of students in SHS 3.",
+      "options": {
+        "A": "650",
+        "B": "800",
+        "C": "500",
+        "D": "350"
+      },
+      "answer": "D",
+      "solution": "The fraction in SHS 1 and SHS 2 is 4/9 + 13/36 = 16/36 + 13/36 = 29/36.\nThe remaining fraction is 7/36.\nStudents in SHS 3 = 1800 × 7 ÷ 36 = 350."
+    },
+    {
+      "number": 14,
+      "prompt": "The straight line 3y + bx − 6 = 0 passes through (3, 4). Find the value of b.",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "−2",
+        "D": "−8"
+      },
+      "answer": "C",
+      "solution": "Substitute x = 3 and y = 4 into 3y + bx − 6 = 0:\n12 + 3b − 6 = 0.\nThus 3b = −6 and b = −2."
+    },
+    {
+      "number": 15,
+      "prompt": "A function is defined by g: x → \\frac{2x − 1}{3x − 2}. For what value of x is g not defined?",
+      "options": {
+        "A": "−\\frac{2}{3}",
+        "B": "\\frac{2}{3}",
+        "C": "\\frac{1}{2}",
+        "D": "−\\frac{1}{2}"
+      },
+      "answer": "B",
+      "solution": "A rational function is undefined when its denominator is zero.\n3x − 2 = 0 gives x = 2/3. The numerator is not zero there, so the function is undefined at this value."
+    },
+    {
+      "number": 16,
+      "prompt": "In the diagram ∠QPR = 90°. If q² = 25 − r², find the value of p.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2025/objective-16.png",
+        "alt": "Right-angled triangle PQR with a right angle at P and sides p, q and r."
+      },
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "A",
+      "solution": "QR = p is the hypotenuse. By Pythagoras, p² = q² + r².\nSubstitute q² = 25 − r²:\np² = 25 − r² + r² = 25.\nA side length is positive, so p = 5."
+    },
+    {
+      "number": 17,
+      "prompt": "In the diagram, O is the centre of the circle, ∠KLM = x and |OM| = |ML| = |LR| = |KO|.\nFind ∠OKL.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2025/objective-17.png",
+        "alt": "Circle with centre O, points K, L and M, equal-length marks, and angle x at L."
+      },
+      "options": {
+        "A": "30°",
+        "B": "15°",
+        "C": "60°",
+        "D": "120°"
+      },
+      "note": "The supplied question refers to LR, although R is not labelled in its diagram. The wording has been preserved.",
+      "answer": "C",
+      "solution": "Using the equal-length marks in the diagram, OK and KL are equal to the radius. OL is also a radius. Therefore triangle OKL is equilateral and ∠OKL = 60°, option C.\nThe written reference to LR cannot be checked because R is not labelled. This answer is an interpretation of the diagram, so automatic marking is disabled.",
+      "marking_unavailable": "Automatic marking is unavailable because the source refers to an unlabelled point R. See the solution for the diagram-based interpretation."
+    },
+    {
+      "number": 18,
+      "prompt": "The diagram shows a field MNPQRST, where MTS is a semicircle. Find the area of the field.\n[Take π = \\frac{22}{7}]",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2025/objective-18.png",
+        "alt": "Field MNPQRST formed from a rectangle with a semicircular cut-out, with lengths marked 8 cm, 4 cm and 2 cm."
+      },
+      "options": {
+        "A": "26.3 cm²",
+        "B": "25.7 cm²",
+        "C": "27.5 cm²",
+        "D": "28.6 cm²"
+      },
+      "answer": "B",
+      "solution": "The enclosing rectangle has area 8 × 4 = 32 cm².\nThe semicircle has diameter 8 − 2 − 2 = 4 cm, so its radius is 2 cm.\nIts area is ½ × (22/7) × 2² = 44/7 cm².\nField area = 32 − 44/7 = 25.714… cm², which rounds to 25.7 cm²."
+    },
+    {
+      "number": 19,
+      "prompt": "A box contains 12 red, 8 yellow and 10 green pebbles, all of the same size. If two pebbles are selected at random one after the other, with replacement, find the probability that the first is green and the second is not a red pebble.",
+      "options": {
+        "A": "\\frac{1}{9}",
+        "B": "\\frac{1}{5}",
+        "C": "\\frac{15}{20}",
+        "D": "\\frac{17}{20}"
+      },
+      "answer": "B",
+      "solution": "There are 30 pebbles. The probability of green first is 10/30.\nBecause the pebble is replaced, the probability that the second is not red is (8 + 10)/30 = 18/30.\nMultiply: (10/30) × (18/30) = 1/5."
+    },
+    {
+      "number": 20,
+      "prompt": "Find the coefficient of x² in the expansion of (4x + 5)(3 − 2x).",
+      "options": {
+        "A": "8",
+        "B": "15",
+        "C": "2",
+        "D": "−8"
+      },
+      "answer": "D",
+      "solution": "Expand the product:\n(4x + 5)(3 − 2x) = 12x − 8x² + 15 − 10x\n= −8x² + 2x + 15.\nThe coefficient of x² is −8."
+    },
+    {
+      "number": 21,
+      "prompt": "Gifty is 19 years younger than her mother. In three years time, the sum of their ages will be 67 years. Find the sum of their ages now.",
+      "options": {
+        "A": "40 years",
+        "B": "22 years",
+        "C": "48 years",
+        "D": "61 years"
+      },
+      "answer": "D",
+      "solution": "There are two people, so their combined age increases by 2 × 3 = 6 years over three years.\nTheir combined age now is therefore 67 − 6 = 61 years."
+    },
+    {
+      "number": 22,
+      "prompt": "The mean of a, b, c, d and e is 15. Calculate the mean of (a + 1), (b + 3), (c + 5), (d + 7) and (e + 9).",
+      "options": {
+        "A": "25",
+        "B": "40",
+        "C": "20",
+        "D": "15"
+      },
+      "answer": "C",
+      "solution": "The original total is 5 × 15 = 75.\nThe additions total 1 + 3 + 5 + 7 + 9 = 25.\nThe new mean is (75 + 25) ÷ 5 = 20."
+    },
+    {
+      "number": 23,
+      "prompt": "Correct 5.40514 to three significant figures.",
+      "options": {
+        "A": "5.41",
+        "B": "541",
+        "C": "5.45",
+        "D": "5.40"
+      },
+      "answer": "A",
+      "solution": "The first three significant figures are 5, 4 and 0. The next digit is 5, so the third significant figure rounds up from 0 to 1.\nTherefore 5.40514 becomes 5.41 to three significant figures."
+    }
+  ]
+}

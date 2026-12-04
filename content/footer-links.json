@@ -1,0 +1,11 @@
+{
+  "links": [
+    {"section":"Past Questions","label":"BECE Past Questions","url":"/past-questions?exam=bece","active":true},
+    {"section":"Past Questions","label":"WAEC Past Questions","url":"/past-questions?exam=waec","active":true},
+    {"section":"Learning","label":"School Syllabuses","url":"/tutorials","active":true},
+    {"section":"Learning","label":"Documents and Books","url":"/documents","active":true},
+    {"section":"Academy","label":"About","url":"/about","active":true},
+    {"section":"Academy","label":"Contact","url":"/contact","active":true},
+    {"section":"Academy","label":"Privacy","url":"/privacy","active":true}
+  ]
+}

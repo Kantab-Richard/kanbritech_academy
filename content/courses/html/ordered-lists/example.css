@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; padding: 20px; line-height: 1.6; }
+img, video { max-width: 100%; height: auto; }
+table { border-collapse: collapse; }
+th, td { padding: 8px; border: 1px solid #8795a3; }
+input, select, textarea, button { font: inherit; }
+label { display: inline-block; margin-block: 6px; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }

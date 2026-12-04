@@ -1,0 +1,607 @@
+{
+  "title": "WASSCE 2026 Chemistry - Objectives",
+  "instructions": "Choose one answer, A, B, C or D, for each question.",
+  "source_note": "Questions checked against the supplied scanned paper. Answers and explanations are independently prepared study aids, not an official WAEC marking scheme. Handwritten selections in the scan are not used as the answer key.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The percentage by mass of oxygen in Na₂CO₃ is … [Na = 23.0; C = 12.0; O = 16.0]",
+      "options": {
+        "A": "48.0",
+        "B": "45.3",
+        "C": "30.2",
+        "D": "15.1"
+      },
+      "answer": "B",
+      "solution": "Molar mass = 2(23) + 12 + 3(16) = 106. Oxygen contributes 48, so its percentage is (48/106) × 100 = 45.3%."
+    },
+    {
+      "number": 2,
+      "prompt": "The shape of BCl₃ molecule is",
+      "options": {
+        "A": "tetrahedral.",
+        "B": "pyramidal.",
+        "C": "linear.",
+        "D": "trigonal planar."
+      },
+      "answer": "D",
+      "solution": "Boron has three bonding regions and no lone pair in BCl₃. These arrange in a trigonal plane."
+    },
+    {
+      "number": 3,
+      "prompt": "Which of the following ionic equations represents a redox reaction?",
+      "options": {
+        "A": "Ag⁺ + Cl⁻ → AgCl",
+        "B": "H⁺ + OH⁻ → H₂O",
+        "C": "Ba²⁺ + SO₄²⁻ → BaSO₄",
+        "D": "Zn + Cu²⁺ → Zn²⁺ + Cu"
+      },
+      "answer": "D",
+      "solution": "Zinc is oxidised from 0 to +2 while copper is reduced from +2 to 0. The other equations do not change oxidation states."
+    },
+    {
+      "number": 4,
+      "prompt": "Which of the following gases would diffuse at the same rate as N₂ gas? [H = 1.0; C = 12.0; N = 14.0; O = 16.0; S = 32.0]",
+      "options": {
+        "A": "CO₂",
+        "B": "CO",
+        "C": "H₂",
+        "D": "SO₂"
+      },
+      "answer": "B",
+      "solution": "At the same conditions, equal molar masses give equal diffusion rates. N₂ and CO each have molar mass 28."
+    },
+    {
+      "number": 5,
+      "prompt": "Which of the following compounds would produce the largest number of ions when 1 dm³ of water is added to one mole of it?",
+      "options": {
+        "A": "Silver chloride",
+        "B": "Ethanoic acid",
+        "C": "Lead(II) trioxonitrate(V)",
+        "D": "Glucose"
+      },
+      "answer": "C",
+      "solution": "Soluble lead(II) nitrate dissociates into Pb²⁺ and two NO₃⁻ ions. AgCl is sparingly soluble, ethanoic acid is weakly ionised and glucose is molecular."
+    },
+    {
+      "number": 6,
+      "prompt": "The shape of methane is",
+      "options": {
+        "A": "square planar.",
+        "B": "tetrahedral.",
+        "C": "linear.",
+        "D": "angular."
+      },
+      "answer": "B",
+      "solution": "Four bonding pairs around carbon arrange tetrahedrally."
+    },
+    {
+      "number": 7,
+      "prompt": "Soluble salts could be produced by",
+      "options": {
+        "A": "electrolysis.",
+        "B": "evaporation.",
+        "C": "melting.",
+        "D": "precipitation."
+      },
+      "answer": "B",
+      "solution": "Evaporation removes solvent from a salt solution, allowing the dissolved salt to be recovered."
+    },
+    {
+      "number": 8,
+      "prompt": "When X₍s₎ is heated, it melts into a liquid and then vapourises to a gas. X could be …",
+      "options": {
+        "A": "I₂₍s₎",
+        "B": "CO₂₍g₎",
+        "C": "H₂O₍s₎",
+        "D": "NaCl₍s₎"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "The question does not specify temperature or pressure. Both ice and sodium chloride can melt and then vaporise under suitable conditions; iodine can also form a liquid. The wording does not establish a unique choice."
+    },
+    {
+      "number": 9,
+      "prompt": "A brick-red precipitate confirms the presence of protein in",
+      "options": {
+        "A": "biuret test.",
+        "B": "sudan III test.",
+        "C": "ninhydrin test.",
+        "D": "Millon's test."
+      },
+      "answer": "D",
+      "solution": "Millon's test can give a red colour or precipitate on heating with proteins containing tyrosine. Biuret and ninhydrin tests give different characteristic colours."
+    },
+    {
+      "number": 10,
+      "prompt": "Van der Waal's forces are the dominant forces in",
+      "options": {
+        "A": "water.",
+        "B": "sodium chloride.",
+        "C": "chlorine.",
+        "D": "hydrogen chloride."
+      },
+      "answer": "C",
+      "solution": "Non-polar Cl₂ molecules attract each other through dispersion forces. Water has hydrogen bonding, NaCl is ionic and HCl has permanent dipole interactions."
+    },
+    {
+      "number": 11,
+      "prompt": "Which of the following elements has the ability to catenate?",
+      "options": {
+        "A": "Carbon",
+        "B": "Oxygen",
+        "C": "Hydrogen",
+        "D": "Silicon"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Carbon is the usual intended answer because it forms extensive stable chains. However silicon also catenates, and oxygen forms O–O linkages. The question does not ask which element has the greatest ability, so more than one choice is defensible."
+    },
+    {
+      "number": 12,
+      "prompt": "Consider the following reaction equation: n(H₂C=CH₂) → (–H₂C–CH₂–)ₙ. The process represented by the reaction is",
+      "options": {
+        "A": "decomposition of ethene.",
+        "B": "hydrolysis of ethene.",
+        "C": "oxidation of ethene.",
+        "D": "polymerization of ethene."
+      },
+      "answer": "D",
+      "solution": "Ethene monomers join by addition polymerisation to form poly(ethene)."
+    },
+    {
+      "number": 13,
+      "prompt": "Which of the following statements about Dalton's atomic theory is correct?",
+      "options": {
+        "A": "The atom has a central nucleus.",
+        "B": "The atom has positively charged particles called protons.",
+        "C": "The atom has negatively charged particles called neutrons.",
+        "D": "Elements are made up of small discrete particles called atoms."
+      },
+      "answer": "D",
+      "solution": "Dalton's theory describes matter in terms of atoms. Subatomic particles and the nucleus were established later; neutrons are electrically neutral."
+    },
+    {
+      "number": 14,
+      "prompt": "One mole of every compound contains an equivalent mass of matter as there are in",
+      "options": {
+        "A": "its molecular formula.",
+        "B": "its empirical formula.",
+        "C": "12 g of carbon-12 isotope.",
+        "D": "6.02 × 10²³ atoms of hydrogen."
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "The printed statement conflates mass and particle count. A mole contains Avogadro's number of specified entities, while its molar mass is numerically related to its formula mass. The wording needs clarification before a unique answer can be marked."
+    },
+    {
+      "number": 15,
+      "prompt": "The atomic theory was proposed by",
+      "options": {
+        "A": "Avogadro.",
+        "B": "Dalton.",
+        "C": "Gay Lussac.",
+        "D": "Rutherford."
+      },
+      "answer": "B",
+      "solution": "John Dalton proposed the early modern atomic theory described in the school chemistry syllabus."
+    },
+    {
+      "number": 16,
+      "prompt": "Which of the following properties decreases down Group VII in the periodic table?",
+      "options": {
+        "A": "Melting point",
+        "B": "Electronegativity",
+        "C": "Atomic radius",
+        "D": "Ionic radius"
+      },
+      "answer": "B",
+      "solution": "Electronegativity generally decreases down the halogens as atomic size and shielding increase."
+    },
+    {
+      "number": 17,
+      "prompt": "The ores used for the extraction of iron are",
+      "options": {
+        "A": "limonite and haematite.",
+        "B": "magnetite and iron pyrite.",
+        "C": "haematite and magnetite.",
+        "D": "siderite and iron pyrite."
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Haematite and magnetite are major iron ores, so C is a common intended choice. However limonite is also an iron ore, making A valid as worded. Automatic marking is withheld rather than treating a valid pair as wrong."
+    },
+    {
+      "number": 18,
+      "prompt": "Consider the reaction equation: 2H₂O₂ → 2H₂O + O₂. MnO₂ speeds up the rate of decomposition of H₂O₂ by",
+      "options": {
+        "A": "reacting with H₂O₂.",
+        "B": "increasing the temperature of products.",
+        "C": "providing an alternative pathway for the reactants.",
+        "D": "increasing the frequency of collision of reactants."
+      },
+      "answer": "C",
+      "solution": "A catalyst provides an alternative reaction pathway with lower activation energy."
+    },
+    {
+      "number": 19,
+      "prompt": "The factor that could affect the selective discharge of an ion during electrolysis is",
+      "options": {
+        "A": "relative mass of the ion.",
+        "B": "nature of the electrodes.",
+        "C": "charge of the ion.",
+        "D": "the ionic size."
+      },
+      "answer": "B",
+      "solution": "Electrode material can participate in or alter electrode reactions, affecting selective discharge."
+    },
+    {
+      "number": 20,
+      "prompt": "Water decomposes to produce hydrogen and oxygen gas by",
+      "options": {
+        "A": "heating.",
+        "B": "catalytic cracking.",
+        "C": "ionic dissociation.",
+        "D": "electrolysis."
+      },
+      "answer": "D",
+      "solution": "An electric current decomposes suitably conducting water into hydrogen at the cathode and oxygen at the anode."
+    },
+    {
+      "number": 21,
+      "prompt": "Which of the following gases cannot be collected over water?",
+      "options": {
+        "A": "Oxygen",
+        "B": "Hydrogen",
+        "C": "Ammonia",
+        "D": "Carbon(IV) oxide"
+      },
+      "answer": "C",
+      "solution": "Ammonia is highly soluble in water, so collection over water would dissolve much of the gas."
+    },
+    {
+      "number": 22,
+      "prompt": "Which of the following statements defines an acid?",
+      "options": {
+        "A": "An electron pair donor",
+        "B": "A proton acceptor",
+        "C": "A neutron acceptor",
+        "D": "A proton donor"
+      },
+      "answer": "D",
+      "solution": "In the Brønsted–Lowry definition, an acid donates a proton."
+    },
+    {
+      "number": 23,
+      "prompt": "NaCl₍s₎ is least soluble in",
+      "options": {
+        "A": "dilute H₂SO₄.",
+        "B": "concentrated H₂SO₄.",
+        "C": "dilute HCl.",
+        "D": "dilute sugar solution."
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Dilute HCl suppresses NaCl solubility through the common chloride ion. Concentrated sulphuric acid can react with NaCl, making a simple comparison of solubility inappropriate. A verified marking scheme is needed for this wording."
+    },
+    {
+      "number": 24,
+      "prompt": "Which of the following formulae represents rust?",
+      "options": {
+        "A": "Fe₂O₃·xH₂O",
+        "B": "Fe₂O₃",
+        "C": "FeO",
+        "D": "Fe₃O₄"
+      },
+      "answer": "A",
+      "solution": "Rust is commonly represented as hydrated iron(III) oxide, Fe₂O₃·xH₂O."
+    },
+    {
+      "number": 25,
+      "prompt": "Which of the following atoms in the ground state contains no unpaired electrons?",
+      "options": {
+        "A": "Argon",
+        "B": "Fluorine",
+        "C": "Potassium",
+        "D": "Sulphur"
+      },
+      "answer": "A",
+      "solution": "Argon's filled electron shells contain paired electrons. The other listed ground-state atoms have unpaired electrons."
+    },
+    {
+      "number": 26,
+      "prompt": "The energy required to break down the regular structure of ions in a compound is known as",
+      "options": {
+        "A": "lattice energy.",
+        "B": "ionization energy.",
+        "C": "combustion energy.",
+        "D": "transformation energy."
+      },
+      "answer": "A",
+      "solution": "Lattice dissociation energy separates an ionic lattice into gaseous ions."
+    },
+    {
+      "number": 27,
+      "prompt": "In which of the following processes are larger molecules broken down into smaller molecules?",
+      "options": {
+        "A": "Hydrogenation of vegetable oil",
+        "B": "Alkylation of benzene",
+        "C": "Hydrolysis of glycogen",
+        "D": "Vulcanization of rubber"
+      },
+      "answer": "C",
+      "solution": "Hydrolysis breaks glycosidic bonds in glycogen, producing smaller carbohydrate units."
+    },
+    {
+      "number": 28,
+      "prompt": "The following gases are major pollutants except",
+      "options": {
+        "A": "nitrogen(IV) oxide.",
+        "B": "sulphur(IV) oxide.",
+        "C": "carbon(IV) oxide.",
+        "D": "chlorofluorocarbon."
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Carbon dioxide is often the intended exception in older classifications of conventional toxic air pollutants. It is also a greenhouse pollutant; without a specified classification, the broad wording is ambiguous."
+    },
+    {
+      "number": 29,
+      "prompt": "The following elements are arranged in the order of reactivity: K, Na, X, Al, Zn, Fe. X could be extracted by",
+      "options": {
+        "A": "electrolysis of its molten oxide.",
+        "B": "electrolysis of its aqueous sulphate.",
+        "C": "reduction of its oxide by heating with sulphur.",
+        "D": "reduction of its oxide by heating with coke."
+      },
+      "answer": "A",
+      "solution": "X is a highly reactive metal above aluminium in the series. Electrolysis of a suitable molten compound is required rather than carbon reduction or aqueous electrolysis."
+    },
+    {
+      "number": 30,
+      "prompt": "A salt formed from a reaction between ethanoic acid and sodium hydroxide solution would be",
+      "options": {
+        "A": "basic.",
+        "B": "acidic.",
+        "C": "neutral.",
+        "D": "amphoteric."
+      },
+      "answer": "A",
+      "solution": "Sodium ethanoate is a salt of a weak acid and a strong base. Hydrolysis of the ethanoate ion makes its aqueous solution basic."
+    },
+    {
+      "number": 31,
+      "prompt": "Which of the following oxides dissolves in water to produce a mixture of two acids?",
+      "options": {
+        "A": "CO₂",
+        "B": "NO₂",
+        "C": "SO₂",
+        "D": "SO₃"
+      },
+      "answer": "B",
+      "solution": "2NO₂ + H₂O → HNO₂ + HNO₃, giving nitrous and nitric acids."
+    },
+    {
+      "number": 32,
+      "prompt": "Which of the following is not a natural source of hydrocarbons?",
+      "options": {
+        "A": "Coke",
+        "B": "Coal",
+        "C": "Natural gas",
+        "D": "Petroleum"
+      },
+      "answer": "A",
+      "solution": "Coke is manufactured by heating coal in the absence of air; the other choices occur naturally."
+    },
+    {
+      "number": 33,
+      "prompt": "All the following reactions take place in the smelting of iron in a blast furnace except …",
+      "options": {
+        "A": "CO₂₍g₎ + CaO₍s₎ → CaCO₃₍s₎",
+        "B": "CO₂₍g₎ + C₍s₎ → 2CO₍g₎",
+        "C": "C₍s₎ + O₂₍g₎ → CO₂₍g₎",
+        "D": "CaCO₃₍s₎ → CaO₍s₎ + CO₂₍g₎"
+      },
+      "answer": "A",
+      "solution": "At furnace temperatures limestone decomposes to CaO and CO₂. CaO removes acidic impurities; the reverse formation of CaCO₃ is not the listed furnace process."
+    },
+    {
+      "number": 34,
+      "prompt": "Which of the following bond(s) is/are broken when an alkanol is boiled? I. Covalent bond; II. Hydrogen bond; III. Ionic bond.",
+      "options": {
+        "A": "I only",
+        "B": "II only",
+        "C": "I and III only",
+        "D": "II and III only"
+      },
+      "answer": "B",
+      "solution": "Boiling separates molecules by overcoming intermolecular forces, including hydrogen bonds; it does not normally break the covalent bonds within an alkanol molecule."
+    },
+    {
+      "number": 35,
+      "prompt": "Which of the following ions has the largest radius?",
+      "options": {
+        "A": "Br⁻",
+        "B": "Cl⁻",
+        "C": "F⁻",
+        "D": "K⁺"
+      },
+      "answer": "A",
+      "solution": "Halide ion size increases down the group. Br⁻ has an additional occupied electron shell compared with Cl⁻ and K⁺."
+    },
+    {
+      "number": 36,
+      "prompt": "Which of the following equations represents the electron affinity of element X?",
+      "options": {
+        "A": "X₍g₎ → X⁺₍g₎ + e⁻",
+        "B": "X₍g₎ → X⁻₍g₎ + e⁻",
+        "C": "X₍g₎ + e⁻ → X⁻₍g₎",
+        "D": "X⁺₍g₎ + e⁻ → X₍g₎"
+      },
+      "answer": "C",
+      "solution": "Electron affinity concerns adding an electron to a neutral gaseous atom to form a gaseous negative ion."
+    },
+    {
+      "number": 37,
+      "prompt": "In the electrolysis of acidified water",
+      "options": {
+        "A": "hydrogen is produced at both electrodes.",
+        "B": "hydrogen is produced at the anode.",
+        "C": "oxygen is produced at the anode.",
+        "D": "oxygen is produced at the cathode."
+      },
+      "answer": "C",
+      "solution": "Oxidation at the anode produces oxygen; reduction at the cathode produces hydrogen."
+    },
+    {
+      "number": 38,
+      "prompt": "Consider the reaction represented by the equation: aMg + bAuCl₃ → cMgCl₂ + dAu. What will be the values of a, b, c and d respectively?",
+      "options": {
+        "A": "3, 1, 4, 2",
+        "B": "3, 2, 3, 2",
+        "C": "2, 3, 3, 2",
+        "D": "2, 1, 3, 1"
+      },
+      "answer": "B",
+      "solution": "Balancing gives 3Mg + 2AuCl₃ → 3MgCl₂ + 2Au. The coefficients are 3, 2, 3, 2."
+    },
+    {
+      "number": 39,
+      "prompt": "The number of isomers with a formula C₄H₁₀ is",
+      "options": {
+        "A": "1.",
+        "B": "2.",
+        "C": "3.",
+        "D": "4."
+      },
+      "answer": "B",
+      "solution": "C₄H₁₀ has two structural isomers: butane and 2-methylpropane."
+    },
+    {
+      "number": 40,
+      "prompt": "Which of the following compounds represents an unsaturated compound?",
+      "options": {
+        "A": "C₂H₆",
+        "B": "C₄H₈",
+        "C": "C₇H₁₆",
+        "D": "C₂H₄Cl₂"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "C₄H₈ is the intended alkene formula, but it can also represent a saturated cycloalkane. A molecular formula alone does not uniquely establish unsaturation, so marking is withheld."
+    },
+    {
+      "number": 41,
+      "prompt": "How many electrons are transferred in the equation O²⁻ → O₂₍g₎?",
+      "options": {
+        "A": "Two",
+        "B": "Three",
+        "C": "Four",
+        "D": "Five"
+      },
+      "answer": "C",
+      "solution": "The balanced oxidation half-equation is 2O²⁻ → O₂ + 4e⁻. Four electrons are transferred per oxygen molecule."
+    },
+    {
+      "number": 42,
+      "prompt": "Which of the following substances contain metallic bonding?",
+      "options": {
+        "A": "Alumina",
+        "B": "Silicon",
+        "C": "Diamond",
+        "D": "Chromium"
+      },
+      "answer": "D",
+      "solution": "Chromium is a metal with delocalised electrons. The other choices have ionic or giant covalent structures."
+    },
+    {
+      "number": 43,
+      "prompt": "Which of the following ions has the same number of electrons as Neon? I. F⁻; II. Na⁺; III. Mg²⁺; IV. Al³⁺.",
+      "options": {
+        "A": "I and II only",
+        "B": "II, III and IV only",
+        "C": "I, II and III only",
+        "D": "I, II, III and IV"
+      },
+      "answer": "D",
+      "solution": "F⁻, Na⁺, Mg²⁺ and Al³⁺ each have 10 electrons, the same as neon."
+    },
+    {
+      "number": 44,
+      "prompt": "What is the maximum number of electrons in the energy level with a principal quantum number of 3?",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "9",
+        "D": "18"
+      },
+      "answer": "D",
+      "solution": "The maximum shell capacity is 2n². For n = 3, this is 2 × 9 = 18 electrons."
+    },
+    {
+      "number": 45,
+      "prompt": "Consider the following reaction equation: CH₃COOH₍l₎ + C₂H₅OH₍l₎ → CH₃COOC₂H₅₍l₎ + H₂O₍l₎. The reaction is known as",
+      "options": {
+        "A": "saponification.",
+        "B": "condensation.",
+        "C": "neutralization.",
+        "D": "esterification."
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "This is specifically esterification, option D. It is also a condensation reaction because water is eliminated, so B is also a valid general description. A verified marking scheme is needed to resolve the overlapping choices."
+    },
+    {
+      "number": 46,
+      "prompt": "In an atom, the total number of protons and neutrons is the",
+      "options": {
+        "A": "atomic number.",
+        "B": "mass number.",
+        "C": "atomic mass.",
+        "D": "electron configuration."
+      },
+      "answer": "B",
+      "solution": "Mass number is the total number of protons and neutrons in the nucleus."
+    },
+    {
+      "number": 47,
+      "prompt": "A mixture of potassium trioxonitrate(V) and silver chloride can best be separated by",
+      "options": {
+        "A": "distillation.",
+        "B": "sedimentation.",
+        "C": "filtration.",
+        "D": "evaporation."
+      },
+      "answer": "C",
+      "solution": "Dissolve the mixture in water: potassium nitrate dissolves while AgCl remains largely insoluble. Filtration then separates the solid AgCl from the solution."
+    },
+    {
+      "number": 48,
+      "prompt": "Which of the following properties is not a physical property of chlorine? It",
+      "options": {
+        "A": "is poisonous.",
+        "B": "is denser than air.",
+        "C": "can be liquefied.",
+        "D": "is sparingly soluble in water."
+      },
+      "answer": "A",
+      "solution": "Toxicity concerns chlorine's chemical interactions with living tissue; density, liquefaction and solubility are physical properties."
+    },
+    {
+      "number": 49,
+      "prompt": "Consider the reaction equation: PCl₅₍l₎ ⇌ PCl₃₍l₎ + Cl₂₍g₎; ΔH = +ve. Decrease in the temperature of the system would",
+      "options": {
+        "A": "shift the equilibrium position to the right.",
+        "B": "increase the yield of Cl₂.",
+        "C": "have no effect on the equilibrium position.",
+        "D": "decrease the yield of Cl₂."
+      },
+      "answer": "D",
+      "solution": "The forward reaction is endothermic. Cooling favours the reverse direction, reducing the equilibrium yield of chlorine."
+    },
+    {
+      "number": 50,
+      "prompt": "The reaction equation 2KBr + Cl₂ → 2KCl + Br₂ is an example of",
+      "options": {
+        "A": "reduction.",
+        "B": "displacement.",
+        "C": "hydrolysis.",
+        "D": "oxidation."
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "This is a halogen displacement reaction, usually option B. It is also a redox reaction: bromide is oxidised and chlorine is reduced. Because oxidation and reduction are also offered without qualification, automatic marking is withheld pending the marking scheme."
+    }
+  ]
+}

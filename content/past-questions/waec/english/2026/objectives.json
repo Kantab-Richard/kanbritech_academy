@@ -1,0 +1,1674 @@
+{
+  "title": "WASSCE 2026 English Language - Objectives and Literature",
+  "instructions": "1 hour. Choose the best answer, A, B, C or D, following each section's instructions.",
+  "source_note": "All questions and supplied extracts are included. African Literature alternatives retain their printed numbers 51–80 under distinct headings. No English theory paper or official marking scheme was supplied. Marking is enabled only where an answer has been checked; full-text Literature answers still awaiting verification are clearly identified.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "After months of training, Ama handled the tools \\u{adeptly} while the others did so _____.",
+      "options": {
+        "A": "carelessly",
+        "B": "lazily",
+        "C": "disorderly",
+        "D": "unskilfully"
+      },
+      "answer": "D",
+      "solution": "Adeptly means skilfully. Its opposite is unskilfully.",
+      "section": "A1"
+    },
+    {
+      "number": 2,
+      "prompt": "We should all try to \\u{propagate} the good policies of our leaders and not _____ them.",
+      "options": {
+        "A": "conceal",
+        "B": "implement",
+        "C": "release",
+        "D": "withhold"
+      },
+      "answer": "A",
+      "solution": "To propagate is to spread or make widely known; conceal expresses the opposite.",
+      "section": "A1"
+    },
+    {
+      "number": 3,
+      "prompt": "Enyo's response to the lawyer's question was \\u{instinctive} rather than _____.",
+      "options": {
+        "A": "complex",
+        "B": "deliberate",
+        "C": "familiar",
+        "D": "obvious"
+      },
+      "answer": "B",
+      "solution": "Instinctive action occurs without conscious planning; deliberate action is consciously considered.",
+      "section": "A1"
+    },
+    {
+      "number": 4,
+      "prompt": "Rather than \\u{exacerbating} our plight, the new policy _____ it.",
+      "options": {
+        "A": "canceled",
+        "B": "maintained",
+        "C": "mitigated",
+        "D": "refined"
+      },
+      "answer": "C",
+      "solution": "Exacerbate means make worse. Mitigate means make less severe.",
+      "section": "A1"
+    },
+    {
+      "number": 5,
+      "prompt": "Instead of our commander visiting us as \\u{often} as possible, he _____ does.",
+      "options": {
+        "A": "commonly",
+        "B": "hardly",
+        "C": "occasionally",
+        "D": "randomly"
+      },
+      "answer": "B",
+      "solution": "Hardly does means almost never does, contrasting with often.",
+      "section": "A1"
+    },
+    {
+      "number": 6,
+      "prompt": "Although Mary's textile business is \\u{thriving}, Naomi's is _____.",
+      "options": {
+        "A": "changing",
+        "B": "decreasing",
+        "C": "stagnating",
+        "D": "struggling"
+      },
+      "answer": "D",
+      "solution": "Thriving means prospering; struggling gives the clearest contrast in this business context.",
+      "section": "A1"
+    },
+    {
+      "number": 7,
+      "prompt": "We should not speak \\u{thoughtlessly} about our leaders; we should be more _____.",
+      "options": {
+        "A": "honest",
+        "B": "passive",
+        "C": "respectful",
+        "D": "restrained"
+      },
+      "answer": "D",
+      "solution": "Restrained speech is controlled and considered, contrasting with thoughtless speech.",
+      "section": "A1"
+    },
+    {
+      "number": 8,
+      "prompt": "The fallen tree caused an \\u{obstruction} on the highway; nothing else but its _____ will do.",
+      "options": {
+        "A": "removal",
+        "B": "replacement",
+        "C": "transfer",
+        "D": "pruning"
+      },
+      "answer": "A",
+      "solution": "Removing the fallen tree eliminates the obstruction.",
+      "section": "A1"
+    },
+    {
+      "number": 9,
+      "prompt": "The meat we bought yesterday was \\u{tender}, but today's is so _____.",
+      "options": {
+        "A": "hard",
+        "B": "difficult",
+        "C": "strong",
+        "D": "tough"
+      },
+      "answer": "D",
+      "solution": "Tough is the usual opposite of tender when describing meat.",
+      "section": "A1"
+    },
+    {
+      "number": 10,
+      "prompt": "The \\u{stench} from the gutter contrasts sharply with the _____ from the stew.",
+      "options": {
+        "A": "fragrance",
+        "B": "fume",
+        "C": "aroma",
+        "D": "scent"
+      },
+      "answer": "C",
+      "solution": "Stench is an unpleasant smell; aroma is a pleasant smell, especially from food.",
+      "section": "A1"
+    },
+    {
+      "number": 11,
+      "prompt": "The chief forbade the woman _____ the stool room.",
+      "options": {
+        "A": "in entering",
+        "B": "by entering",
+        "C": "with entering",
+        "D": "from entering"
+      },
+      "answer": "D",
+      "solution": "The construction is forbid someone from doing something.",
+      "section": "A2"
+    },
+    {
+      "number": 12,
+      "prompt": "You should have known better than _____ with Stephen yesterday.",
+      "options": {
+        "A": "argued",
+        "B": "argue",
+        "C": "to be arguing",
+        "D": "to have argued"
+      },
+      "answer": "D",
+      "solution": "Known better than to have argued uses a perfect infinitive referring to the completed action yesterday.",
+      "section": "A2"
+    },
+    {
+      "number": 13,
+      "prompt": "Seth told his friend last year that athletics _____ the sport I liked until I discovered chess.",
+      "options": {
+        "A": "had been",
+        "B": "has been",
+        "C": "was",
+        "D": "were"
+      },
+      "answer": "A",
+      "solution": "Had been places the earlier preference before the later discovery and the past reporting event.",
+      "section": "A2"
+    },
+    {
+      "number": 14,
+      "prompt": "The supervisor chided the _____ worker in the office.",
+      "options": {
+        "A": "proud worker only arrogant",
+        "B": "only arrogant proud worker",
+        "C": "only proud arrogant worker",
+        "D": "worker arrogant only proud"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "The printed choices repeat worker although it also appears after the blank. The original wording is retained and needs clarification rather than a guessed correction.",
+      "section": "A2"
+    },
+    {
+      "number": 15,
+      "prompt": "This topic is _____ difficult to understand.",
+      "options": {
+        "A": "as",
+        "B": "so",
+        "C": "too",
+        "D": "very"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Too difficult to understand is a natural construction, but very difficult to understand and so difficult to understand are also grammatical with different meanings. No context establishes one unique answer.",
+      "section": "A2"
+    },
+    {
+      "number": 16,
+      "prompt": "Normally, one cannot easily decide _____ an issue like this.",
+      "options": {
+        "A": "about",
+        "B": "on",
+        "C": "with",
+        "D": "over"
+      },
+      "answer": "B",
+      "solution": "Decide on is the standard construction for reaching a choice or decision about a matter.",
+      "section": "A2"
+    },
+    {
+      "number": 17,
+      "prompt": "Thomas has _____ more money in the bank than you think.",
+      "options": {
+        "A": "little",
+        "B": "much",
+        "C": "some",
+        "D": "this"
+      },
+      "answer": "B",
+      "solution": "Much modifies the comparative more to indicate a large difference.",
+      "section": "A2"
+    },
+    {
+      "number": 18,
+      "prompt": "Henry must tell Cynthia that he believes in _____.",
+      "options": {
+        "A": "her",
+        "B": "herself",
+        "C": "him",
+        "D": "themselves"
+      },
+      "answer": "A",
+      "solution": "Her refers naturally to Cynthia. A reflexive pronoun is not needed.",
+      "section": "A2"
+    },
+    {
+      "number": 19,
+      "prompt": "Do you mean the baggage you left at the airport _____ given to another person now?",
+      "options": {
+        "A": "had been",
+        "B": "has been",
+        "C": "has being",
+        "D": "would have been"
+      },
+      "answer": "B",
+      "solution": "Has been given is the present perfect passive, linking the past event to the present situation.",
+      "section": "A2"
+    },
+    {
+      "number": 20,
+      "prompt": "_____ their arrival in town, no one has had any peace.",
+      "options": {
+        "A": "By",
+        "B": "Since",
+        "C": "Upon",
+        "D": "With"
+      },
+      "answer": "B",
+      "solution": "Since introduces the starting point of the period extending to the present perfect statement.",
+      "section": "A2"
+    },
+    {
+      "number": 21,
+      "prompt": "There are rising cases of child \\u{abandonment} resulting from unwanted pregnancies.",
+      "options": {
+        "A": "betrayal",
+        "B": "desertion",
+        "C": "refusal",
+        "D": "rejection"
+      },
+      "answer": "B",
+      "solution": "Abandonment means leaving or deserting someone who depends on care.",
+      "section": "A3"
+    },
+    {
+      "number": 22,
+      "prompt": "Sampson has \\u{asserted} that he will contest for this position next year.",
+      "options": {
+        "A": "argued",
+        "B": "declared",
+        "C": "promised",
+        "D": "reported"
+      },
+      "answer": "B",
+      "solution": "Asserted means stated confidently; declared is the closest choice.",
+      "section": "A3"
+    },
+    {
+      "number": 23,
+      "prompt": "Dodi's recent qualification has proved \\u{beneficial} in his search for employment.",
+      "options": {
+        "A": "fruitful",
+        "B": "helpful",
+        "C": "positive",
+        "D": "worthy"
+      },
+      "answer": "B",
+      "solution": "Beneficial means helpful or advantageous.",
+      "section": "A3"
+    },
+    {
+      "number": 24,
+      "prompt": "Shane was once \\u{embarrassed} when her seven year old daughter insulted an adult in public.",
+      "options": {
+        "A": "chastised",
+        "B": "shamed",
+        "C": "harassed",
+        "D": "hurt"
+      },
+      "answer": "B",
+      "solution": "Embarrassed is closest to shamed in this context.",
+      "section": "A3"
+    },
+    {
+      "number": 25,
+      "prompt": "Newly recruited soldiers undergo \\u{strenuous} exercises to build their physical strength.",
+      "options": {
+        "A": "tough",
+        "B": "rough",
+        "C": "heavy",
+        "D": "serious"
+      },
+      "answer": "A",
+      "solution": "Strenuous exercise requires substantial effort; tough is the closest choice.",
+      "section": "A3"
+    },
+    {
+      "number": 26,
+      "prompt": "Tertiary education places emphasis on \\u{cognitive} skills.",
+      "options": {
+        "A": "intelligence",
+        "B": "knowledge",
+        "C": "mental",
+        "D": "recognition"
+      },
+      "answer": "C",
+      "solution": "Cognitive relates to mental processes such as thinking, learning and reasoning.",
+      "section": "A3"
+    },
+    {
+      "number": 27,
+      "prompt": "Mawuse offered little evidence to \\u{substantiate} her claim.",
+      "options": {
+        "A": "challenge",
+        "B": "support",
+        "C": "disprove",
+        "D": "strengthen"
+      },
+      "answer": "B",
+      "solution": "To substantiate a claim is to support it with evidence.",
+      "section": "A3"
+    },
+    {
+      "number": 28,
+      "prompt": "Alice will be with you \\u{momentarily}.",
+      "options": {
+        "A": "later",
+        "B": "again",
+        "C": "always",
+        "D": "briefly"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Momentarily can mean for a moment or very soon. Briefly fits the first sense, while the sentence can also express soon. The intended usage needs confirmation.",
+      "section": "A3"
+    },
+    {
+      "number": 29,
+      "prompt": "Are you sure you were \\u{assaulted} by the boys?",
+      "options": {
+        "A": "beaten",
+        "B": "attacked",
+        "C": "blamed",
+        "D": "insulted"
+      },
+      "answer": "B",
+      "solution": "Assaulted is closest to attacked; it does not necessarily imply a beating.",
+      "section": "A3"
+    },
+    {
+      "number": 30,
+      "prompt": "The state must employ more of the youth to \\u{alleviate} the high incidence of crime.",
+      "options": {
+        "A": "avoid",
+        "B": "cancel",
+        "C": "reduce",
+        "D": "stop"
+      },
+      "answer": "C",
+      "solution": "Alleviate means lessen or reduce the severity of a problem.",
+      "section": "A3"
+    },
+    {
+      "number": 31,
+      "prompt": "The workers agreed at their meeting to petition management for a salary increase, but none would bell the cat. This means that none of them",
+      "options": {
+        "A": "was qualified to meet management.",
+        "B": "had prepared to meet management.",
+        "C": "was in a hurry.",
+        "D": "was bold to lead."
+      },
+      "answer": "D",
+      "solution": "Bell the cat means undertake a difficult or risky task for a group.",
+      "section": "A4"
+    },
+    {
+      "number": 32,
+      "prompt": "In spite of Prince's plea, the judge stuck to his guns. This means that the judge",
+      "options": {
+        "A": "cautioned Prince to be of good behaviour.",
+        "B": "was unkind to Prince.",
+        "C": "adjourned the case indefinitely.",
+        "D": "refused to change his decision."
+      },
+      "answer": "D",
+      "solution": "Stick to one's guns means maintain one's position despite pressure.",
+      "section": "A4"
+    },
+    {
+      "number": 33,
+      "prompt": "Since Adjei was the only one repeated in his class, he put on a brave face before his new mates. This means that he",
+      "options": {
+        "A": "didn't show he was upset.",
+        "B": "decided to work harder.",
+        "C": "ignored his former mates.",
+        "D": "complained bitterly."
+      },
+      "answer": "A",
+      "solution": "Putting on a brave face means appearing composed despite distress or disappointment.",
+      "section": "A4"
+    },
+    {
+      "number": 34,
+      "prompt": "Sam wrote the statement under duress. This means that he was",
+      "options": {
+        "A": "tired and weak.",
+        "B": "forced to do so.",
+        "C": "in an angry mood.",
+        "D": "drunk and sleepy."
+      },
+      "answer": "B",
+      "solution": "Under duress means under coercion or pressure.",
+      "section": "A4"
+    },
+    {
+      "number": 35,
+      "prompt": "Many of us think that Jacob's promotion to the new office is like putting a square peg in a round hole. This means that Jacob",
+      "options": {
+        "A": "is more than qualified.",
+        "B": "has paid a bribe for his position.",
+        "C": "dislikes the new position.",
+        "D": "is unsuitable for the new position."
+      },
+      "answer": "D",
+      "solution": "A square peg in a round hole describes a person unsuited to a role or situation.",
+      "section": "A4"
+    },
+    {
+      "number": 36,
+      "prompt": "I'd advise that you let sleeping dogs lie on that issue. This means that you should",
+      "options": {
+        "A": "avoid raising the issue.",
+        "B": "not engage other people on the issue.",
+        "C": "not create confusion.",
+        "D": "avoid contributing to the issue."
+      },
+      "answer": "A",
+      "solution": "Let sleeping dogs lie means avoid reopening a matter likely to cause trouble.",
+      "section": "A4"
+    },
+    {
+      "number": 37,
+      "prompt": "You are adding insult to injury by scolding these unsuccessful students. This means that you are",
+      "options": {
+        "A": "discussing the plight of the students again.",
+        "B": "disgracing the students now.",
+        "C": "destroying the students more.",
+        "D": "upsetting the students more."
+      },
+      "answer": "D",
+      "solution": "Adding insult to injury makes an already unpleasant situation worse.",
+      "section": "A4"
+    },
+    {
+      "number": 38,
+      "prompt": "For reasons I cannot explain, Hudu's plans to go to university went up in flames. This means that Hudu had",
+      "options": {
+        "A": "no one to discuss his plans with.",
+        "B": "no one to encourage him.",
+        "C": "to abandon education.",
+        "D": "to continue his plans."
+      },
+      "answer": "C",
+      "solution": "Went up in flames means the plans failed or were ruined; C is the closest supplied interpretation.",
+      "section": "A4"
+    },
+    {
+      "number": 39,
+      "prompt": "I think we've given Linda enough advice; now the ball is in her court. This means that Linda should",
+      "options": {
+        "A": "begin to take action.",
+        "B": "think about it.",
+        "C": "pray about it.",
+        "D": "begin to behave well."
+      },
+      "answer": "A",
+      "solution": "The ball is in her court means it is now her responsibility to act.",
+      "section": "A4"
+    },
+    {
+      "number": 40,
+      "prompt": "Zack hit the nail on the head when he said Philip was at fault. This means that Zack was",
+      "options": {
+        "A": "apologetic.",
+        "B": "careful.",
+        "C": "right.",
+        "D": "stern."
+      },
+      "answer": "C",
+      "solution": "Hit the nail on the head means identify or state something exactly correctly.",
+      "section": "A4"
+    },
+    {
+      "number": 41,
+      "prompt": "Choose the word for gap 41 in the farming passage.",
+      "options": {
+        "A": "implements",
+        "B": "machines",
+        "C": "instruments",
+        "D": "gadgets"
+      },
+      "answer": "A",
+      "solution": "Hand tools used in farming are commonly called farming implements.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 42,
+      "prompt": "Choose the word for gap 42 in the farming passage.",
+      "options": {
+        "A": "cutting",
+        "B": "removing",
+        "C": "tidying",
+        "D": "clearing"
+      },
+      "answer": "D",
+      "solution": "Clearing the bushes is the natural expression for preparing overgrown land with a machete.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 43,
+      "prompt": "Choose the word for gap 43 in the farming passage.",
+      "options": {
+        "A": "cutlass",
+        "B": "pick-axe",
+        "C": "sickle",
+        "D": "rake"
+      },
+      "answer": "B",
+      "solution": "A pick-axe is suitable for loosening or removing hard obstructions such as stones and stumps.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 44,
+      "prompt": "Choose the word for gap 44 in the farming passage.",
+      "options": {
+        "A": "soil",
+        "B": "ground",
+        "C": "mud",
+        "D": "clay"
+      },
+      "answer": "A",
+      "solution": "A hoe loosens the soil before planting.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 45,
+      "prompt": "Choose the word for gap 45 in the farming passage.",
+      "options": {
+        "A": "spade",
+        "B": "axe",
+        "C": "mattock",
+        "D": "shears"
+      },
+      "answer": "A",
+      "solution": "A spade is the most suitable listed tool for preparing and shaping planting beds.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 46,
+      "prompt": "Choose the word for gap 46 in the farming passage.",
+      "options": {
+        "A": "developed",
+        "B": "shoot",
+        "C": "germinate",
+        "D": "emerge"
+      },
+      "answer": "C",
+      "solution": "Seeds germinate before the resulting seedlings are transplanted.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 47,
+      "prompt": "Choose the word for gap 47 in the farming passage.",
+      "options": {
+        "A": "trough",
+        "B": "container",
+        "C": "tank",
+        "D": "barrel"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Both a trough and a tank can hold irrigation water, and the passage does not clearly distinguish the intended structure. The answer needs review.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 48,
+      "prompt": "Choose the word for gap 48 in the farming passage.",
+      "options": {
+        "A": "gutters",
+        "B": "gullies",
+        "C": "ditches",
+        "D": "lanes"
+      },
+      "marking_unavailable": "Source wording or answer choices require review. See the solution for details.",
+      "solution": "Ditches are a natural farm-irrigation choice, while gutters can also carry water. The intended vocabulary needs confirmation from the marking scheme.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 49,
+      "prompt": "Choose the word for gap 49 in the farming passage.",
+      "options": {
+        "A": "pour",
+        "B": "shower",
+        "C": "spray",
+        "D": "sprinkle"
+      },
+      "answer": "D",
+      "solution": "A watering-can is used to sprinkle water gently over seedlings.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 50,
+      "prompt": "Choose the word for gap 50 in the farming passage.",
+      "options": {
+        "A": "fork",
+        "B": "spoon",
+        "C": "knife",
+        "D": "pruner"
+      },
+      "answer": "A",
+      "solution": "A gardening fork loosens soil around plants.",
+      "section": "A5",
+      "context": "farm"
+    },
+    {
+      "number": 51,
+      "prompt": "The speaker is …",
+      "options": {
+        "A": "the Captain",
+        "B": "Long John Silver",
+        "C": "Dr Livesey",
+        "D": "Jim Hawkins"
+      },
+      "solution": "This character-identification answer awaits verification against the full literary text; no official answer key was supplied.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure1"
+    },
+    {
+      "number": 52,
+      "prompt": "To hint him of his chasers, the addressee offers to pay the speaker _____ pennies each month.",
+      "options": {
+        "A": "three",
+        "B": "four",
+        "C": "five",
+        "D": "six"
+      },
+      "solution": "This question appears to refer to a different episode from the displayed extract. The answer requires verification against the full text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure1"
+    },
+    {
+      "number": 53,
+      "prompt": "The addressee is",
+      "options": {
+        "A": "Dr Livesey.",
+        "B": "the Captain.",
+        "C": "Mr Dance.",
+        "D": "Jim Hawkins."
+      },
+      "solution": "The answer requires verification of the scene in the full text; the extract does not name the addressee.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure1"
+    },
+    {
+      "number": 54,
+      "prompt": "The speaker is …",
+      "options": {
+        "A": "Jim Hawkins",
+        "B": "Captain Flint",
+        "C": "Squire Trelawney",
+        "D": "John Silver"
+      },
+      "solution": "This narrative-identification answer awaits verification against the full text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure2"
+    },
+    {
+      "number": 55,
+      "prompt": "The speaker starts writing in the _____ century.",
+      "options": {
+        "A": "17th",
+        "B": "18th",
+        "C": "19th",
+        "D": "20th"
+      },
+      "solution": "The extract omits the date after year of grace. The answer requires the full text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure2"
+    },
+    {
+      "number": 56,
+      "prompt": "The underlined is an example of a/an",
+      "options": {
+        "A": "assonance.",
+        "B": "alliteration.",
+        "C": "simile.",
+        "D": "metaphor."
+      },
+      "solution": "Back, but and bearing repeat the initial /b/ sound, which is alliteration.",
+      "answer": "B",
+      "section": "NP",
+      "context": "treasure2"
+    },
+    {
+      "number": 57,
+      "prompt": "The character who finds a ship for the expedition is",
+      "options": {
+        "A": "Dr Livesey.",
+        "B": "John Silver.",
+        "C": "the Squire.",
+        "D": "the Captain."
+      },
+      "solution": "This plot-detail answer awaits verification against the full text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure3"
+    },
+    {
+      "number": 58,
+      "prompt": "Pew is a _____ beggar in Treasure Island.",
+      "options": {
+        "A": "lame",
+        "B": "deaf",
+        "C": "blind",
+        "D": "dumb"
+      },
+      "solution": "This character-detail answer awaits verification against the full text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure3"
+    },
+    {
+      "number": 59,
+      "prompt": "Mr Dance is a …",
+      "options": {
+        "A": "pirate",
+        "B": "medical officer",
+        "C": "revenue officer",
+        "D": "cook"
+      },
+      "solution": "This character-detail answer awaits verification against the full text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure3"
+    },
+    {
+      "number": 60,
+      "prompt": "The character who is also known as Bill is",
+      "options": {
+        "A": "Dr Livesey.",
+        "B": "Jim Hawkins.",
+        "C": "John Silver.",
+        "D": "Captain Flint."
+      },
+      "solution": "The expected character is commonly called Billy Bones, but that name is not offered. A verified key is needed to resolve the source choices.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NP",
+      "context": "treasure3"
+    },
+    {
+      "number": 81,
+      "prompt": "… the story is about",
+      "options": {
+        "A": "Abena.",
+        "B": "Mike.",
+        "C": "Stephen.",
+        "D": "Faiza."
+      },
+      "solution": "The extract explicitly names Faiza as the person recounting her childhood story.",
+      "answer": "D",
+      "display_number": 51,
+      "section": "AP",
+      "context": "kaya1"
+    },
+    {
+      "number": 82,
+      "prompt": "The extract reflects",
+      "options": {
+        "A": "misjudgment of others.",
+        "B": "little knowledge of the practice of others.",
+        "C": "the effects of child abuse.",
+        "D": "unusual friendships."
+      },
+      "solution": "The listener says she did not really understand the tradition of giving a child to an auntie.",
+      "answer": "B",
+      "display_number": 52,
+      "section": "AP",
+      "context": "kaya1"
+    },
+    {
+      "number": 83,
+      "prompt": "The story explains why some girls",
+      "options": {
+        "A": "refuse to get married.",
+        "B": "commit suicide.",
+        "C": "become 'kayayei'.",
+        "D": "marry early."
+      },
+      "solution": "This question needs the wider narrative context, which is not included in the extract.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 53,
+      "section": "AP",
+      "context": "kaya1"
+    },
+    {
+      "number": 84,
+      "prompt": "The mood portrayed is one of",
+      "options": {
+        "A": "confusion.",
+        "B": "anxiety.",
+        "C": "anger.",
+        "D": "sadness."
+      },
+      "solution": "The listener expresses lack of understanding and asks questions about the tradition.",
+      "answer": "A",
+      "display_number": 54,
+      "section": "AP",
+      "context": "kaya1"
+    },
+    {
+      "number": 85,
+      "prompt": "The setting of the telling of the story is",
+      "options": {
+        "A": "Abena's auntie's shop.",
+        "B": "Abena's father's house.",
+        "C": "Tolon.",
+        "D": "Kumasi."
+      },
+      "solution": "The place where the conversation occurs is not stated in the extract. Verification against the full text is required.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 55,
+      "section": "AP",
+      "context": "kaya1"
+    },
+    {
+      "number": 86,
+      "prompt": "The attitude of the narrator to the rich man is one of",
+      "options": {
+        "A": "hatred.",
+        "B": "deference.",
+        "C": "contempt.",
+        "D": "rejection."
+      },
+      "solution": "The disparaging description of the man's age and teeth conveys contempt.",
+      "answer": "C",
+      "display_number": 56,
+      "section": "AP",
+      "context": "kaya2"
+    },
+    {
+      "number": 87,
+      "prompt": "The extract reflects",
+      "options": {
+        "A": "a common tradition.",
+        "B": "a cause of poverty.",
+        "C": "one reason for migration.",
+        "D": "the advantages of village life."
+      },
+      "solution": "The link between the proposed marriage and migration needs the surrounding narrative to verify the intended answer.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 57,
+      "section": "AP",
+      "context": "kaya2"
+    },
+    {
+      "number": 88,
+      "prompt": "The narrator calls the rich man",
+      "options": {
+        "A": "Mike.",
+        "B": "Stephen.",
+        "C": "Alhaji Brown Teeth.",
+        "D": "Alhaji Teeth Brown."
+      },
+      "solution": "The nickname is not stated in the displayed extract; the full text is needed for verification.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 58,
+      "section": "AP",
+      "context": "kaya2"
+    },
+    {
+      "number": 89,
+      "prompt": "The \\u{I} refers to",
+      "options": {
+        "A": "Gifty.",
+        "B": "Abena.",
+        "C": "Faiza.",
+        "D": "Asana."
+      },
+      "solution": "The speaker's identity in this second extract needs verification against the full text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 59,
+      "section": "AP",
+      "context": "kaya2"
+    },
+    {
+      "number": 90,
+      "prompt": "The extract illustrates",
+      "options": {
+        "A": "imagery.",
+        "B": "personification.",
+        "C": "paradox.",
+        "D": "flashback."
+      },
+      "solution": "The description of gaps and brown teeth creates a vivid visual image.",
+      "answer": "A",
+      "display_number": 60,
+      "section": "AP",
+      "context": "kaya2"
+    },
+    {
+      "number": 61,
+      "prompt": "The speaker is addressing",
+      "options": {
+        "A": "Horster.",
+        "B": "Hovstad.",
+        "C": "Kate.",
+        "D": "Petra."
+      },
+      "solution": "The extract does not name the listener. The scene must be checked against the full play.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "ND",
+      "context": "enemy1"
+    },
+    {
+      "number": 62,
+      "prompt": "The speaker is …",
+      "options": {
+        "A": "Morten",
+        "B": "Peter Stockmann",
+        "C": "Thomas Stockmann",
+        "D": "Morten Kiil"
+      },
+      "solution": "The extract does not explicitly name its speaker. Verification against the full play is required.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "ND",
+      "context": "enemy1"
+    },
+    {
+      "number": 63,
+      "prompt": "The underlined is an example of a/an",
+      "options": {
+        "A": "metaphor.",
+        "B": "irony.",
+        "C": "simile.",
+        "D": "assonance."
+      },
+      "solution": "Appetites like young horses compares the boys' appetites to those of horses using like.",
+      "answer": "C",
+      "section": "ND",
+      "context": "enemy1"
+    },
+    {
+      "number": 64,
+      "prompt": "In … they're both starving, both refers to",
+      "options": {
+        "A": "Eilif and Katherine.",
+        "B": "Katherine and Petra.",
+        "C": "Petra and Morten.",
+        "D": "Eilif and Morten."
+      },
+      "solution": "The identities of both people require the full scene, not the extract alone.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "ND",
+      "context": "enemy1"
+    },
+    {
+      "number": 65,
+      "prompt": "The time setting of the extract is",
+      "options": {
+        "A": "noon.",
+        "B": "evening.",
+        "C": "morning.",
+        "D": "dawn."
+      },
+      "solution": "The time of day is not specified in the extract; it needs verification from the play.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "ND",
+      "context": "enemy2"
+    },
+    {
+      "number": 66,
+      "prompt": "Thomas and the speaker are",
+      "options": {
+        "A": "brothers.",
+        "B": "colleagues.",
+        "C": "friends.",
+        "D": "cousins."
+      },
+      "solution": "The speaker is not named in the extract. The relationship requires full-text verification.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "ND",
+      "context": "enemy2"
+    },
+    {
+      "number": 67,
+      "prompt": "The underlined illustrates",
+      "options": {
+        "A": "flashback.",
+        "B": "foreshadow.",
+        "C": "paradox.",
+        "D": "irony."
+      },
+      "solution": "The warning about a future cost anticipates events that may follow, which is foreshadowing.",
+      "answer": "B",
+      "section": "ND",
+      "context": "enemy2"
+    },
+    {
+      "number": 68,
+      "prompt": "The place setting of the extract is Dr Stockmann's",
+      "options": {
+        "A": "sitting room.",
+        "B": "dining room.",
+        "C": "consulting room.",
+        "D": "bed room."
+      },
+      "solution": "The room is not identified in this extract; the full scene is needed.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "ND",
+      "context": "enemy2"
+    },
+    {
+      "number": 69,
+      "prompt": "The protagonist of the play is",
+      "options": {
+        "A": "Peter Stockmann.",
+        "B": "Hovstad.",
+        "C": "Horster.",
+        "D": "Thomas Stockmann."
+      },
+      "solution": "This whole-play question awaits verification against the full text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "ND",
+      "context": "enemy3"
+    },
+    {
+      "number": 70,
+      "prompt": "The play is divided into _____ acts.",
+      "options": {
+        "A": "three",
+        "B": "four",
+        "C": "five",
+        "D": "six"
+      },
+      "solution": "The extract does not supply the play's act structure. Verification against the prescribed edition is required.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "ND",
+      "context": "enemy3"
+    },
+    {
+      "number": 91,
+      "prompt": "The speaker is",
+      "options": {
+        "A": "Benko.",
+        "B": "Zekey.",
+        "C": "Attu.",
+        "D": "Joshua."
+      },
+      "solution": "The extract does not name the speaker; verify against the prescribed play.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 61,
+      "section": "AD",
+      "context": "umbele1"
+    },
+    {
+      "number": 92,
+      "prompt": "The underlined is a/an",
+      "options": {
+        "A": "metonymy.",
+        "B": "allusion.",
+        "C": "hyperbole.",
+        "D": "oxymoron."
+      },
+      "solution": "Hearing commands far out in the ocean is an exaggerated description, which is hyperbole.",
+      "answer": "C",
+      "display_number": 62,
+      "section": "AD",
+      "context": "umbele1"
+    },
+    {
+      "number": 93,
+      "prompt": "When the speaker acts out his father's behaviour he is illustrating",
+      "options": {
+        "A": "imitation.",
+        "B": "repetition.",
+        "C": "mimicry.",
+        "D": "allusion."
+      },
+      "solution": "Mimicry is the likely intended specific term, but imitation overlaps in meaning. The scene and marking scheme are needed to distinguish the choices.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 63,
+      "section": "AD",
+      "context": "umbele1"
+    },
+    {
+      "number": 94,
+      "prompt": "The speaker sees his father as",
+      "options": {
+        "A": "un-cooperative.",
+        "B": "disrespectful.",
+        "C": "fearful.",
+        "D": "disgusting."
+      },
+      "solution": "The speaker mocks his father as a clown, but the choices do not state that directly. The full scene is needed to verify the intended interpretation.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 64,
+      "section": "AD",
+      "context": "umbele1"
+    },
+    {
+      "number": 95,
+      "prompt": "The speaker is",
+      "options": {
+        "A": "Duella",
+        "B": "Sumako",
+        "C": "Attu",
+        "D": "Zekey"
+      },
+      "solution": "This character-identification answer requires the full play.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 65,
+      "section": "AD",
+      "context": "umbele2"
+    },
+    {
+      "number": 96,
+      "prompt": "The dominant device in the extract is",
+      "options": {
+        "A": "situational irony.",
+        "B": "dramatic irony.",
+        "C": "sarcasm.",
+        "D": "oxymoron."
+      },
+      "solution": "Recognising irony here depends on what the audience knows beyond this extract. Full-text verification is required.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 66,
+      "section": "AD",
+      "context": "umbele2"
+    },
+    {
+      "number": 97,
+      "prompt": "The tone of the speaker is",
+      "options": {
+        "A": "fearful.",
+        "B": "angry.",
+        "C": "indifferent.",
+        "D": "sorrowful."
+      },
+      "solution": "The violent threat and insult express anger.",
+      "answer": "B",
+      "display_number": 67,
+      "section": "AD",
+      "context": "umbele2"
+    },
+    {
+      "number": 98,
+      "prompt": "The \\u{little bastard} is",
+      "options": {
+        "A": "Joshua.",
+        "B": "Attu.",
+        "C": "Zekey.",
+        "D": "Sumako."
+      },
+      "solution": "The person referred to is not named in the extract. Verify against the prescribed play.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 68,
+      "section": "AD",
+      "context": "umbele2"
+    },
+    {
+      "number": 99,
+      "prompt": "The tone of the speaker is one of",
+      "options": {
+        "A": "resignation.",
+        "B": "anger.",
+        "C": "pride.",
+        "D": "indifference."
+      },
+      "solution": "The surrounding dialogue is needed to distinguish resignation from anger in this extract.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 69,
+      "section": "AD",
+      "context": "umbele3"
+    },
+    {
+      "number": 100,
+      "prompt": "What provoked the speaker's response is the mention of his",
+      "options": {
+        "A": "siblings.",
+        "B": "mother's occupation.",
+        "C": "father.",
+        "D": "marital status."
+      },
+      "solution": "The preceding line is not supplied; the cause of the response needs full-text verification.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 70,
+      "section": "AD",
+      "context": "umbele3"
+    },
+    {
+      "number": 71,
+      "prompt": "In the poem, \\u{those who die as cattle} is a/an",
+      "options": {
+        "A": "metaphor.",
+        "B": "allusion.",
+        "C": "personification.",
+        "D": "simile."
+      },
+      "solution": "The phrase explicitly compares the soldiers to cattle using as, forming a simile.",
+      "answer": "D",
+      "section": "NY",
+      "context": "owen"
+    },
+    {
+      "number": 72,
+      "prompt": "The lines beginning \\u{No mockeries now for them; no prayers nor bells; …} are",
+      "options": {
+        "A": "didactic.",
+        "B": "lyrical.",
+        "C": "oxymoronic.",
+        "D": "ironic."
+      },
+      "solution": "These labels can describe different aspects of a poem. The intended interpretation should be checked against the prescribed text and marking scheme.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NY",
+      "context": "owen"
+    },
+    {
+      "number": 73,
+      "prompt": "The attitude of the poet to the issues described is one of",
+      "options": {
+        "A": "indifference.",
+        "B": "empathy.",
+        "C": "optimism.",
+        "D": "disdain."
+      },
+      "solution": "The whole poem is not supplied here. This interpretive answer awaits verification against the prescribed text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NY",
+      "context": "whitman"
+    },
+    {
+      "number": 74,
+      "prompt": "To highlight the relevance of the issues, the poet uses _____ tense.",
+      "options": {
+        "A": "present continuous",
+        "B": "present",
+        "C": "past perfect",
+        "D": "simple past"
+      },
+      "solution": "The tense must be checked against the poem's lines, which are not included in this question.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NY",
+      "context": "whitman"
+    },
+    {
+      "number": 75,
+      "prompt": "The theme is anchored on the poet's feeling of",
+      "options": {
+        "A": "alienation.",
+        "B": "dejection.",
+        "C": "love.",
+        "D": "hatred."
+      },
+      "solution": "This theme question requires the complete prescribed poem for verification.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NY",
+      "context": "donne"
+    },
+    {
+      "number": 76,
+      "prompt": "The poet feels that he has not shown",
+      "options": {
+        "A": "caution.",
+        "B": "judgment.",
+        "C": "sympathy.",
+        "D": "capacity."
+      },
+      "solution": "This whole-poem interpretation awaits verification against the prescribed text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NY",
+      "context": "donne"
+    },
+    {
+      "number": 77,
+      "prompt": "The power of the song is expressed by the words",
+      "options": {
+        "A": "insidious mastery",
+        "B": "tingling strings",
+        "C": "poised feet of a mother",
+        "D": "the flood of remembrance"
+      },
+      "solution": "The quoted phrase must be checked in its full poetic context before marking.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NY",
+      "context": "lawrence"
+    },
+    {
+      "number": 78,
+      "prompt": "The most dominant image in the poem is that of",
+      "options": {
+        "A": "the great black piano.",
+        "B": "the old Sunday evenings.",
+        "C": "a mother and son.",
+        "D": "a man and woman."
+      },
+      "solution": "Determining the dominant image requires the full poem, not the alternatives alone.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "section": "NY",
+      "context": "lawrence"
+    },
+    {
+      "number": 79,
+      "prompt": "The simile in \\u{let it not be like hogs} expresses a feeling of",
+      "options": {
+        "A": "resistance",
+        "B": "suppression",
+        "C": "oppression",
+        "D": "capitulation"
+      },
+      "solution": "The exhortation rejects a degrading manner of dying and calls for resistance.",
+      "answer": "A",
+      "section": "NY",
+      "context": "mckay"
+    },
+    {
+      "number": 80,
+      "prompt": "In the lines \\u{Oh kinsmen!} We must meet the common foe. The underlined is a/an",
+      "options": {
+        "A": "personification.",
+        "B": "hyperbole.",
+        "C": "apostrophe.",
+        "D": "onomatopoeia."
+      },
+      "solution": "Oh kinsmen! directly addresses the group in an exclamation, which is apostrophe.",
+      "answer": "C",
+      "section": "NY",
+      "context": "mckay"
+    },
+    {
+      "number": 101,
+      "prompt": "The underlined is an example of a/an",
+      "options": {
+        "A": "simile.",
+        "B": "alliteration.",
+        "C": "assonance.",
+        "D": "synecdoche."
+      },
+      "solution": "A murderer's hand stands for the murderer as a whole, a part-for-whole use called synecdoche.",
+      "answer": "D",
+      "display_number": 71,
+      "section": "AY",
+      "context": "mtshali"
+    },
+    {
+      "number": 102,
+      "prompt": "The diction creates an atmosphere of",
+      "options": {
+        "A": "confusion.",
+        "B": "anger.",
+        "C": "insecurity.",
+        "D": "horror."
+      },
+      "solution": "Both insecurity and horror can be supported by the violent diction. A verified marking scheme is needed for the intended distinction.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 72,
+      "section": "AY",
+      "context": "mtshali"
+    },
+    {
+      "number": 103,
+      "prompt": "The main cause of Africa's woes is",
+      "options": {
+        "A": "thoughtlessness.",
+        "B": "gullibility.",
+        "C": "inaction.",
+        "D": "selfishness."
+      },
+      "solution": "This interpretation requires the complete poem, which is not reproduced in the supplied question.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 73,
+      "section": "AY",
+      "context": "awoonor"
+    },
+    {
+      "number": 104,
+      "prompt": "In the poem, Africans are portrayed as",
+      "options": {
+        "A": "aggressive.",
+        "B": "conciliatory.",
+        "C": "naive.",
+        "D": "foolish."
+      },
+      "solution": "This whole-poem interpretation awaits verification against the prescribed text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 74,
+      "section": "AY",
+      "context": "awoonor"
+    },
+    {
+      "number": 105,
+      "prompt": "The place setting of the poem is likely a",
+      "options": {
+        "A": "countryside.",
+        "B": "city.",
+        "C": "town.",
+        "D": "wilderness."
+      },
+      "solution": "The poem is not quoted here. Its setting needs verification against the prescribed text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 75,
+      "section": "AY",
+      "context": "clark"
+    },
+    {
+      "number": 106,
+      "prompt": "The poem is built on the contrast between the poet's",
+      "options": {
+        "A": "likes and dislikes.",
+        "B": "past and present life.",
+        "C": "real and unreal encounters.",
+        "D": "family and guests."
+      },
+      "solution": "This structural interpretation needs the complete poem for verification.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 76,
+      "section": "AY",
+      "context": "clark"
+    },
+    {
+      "number": 107,
+      "prompt": "The dominant literary device used to convey the violence of the storm is",
+      "options": {
+        "A": "onomatopoeia.",
+        "B": "apostrophe.",
+        "C": "consonance.",
+        "D": "oxymoron."
+      },
+      "solution": "The answer depends on the wording of the complete poem, which is not included here.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 77,
+      "section": "AY",
+      "context": "rubadiri"
+    },
+    {
+      "number": 108,
+      "prompt": "The effect of the storm is felt",
+      "options": {
+        "A": "on the trees.",
+        "B": "far away.",
+        "C": "everywhere.",
+        "D": "in the village."
+      },
+      "solution": "This whole-poem question awaits verification against the prescribed text.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 78,
+      "section": "AY",
+      "context": "rubadiri"
+    },
+    {
+      "number": 109,
+      "prompt": "The use of the word \\u{but} in \\u{but that is gone} signifies a",
+      "options": {
+        "A": "behavioural change.",
+        "B": "longing for love.",
+        "C": "moral uprightness.",
+        "D": "positive change."
+      },
+      "solution": "But introduces a contrast with the earlier behaviour or situation, signalling change.",
+      "answer": "A",
+      "display_number": 79,
+      "section": "AY",
+      "context": "okara"
+    },
+    {
+      "number": 110,
+      "prompt": "The mood of the poem is one of",
+      "options": {
+        "A": "excitement.",
+        "B": "unhappiness.",
+        "C": "uncertainty.",
+        "D": "indifference."
+      },
+      "solution": "The mood must be verified against the complete prescribed poem.",
+      "marking_unavailable": "Answer awaiting verification. See the study note for details.",
+      "display_number": 80,
+      "section": "AY",
+      "context": "okara"
+    }
+  ],
+  "overview": "Answer all 50 Part A questions. In Part B answer 30 questions: choose one 10-question Prose set, one Drama set and one Poetry set. Both alternatives are available below for practice (110 available questions; 80 to answer in the exam).",
+  "sections": {
+    "A1": {
+      "title": "Part A · Lexis and Structure · I",
+      "instructions": "Choose the word most nearly opposite in meaning to the underlined word and which correctly fills the gap."
+    },
+    "A2": {
+      "title": "Part A · Lexis and Structure · II",
+      "instructions": "Choose the word that best completes each sentence."
+    },
+    "A3": {
+      "title": "Part A · Lexis and Structure · III",
+      "instructions": "Choose the alternative nearest in meaning to the underlined word or expression."
+    },
+    "A4": {
+      "title": "Part A · Lexis and Structure · IV",
+      "instructions": "Choose the most appropriate interpretation of each sentence."
+    },
+    "A5": {
+      "title": "Part A · Lexis and Structure · V",
+      "instructions": "For each numbered gap, choose the word most suitable to fill the gap in the passage."
+    },
+    "NP": {
+      "title": "Part B · Prose · I · Non-African Prose",
+      "instructions": "Choose either this set of questions 51–60 or the African Prose set."
+    },
+    "AP": {
+      "title": "Part B · Prose · II · African Prose",
+      "instructions": "Alternative questions 51–60. Choose this set or the Non-African Prose set."
+    },
+    "ND": {
+      "title": "Part B · Drama · I · Non-African Drama",
+      "instructions": "Choose either this set of questions 61–70 or the African Drama set."
+    },
+    "AD": {
+      "title": "Part B · Drama · II · African Drama",
+      "instructions": "Alternative questions 61–70. Choose this set or the Non-African Drama set."
+    },
+    "NY": {
+      "title": "Part B · Poetry · I · Non-African Poetry",
+      "instructions": "Choose either this set of questions 71–80 or the African Poetry set."
+    },
+    "AY": {
+      "title": "Part B · Poetry · II · African Poetry",
+      "instructions": "Alternative questions 71–80. Choose this set or the Non-African Poetry set."
+    }
+  },
+  "contexts": {
+    "farm": {
+      "title": "Farming passage · Questions 41–50",
+      "text": "Attending high school in a rural area rather than in the city is memorable in many ways. It gave me my first experience of farming, especially of farming —41—. On our first visit to the school farm, we are introduced to many tools that are commonly used there. One of them is the machete which is used for —42— the bushes. When there is the need to remove tree stumps and huge stones, we use the —43—. We use the hoe to dig in order to loosen the —44—. However, in preparing beds, the —45— is preferable. Seeds are nursed on these beds, and when they —46—, they are transplanted. To irrigate the farm, we build a —47—, into which we pour a lot of water that drains gradually through —48— into the rest of the farm. In addition to this, we use the watering-can to —49— water on the seedlings. Later, we use the trowel to loosen the soil around the young plants. When there is no trowel, a gardening —50— can be used."
+    },
+    "treasure1": {
+      "title": "Robert L. Stevenson · Treasure Island · Questions 51–53",
+      "text": "'No, sir; not money, I think' replied I.\nIn fact, Sir, I believe I have the thing in\nmy breast-pocket; and, to tell you the truth,\nI should like to put in safety."
+    },
+    "treasure2": {
+      "title": "Treasure Island · Questions 54–56",
+      "text": "Squire Trelawney, Dr Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing \\u{back but the bearing} of the island, and that only there is still treasure not yet lifted, I take up my pen in the year of grace …"
+    },
+    "treasure3": {
+      "title": "Treasure Island · Questions 57–60",
+      "text": "Answer using your knowledge of the prescribed novel."
+    },
+    "kaya1": {
+      "title": "Mamle Wolo · The Kaya Girl · Questions 51–55",
+      "text": "I come from a small village close to Tolon… I was not born there but when I was four years old my parents gave me to my auntie…\n'They gave you to her?' I interrupted. 'What for?'\n'For life', Faiza said simply. 'That is our tradition.'\nI did not really understand but I wanted her to continue the story so I kept quiet."
+    },
+    "kaya2": {
+      "title": "The Kaya Girl · Questions 56–60",
+      "text": "They wanted to marry her to a rich man. He was one of their father's friends except that he was older than her father. \\u{I} knew that man, his mouth was full of gaps and the teeth left were brown from chewing cola nuts."
+    },
+    "enemy1": {
+      "title": "Henrik Ibsen · An Enemy of the People · Questions 61–64",
+      "text": "D'you know they're both starving again! — they've got \\u{appetites like young horses!} … You'll sit down and have a slice of roast beef, won't you …"
+    },
+    "enemy2": {
+      "title": "An Enemy of the People · Questions 65–68",
+      "text": "That, my dear Thomas, is just what you don't seem to realize! \\u{But one of these days it may cost you dear!} So don't say I didn't tell you! Good-bye!"
+    },
+    "enemy3": {
+      "title": "An Enemy of the People · Questions 69–70",
+      "text": "Answer using your knowledge of the prescribed play."
+    },
+    "umbele1": {
+      "title": "Bill Marshall · The Son of Umbele · Questions 61–64",
+      "text": "Maybe that isn't funny. But you should have heard father going on … Yes, he's going to bark out his commands from that chair and \\u{we're going to hear it far in the ocean} and do as he says. Now, doesn't that make him the biggest clown?"
+    },
+    "umbele2": {
+      "title": "The Son of Umbele · Questions 65–68",
+      "text": "So I hear, the \\u{little bastard}! If I see him, I'll put a rope round his neck and hang him in my backyard."
+    },
+    "umbele3": {
+      "title": "The Son of Umbele · Questions 69–70",
+      "text": "No cause, because there wasn't one. I was only to believe that. It worked for some time till I began to ask the same question — what cause?"
+    },
+    "owen": {
+      "title": "Wilfred Owen · Anthem for Doomed Youth",
+      "text": "Answer questions 71–72 using the prescribed poem."
+    },
+    "whitman": {
+      "title": "Walt Whitman · I Sit and Look Out",
+      "text": "Answer questions 73–74 using the prescribed poem."
+    },
+    "donne": {
+      "title": "John Donne · Batter my heart Three Person'd God",
+      "text": "Answer questions 75–76 using the prescribed poem."
+    },
+    "lawrence": {
+      "title": "D. H. Lawrence · Piano",
+      "text": "Answer questions 77–78 using the prescribed poem."
+    },
+    "mckay": {
+      "title": "Claude McKay · If We Must Die",
+      "text": "Answer questions 79–80 using the prescribed poem."
+    },
+    "mtshali": {
+      "title": "Oswald Mtshali · Nightfall in Soweto · Questions 71–72",
+      "text": "\\u{A murderer's hand}\nlurking in the shadows,\nclasping the dagger,\nstrikes down the helpless victim"
+    },
+    "awoonor": {
+      "title": "Kofi Awoonor · The Weaver Bird",
+      "text": "Answer questions 73–74 using the prescribed poem."
+    },
+    "clark": {
+      "title": "John Pepper Clark · Night Rain",
+      "text": "Answer questions 75–76 using the prescribed poem."
+    },
+    "rubadiri": {
+      "title": "David Rubadiri · An African Thunderstorm",
+      "text": "Answer questions 77–78 using the prescribed poem."
+    },
+    "okara": {
+      "title": "Gabriel Okara · Once upon a Time",
+      "text": "Answer questions 79–80 using the prescribed poem."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<label for="live-name">Name</label><input id="live-name"><p id="live-output" role="status"></p>
+<script>
+document.querySelector("#live-name").addEventListener("input", (event) => {
+  document.querySelector("#live-output").textContent = "Characters entered: " + event.target.value.length;
+});
+</script>

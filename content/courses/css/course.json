@@ -1,0 +1,71 @@
+{
+  "title": "CSS",
+  "slug": "css",
+  "icon": "CS",
+  "color": "from-sky-500 to-blue-600",
+  "category": "Frontend",
+  "description": "Style web pages with layout, color, spacing, and responsive design.",
+  "estimated_hours": 16,
+  "difficulty": "Beginner",
+  "position": 2,
+  "sections": [
+    {
+      "title": "CSS Basics",
+      "slug": "css-basics",
+      "description": "Start styling HTML with selectors, declarations, and layout rules.",
+      "position": 1,
+      "topics": [
+        {
+          "title": "Introduction to CSS",
+          "slug": "introduction",
+          "summary": "Learn what CSS does and how it changes the appearance of HTML.",
+          "position": 1,
+          "lesson": "01-introduction/lesson.php",
+          "html": "01-introduction/example.html",
+          "css": "01-introduction/example.css",
+          "js": "01-introduction/example.js"
+        },
+        {
+          "title": "Selectors and Cascade",
+          "slug": "selectors-and-cascade",
+          "summary": "Target elements confidently and understand how CSS decides which rule wins.",
+          "position": 2,
+          "lesson": "02-selectors-and-cascade/lesson.php",
+          "html": "02-selectors-and-cascade/example.html",
+          "css": "02-selectors-and-cascade/example.css",
+          "js": "02-selectors-and-cascade/example.js"
+        },
+        {
+          "title": "Box Model",
+          "slug": "box-model",
+          "summary": "Control spacing, borders, dimensions, and how elements occupy the page.",
+          "position": 3,
+          "lesson": "03-box-model/lesson.php",
+          "html": "03-box-model/example.html",
+          "css": "03-box-model/example.css",
+          "js": "03-box-model/example.js"
+        },
+        {
+          "title": "Flexbox Layout",
+          "slug": "flexbox-layout",
+          "summary": "Use flexbox to align content and build one-dimensional layouts.",
+          "position": 4,
+          "lesson": "04-flexbox-layout/lesson.php",
+          "html": "04-flexbox-layout/example.html",
+          "css": "04-flexbox-layout/example.css",
+          "js": "04-flexbox-layout/example.js"
+        },
+        {
+          "title": "Responsive Design",
+          "slug": "responsive-design",
+          "summary": "Use media queries and flexible sizing so pages work on different screens.",
+          "position": 5,
+          "lesson": "05-responsive-design/lesson.php",
+          "html": "05-responsive-design/example.html",
+          "css": "05-responsive-design/example.css",
+          "js": "05-responsive-design/example.js"
+        }
+      ]
+    }
+  ]
+}

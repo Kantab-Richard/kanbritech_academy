@@ -1,0 +1,118 @@
+.resource-overview-actions{display:none}
+.resource-reader{grid-template-columns:minmax(220px,260px) minmax(0,1fr) 52px;gap:18px;margin:0 0 3rem}
+.resource-reader-actions{grid-column:1/-1;grid-row:1;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 0;border-bottom:1px solid #dce3e8}
+.resource-reader-fullscreen{display:inline-grid;place-items:center;width:40px;height:40px;margin-left:auto;border:0;background:transparent;color:#26363e;font-size:1.25rem;cursor:pointer}
+.resource-reader-fullscreen:hover{background:#eef4f2;color:#087f6e}
+.resource-reader-sidebar{grid-column:3;grid-row:2;position:sticky;top:1rem;display:flex;flex-direction:column;align-items:center;gap:7px;max-height:none;overflow:visible;padding:8px 4px;border-right:0;border-left:1px solid #dce3e8;border-top:0}
+.resource-reader-sidebar>button,.resource-reader-sidebar .resource-zoom-controls button{display:grid;place-items:center;width:36px;height:36px;border:0;background:transparent;color:#43545c;font:inherit;cursor:pointer}
+.resource-reader-sidebar>button:hover,.resource-reader-sidebar .resource-zoom-controls button:hover{background:#eef4f2;color:#087f6e}
+.resource-reader-sidebar input{width:38px;height:34px;border:1px solid #cbd5da;text-align:center;font:inherit}
+.resource-reader-sidebar .resource-page-total,.resource-reader-sidebar .resource-zoom-controls span{color:#56666e;font-size:.72rem}
+.resource-reader-sidebar .resource-zoom-controls{flex-direction:column;align-items:center;gap:3px;margin-top:10px;padding:10px 0 0;border-top:1px solid #dce3e8}
+.resource-reader-main{grid-column:2;grid-row:2}
+.resource-recommendations{grid-column:1;grid-row:2}
+.resource-reader:fullscreen{grid-template-columns:minmax(0,1fr) 52px;gap:18px;padding:16px;background:#f2f4f5}
+.resource-reader:fullscreen .resource-reader-sidebar{top:0;max-height:none}
+.resource-reader:fullscreen .resource-reader-sidebar{grid-column:2;grid-row:2}
+.resource-reader:fullscreen .resource-reader-main{grid-column:1;grid-row:2}
+.resource-reader:fullscreen .resource-reader-actions{grid-column:1/-1}
+.resource-reader:fullscreen .resource-reader-main{display:flex;flex-direction:column;height:calc(100vh - 32px)}
+.resource-reader:fullscreen .resource-pdf-stage{flex:1;height:auto;min-height:0}
+.resource-embed-mode .resource-reader{grid-template-columns:minmax(0,1fr) 52px;margin:12px 0}
+.resource-embed-mode .resource-reader-main{grid-column:1;grid-row:2}
+.resource-embed-mode .resource-reader-sidebar{grid-column:2;grid-row:2;display:flex}
+@media(max-width:1100px){.resource-reader{grid-template-columns:minmax(190px,220px) minmax(0,1fr)}.resource-recommendations{grid-column:1;grid-row:2}.resource-reader-main{grid-column:2;grid-row:2}.resource-reader-sidebar{grid-column:1/-1;grid-row:3;position:static;flex-direction:row;justify-content:center;border:0;border-top:1px solid #dce3e8;padding:10px 0}.resource-reader-sidebar .resource-zoom-controls{flex-direction:row;margin:0;padding:0 0 0 10px;border:0;border-left:1px solid #dce3e8}}
+@media(max-width:850px){.resource-reader{grid-template-columns:minmax(0,1fr)}.resource-reader-main{grid-column:1;grid-row:2;order:1}.resource-reader-sidebar{grid-column:1;grid-row:3;position:static;order:2;flex-direction:row;justify-content:center;flex-wrap:wrap;max-height:none;border:0;border-top:1px solid #dce3e8;padding:10px 0}.resource-reader-sidebar .resource-zoom-controls{flex-direction:row;margin:0;padding:0 0 0 10px;border:0;border-left:1px solid #dce3e8}.resource-recommendations{grid-column:1;grid-row:4;order:3}.resource-reader:fullscreen{grid-template-columns:minmax(0,1fr)}.resource-reader:fullscreen .resource-reader-sidebar{display:none}.resource-embed-mode .resource-reader{grid-template-columns:minmax(0,1fr)}.resource-embed-mode .resource-reader-main{grid-column:1}.resource-embed-mode .resource-reader-sidebar{display:none}}
+@media(max-width:560px){.resource-reader-actions{gap:6px;flex-wrap:wrap}.resource-reader-actions .resource-download-menu summary{padding:0 10px}.resource-reader-actions .resource-share,.resource-reader-actions .resource-save{padding:0 9px}.resource-reader-fullscreen{margin-left:auto}}
+
+/* Follow the Academy's blue-black dark theme and blue day theme. */
+.resource-page{--reader-bg:#f8fbff;--reader-surface:#fff;--reader-surface-soft:#eef4fb;--reader-text:#13233d;--reader-muted:#5e7291;--reader-line:#d6e1ee;--reader-blue:#1d4ed8;--reader-blue-soft:#e8f1ff;--reader-gold:#d4af37;color:var(--reader-text)}
+html.dark body.resource-page-body{background:#050b14;color:#eef4ff;color-scheme:dark}
+html.dark .resource-page{--reader-bg:#050b14;--reader-surface:#091527;--reader-surface-soft:#0d203d;--reader-text:#eef4ff;--reader-muted:#a9bad7;--reader-line:rgba(255,255,255,.12);--reader-blue:#5dc7ff;--reader-blue-soft:rgba(46,123,255,.16);--reader-gold:#f0cb59;color:var(--reader-text)}
+html:not(.dark) body.resource-page-body{background:#eef4fb;color:#13233d}
+.resource-overview{border-color:var(--reader-line)}
+.resource-overview h1,.resource-recommendations h2{color:var(--reader-text)}
+.resource-page .info-lead,.resource-page p{color:var(--reader-muted)}
+.resource-overview .info-eyebrow,.resource-description-full summary{color:var(--reader-blue)}
+.resource-page a{color:var(--reader-blue);text-decoration-color:currentColor}
+.resource-page a:hover{color:var(--reader-gold)}
+.resource-action-bar,.resource-reader-actions{border-color:var(--reader-line)}
+.resource-rating-summary,.resource-meta,.resource-recommendation-copy small{color:var(--reader-muted)}
+.resource-action-buttons button{border-radius:7px;background:var(--reader-surface-soft);color:var(--reader-text)}
+.resource-action-buttons button:hover,.resource-action-buttons button[aria-pressed="true"]{background:var(--reader-blue-soft);color:var(--reader-blue);box-shadow:inset 0 0 0 1px var(--reader-blue)}
+.resource-download-menu summary{border-radius:7px;background:var(--reader-blue);color:#fff}
+.resource-download-menu summary:hover{background:#1e40af;color:#fff}
+.resource-share,.resource-save{border-radius:7px;border-color:var(--reader-line);background:var(--reader-surface);color:var(--reader-text)}
+.resource-share:hover,.resource-save:hover,.resource-save[aria-pressed="true"]{border-color:var(--reader-blue);background:var(--reader-blue-soft);color:var(--reader-blue)}
+.resource-reader-sidebar,.resource-recommendations{border-color:var(--reader-line);background:var(--reader-surface)}
+.resource-reader-actions{background:var(--reader-surface)}
+.resource-reader-sidebar .resource-page-total,.resource-reader-sidebar .resource-zoom-controls span{color:var(--reader-muted)}
+.resource-reader-sidebar>button,.resource-reader-sidebar .resource-zoom-controls button,.resource-reader-fullscreen{border-radius:7px;color:var(--reader-text)}
+.resource-reader-sidebar>button:hover,.resource-reader-sidebar .resource-zoom-controls button:hover,.resource-reader-fullscreen:hover{background:var(--reader-blue-soft);color:var(--reader-blue)}
+.resource-reader-sidebar input{border-radius:6px;border-color:var(--reader-line);background:var(--reader-surface);color:var(--reader-text)}
+.resource-reader-sidebar input:focus{outline:2px solid color-mix(in srgb,var(--reader-blue) 28%,transparent);border-color:var(--reader-blue)}
+.resource-reader-main{background:var(--reader-bg)}
+.resource-pdf-stage{border-color:var(--reader-line);background:var(--reader-bg)}
+.resource-pdf-status{border-color:var(--reader-line);background:var(--reader-surface);color:var(--reader-muted)}
+.resource-pdf-status[data-error="true"]{color:#b91c1c}
+.resource-recommendation{border-color:var(--reader-line);border-radius:8px;padding:10px;margin:0 -10px;color:var(--reader-text);transition:background-color .15s,border-color .15s}
+.resource-recommendation:hover{border-color:var(--reader-blue);background:var(--reader-blue-soft)}
+.resource-recommendation img,.resource-recommendation-placeholder{border-radius:5px;background:var(--reader-surface-soft);color:var(--reader-blue)}
+.resource-download-menu>div,.resource-dialog{border-color:var(--reader-line);background:var(--reader-surface);color:var(--reader-text)}
+.resource-download-menu>div a{color:var(--reader-text)}
+.resource-download-menu>div a:hover{background:var(--reader-blue-soft);color:var(--reader-blue)}
+.resource-reader:fullscreen{background:var(--reader-bg)}
+html.dark .resource-reader-toolbar{border-color:var(--reader-line);background:var(--reader-surface-soft)}
+html.dark .resource-reader-toolbar button,html.dark .resource-reader-toolbar input,html.dark .resource-dialog select,html.dark .resource-dialog textarea{border-color:var(--reader-line);background:var(--reader-bg);color:var(--reader-text)}
+html.dark .resource-dialog h2,html.dark .resource-dialog label{color:var(--reader-text)}
+html.dark .resource-share-link-row input{border-color:var(--reader-line);background:var(--reader-bg);color:var(--reader-text)}
+html.dark .resource-share-dialog [data-share-status]{color:var(--reader-blue)}
+.resource-page .resource-share-dialog-actions a{background:var(--reader-blue);color:#fff;text-decoration:none}
+.resource-page .resource-share-dialog-actions a:hover{background:#1e40af;color:#fff}
+
+/* Keep the shared header's hover, keyboard focus, and open-menu feedback on this page. */
+[data-main-navbar] [data-nav-section]{border-radius:9999px;transition:background-color .16s ease,color .16s ease,box-shadow .16s ease}
+[data-main-navbar] [data-nav-section]:hover,[data-main-navbar] [data-nav-section]:focus-visible{background:#eff6ff!important;color:#1d4ed8!important}
+[data-main-navbar] [data-nav-section]:focus-visible{outline:2px solid #3b82f6;outline-offset:2px}
+[data-main-navbar] [data-nav-section][aria-current="true"],[data-main-navbar] [data-dropdown][data-open="true"]>[data-nav-section]{background:#dbeafe!important;color:#1d4ed8!important;box-shadow:inset 0 -3px #3b82f6}
+html.dark [data-main-navbar] [data-nav-section]:hover,html.dark [data-main-navbar] [data-nav-section]:focus-visible{background:#102a4c!important;color:#bfdbfe!important}
+html.dark [data-main-navbar] [data-nav-section][aria-current="true"],html.dark [data-main-navbar] [data-dropdown][data-open="true"]>[data-nav-section]{background:#102a4c!important;color:#bfdbfe!important;box-shadow:inset 0 -3px #60a5fa}
+
+/* Give the document more room on wide screens and more vertical reading space. */
+.resource-page{width:min(calc(100% - 2rem),1600px)}
+.resource-reader{grid-template-columns:minmax(190px,220px) minmax(0,1fr) 48px;gap:16px}
+.resource-pdf-stage{height:min(88vh,1280px);min-height:720px}
+@media(max-width:1100px){.resource-reader{grid-template-columns:minmax(180px,210px) minmax(0,1fr)}}
+@media(max-width:850px){.resource-reader{grid-template-columns:minmax(0,1fr)}.resource-pdf-stage{height:82vh;min-height:620px}}
+@media(max-width:560px){.resource-pdf-stage{height:76vh;min-height:520px}}
+
+/* Render PDF pages in one continuous, vertically scrollable document. */
+.resource-pdf-canvas{display:block}
+.resource-pdf-canvas[hidden]{display:none!important}
+.resource-pdf-pages{display:flex;width:100%;flex-direction:column;align-items:center;gap:24px}
+.resource-pdf-page{position:relative;display:flex;max-width:100%;justify-content:center;scroll-margin:14px}
+.resource-pdf-page-number{position:absolute;right:12px;bottom:12px;padding:4px 8px;border:1px solid var(--reader-line);border-radius:6px;background:var(--reader-surface);color:var(--reader-muted);font-size:.75rem;opacity:.9}
+
+/* Keep the resource summary compact so readers reach the document sooner. */
+.resource-page{padding-top:.35rem}
+.resource-back{margin:0 0 .65rem;font-size:.82rem}
+.resource-overview{padding:10px 0 12px}
+.resource-overview .info-eyebrow{margin-bottom:4px;font-size:.68rem}
+.resource-overview h1{margin-bottom:6px;font-size:clamp(1.4rem,2.8vw,1.8rem);line-height:1.18}
+.resource-overview .info-lead{max-width:78ch;margin:0 0 4px;font-size:.92rem;line-height:1.5}
+.resource-overview .resource-meta,.resource-overview .library-resource-tags{margin-top:5px;font-size:.76rem;line-height:1.4}
+.resource-description-full{margin:2px 0 5px;font-size:.82rem}
+.resource-description-full summary{display:inline-flex;align-items:center;gap:5px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.resource-description-full[open] summary{margin-bottom:4px}
+.resource-description-full p{max-width:78ch;margin:3px 0 8px;font-size:.88rem;line-height:1.65}
+@media(max-width:560px){.resource-page{padding-top:.25rem}.resource-overview{padding:8px 0 10px}.resource-overview h1{font-size:1.45rem}.resource-overview .info-lead{font-size:.86rem}}
+
+/* Keep the PDF viewport anchored under the site header and fill down to the screen edge. */
+.resource-reader-main{position:sticky;top:80px;align-self:start}
+.resource-pdf-stage{height:calc(100dvh - 112px);min-height:440px;max-height:none}
+@media(max-width:850px){.resource-reader-main{top:72px}.resource-pdf-stage{height:calc(100dvh - 104px);min-height:420px}}
+@media(max-width:560px){.resource-reader-main{top:68px}.resource-pdf-stage{height:calc(100dvh - 96px);min-height:400px}}
+.resource-reader:fullscreen .resource-reader-main{position:static;top:auto}
+/* Remove the inherited page padding and reader margin that leave a blank strip below the PDF. */
+.resource-page{padding-bottom:0;min-height:0}
+.resource-reader{margin-bottom:0}

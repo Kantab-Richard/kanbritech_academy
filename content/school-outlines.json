@@ -1,0 +1,194 @@
+{
+    "classes": {
+        "basic-1": {
+            "mathematics": [
+                {
+                    "title": "Getting to Know Numbers",
+                    "topics": [
+                        {
+                            "slug": "numbers-1-to-10",
+                            "title": "Numbers 1 to 10",
+                            "summary": "Count, read and write the numbers from 1 to 10 using real objects.",
+                            "content_format": "html",
+                            "content": "<h3>What you will learn</h3><p>You will count objects, match each group to a number, and read and write the numbers from 1 to 10.</p><h3>Let's count</h3><p>Put small objects in a row. Touch each object once as you count: <strong>one, two, three, four, five, six, seven, eight, nine, ten</strong>. The last number you say tells how many objects there are.</p><p>The number symbols are <strong>1, 2, 3, 4, 5, 6, 7, 8, 9, 10</strong>. For example, five bottle tops are written as <strong>5</strong>.</p><h3>Try it</h3><ol><li>Count 4 pencils. Which number tells how many?</li><li>Show 7 with your fingers or counters.</li><li>What number comes after 8?</li></ol><p><strong>Check:</strong> 4; seven fingers or counters; 9.</p><h3>Activity</h3><p>Collect up to 10 safe classroom objects. Count them, then draw the group and write its number.</p>",
+                            "practice": [
+                                {
+                                    "prompt": "Count 4 pencils. Which number tells how many?",
+                                    "choices": [
+                                        "3",
+                                        "4",
+                                        "5",
+                                        "6"
+                                    ],
+                                    "answer": 1,
+                                    "explanation": "Count each pencil once. Four pencils are written with the number 4."
+                                },
+                                {
+                                    "prompt": "What number comes after 8?",
+                                    "choices": [
+                                        "7",
+                                        "8",
+                                        "9",
+                                        "10"
+                                    ],
+                                    "answer": 2,
+                                    "explanation": "Count forward: 8, then 9."
+                                },
+                                {
+                                    "prompt": "Which number shows five objects?",
+                                    "choices": [
+                                        "3",
+                                        "5",
+                                        "8",
+                                        "10"
+                                    ],
+                                    "answer": 1,
+                                    "explanation": "Five objects match the number 5."
+                                }
+                            ]
+                        },
+                        {
+                            "slug": "more-and-less",
+                            "title": "More and Less",
+                            "summary": "Compare groups and numbers using more, fewer, less and the same number.",
+                            "content_format": "html",
+                            "content": "<h3>What you will learn</h3><p>You will sort objects, compare two groups, and tell which group has <strong>more</strong>, <strong>fewer</strong>, or the <strong>same number</strong>.</p><h3>Practical Maths: Sort and compare</h3><p>With your teacher, collect large, safe classroom objects such as blocks, crayons or counters. Work in a small group and place the objects where everyone can see them.</p><ol><li>Sort the objects by colour. Count each colour group. Which colour has the most? Which has the fewest?</li><li>Now sort the objects by size. Make a big group and a small group. Which group has more objects?</li><li>Put two groups side by side. Match one object from the first group with one from the second. Any objects left without a partner show which group has more.</li></ol><p>Example: 5 blue counters and 3 red counters. Match 3 pairs. There are 2 blue counters left, so the blue group has <strong>more</strong> and the red group has <strong>fewer</strong>. We can say <strong>5 is greater than 3</strong> and <strong>3 is less than 5</strong>.</p><p>If both groups have 4 objects, neither group has more. They have the <strong>same number</strong>: <strong>4 = 4</strong>.</p><figure class=\"math-diagram\"><div class=\"math-visual\"><div class=\"math-comparison\"><div class=\"math-comparison-group\"><strong>Blue group: 5</strong><div class=\"math-counter-grid\"><span class=\"math-counter\"></span><span class=\"math-counter\"></span><span class=\"math-counter\"></span><span class=\"math-counter\"></span><span class=\"math-counter\"></span></div></div><div class=\"math-comparison-group\"><strong>Orange group: 3</strong><div class=\"math-counter-grid\"><span class=\"math-counter math-counter-orange\"></span><span class=\"math-counter math-counter-orange\"></span><span class=\"math-counter math-counter-orange\"></span></div></div></div></div><figcaption>There are 2 more blue counters than orange counters.</figcaption></figure><h3>Move to make equal groups</h3><p>Make two groups with different numbers of objects. Move one object at a time from the bigger group to the smaller group. Count again after each move. Stop when both groups have the same number.</p><h3>Let&#039;s answer together</h3><ol><li>There are 6 yellow counters and 2 green counters. Which colour has more?</li><li>Which colour has fewer?</li><li>There are 4 large blocks and 4 small blocks. Do they have the same number?</li><li>Which group has more: 3 shells or 7 shells?</li></ol><p><strong>Check:</strong> yellow; green; yes, both have 4; 7 shells.</p><h3>Try it on your own</h3><ol><li>Draw 5 circles and 3 squares. Which shape has fewer?</li><li>Draw two groups with the same number of objects.</li><li>Complete: 2 is ___ than 8.</li></ol><p><strong>Check:</strong> squares; both groups should match; less.</p><p><strong>Safety:</strong> Use objects that are safe for your class and follow your teacher&#039;s directions.</p><figure class=\"school-inline-image school-image-frame school-image-wrap-inline school-image-align-center school-image-width-70\"><img src=\"http://127.0.0.1:8002/assets/images/school/86d6cdf1075411b8054290cbf20e2635.png\" alt=\"Buttons of different colours, shapes, and sizes for sorting and comparing groups.\" loading=\"lazy\"><figcaption>Classroom activity: sort buttons by colour and size, then compare which group has more or fewer.</figcaption></figure><p><br></p>",
+                            "status": "draft",
+                            "images": [
+                                {
+                                    "src": "/assets/images/school/86d6cdf1075411b8054290cbf20e2635.png",
+                                    "alt": "Buttons of different colours, shapes, and sizes for sorting and comparing groups.",
+                                    "caption": "Classroom activity: sort buttons by colour and size, then compare which group has more or fewer.",
+                                    "wrap": "inline",
+                                    "align": "center",
+                                    "width": 70,
+                                    "position": "flow"
+                                }
+                            ]
+                        },
+                        {
+                            "slug": "the-story-of-zero",
+                            "title": "The Story of Zero",
+                            "summary": "Understand that zero means none and helps us write numbers such as 10.",
+                            "content_format": "html",
+                            "content": "<h3>What you will learn</h3><p>You will use zero to show that there are no objects in a group and recognize zero in other numbers.</p><h3>Zero means none</h3><p>Put 3 counters on a table. Take them all away. There are now <strong>zero counters</strong>. We write zero as <strong>0</strong>.</p><p>Zero is a number. It can tell how many are left. It also helps us write numbers. In <strong>10</strong>, the 1 shows one ten and the 0 shows no extra ones.</p><h3>Try it</h3><ol><li>You have 2 oranges and give both away. How many are left?</li><li>Write the number for an empty basket.</li><li>How many ones are in 10?</li></ol><p><strong>Check:</strong> 0; 0; 0 ones.</p><h3>Remember</h3><p>Zero means none in a group. It does not mean that the number is missing.</p>"
+                        }
+                    ]
+                },
+                {
+                    "title": "Working with Numbers",
+                    "topics": [
+                        {
+                            "slug": "addition",
+                            "title": "Addition",
+                            "summary": "Join groups together and find how many there are altogether.",
+                            "content_format": "html",
+                            "content": "<h3>What you will learn</h3><p>You will join two groups, count the total, and use the plus sign <strong>+</strong> and equals sign <strong>=</strong>.</p><h3>Put together</h3><p>There are 3 mangoes in one basket and 2 in another. Put the groups together and count: 1, 2, 3, 4, 5. So <strong>3 + 2 = 5</strong>.</p><p>The plus sign means <em>add or put together</em>. The equals sign means <em>has the same value as</em>.</p><figure class=\"math-diagram\"><div class=\"math-visual\"><div class=\"math-ten-frame\"><span class=\"math-ten-cell math-filled\"><i class=\"math-counter\"></i></span><span class=\"math-ten-cell math-filled\"><i class=\"math-counter\"></i></span><span class=\"math-ten-cell math-filled\"><i class=\"math-counter\"></i></span><span class=\"math-ten-cell math-filled\"><i class=\"math-counter\"></i></span><span class=\"math-ten-cell math-filled\"><i class=\"math-counter\"></i></span><span class=\"math-ten-cell\"></span><span class=\"math-ten-cell\"></span><span class=\"math-ten-cell\"></span><span class=\"math-ten-cell\"></span><span class=\"math-ten-cell\"></span></div></div><figcaption>3 counters plus 2 counters make 5 counters.</figcaption></figure><h3>Try it with counters</h3><ol><li>2 counters + 3 counters = ___</li><li>4 birds + 1 bird = ___</li><li>5 + 0 = ___</li></ol><p><strong>Check:</strong> 5; 5; 5.</p><h3>Say it</h3><p>Read <strong>3 + 2 = 5</strong> as “three plus two equals five.” Draw a picture to show one addition story of your own.</p>"
+                        },
+                        {
+                            "slug": "subtraction",
+                            "title": "Subtraction",
+                            "summary": "Take some objects away and find how many remain.",
+                            "content_format": "html",
+                            "content": "<h3>What you will learn</h3><p>You will take objects away, count what remains, and use the minus sign <strong>−</strong>.</p><h3>Take away</h3><p>Start with 6 counters. Take away 2. Count the counters left: 1, 2, 3, 4. So <strong>6 − 2 = 4</strong>.</p><p>The minus sign means <em>take away</em> or <em>find the difference</em>. You can count backwards to help: 6, 5, 4. Two steps back from 6 is 4.</p><h3>Try it</h3><ol><li>5 birds are on a wall. 1 flies away. How many stay?</li><li>7 − 3 = ___</li><li>4 − 4 = ___</li></ol><p><strong>Check:</strong> 4 birds; 4; 0.</p><h3>Remember</h3><p>Use counters, fingers or a number line. Begin with the first number, then take away the second number.</p>"
+                        },
+                        {
+                            "slug": "numbers-up-to-20",
+                            "title": "Numbers Up to 20",
+                            "summary": "Count, read, write and order numbers from 11 to 20.",
+                            "content_format": "html",
+                            "content": "<h3>Count beyond 10</h3><p>After 10, the numbers are <strong>11, 12, 13, 14, 15, 16, 17, 18, 19, 20</strong>. Say them in order while pointing to one object at a time.</p><p>Numbers 11 to 19 have one group of ten and some extra ones. For example, <strong>14</strong> is one ten and four ones. Twenty is two tens and no extra ones.</p><h3>Use a ten-frame</h3><p>Fill a ten-frame with 10 counters. Add 3 more counters. Now you have 13. The full frame shows ten; the extra counters show ones.</p><h3>Try it</h3><ol><li>What number comes after 16?</li><li>How many tens and ones are in 12?</li><li>Write the number word for 20.</li></ol><p><strong>Check:</strong> 17; 1 ten and 2 ones; twenty.</p>"
+                        },
+                        {
+                            "slug": "counting-in-tens-and-ones",
+                            "title": "Counting in Tens and Ones",
+                            "summary": "Make groups of ten and describe the extra ones in a number.",
+                            "content_format": "html",
+                            "content": "<h3>Tens and ones</h3><p>Ten single objects can be bundled together as <strong>1 ten</strong>. Objects not in a full bundle are called <strong>ones</strong>.</p><p>For 14, make one bundle of ten and leave 4 single counters. That is <strong>1 ten and 4 ones</strong>. For 20, make two bundles of ten and leave no single counters.</p><p>Make bundles with straws, sticks or counters. Count each bundle as ten: 10, 20, 30.</p><h3>Try it</h3><ol><li>Make 13 with bundles and single counters. How many tens and ones?</li><li>How many ones are in 10?</li><li>Make 2 tens and 3 ones. What number is it?</li></ol><p><strong>Check:</strong> 1 ten and 3 ones; 0; 23.</p><h3>Activity</h3><p>Draw one long bundle for each ten and a dot for each one. Show 16 in your drawing.</p>"
+                        },
+                        {
+                            "slug": "numbers-up-to-50",
+                            "title": "Numbers Up to 50",
+                            "summary": "Count forward and backward, read, write and compare numbers up to 50.",
+                            "content_format": "html",
+                            "content": "<h3>Count to 50</h3><p>Count forward from 1 to 50. Practise counting backwards from 20 to 1. A number chart can help you see the order.</p><p>When you count in tens, say <strong>10, 20, 30, 40, 50</strong>. Each step is one more group of ten. Numbers between these tens have tens and ones. For example, <strong>27</strong> is 2 tens and 7 ones.</p><h3>Compare numbers</h3><p>Compare the tens first. If the tens are the same, compare the ones. For example, 34 is greater than 31 because both have 3 tens, and 4 ones is more than 1 one.</p><h3>Try it</h3><ol><li>What comes after 39?</li><li>How many tens and ones are in 45?</li><li>Which is greater: 28 or 32?</li></ol><p><strong>Check:</strong> 40; 4 tens and 5 ones; 32.</p>"
+                        },
+                        {
+                            "slug": "numbers-up-to-100",
+                            "title": "Numbers Up to 100",
+                            "summary": "Explore the numbers from 51 to 100 and count in tens to 100.",
+                            "content_format": "html",
+                            "content": "<h3>Count to 100</h3><p>After 50, keep counting: 51, 52, 53, and so on until 100. A hundred is ten groups of ten.</p><p>Practise counting by tens: <strong>10, 20, 30, 40, 50, 60, 70, 80, 90, 100</strong>. On a hundred chart, numbers in the same column usually have the same ones digit.</p><p>For example, <strong>63</strong> has 6 tens and 3 ones. <strong>90</strong> has 9 tens and 0 ones.</p><h3>Try it</h3><ol><li>What number comes before 72?</li><li>Count by tens from 30 to 70.</li><li>How many tens are in 100?</li></ol><p><strong>Check:</strong> 71; 30, 40, 50, 60, 70; 10 tens.</p><h3>Activity</h3><p>Find 58 on a number chart. Say its tens digit, ones digit, the number before it and the number after it.</p>"
+                        },
+                        {
+                            "slug": "the-number-line",
+                            "title": "The Number Line",
+                            "summary": "Use a number line to show number order, addition and subtraction.",
+                            "content_format": "html",
+                            "content": "<h3>Meet the number line</h3><p>A number line shows numbers in order. Numbers get larger as you move to the right and smaller as you move to the left.</p><p>Start at 4 and move 3 steps to the right. You land on 7, so <strong>4 + 3 = 7</strong>. Start at 8 and move 2 steps to the left. You land on 6, so <strong>8 − 2 = 6</strong>.</p><figure class=\"math-diagram\"><div class=\"math-visual\"><div class=\"math-number-line\"><span class=\"math-number-mark\">0</span><span class=\"math-number-mark\">1</span><span class=\"math-number-mark\">2</span><span class=\"math-number-mark\">3</span><span class=\"math-number-mark\">4</span><span class=\"math-number-mark\">5</span><span class=\"math-number-mark\">6</span><span class=\"math-number-mark\">7</span><span class=\"math-number-mark\">8</span><span class=\"math-number-mark\">9</span><span class=\"math-number-mark\">10</span></div></div><figcaption>Start at 4 and hop 3 steps to the right. You land on 7.</figcaption></figure><h3>Try it</h3><ol><li>Start at 5 and move 2 steps right. Where do you land?</li><li>Start at 9 and move 4 steps left. Where do you land?</li><li>Which is farther right: 12 or 15?</li></ol><p><strong>Check:</strong> 7; 5; 15.</p><h3>Activity</h3><p>Draw a line and mark 0 to 10 at equal spaces. Hop along it to show 3 + 4 and 9 − 5.</p>"
+                        },
+                        {
+                            "slug": "carrying-over",
+                            "title": "Carrying Over",
+                            "summary": "Make a group of ten when adding ones and carry the extra ten to the tens place.",
+                            "content_format": "html",
+                            "content": "<h3>Make a new ten</h3><p>Sometimes the ones make a group of ten. We can bundle those ten ones and carry them over as one ten.</p><p>Example: <strong>8 + 5</strong>. Start with 8 counters. Add 5 more. Move 2 of the new counters to the first 8 to make 10. There are 3 counters left. So <strong>8 + 5 = 10 + 3 = 13</strong>.</p><p>Think of 13 as <strong>1 ten and 3 ones</strong>. The ten we made is carried over to the tens group.</p><h3>Try it with counters</h3><ol><li>9 + 3 = ___</li><li>7 + 6 = ___</li><li>What number is 1 ten and 5 ones?</li></ol><p><strong>Check:</strong> 12; 13; 15.</p><p>Use counters or draw a ten-frame. Do not try this method without first showing how ten ones make one ten.</p>"
+                        },
+                        {
+                            "slug": "odd-and-even-numbers",
+                            "title": "Odd and Even Numbers",
+                            "summary": "Pair objects to find out whether a number is odd or even.",
+                            "content_format": "html",
+                            "content": "<h3>Make pairs</h3><p>Put objects into pairs. If every object has a partner and none is left over, the number is <strong>even</strong>. If one object is left without a partner, the number is <strong>odd</strong>.</p><p>For example, 6 counters make 3 complete pairs, so 6 is even. Five counters make 2 pairs with 1 left over, so 5 is odd.</p><p>Numbers up to 10: <strong>even: 0, 2, 4, 6, 8, 10</strong>; <strong>odd: 1, 3, 5, 7, 9</strong>.</p><h3>Try it</h3><ol><li>Is 4 odd or even?</li><li>Pair 7 counters. How many are left without a partner?</li><li>Is 10 even or odd?</li></ol><p><strong>Check:</strong> even; 1; even.</p>"
+                        },
+                        {
+                            "slug": "ordinal-numbers",
+                            "title": "Ordinal Numbers",
+                            "summary": "Use first, second and other ordinal numbers to describe position in a line.",
+                            "content_format": "html",
+                            "content": "<h3>Position words</h3><p>Ordinal numbers tell a position or order. The first three are <strong>1st — first</strong>, <strong>2nd — second</strong>, and <strong>3rd — third</strong>.</p><p>Then we say <strong>4th — fourth</strong>, <strong>5th — fifth</strong>, <strong>6th — sixth</strong>, <strong>7th — seventh</strong>, <strong>8th — eighth</strong>, <strong>9th — ninth</strong>, and <strong>10th — tenth</strong>.</p><p>Line up 5 books. The book at the beginning is first. The next book is second. The last book is fifth.</p><h3>Try it</h3><ol><li>What position comes after 2nd?</li><li>In a line of 4 children, what position is the last child?</li><li>Write the short form for tenth.</li></ol><p><strong>Check:</strong> third (3rd); fourth (4th); 10th.</p><h3>Activity</h3><p>Line up 5 toys. Take turns saying the position of each toy from the front.</p>"
+                        }
+                    ]
+                },
+                {
+                    "title": "Shapes Around Us",
+                    "topics": [
+                        {
+                            "slug": "fun-with-shapes",
+                            "title": "Fun with Shapes",
+                            "summary": "Name, describe and find simple flat shapes around you.",
+                            "content_format": "html",
+                            "content": "<h3>Meet the shapes</h3><ul><li>A <strong>circle</strong> is round. It has no straight sides or corners.</li><li>A <strong>triangle</strong> has 3 straight sides and 3 corners.</li><li>A <strong>square</strong> has 4 equal sides and 4 corners.</li><li>A <strong>rectangle</strong> has 4 sides and 4 corners. Opposite sides are the same length.</li></ul><p>Shapes are all around us. A plate may look like a circle, a book cover like a rectangle, and a window may have a square shape.</p><figure class=\"math-diagram\"><div class=\"math-visual\"><div class=\"math-shape-row\"><div class=\"math-shape-item\"><span class=\"math-shape math-circle\"></span><strong>Circle</strong></div><div class=\"math-shape-item\"><span class=\"math-shape math-triangle\"></span><strong>Triangle</strong></div><div class=\"math-shape-item\"><span class=\"math-shape math-square\"></span><strong>Square</strong></div><div class=\"math-shape-item\"><span class=\"math-shape math-rectangle\"></span><strong>Rectangle</strong></div></div></div><figcaption>Find and name these shapes around your classroom.</figcaption></figure><h3>Try it</h3><ol><li>Which shape has 3 corners?</li><li>How many sides does a square have?</li><li>Find one circular object in your classroom.</li></ol><p><strong>Check:</strong> triangle; 4; answers will depend on your classroom.</p><h3>Activity</h3><p>Draw one circle, one triangle, one square and one rectangle. Label each shape.</p>"
+                        }
+                    ]
+                },
+                {
+                    "title": "Math in Everyday Life",
+                    "topics": [
+                        {
+                            "slug": "day-date-and-time",
+                            "title": "Day, Date and Time",
+                            "summary": "Name the days of the week, read simple dates and tell time to the hour.",
+                            "content_format": "html",
+                            "content": "<h3>Days of the week</h3><p>The seven days are <strong>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday</strong>. A school week often has lessons from Monday to Friday. Saturday and Sunday are weekend days.</p><h3>Dates and months</h3><p>A date tells the day, month and sometimes the year. There are 12 months: January, February, March, April, May, June, July, August, September, October, November and December. Ask an adult to help you write today's date.</p><h3>Time to the hour</h3><p>The short hand on a clock is the hour hand. When it points to 3 and the long hand points to 12, the time is <strong>3 o'clock</strong>, written <strong>3:00</strong>.</p><figure class=\"math-diagram\"><div class=\"math-visual\"><div class=\"math-clock-face\"><span class=\"math-clock-number\">12</span><span class=\"math-clock-number\">1</span><span class=\"math-clock-number\">2</span><span class=\"math-clock-number\">3</span><span class=\"math-clock-number\">4</span><span class=\"math-clock-number\">5</span><span class=\"math-clock-number\">6</span><span class=\"math-clock-number\">7</span><span class=\"math-clock-number\">8</span><span class=\"math-clock-number\">9</span><span class=\"math-clock-number\">10</span><span class=\"math-clock-number\">11</span><i class=\"math-clock-hour-hand math-hour-hand-3\"></i><i class=\"math-clock-minute-hand\"></i></div></div><figcaption>Clock: 3:00.</figcaption></figure><h3>Try it</h3><ol><li>What day comes after Tuesday?</li><li>How many days are in a week?</li><li>What time is it when the short hand points to 6 and the long hand to 12?</li></ol><p><strong>Check:</strong> Wednesday; 7; 6 o'clock (6:00).</p>"
+                        },
+                        {
+                            "slug": "lets-go-shopping",
+                            "title": "Let's Go Shopping",
+                            "summary": "Read simple prices, compare costs and add small amounts of money.",
+                            "content_format": "html",
+                            "content": "<h3>Money helps us buy things</h3><p>In Ghana, prices are written in Ghana cedis and pesewas. You may see the cedi sign <strong>GH₵</strong> on a price label. Always ask an adult before handling money when shopping.</p><p>If a pencil costs GH₵2 and an eraser costs GH₵1, the total is <strong>GH₵2 + GH₵1 = GH₵3</strong>. If you have GH₵5 and spend GH₵3, you have <strong>GH₵2</strong> left.</p><h3>Try it</h3><ol><li>A biscuit costs GH₵2. How much do 2 biscuits cost?</li><li>You have GH₵5 and buy something for GH₵4. How much remains?</li><li>Which costs more: GH₵3 or GH₵1?</li></ol><p><strong>Check:</strong> GH₵4; GH₵1; GH₵3.</p><h3>Activity</h3><p>Make a pretend shop with classroom items. Write a simple price for each item, then practise adding prices with counters or number cards.</p>"
+                        },
+                        {
+                            "slug": "measurements",
+                            "title": "Measurements",
+                            "summary": "Compare length, weight and capacity using simple measuring tools and words.",
+                            "content_format": "html",
+                            "content": "<h3>Length</h3><p>Length tells how long or tall something is. Compare two pencils: one may be longer and the other shorter. Use a ruler to measure in centimetres (cm). A metre (m) is longer than a centimetre.</p><h3>Weight and capacity</h3><p>Weight tells how heavy something is. A school bag may be heavier than an exercise book. We can measure weight in kilograms (kg).</p><p>Capacity tells how much a container can hold. A bottle may hold more water than a cup. Litres (L) are used to measure larger amounts of liquid.</p><figure class=\"math-diagram\"><div class=\"math-visual\"><div class=\"math-ruler\"><span class=\"math-ruler-mark math-ruler-major\">0</span><span class=\"math-ruler-mark math-ruler-major\">1</span><span class=\"math-ruler-mark math-ruler-major\">2</span><span class=\"math-ruler-mark math-ruler-major\">3</span><span class=\"math-ruler-mark math-ruler-major\">4</span><span class=\"math-ruler-mark math-ruler-major\">5</span></div></div><figcaption>Line up the end of an object with 0 before you measure it.</figcaption></figure><h3>Try it</h3><ol><li>Which is longer: a ruler or a small eraser?</li><li>Which is heavier: an empty cup or a full water bottle?</li><li>Which holds more: a bucket or a small cup?</li></ol><p><strong>Check:</strong> use the objects to compare; the full water bottle; the bucket.</p><h3>Activity</h3><p>With an adult, measure a book with a ruler. Compare two safe containers by pouring the same cup of water into each and counting how many cups they hold.</p><p><strong>Safety:</strong> Ask an adult before using water or measuring tools. Do not taste unknown materials.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "PYTHON",
+  "slug": "python",
+  "icon": "PY",
+  "color": "from-emerald-500 to-teal-500",
+  "category": "Backend",
+  "description": "Learn Python fundamentals for scripting, backend logic, and automation.",
+  "estimated_hours": 18,
+  "difficulty": "Beginner",
+  "position": 5,
+  "sections": [
+    {
+      "title": "Python Basics",
+      "slug": "python-basics",
+      "description": "Start with syntax, variables, functions, and simple programs.",
+      "position": 1,
+      "topics": [
+        {
+          "title": "Introduction to Python",
+          "slug": "introduction",
+          "summary": "Learn why Python is popular and how basic Python code reads.",
+          "position": 1,
+          "lesson": "01-introduction/lesson.php",
+          "html": "01-introduction/example.html",
+          "css": "01-introduction/example.css",
+          "js": "01-introduction/example.js"
+        },
+        {
+          "title": "Variables and Types",
+          "slug": "variables-and-types",
+          "summary": "Store values with names and understand strings, numbers, and booleans.",
+          "position": 2,
+          "lesson": "02-variables-and-types/lesson.php",
+          "html": "02-variables-and-types/example.html",
+          "css": "02-variables-and-types/example.css",
+          "js": "02-variables-and-types/example.js"
+        },
+        {
+          "title": "Control Flow",
+          "slug": "control-flow",
+          "summary": "Use conditions and loops to make programs react and repeat work.",
+          "position": 3,
+          "lesson": "03-control-flow/lesson.php",
+          "html": "03-control-flow/example.html",
+          "css": "03-control-flow/example.css",
+          "js": "03-control-flow/example.js"
+        },
+        {
+          "title": "Functions",
+          "slug": "functions",
+          "summary": "Create reusable blocks of Python logic with parameters and return values.",
+          "position": 4,
+          "lesson": "04-functions/lesson.php",
+          "html": "04-functions/example.html",
+          "css": "04-functions/example.css",
+          "js": "04-functions/example.js"
+        },
+        {
+          "title": "Lists and Dictionaries",
+          "slug": "lists-and-dictionaries",
+          "summary": "Work with ordered lists and key-value data structures.",
+          "position": 5,
+          "lesson": "05-lists-and-dictionaries/lesson.php",
+          "html": "05-lists-and-dictionaries/example.html",
+          "css": "05-lists-and-dictionaries/example.css",
+          "js": "05-lists-and-dictionaries/example.js"
+        }
+      ]
+    }
+  ]
+}

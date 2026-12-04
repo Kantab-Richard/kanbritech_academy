@@ -1,0 +1,71 @@
+{
+  "title": "PHP",
+  "slug": "php",
+  "icon": "PH",
+  "color": "from-indigo-500 to-violet-600",
+  "category": "Backend",
+  "description": "Build server-rendered pages and backend application logic with PHP.",
+  "estimated_hours": 18,
+  "difficulty": "Intermediate",
+  "position": 4,
+  "sections": [
+    {
+      "title": "PHP Basics",
+      "slug": "php-basics",
+      "description": "Start with PHP syntax, variables, output, and server-side rendering.",
+      "position": 1,
+      "topics": [
+        {
+          "title": "Introduction to PHP",
+          "slug": "introduction",
+          "summary": "Learn what PHP does on the server.",
+          "position": 1,
+          "lesson": "01-introduction/lesson.php",
+          "html": "01-introduction/example.html",
+          "css": "01-introduction/example.css",
+          "js": "01-introduction/example.js"
+        },
+        {
+          "title": "Variables and Output",
+          "slug": "variables-and-output",
+          "summary": "Store values and print dynamic content into server-rendered pages.",
+          "position": 2,
+          "lesson": "02-variables-and-output/lesson.php",
+          "html": "02-variables-and-output/example.html",
+          "css": "02-variables-and-output/example.css",
+          "js": "02-variables-and-output/example.js"
+        },
+        {
+          "title": "Forms and Requests",
+          "slug": "forms-and-requests",
+          "summary": "Read submitted form data and understand basic request handling.",
+          "position": 3,
+          "lesson": "03-forms-and-requests/lesson.php",
+          "html": "03-forms-and-requests/example.html",
+          "css": "03-forms-and-requests/example.css",
+          "js": "03-forms-and-requests/example.js"
+        },
+        {
+          "title": "Includes and Templates",
+          "slug": "includes-and-templates",
+          "summary": "Reuse headers, footers, and layout pieces across PHP pages.",
+          "position": 4,
+          "lesson": "04-includes-and-templates/lesson.php",
+          "html": "04-includes-and-templates/example.html",
+          "css": "04-includes-and-templates/example.css",
+          "js": "04-includes-and-templates/example.js"
+        },
+        {
+          "title": "Database Basics",
+          "slug": "database-basics",
+          "summary": "Connect PHP to stored data and prepare for safe database queries.",
+          "position": 5,
+          "lesson": "05-database-basics/lesson.php",
+          "html": "05-database-basics/example.html",
+          "css": "05-database-basics/example.css",
+          "js": "05-database-basics/example.js"
+        }
+      ]
+    }
+  ]
+}

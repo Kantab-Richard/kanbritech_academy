@@ -1,0 +1,71 @@
+{
+  "title": "REACT",
+  "slug": "react",
+  "icon": "RE",
+  "color": "from-cyan-400 to-sky-500",
+  "category": "Frontend",
+  "description": "Build component-based interfaces with React.",
+  "estimated_hours": 22,
+  "difficulty": "Advanced",
+  "position": 6,
+  "sections": [
+    {
+      "title": "React Basics",
+      "slug": "react-basics",
+      "description": "Understand components, props, state, and rendering.",
+      "position": 1,
+      "topics": [
+        {
+          "title": "Introduction to React",
+          "slug": "introduction",
+          "summary": "Learn why React is used for modern UI development.",
+          "position": 1,
+          "lesson": "01-introduction/lesson.php",
+          "html": "01-introduction/example.html",
+          "css": "01-introduction/example.css",
+          "js": "01-introduction/example.js"
+        },
+        {
+          "title": "Components and JSX",
+          "slug": "components-and-jsx",
+          "summary": "Break an interface into reusable components and write JSX markup.",
+          "position": 2,
+          "lesson": "02-components-and-jsx/lesson.php",
+          "html": "02-components-and-jsx/example.html",
+          "css": "02-components-and-jsx/example.css",
+          "js": "02-components-and-jsx/example.js"
+        },
+        {
+          "title": "Props",
+          "slug": "props",
+          "summary": "Pass data into components so the same UI can render different content.",
+          "position": 3,
+          "lesson": "03-props/lesson.php",
+          "html": "03-props/example.html",
+          "css": "03-props/example.css",
+          "js": "03-props/example.js"
+        },
+        {
+          "title": "State and Events",
+          "slug": "state-and-events",
+          "summary": "Use component state to update the screen when users interact.",
+          "position": 4,
+          "lesson": "04-state-and-events/lesson.php",
+          "html": "04-state-and-events/example.html",
+          "css": "04-state-and-events/example.css",
+          "js": "04-state-and-events/example.js"
+        },
+        {
+          "title": "Lists and Conditional UI",
+          "slug": "lists-and-conditional-ui",
+          "summary": "Render collections and show different UI based on data.",
+          "position": 5,
+          "lesson": "05-lists-and-conditional-ui/lesson.php",
+          "html": "05-lists-and-conditional-ui/example.html",
+          "css": "05-lists-and-conditional-ui/example.css",
+          "js": "05-lists-and-conditional-ui/example.js"
+        }
+      ]
+    }
+  ]
+}

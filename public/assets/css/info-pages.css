@@ -1,0 +1,14 @@
+body{margin:0;background:#f7f9fc;color:#16202a;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.info-page{box-sizing:border-box;width:min(100% - 2rem,760px);margin:0 auto;padding:4rem 0 5rem;min-height:62vh}.info-eyebrow{margin:0 0 .75rem;color:#087f6e;font-size:.78rem;font-weight:750;letter-spacing:.08em}.info-page h1{margin:0 0 1.25rem;font-size:clamp(2rem,5vw,3rem);line-height:1.12;color:#101820}.info-page h2{margin:2rem 0 .65rem;font-size:1.25rem;color:#15232a}.info-page p{max-width:70ch;color:#43515b;line-height:1.75}.info-page .info-lead{font-size:1.15rem;color:#263943}.info-page .info-meta{font-size:.9rem;color:#687780}.info-page a{color:#087f6e;text-decoration:underline;text-underline-offset:3px}.info-footer{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;border-top:1px solid #dce3e8;padding:1.25rem max(1rem,calc((100% - 760px)/2));font-size:.92rem}.info-footer a{color:#42515a;text-decoration:none}.info-footer a:hover{color:#087f6e;text-decoration:underline}@media(max-width:600px){.info-page{padding:2.5rem 0 3rem}.info-footer{gap:.8rem 1rem}}
+/* Informational pages use the same stored blue day / blue-black night theme. */
+body.info-content-body{margin:0;background:#eef4fb;color:#13233d;color-scheme:light}
+html.dark body.info-content-body{background:#050b14;color:#eef4ff;color-scheme:dark}
+.info-content-body .info-page h1,.info-content-body .info-page h2{color:#13233d}
+html.dark .info-content-body .info-page h1,html.dark .info-content-body .info-page h2{color:#eef4ff}
+.info-content-body .info-page p,.info-content-body .info-page .info-lead,.info-content-body .info-meta{color:#5e7291}
+html.dark .info-content-body .info-page p,html.dark .info-content-body .info-page .info-lead,html.dark .info-content-body .info-meta{color:#a9bad7}
+.info-content-body .info-page .info-eyebrow,.info-content-body .info-page a{color:#1d4ed8}
+html.dark .info-content-body .info-page .info-eyebrow,html.dark .info-content-body .info-page a{color:#5dc7ff}
+.info-content-body .info-footer{border-color:#d6e1ee}
+html.dark .info-content-body .info-footer{border-color:rgba(255,255,255,.12)}
+.info-content-body .info-footer a{color:#5e7291}
+html.dark .info-content-body .info-footer a{color:#a9bad7}

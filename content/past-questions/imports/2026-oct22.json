@@ -1,0 +1,676 @@
+{
+  "exam": "WAEC / WASSCE",
+  "year": 2026,
+  "batch_date": "2026-10-22",
+  "sources": [
+    {
+      "subject": "physics",
+      "filename": "physics .pdf",
+      "sha256": "848aa14aa34c835bff78321c0f7c8d6f50d412f9b2231bba4f451f11173bcdf7",
+      "pages": 14,
+      "imported": {
+        "objectives": 50,
+        "theory": 12
+      }
+    },
+    {
+      "subject": "mathematics",
+      "filename": "mathematics .pdf",
+      "sha256": "7b241e608faf39f805f364f85115ed883044728e50d04440eb605f436750c313",
+      "pages": 11,
+      "imported": {
+        "objectives": 50
+      }
+    },
+    {
+      "subject": "social-studies",
+      "filename": "social studies.pdf",
+      "sha256": "d2e3db33cd612c6e6b03420de4441d645ddc15e389023b1a58b6db88ff97722f",
+      "pages": 7,
+      "imported": {
+        "objectives": 50
+      }
+    },
+    {
+      "subject": "chemistry",
+      "filename": "chemistry.pdf",
+      "sha256": "133c0fe45bd84abf6ed09f32e37788959381e2d7d780f212196b828f6e64ed7b",
+      "pages": 12,
+      "imported": {
+        "objectives": 50,
+        "theory": 5
+      }
+    },
+    {
+      "subject": "english",
+      "filename": "English Language.pdf",
+      "sha256": "fe59673b2fba61b7a5105aeac95ec1bc6d3a5a4a6d3e23e8a802f2e10e67067d",
+      "pages": 16,
+      "imported": {
+        "objectives": 110
+      }
+    }
+  ],
+  "review": [
+    {
+      "subject": "physics",
+      "paper": "objectives",
+      "internal_number": 6,
+      "printed_number": 6,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "The term limiting stress is not defined here. It may refer to an elastic or allowable limit, while maximum stress can mean ultimate strength. The intended convention needs confirmation before marking."
+    },
+    {
+      "subject": "physics",
+      "paper": "objectives",
+      "internal_number": 17,
+      "printed_number": 17,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "If the bar is fully restrained, F = YAαΔT = 10¹¹ × 2 × 10⁻⁴ × 10⁻⁵ × 120 = 2.4 × 10⁴ N, option B. A freely expanding bar develops no such restraining force. The question omits the restraint condition, so marking is withheld."
+    },
+    {
+      "subject": "physics",
+      "paper": "objectives",
+      "internal_number": 21,
+      "printed_number": 21,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "Only I is true. Displacement depends on endpoints, not the path, and a component can be positive, negative or zero. The correct combination, I only, is missing from the choices."
+    },
+    {
+      "subject": "physics",
+      "paper": "objectives",
+      "internal_number": 25,
+      "printed_number": 25,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "Surface charge density is greatest at regions of greatest curvature. P and Y appear to be the equivalent ends of a symmetric oval in this scan, while Q is inside. The diagram does not clearly distinguish a unique sharper end, so marking needs review."
+    },
+    {
+      "subject": "physics",
+      "paper": "objectives",
+      "internal_number": 27,
+      "printed_number": 27,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "A lens's power depends on its refractive index and both surface curvatures. Radius alone is insufficient. Option D would follow f = R/2 for a concave mirror, but that relation is not generally valid for the stated lens."
+    },
+    {
+      "subject": "physics",
+      "paper": "objectives",
+      "internal_number": 30,
+      "printed_number": 30,
+      "section": null,
+      "marking_disabled": false,
+      "reason": "The printed word 'immersible' is retained. The stated four layers imply that 'immiscible' was intended."
+    },
+    {
+      "subject": "physics",
+      "paper": "objectives",
+      "internal_number": 32,
+      "printed_number": 32,
+      "section": null,
+      "marking_disabled": false,
+      "reason": "The source prints 'notes'. The worked answer interprets this as 'nodes' in the standing-wave pattern."
+    },
+    {
+      "subject": "physics",
+      "paper": "theory",
+      "internal_number": 12,
+      "printed_number": 12,
+      "section": "II",
+      "marking_disabled": false,
+      "reason": "The wavelength exponent in 12(c)(iii) is printed as −1 in the scan. It is retained, but gives an inconsistent photoelectric calculation and requires source clarification."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 8,
+      "printed_number": 8,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "The question does not specify temperature or pressure. Both ice and sodium chloride can melt and then vaporise under suitable conditions; iodine can also form a liquid. The wording does not establish a unique choice."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 11,
+      "printed_number": 11,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "Carbon is the usual intended answer because it forms extensive stable chains. However silicon also catenates, and oxygen forms O–O linkages. The question does not ask which element has the greatest ability, so more than one choice is defensible."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 14,
+      "printed_number": 14,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "The printed statement conflates mass and particle count. A mole contains Avogadro's number of specified entities, while its molar mass is numerically related to its formula mass. The wording needs clarification before a unique answer can be marked."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 17,
+      "printed_number": 17,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "Haematite and magnetite are major iron ores, so C is a common intended choice. However limonite is also an iron ore, making A valid as worded. Automatic marking is withheld rather than treating a valid pair as wrong."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 23,
+      "printed_number": 23,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "Dilute HCl suppresses NaCl solubility through the common chloride ion. Concentrated sulphuric acid can react with NaCl, making a simple comparison of solubility inappropriate. A verified marking scheme is needed for this wording."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 28,
+      "printed_number": 28,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "Carbon dioxide is often the intended exception in older classifications of conventional toxic air pollutants. It is also a greenhouse pollutant; without a specified classification, the broad wording is ambiguous."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 40,
+      "printed_number": 40,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "C₄H₈ is the intended alkene formula, but it can also represent a saturated cycloalkane. A molecular formula alone does not uniquely establish unsaturation, so marking is withheld."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 45,
+      "printed_number": 45,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "This is specifically esterification, option D. It is also a condensation reaction because water is eliminated, so B is also a valid general description. A verified marking scheme is needed to resolve the overlapping choices."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "objectives",
+      "internal_number": 50,
+      "printed_number": 50,
+      "section": null,
+      "marking_disabled": true,
+      "reason": "This is a halogen displacement reaction, usually option B. It is also a redox reaction: bromide is oxidised and chlorine is reduced. Because oxidation and reduction are also offered without qualification, automatic marking is withheld pending the marking scheme."
+    },
+    {
+      "subject": "chemistry",
+      "paper": "theory",
+      "internal_number": 1,
+      "printed_number": 1,
+      "section": "A",
+      "marking_disabled": false,
+      "reason": "The printed unit dm⁻³ for R in 1(f) is retained. The gas constant conventionally uses volume in the numerator (dm³)."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 14,
+      "printed_number": 14,
+      "section": "A2",
+      "marking_disabled": true,
+      "reason": "The printed choices repeat worker although it also appears after the blank. The original wording is retained and needs clarification rather than a guessed correction."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 15,
+      "printed_number": 15,
+      "section": "A2",
+      "marking_disabled": true,
+      "reason": "Too difficult to understand is a natural construction, but very difficult to understand and so difficult to understand are also grammatical with different meanings. No context establishes one unique answer."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 28,
+      "printed_number": 28,
+      "section": "A3",
+      "marking_disabled": true,
+      "reason": "Momentarily can mean for a moment or very soon. Briefly fits the first sense, while the sentence can also express soon. The intended usage needs confirmation."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 47,
+      "printed_number": 47,
+      "section": "A5",
+      "marking_disabled": true,
+      "reason": "Both a trough and a tank can hold irrigation water, and the passage does not clearly distinguish the intended structure. The answer needs review."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 48,
+      "printed_number": 48,
+      "section": "A5",
+      "marking_disabled": true,
+      "reason": "Ditches are a natural farm-irrigation choice, while gutters can also carry water. The intended vocabulary needs confirmation from the marking scheme."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 51,
+      "printed_number": 51,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "This character-identification answer awaits verification against the full literary text; no official answer key was supplied."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 52,
+      "printed_number": 52,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "This question appears to refer to a different episode from the displayed extract. The answer requires verification against the full text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 53,
+      "printed_number": 53,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "The answer requires verification of the scene in the full text; the extract does not name the addressee."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 54,
+      "printed_number": 54,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "This narrative-identification answer awaits verification against the full text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 55,
+      "printed_number": 55,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "The extract omits the date after year of grace. The answer requires the full text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 57,
+      "printed_number": 57,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "This plot-detail answer awaits verification against the full text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 58,
+      "printed_number": 58,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "This character-detail answer awaits verification against the full text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 59,
+      "printed_number": 59,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "This character-detail answer awaits verification against the full text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 60,
+      "printed_number": 60,
+      "section": "NP",
+      "marking_disabled": true,
+      "reason": "The expected character is commonly called Billy Bones, but that name is not offered. A verified key is needed to resolve the source choices."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 83,
+      "printed_number": 53,
+      "section": "AP",
+      "marking_disabled": true,
+      "reason": "This question needs the wider narrative context, which is not included in the extract."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 85,
+      "printed_number": 55,
+      "section": "AP",
+      "marking_disabled": true,
+      "reason": "The place where the conversation occurs is not stated in the extract. Verification against the full text is required."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 87,
+      "printed_number": 57,
+      "section": "AP",
+      "marking_disabled": true,
+      "reason": "The link between the proposed marriage and migration needs the surrounding narrative to verify the intended answer."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 88,
+      "printed_number": 58,
+      "section": "AP",
+      "marking_disabled": true,
+      "reason": "The nickname is not stated in the displayed extract; the full text is needed for verification."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 89,
+      "printed_number": 59,
+      "section": "AP",
+      "marking_disabled": true,
+      "reason": "The speaker's identity in this second extract needs verification against the full text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 61,
+      "printed_number": 61,
+      "section": "ND",
+      "marking_disabled": true,
+      "reason": "The extract does not name the listener. The scene must be checked against the full play."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 62,
+      "printed_number": 62,
+      "section": "ND",
+      "marking_disabled": true,
+      "reason": "The extract does not explicitly name its speaker. Verification against the full play is required."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 64,
+      "printed_number": 64,
+      "section": "ND",
+      "marking_disabled": true,
+      "reason": "The identities of both people require the full scene, not the extract alone."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 65,
+      "printed_number": 65,
+      "section": "ND",
+      "marking_disabled": true,
+      "reason": "The time of day is not specified in the extract; it needs verification from the play."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 66,
+      "printed_number": 66,
+      "section": "ND",
+      "marking_disabled": true,
+      "reason": "The speaker is not named in the extract. The relationship requires full-text verification."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 68,
+      "printed_number": 68,
+      "section": "ND",
+      "marking_disabled": true,
+      "reason": "The room is not identified in this extract; the full scene is needed."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 69,
+      "printed_number": 69,
+      "section": "ND",
+      "marking_disabled": true,
+      "reason": "This whole-play question awaits verification against the full text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 70,
+      "printed_number": 70,
+      "section": "ND",
+      "marking_disabled": true,
+      "reason": "The extract does not supply the play's act structure. Verification against the prescribed edition is required."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 91,
+      "printed_number": 61,
+      "section": "AD",
+      "marking_disabled": true,
+      "reason": "The extract does not name the speaker; verify against the prescribed play."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 93,
+      "printed_number": 63,
+      "section": "AD",
+      "marking_disabled": true,
+      "reason": "Mimicry is the likely intended specific term, but imitation overlaps in meaning. The scene and marking scheme are needed to distinguish the choices."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 94,
+      "printed_number": 64,
+      "section": "AD",
+      "marking_disabled": true,
+      "reason": "The speaker mocks his father as a clown, but the choices do not state that directly. The full scene is needed to verify the intended interpretation."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 95,
+      "printed_number": 65,
+      "section": "AD",
+      "marking_disabled": true,
+      "reason": "This character-identification answer requires the full play."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 96,
+      "printed_number": 66,
+      "section": "AD",
+      "marking_disabled": true,
+      "reason": "Recognising irony here depends on what the audience knows beyond this extract. Full-text verification is required."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 98,
+      "printed_number": 68,
+      "section": "AD",
+      "marking_disabled": true,
+      "reason": "The person referred to is not named in the extract. Verify against the prescribed play."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 99,
+      "printed_number": 69,
+      "section": "AD",
+      "marking_disabled": true,
+      "reason": "The surrounding dialogue is needed to distinguish resignation from anger in this extract."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 100,
+      "printed_number": 70,
+      "section": "AD",
+      "marking_disabled": true,
+      "reason": "The preceding line is not supplied; the cause of the response needs full-text verification."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 72,
+      "printed_number": 72,
+      "section": "NY",
+      "marking_disabled": true,
+      "reason": "These labels can describe different aspects of a poem. The intended interpretation should be checked against the prescribed text and marking scheme."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 73,
+      "printed_number": 73,
+      "section": "NY",
+      "marking_disabled": true,
+      "reason": "The whole poem is not supplied here. This interpretive answer awaits verification against the prescribed text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 74,
+      "printed_number": 74,
+      "section": "NY",
+      "marking_disabled": true,
+      "reason": "The tense must be checked against the poem's lines, which are not included in this question."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 75,
+      "printed_number": 75,
+      "section": "NY",
+      "marking_disabled": true,
+      "reason": "This theme question requires the complete prescribed poem for verification."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 76,
+      "printed_number": 76,
+      "section": "NY",
+      "marking_disabled": true,
+      "reason": "This whole-poem interpretation awaits verification against the prescribed text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 77,
+      "printed_number": 77,
+      "section": "NY",
+      "marking_disabled": true,
+      "reason": "The quoted phrase must be checked in its full poetic context before marking."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 78,
+      "printed_number": 78,
+      "section": "NY",
+      "marking_disabled": true,
+      "reason": "Determining the dominant image requires the full poem, not the alternatives alone."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 102,
+      "printed_number": 72,
+      "section": "AY",
+      "marking_disabled": true,
+      "reason": "Both insecurity and horror can be supported by the violent diction. A verified marking scheme is needed for the intended distinction."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 103,
+      "printed_number": 73,
+      "section": "AY",
+      "marking_disabled": true,
+      "reason": "This interpretation requires the complete poem, which is not reproduced in the supplied question."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 104,
+      "printed_number": 74,
+      "section": "AY",
+      "marking_disabled": true,
+      "reason": "This whole-poem interpretation awaits verification against the prescribed text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 105,
+      "printed_number": 75,
+      "section": "AY",
+      "marking_disabled": true,
+      "reason": "The poem is not quoted here. Its setting needs verification against the prescribed text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 106,
+      "printed_number": 76,
+      "section": "AY",
+      "marking_disabled": true,
+      "reason": "This structural interpretation needs the complete poem for verification."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 107,
+      "printed_number": 77,
+      "section": "AY",
+      "marking_disabled": true,
+      "reason": "The answer depends on the wording of the complete poem, which is not included here."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 108,
+      "printed_number": 78,
+      "section": "AY",
+      "marking_disabled": true,
+      "reason": "This whole-poem question awaits verification against the prescribed text."
+    },
+    {
+      "subject": "english",
+      "paper": "objectives",
+      "internal_number": 110,
+      "printed_number": 80,
+      "section": "AY",
+      "marking_disabled": true,
+      "reason": "The mood must be verified against the complete prescribed poem."
+    }
+  ],
+  "notes": [
+    "Source cover-sheet candidate names and index details were excluded.",
+    "The repeated Physics page containing objective questions 26–31 is imported once.",
+    "English has 110 available questions because all African and Non-African alternatives are included; candidates answer 80.",
+    "The earlier Mathematics website import is preserved as objectives-previous-import.json.",
+    "No theory paper was supplied for Mathematics, Social Studies or English.",
+    "Answers are independently prepared study aids; no official marking schemes were supplied."
+  ]
+}

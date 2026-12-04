@@ -1,0 +1,71 @@
+{
+  "title": "MYSQL",
+  "slug": "mysql",
+  "icon": "DB",
+  "color": "from-blue-500 to-indigo-700",
+  "category": "Database",
+  "description": "Design tables, store records, and retrieve data with SQL.",
+  "estimated_hours": 16,
+  "difficulty": "Intermediate",
+  "position": 8,
+  "sections": [
+    {
+      "title": "MySQL Basics",
+      "slug": "mysql-basics",
+      "description": "Start with databases, tables, rows, and basic SQL queries.",
+      "position": 1,
+      "topics": [
+        {
+          "title": "Introduction to MySQL",
+          "slug": "introduction",
+          "summary": "Learn what MySQL is and how relational databases store data.",
+          "position": 1,
+          "lesson": "01-introduction/lesson.php",
+          "html": "01-introduction/example.html",
+          "css": "01-introduction/example.css",
+          "js": "01-introduction/example.js"
+        },
+        {
+          "title": "Tables and Columns",
+          "slug": "tables-and-columns",
+          "summary": "Design tables with useful columns, types, and primary keys.",
+          "position": 2,
+          "lesson": "02-tables-and-columns/lesson.php",
+          "html": "02-tables-and-columns/example.html",
+          "css": "02-tables-and-columns/example.css",
+          "js": "02-tables-and-columns/example.js"
+        },
+        {
+          "title": "Select Queries",
+          "slug": "select-queries",
+          "summary": "Retrieve records with SELECT, WHERE, ORDER BY, and LIMIT.",
+          "position": 3,
+          "lesson": "03-select-queries/lesson.php",
+          "html": "03-select-queries/example.html",
+          "css": "03-select-queries/example.css",
+          "js": "03-select-queries/example.js"
+        },
+        {
+          "title": "Insert and Update",
+          "slug": "insert-and-update",
+          "summary": "Add and change records while keeping data clean.",
+          "position": 4,
+          "lesson": "04-insert-and-update/lesson.php",
+          "html": "04-insert-and-update/example.html",
+          "css": "04-insert-and-update/example.css",
+          "js": "04-insert-and-update/example.js"
+        },
+        {
+          "title": "Relationships",
+          "slug": "relationships",
+          "summary": "Connect tables with foreign keys and read related data.",
+          "position": 5,
+          "lesson": "05-relationships/lesson.php",
+          "html": "05-relationships/example.html",
+          "css": "05-relationships/example.css",
+          "js": "05-relationships/example.js"
+        }
+      ]
+    }
+  ]
+}

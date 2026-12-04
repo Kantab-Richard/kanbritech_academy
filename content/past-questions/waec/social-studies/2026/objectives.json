@@ -1,0 +1,607 @@
+{
+  "title": "WASSCE 2026 Social Studies - Objectives",
+  "instructions": "Choose one answer, A, B, C or D, for each question.",
+  "source_note": "Questions checked against the supplied scanned paper. Answers and explanations are independently prepared study aids, not an official WAEC marking scheme. Handwritten selections in the scan are not used as the answer key.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "A country is described as sovereign when",
+      "options": {
+        "A": "its citizens enjoy fundamental human rights.",
+        "B": "foreigners can live in it without discrimination.",
+        "C": "it is not controlled by external power.",
+        "D": "it has a good international relationship."
+      },
+      "answer": "C",
+      "solution": "Sovereignty means the state exercises independent authority without control by an external power."
+    },
+    {
+      "number": 2,
+      "prompt": "An acceptable way of avoiding incurring unnecessary debt is by",
+      "options": {
+        "A": "developing maintenance culture.",
+        "B": "refraining from spending.",
+        "C": "leading an extravagant life-style.",
+        "D": "using one's income prudently."
+      },
+      "answer": "D",
+      "solution": "Prudent use of income keeps spending within available resources and reduces unnecessary borrowing."
+    },
+    {
+      "number": 3,
+      "prompt": "Which of the following options is a deviant behaviour?",
+      "options": {
+        "A": "Following the rules of the community",
+        "B": "Reporting colleagues who do wrong",
+        "C": "Violating norms of society",
+        "D": "Living a decent life-style"
+      },
+      "answer": "C",
+      "solution": "Deviance is behaviour that violates accepted social norms."
+    },
+    {
+      "number": 4,
+      "prompt": "An exemplary quality in parents worthy of emulation is",
+      "options": {
+        "A": "accommodative behaviour.",
+        "B": "vindictiveness.",
+        "C": "intolerance.",
+        "D": "indifferent attitude."
+      },
+      "answer": "A",
+      "solution": "Accommodative behaviour shows understanding and acceptance; the other choices describe negative attitudes."
+    },
+    {
+      "number": 5,
+      "prompt": "Which of the following situations is not an immediate consequence of violent conflicts?",
+      "options": {
+        "A": "Destruction of life and property",
+        "B": "Emergence of refugees",
+        "C": "Insecurity and poverty",
+        "D": "Stereotyping and ethnocentrism"
+      },
+      "answer": "D",
+      "solution": "Destruction, displacement and insecurity follow conflict directly. Stereotyping and ethnocentrism commonly precede or contribute to it."
+    },
+    {
+      "number": 6,
+      "prompt": "Ghanaians need to perform their responsibilities in order to",
+      "options": {
+        "A": "promote the presidential system of government.",
+        "B": "pay taxes for infrastructural development.",
+        "C": "promote harmonious and peaceful co-existence.",
+        "D": "enhance the work of the security services."
+      },
+      "answer": "C",
+      "solution": "Performing civic responsibilities supports harmonious and peaceful community life."
+    },
+    {
+      "number": 7,
+      "prompt": "The standard of living in Ghana can be improved meaningfully by",
+      "options": {
+        "A": "distributing food items to the needy.",
+        "B": "encouraging people to move to urban centres.",
+        "C": "providing street lights.",
+        "D": "providing quality education."
+      },
+      "answer": "D",
+      "solution": "Quality education builds skills and opportunities that support sustained improvement in living standards."
+    },
+    {
+      "number": 8,
+      "prompt": "Many Ghanaians would prefer an ideal family size for the following reasons except",
+      "options": {
+        "A": "better education for the family.",
+        "B": "equitable distribution of family property.",
+        "C": "healthier life for the children.",
+        "D": "reduction in infant and maternal death."
+      },
+      "answer": "B",
+      "solution": "An appropriate family size helps parents provide education and health care. Equitable inheritance depends on how property is distributed, rather than family size alone."
+    },
+    {
+      "number": 9,
+      "prompt": "The most important factor to be considered in community development is",
+      "options": {
+        "A": "availability of natural resources.",
+        "B": "higher education.",
+        "C": "prioritization of problems.",
+        "D": "visionary leadership."
+      },
+      "answer": "C",
+      "solution": "Prioritizing problems directs limited resources toward the community's most urgent needs."
+    },
+    {
+      "number": 10,
+      "prompt": "One factor that best explains inefficient exploitation and utilization of natural resources in Ghana is the inadequate",
+      "options": {
+        "A": "capital to purchase equipment.",
+        "B": "indigenous human resources in the rural areas.",
+        "C": "industrial companies to employ more people.",
+        "D": "skilled human resource."
+      },
+      "answer": "D",
+      "solution": "Skilled workers are needed to identify, extract, process and manage natural resources efficiently."
+    },
+    {
+      "number": 11,
+      "prompt": "Voting in elections is a right enjoyed by citizens to",
+      "options": {
+        "A": "join political parties.",
+        "B": "know political rivals.",
+        "C": "elect their ministers.",
+        "D": "make their own choices."
+      },
+      "answer": "D",
+      "solution": "Voting allows eligible citizens to express their choice among candidates or options."
+    },
+    {
+      "number": 12,
+      "prompt": "A leader and a follower are indispensable because",
+      "options": {
+        "A": "both are employees of a company.",
+        "B": "they have the same level of education.",
+        "C": "they have the same career background.",
+        "D": "both have a common goal to achieve."
+      },
+      "answer": "D",
+      "solution": "Leadership and followership work together toward shared goals; equal education or career backgrounds are not required."
+    },
+    {
+      "number": 13,
+      "prompt": "Science and technology create avenues for",
+      "options": {
+        "A": "training scientists.",
+        "B": "solving human problems.",
+        "C": "preventing conflicts.",
+        "D": "ensuring intellectual development."
+      },
+      "answer": "B",
+      "solution": "Science and technology apply knowledge and practical methods to solve human problems."
+    },
+    {
+      "number": 14,
+      "prompt": "A worker needs to plan for his or her future mainly to",
+      "options": {
+        "A": "attain higher education.",
+        "B": "enjoy fruitful retirement.",
+        "C": "meet the needs of neighbours.",
+        "D": "provide for the family."
+      },
+      "answer": "B",
+      "solution": "Long-term planning helps a worker maintain financial and personal well-being after retirement."
+    },
+    {
+      "number": 15,
+      "prompt": "The main objective of regional economic integration is to",
+      "options": {
+        "A": "attain self sufficiency.",
+        "B": "increase trade among member countries.",
+        "C": "accelerate agricultural development.",
+        "D": "improve industrialization."
+      },
+      "answer": "B",
+      "solution": "Economic integration reduces barriers and promotes trade among participating countries."
+    },
+    {
+      "number": 16,
+      "prompt": "To ensure stability in marriage, couples need to",
+      "options": {
+        "A": "pamper their children.",
+        "B": "encourage consensus building.",
+        "C": "engage in joint savings.",
+        "D": "share the chores at home."
+      },
+      "answer": "B",
+      "solution": "Consensus building helps couples discuss differences and reach mutually acceptable decisions."
+    },
+    {
+      "number": 17,
+      "prompt": "The role of norms in society is to",
+      "options": {
+        "A": "govern the behaviour of people.",
+        "B": "protect people against evil forces.",
+        "C": "keep the environment clean.",
+        "D": "reduce poverty in the communities."
+      },
+      "answer": "A",
+      "solution": "Norms set shared expectations for acceptable behaviour."
+    },
+    {
+      "number": 18,
+      "prompt": "The problem of improper waste disposal can best be resolved through",
+      "options": {
+        "A": "construction of drainage system.",
+        "B": "desilting of gutters.",
+        "C": "recycling.",
+        "D": "burning."
+      },
+      "answer": "C",
+      "solution": "Of these choices, recycling diverts suitable waste into useful materials rather than leaving it improperly disposed of."
+    },
+    {
+      "number": 19,
+      "prompt": "In Ghana, the girl child educational policy is aimed at achieving",
+      "options": {
+        "A": "better boy-girl relationship.",
+        "B": "female domination in society.",
+        "C": "gender equality in the society.",
+        "D": "middle class status for ladies."
+      },
+      "answer": "C",
+      "solution": "Improving girls' access to education promotes equal opportunities for girls and boys."
+    },
+    {
+      "number": 20,
+      "prompt": "An individual who expresses his or her thoughts openly and accepts responsibility for his or her actions is",
+      "options": {
+        "A": "self-ambitious.",
+        "B": "self-confident.",
+        "C": "self-determined.",
+        "D": "self-righteous."
+      },
+      "answer": "B",
+      "solution": "Self-confidence supports open expression and willingness to take responsibility."
+    },
+    {
+      "number": 21,
+      "prompt": "The Intestate Succession Law (PNDC Law 111) was enacted to",
+      "options": {
+        "A": "enable the children of the deceased to take all the property.",
+        "B": "avoid unfair treatment to the spouse and children of a deceased.",
+        "C": "encourage the family to take proper control of the estate of the deceased.",
+        "D": "share all the assets and liabilities of a deceased between the extended family."
+      },
+      "answer": "B",
+      "solution": "The question concerns protection of surviving spouses and children when a person dies without a valid will."
+    },
+    {
+      "number": 22,
+      "prompt": "Social control mechanisms are basically meant to",
+      "options": {
+        "A": "ensure conformity to law and customs.",
+        "B": "encourage irresponsible parenting.",
+        "C": "encourage rural-urban migration.",
+        "D": "discourage adolescent chastity."
+      },
+      "answer": "A",
+      "solution": "Social control encourages behaviour consistent with society's laws and accepted customs."
+    },
+    {
+      "number": 23,
+      "prompt": "Ghanaians misconstrued the implications of political independence because they thought it had brought",
+      "options": {
+        "A": "answers to all their economic woes.",
+        "B": "strategies for good planning and dedication.",
+        "C": "solutions to hardwork and development.",
+        "D": "panacea to peaceful co-existence."
+      },
+      "answer": "A",
+      "solution": "Political independence does not automatically solve economic problems; continued planning and productive work are needed."
+    },
+    {
+      "number": 24,
+      "prompt": "A child can develop a feeling of inferiority when",
+      "options": {
+        "A": "he or she is brought up by foster parents.",
+        "B": "he or she is often blamed and scolded.",
+        "C": "the parents die early.",
+        "D": "there are no siblings."
+      },
+      "answer": "B",
+      "solution": "Persistent blame and harsh criticism can undermine a child's sense of worth."
+    },
+    {
+      "number": 25,
+      "prompt": "One adverse social effect of conflict in society is",
+      "options": {
+        "A": "displacement of people.",
+        "B": "derailment of government budget.",
+        "C": "destruction of forests.",
+        "D": "destruction of capital resources."
+      },
+      "answer": "A",
+      "solution": "Displacement directly disrupts people's homes, relationships and community life."
+    },
+    {
+      "number": 26,
+      "prompt": "A good reason for all citizens to perform their responsibilities is that",
+      "options": {
+        "A": "collective efforts result in social development.",
+        "B": "national development is the responsibility of opinion leaders.",
+        "C": "our strength lies in achieving individual goals.",
+        "D": "there is dissatisfaction in fulfilment of individual obligations."
+      },
+      "answer": "A",
+      "solution": "Development benefits from the combined contributions of citizens."
+    },
+    {
+      "number": 27,
+      "prompt": "Which of the following options is the best way of improving the quality of human resource in Ghana?",
+      "options": {
+        "A": "Giving scholarship to every Ghanaian to go and study abroad",
+        "B": "Increasing the salaries of all public sector workers",
+        "C": "Instituting training and re-training programmes",
+        "D": "Making it compulsory for every Ghanaian to study science and technology"
+      },
+      "answer": "C",
+      "solution": "Training and retraining develop and update workers' knowledge and skills."
+    },
+    {
+      "number": 28,
+      "prompt": "Enjoyment of services such as education, health and water provided by government is the individual's",
+      "options": {
+        "A": "cultural rights.",
+        "B": "economic rights.",
+        "C": "political rights.",
+        "D": "social rights."
+      },
+      "answer": "D",
+      "solution": "Access to services supporting social well-being falls under social rights in this classification."
+    },
+    {
+      "number": 29,
+      "prompt": "The love for foreign goods and low level of technology are reasons for which Ghana finds it difficult to",
+      "options": {
+        "A": "become self-reliant.",
+        "B": "depend on other countries.",
+        "C": "control her population growth.",
+        "D": "transform the educational sector."
+      },
+      "answer": "A",
+      "solution": "Reliance on imported goods and limited productive technology hinder self-reliance."
+    },
+    {
+      "number": 30,
+      "prompt": "A major contribution of capital resources to economic development is that it",
+      "options": {
+        "A": "provides machines to work with.",
+        "B": "facilitates production of goods and services.",
+        "C": "provides money for the banking sector.",
+        "D": "enables shares to be floated on the stock market."
+      },
+      "answer": "B",
+      "solution": "Capital resources support production; machines are one example of such resources."
+    },
+    {
+      "number": 31,
+      "prompt": "One major role of democracy in nation building is that it",
+      "options": {
+        "A": "allows the participation of all citizens in decision-making.",
+        "B": "allows the existence of free media.",
+        "C": "promotes competent leadership.",
+        "D": "promotes competition between political parties."
+      },
+      "answer": "A",
+      "solution": "Democracy provides channels for citizen participation in public decisions."
+    },
+    {
+      "number": 32,
+      "prompt": "Positive attitudes at the work place ultimately",
+      "options": {
+        "A": "improves job creation.",
+        "B": "improves livelihood of people.",
+        "C": "promotes local initiative.",
+        "D": "promotes peaceful co-existence."
+      },
+      "answer": "B",
+      "solution": "Positive work attitudes support productivity and economic well-being, improving livelihoods."
+    },
+    {
+      "number": 33,
+      "prompt": "One of the qualities of a good leader is",
+      "options": {
+        "A": "maintaining a strong cultural heritage.",
+        "B": "being able to listen to the followers.",
+        "C": "overseeing the implementation of government policies.",
+        "D": "formulating programmes for governmental bodies."
+      },
+      "answer": "B",
+      "solution": "Listening helps a leader understand followers' needs and make informed decisions."
+    },
+    {
+      "number": 34,
+      "prompt": "Which of the following factors is very necessary in the decisions making process toward community development?",
+      "options": {
+        "A": "The presence of assemblyman",
+        "B": "Participation of people",
+        "C": "Consideration of alternatives",
+        "D": "Informing the youth of resolutions taken"
+      },
+      "answer": "B",
+      "solution": "Participation ensures community needs and views are represented in development decisions."
+    },
+    {
+      "number": 35,
+      "prompt": "In Ghana, science and technology have contributed immensely to improvement in",
+      "options": {
+        "A": "foreign exchange earnings.",
+        "B": "rainfall patterns.",
+        "C": "the size of cultivable lands.",
+        "D": "transport and communication."
+      },
+      "answer": "D",
+      "solution": "Scientific and technological developments improve transport systems and communication tools."
+    },
+    {
+      "number": 36,
+      "prompt": "The falling standard in morals among the youth of Ghana can best be curtailed by",
+      "options": {
+        "A": "closing down all night clubs.",
+        "B": "joining peers for keep fit exercises.",
+        "C": "creating more guidance and counselling centres.",
+        "D": "banning social media use by children."
+      },
+      "answer": "C",
+      "solution": "Guidance and counselling help young people develop sound judgement and responsible behaviour."
+    },
+    {
+      "number": 37,
+      "prompt": "One reason for the institution of the New Partnership for Africa's Development (NEPAD) initiative is to",
+      "options": {
+        "A": "address the current challenges facing the continent.",
+        "B": "complement the efforts of the African Union.",
+        "C": "enhance the efficiency of labour in Africa.",
+        "D": "minimize domestic expenditure in African countries."
+      },
+      "answer": "A",
+      "solution": "NEPAD is a development initiative addressing Africa's development challenges."
+    },
+    {
+      "number": 38,
+      "prompt": "Marriage is encouraged in the traditional society because it",
+      "options": {
+        "A": "enables a person to gain societal status and respect.",
+        "B": "enables an individual to show his or her sexual powers.",
+        "C": "gives the man absolute access to his wife's resources.",
+        "D": "provides opportunity to have many children."
+      },
+      "answer": "A",
+      "solution": "In the traditional social context described, marriage is associated with recognised adult status and social respect."
+    },
+    {
+      "number": 39,
+      "prompt": "National symbols are important because they",
+      "options": {
+        "A": "complement the values of traditional symbols.",
+        "B": "enhance the norms of the society.",
+        "C": "promote allegiance towards the state.",
+        "D": "promote revenue generation."
+      },
+      "answer": "C",
+      "solution": "National symbols express shared identity and encourage loyalty to the state."
+    },
+    {
+      "number": 40,
+      "prompt": "Family planning policies are designed to",
+      "options": {
+        "A": "weaken some traditional beliefs.",
+        "B": "control population growth.",
+        "C": "cut down expenditure on education.",
+        "D": "reduce congestion in families."
+      },
+      "answer": "B",
+      "solution": "Family planning supports decisions about the timing and number of births and influences population growth."
+    },
+    {
+      "number": 41,
+      "prompt": "Which of the following measures must be adopted to protect the environment?",
+      "options": {
+        "A": "Afforestation",
+        "B": "Purification",
+        "C": "Space exploration",
+        "D": "Underground mining"
+      },
+      "answer": "A",
+      "solution": "Afforestation establishes trees, helping protect soils, habitats and environmental quality."
+    },
+    {
+      "number": 42,
+      "prompt": "One way by which education has greatly impacted positively on national development is by",
+      "options": {
+        "A": "adopting of local languages.",
+        "B": "ensuring importing of foreign foods.",
+        "C": "introduction of institution of marriage.",
+        "D": "tolerance of divergent views."
+      },
+      "answer": "D",
+      "solution": "Education can build understanding and tolerance, supporting peaceful cooperation in national development."
+    },
+    {
+      "number": 43,
+      "prompt": "The capability of man that distinguishes him from other creatures is the ability to",
+      "options": {
+        "A": "satisfy his hunger.",
+        "B": "reproduce young ones.",
+        "C": "control the environment.",
+        "D": "move from place to place."
+      },
+      "answer": "C",
+      "solution": "The intended contrast is humans' deliberate use of knowledge and technology to modify and manage their environment."
+    },
+    {
+      "number": 44,
+      "prompt": "In the traditional Ghanaian society, the greatest responsibility of a man is to",
+      "options": {
+        "A": "outdoor the child when the woman delivers.",
+        "B": "provide the material needs of the family.",
+        "C": "receive visitors and relatives.",
+        "D": "assign domestic chores of the family."
+      },
+      "answer": "B",
+      "solution": "The question uses the traditional role of providing for the family's material needs."
+    },
+    {
+      "number": 45,
+      "prompt": "One way of promoting national identity is by",
+      "options": {
+        "A": "providing avenues for social mobility.",
+        "B": "protecting the young generation.",
+        "C": "ensuring high living standards.",
+        "D": "maintaining a strong cultural heritage."
+      },
+      "answer": "D",
+      "solution": "Preserving shared cultural heritage strengthens a sense of national identity."
+    },
+    {
+      "number": 46,
+      "prompt": "The best way an entrepreneur can ensure the sustainability of a business is by",
+      "options": {
+        "A": "depending on bank loans.",
+        "B": "selling shares to the public.",
+        "C": "maintaining high quality products.",
+        "D": "searching for cheap labour."
+      },
+      "answer": "C",
+      "solution": "Consistent quality helps retain customers and sustain demand for the business's products."
+    },
+    {
+      "number": 47,
+      "prompt": "The capabilities, skills and technical knowledge of a country's population constitute its",
+      "options": {
+        "A": "capital resource.",
+        "B": "human resource.",
+        "C": "productive force.",
+        "D": "technical base."
+      },
+      "answer": "B",
+      "solution": "Human resources are the people and their knowledge, abilities and skills."
+    },
+    {
+      "number": 48,
+      "prompt": "Taboos in the traditional society are means of",
+      "options": {
+        "A": "serving the gods.",
+        "B": "honouring the ancestors.",
+        "C": "promoting religion.",
+        "D": "social control."
+      },
+      "answer": "D",
+      "solution": "Taboos regulate behaviour by defining prohibited actions and associated social consequences."
+    },
+    {
+      "number": 49,
+      "prompt": "Science and Technology promote development in Ghana through",
+      "options": {
+        "A": "low electricity consumption.",
+        "B": "supply of textbooks.",
+        "C": "automation of work place.",
+        "D": "international relations."
+      },
+      "answer": "C",
+      "solution": "Automation applies technology to tasks, improving efficiency and production."
+    },
+    {
+      "number": 50,
+      "prompt": "Engaging children in harmful economic activities is best described as",
+      "options": {
+        "A": "child abuse.",
+        "B": "child neglect.",
+        "C": "child labour.",
+        "D": "child delinquency."
+      },
+      "answer": "C",
+      "solution": "Child labour includes work harmful to children's health, development or education."
+    }
+  ]
+}

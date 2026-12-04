@@ -1,0 +1,25 @@
+{
+  "description": "Editable starter subjects. Replace each class list with the school's approved subjects; these are not a complete curriculum.",
+  "subjects": {
+    "mathematics": {"title": "Mathematics", "icon": "MA", "color": "#2563eb"},
+    "english": {"title": "English", "icon": "EN", "color": "#7c3aed"},
+    "science": {"title": "Science", "icon": "SC", "color": "#059669"},
+    "computing": {"title": "Computing", "icon": "CO", "color": "#0891b2"},
+    "social-studies": {"title": "Social Studies", "icon": "SS", "color": "#c2410c"},
+    "integrated-science": {"title": "Integrated Science", "icon": "IS", "color": "#059669"}
+  },
+  "classes": {
+    "basic-1": ["mathematics", "english", "science", "computing"],
+    "basic-2": ["mathematics", "english", "science", "computing"],
+    "basic-3": ["mathematics", "english", "science", "computing"],
+    "basic-4": ["mathematics", "english", "science", "computing", "social-studies"],
+    "basic-5": ["mathematics", "english", "science", "computing", "social-studies"],
+    "basic-6": ["mathematics", "english", "science", "computing", "social-studies"],
+    "basic-7": ["mathematics", "english", "science", "computing", "social-studies"],
+    "basic-8": ["mathematics", "english", "science", "computing", "social-studies"],
+    "basic-9": ["mathematics", "english", "science", "computing", "social-studies"],
+    "shs-1": ["mathematics", "english", "integrated-science", "social-studies"],
+    "shs-2": ["mathematics", "english", "integrated-science", "social-studies"],
+    "shs-3": ["mathematics", "english", "integrated-science", "social-studies"]
+  }
+}

@@ -1,0 +1,5 @@
+.library-resource-pdf-cover{display:grid;place-items:center;overflow:hidden;background:#e8eef8;color:#516580;font-size:.78rem}
+.library-resource-pdf-cover canvas{display:block;width:100%;height:100%;object-fit:cover;background:#fff}
+.resource-pdf-thumbnail{overflow:hidden;padding:0!important;background:#e8eef8!important;color:#516580!important}
+.resource-pdf-thumbnail canvas{display:block;width:100%;height:100%;object-fit:cover;background:#fff}
+html.dark .library-resource-pdf-cover,html.dark .resource-pdf-thumbnail{background:#0d203d;color:#a9bad7}

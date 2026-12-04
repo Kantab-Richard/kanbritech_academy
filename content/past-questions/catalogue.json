@@ -1,0 +1,612 @@
+{
+  "exams": {
+    "bece": {
+      "title": "BECE",
+      "subjects": {
+        "english": {
+          "title": "English Language",
+          "icon": "EN",
+          "color": "#7c3aed",
+          "years": {},
+          "group": "Core Subjects"
+        },
+        "mathematics": {
+          "title": "Mathematics",
+          "icon": "MA",
+          "color": "#2563eb",
+          "years": {},
+          "group": "Core Subjects"
+        },
+        "science": {
+          "title": "General Science",
+          "icon": "SC",
+          "color": "#059669",
+          "years": {},
+          "group": "Core Subjects"
+        },
+        "social-studies": {
+          "title": "Social Studies",
+          "icon": "SS",
+          "color": "#c2410c",
+          "years": {},
+          "group": "Core Subjects"
+        },
+        "religious-and-moral-education": {
+          "years": {},
+          "title": "Religious and Moral Education (RME)",
+          "icon": "RM",
+          "color": "#9333ea",
+          "group": "Core Subjects"
+        },
+        "career-technology": {
+          "years": {},
+          "title": "Career Technology",
+          "icon": "CT",
+          "color": "#0369a1",
+          "group": "Core Subjects"
+        },
+        "creative-arts-and-design": {
+          "years": {},
+          "title": "Creative Arts and Design",
+          "icon": "CA",
+          "color": "#db2777",
+          "group": "Core Subjects"
+        },
+        "akuapem-twi": {
+          "years": {},
+          "title": "Akuapem Twi",
+          "icon": "AT",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "asante-twi": {
+          "years": {},
+          "title": "Asante Twi",
+          "icon": "AS",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "dagaare": {
+          "years": {},
+          "title": "Dagaare",
+          "icon": "DG",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "dagbani": {
+          "years": {},
+          "title": "Dagbani",
+          "icon": "DB",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "dangme": {
+          "years": {},
+          "title": "Dangme",
+          "icon": "DN",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "ewe": {
+          "years": {},
+          "title": "Ewe",
+          "icon": "EW",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "fante": {
+          "years": {},
+          "title": "Fante",
+          "icon": "FA",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "ga": {
+          "years": {},
+          "title": "Ga",
+          "icon": "GA",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "gonja": {
+          "years": {},
+          "title": "Gonja",
+          "icon": "GO",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "kasem": {
+          "years": {},
+          "title": "Kasem",
+          "icon": "KA",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "nzema": {
+          "years": {},
+          "title": "Nzema",
+          "icon": "NZ",
+          "color": "#0f766e",
+          "group": "Ghanaian Languages"
+        },
+        "computing": {
+          "title": "Computing",
+          "icon": "CO",
+          "color": "#0891b2",
+          "years": {},
+          "group": "Optional Subjects"
+        },
+        "french": {
+          "years": {},
+          "title": "French",
+          "icon": "FR",
+          "color": "#4f46e5",
+          "group": "Optional Subjects"
+        },
+        "arabic": {
+          "years": {},
+          "title": "Arabic",
+          "icon": "AR",
+          "color": "#b45309",
+          "group": "Optional Subjects"
+        }
+      }
+    },
+    "waec": {
+      "title": "WAEC",
+      "subjects": {
+        "english": {
+          "title": "English Language",
+          "icon": "EN",
+          "color": "#2563eb",
+          "years": {
+            "2026": {
+              "objectives": {
+                "questions_file": "waec/english/2026/objectives.json"
+              }
+            }
+          },
+          "group": "Core Subjects"
+        },
+        "mathematics": {
+          "title": "Mathematics (Core)",
+          "icon": "MC",
+          "color": "#2563eb",
+          "years": {
+            "2025": {
+              "objectives": {
+                "questions_file": "waec/mathematics/2025/objectives.json"
+              },
+              "theory": {
+                "questions_file": "waec/mathematics/2025/theory.json"
+              }
+            },
+            "2026": {
+              "objectives": {
+                "questions_file": "waec/mathematics/2026/objectives.json"
+              }
+            }
+          },
+          "group": "Core Subjects"
+        },
+        "integrated-science": {
+          "title": "Integrated Science",
+          "icon": "IS",
+          "color": "#2563eb",
+          "years": {},
+          "group": "Core Subjects"
+        },
+        "social-studies": {
+          "title": "Social Studies",
+          "icon": "SS",
+          "color": "#2563eb",
+          "years": {
+            "2026": {
+              "objectives": {
+                "questions_file": "waec/social-studies/2026/objectives.json"
+              }
+            }
+          },
+          "group": "Core Subjects"
+        },
+        "elective-mathematics": {
+          "years": {},
+          "title": "Elective Mathematics",
+          "icon": "EM",
+          "color": "#059669",
+          "group": "Science"
+        },
+        "physics": {
+          "years": {
+            "2026": {
+              "objectives": {
+                "questions_file": "waec/physics/2026/objectives.json"
+              },
+              "theory": {
+                "questions_file": "waec/physics/2026/theory.json"
+              }
+            }
+          },
+          "title": "Physics",
+          "icon": "PH",
+          "color": "#059669",
+          "group": "Science"
+        },
+        "chemistry": {
+          "years": {
+            "2026": {
+              "objectives": {
+                "questions_file": "waec/chemistry/2026/objectives.json"
+              },
+              "theory": {
+                "questions_file": "waec/chemistry/2026/theory.json"
+              }
+            }
+          },
+          "title": "Chemistry",
+          "icon": "CH",
+          "color": "#059669",
+          "group": "Science"
+        },
+        "biology": {
+          "years": {},
+          "title": "Biology",
+          "icon": "BI",
+          "color": "#059669",
+          "group": "Science"
+        },
+        "agricultural-science": {
+          "years": {},
+          "title": "Agricultural Science",
+          "icon": "AG",
+          "color": "#059669",
+          "group": "Science"
+        },
+        "business-management": {
+          "years": {},
+          "title": "Business Management",
+          "icon": "BM",
+          "color": "#c2410c",
+          "group": "Business / Commercial"
+        },
+        "financial-accounting": {
+          "years": {},
+          "title": "Financial Accounting",
+          "icon": "FA",
+          "color": "#c2410c",
+          "group": "Business / Commercial"
+        },
+        "cost-accounting": {
+          "years": {},
+          "title": "Cost Accounting",
+          "icon": "CA",
+          "color": "#c2410c",
+          "group": "Business / Commercial"
+        },
+        "economics": {
+          "years": {},
+          "title": "Economics",
+          "icon": "EC",
+          "color": "#c2410c",
+          "group": "Business / Commercial"
+        },
+        "principles-of-commerce": {
+          "years": {},
+          "title": "Principles of Commerce",
+          "icon": "PC",
+          "color": "#c2410c",
+          "group": "Business / Commercial"
+        },
+        "typewriting": {
+          "years": {},
+          "title": "Typewriting",
+          "icon": "TY",
+          "color": "#c2410c",
+          "group": "Business / Commercial"
+        },
+        "shorthand": {
+          "years": {},
+          "title": "Shorthand",
+          "icon": "SH",
+          "color": "#c2410c",
+          "group": "Business / Commercial"
+        },
+        "geography": {
+          "years": {},
+          "title": "Geography",
+          "icon": "GE",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "government": {
+          "years": {},
+          "title": "Government",
+          "icon": "GO",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "history": {
+          "years": {},
+          "title": "History",
+          "icon": "HI",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "literature-in-english": {
+          "years": {},
+          "title": "Literature-in-English",
+          "icon": "LI",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "christian-religious-studies": {
+          "years": {},
+          "title": "Christian Religious Studies (CRS)",
+          "icon": "CR",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "islamic-studies": {
+          "years": {},
+          "title": "Islamic Studies (IRS)",
+          "icon": "IR",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "french": {
+          "years": {},
+          "title": "French",
+          "icon": "FR",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "arabic": {
+          "years": {},
+          "title": "Arabic",
+          "icon": "AR",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "twi": {
+          "years": {},
+          "title": "Twi",
+          "icon": "TW",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "ewe": {
+          "years": {},
+          "title": "Ewe",
+          "icon": "EW",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "ga": {
+          "years": {},
+          "title": "Ga",
+          "icon": "GA",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "fante": {
+          "years": {},
+          "title": "Fante",
+          "icon": "FT",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "dagbani": {
+          "years": {},
+          "title": "Dagbani",
+          "icon": "DA",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "dangme": {
+          "years": {},
+          "title": "Dangme",
+          "icon": "DN",
+          "color": "#7c3aed",
+          "group": "General Arts / Humanities"
+        },
+        "general-knowledge-in-art": {
+          "years": {},
+          "title": "General Knowledge in Art (GKA)",
+          "icon": "GK",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "graphic-design": {
+          "years": {},
+          "title": "Graphic Design",
+          "icon": "GD",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "painting": {
+          "years": {},
+          "title": "Painting",
+          "icon": "PA",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "sculpture": {
+          "years": {},
+          "title": "Sculpture",
+          "icon": "SC",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "textiles": {
+          "years": {},
+          "title": "Textiles",
+          "icon": "TX",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "basketry": {
+          "years": {},
+          "title": "Basketry",
+          "icon": "BA",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "jewellery": {
+          "years": {},
+          "title": "Jewellery",
+          "icon": "JE",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "ceramics": {
+          "years": {},
+          "title": "Ceramics",
+          "icon": "CE",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "leatherwork": {
+          "years": {},
+          "title": "Leatherwork",
+          "icon": "LE",
+          "color": "#db2777",
+          "group": "Visual Arts"
+        },
+        "management-in-living": {
+          "years": {},
+          "title": "Management in Living",
+          "icon": "ML",
+          "color": "#b45309",
+          "group": "Home Economics"
+        },
+        "foods-and-nutrition": {
+          "years": {},
+          "title": "Foods and Nutrition",
+          "icon": "FN",
+          "color": "#b45309",
+          "group": "Home Economics"
+        },
+        "clothing-and-textiles": {
+          "years": {},
+          "title": "Clothing and Textiles",
+          "icon": "CL",
+          "color": "#b45309",
+          "group": "Home Economics"
+        },
+        "technical-drawing": {
+          "years": {},
+          "title": "Technical Drawing",
+          "icon": "TD",
+          "color": "#0369a1",
+          "group": "Technical / Engineering"
+        },
+        "building-construction": {
+          "years": {},
+          "title": "Building Construction",
+          "icon": "BC",
+          "color": "#0369a1",
+          "group": "Technical / Engineering"
+        },
+        "auto-mechanics": {
+          "years": {},
+          "title": "Auto Mechanics",
+          "icon": "AM",
+          "color": "#0369a1",
+          "group": "Technical / Engineering"
+        },
+        "applied-electricity": {
+          "years": {},
+          "title": "Applied Electricity",
+          "icon": "AE",
+          "color": "#0369a1",
+          "group": "Technical / Engineering"
+        },
+        "electronics": {
+          "years": {},
+          "title": "Electronics",
+          "icon": "EL",
+          "color": "#0369a1",
+          "group": "Technical / Engineering"
+        },
+        "metalwork": {
+          "years": {},
+          "title": "Metalwork",
+          "icon": "ME",
+          "color": "#0369a1",
+          "group": "Technical / Engineering"
+        },
+        "woodwork": {
+          "years": {},
+          "title": "Woodwork",
+          "icon": "WO",
+          "color": "#0369a1",
+          "group": "Technical / Engineering"
+        },
+        "ict": {
+          "years": {},
+          "title": "Information and Communication Technology (ICT)",
+          "icon": "IT",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        },
+        "data-processing": {
+          "years": {},
+          "title": "Data Processing",
+          "icon": "DP",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        },
+        "animal-husbandry": {
+          "years": {},
+          "title": "Animal Husbandry",
+          "icon": "AH",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        },
+        "fisheries": {
+          "years": {},
+          "title": "Fisheries",
+          "icon": "FI",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        },
+        "forestry": {
+          "years": {},
+          "title": "Forestry",
+          "icon": "FO",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        },
+        "catering-craft-practice": {
+          "years": {},
+          "title": "Catering Craft Practice",
+          "icon": "CC",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        },
+        "garment-making": {
+          "years": {},
+          "title": "Garment Making",
+          "icon": "GM",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        },
+        "cosmetology": {
+          "years": {},
+          "title": "Cosmetology",
+          "icon": "CS",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        },
+        "hair-styling": {
+          "years": {},
+          "title": "Hair Styling",
+          "icon": "HS",
+          "color": "#0f766e",
+          "group": "Trade / Entrepreneurship"
+        }
+      }
+    }
+  },
+  "description": "Add real past-question papers here. Empty years and draft papers do not appear in the menus."
+}

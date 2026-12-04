@@ -1,0 +1,9 @@
+<label for="source">HTML source</label><br>
+<textarea id="source" rows="8" style="width: 100%; box-sizing: border-box;">&lt;h1&gt;My first page&lt;/h1&gt;
+&lt;p&gt;Change this paragraph.&lt;/p&gt;</textarea><br>
+<button type="button" id="run">Run HTML</button>
+<iframe id="preview" title="Your HTML result" sandbox style="width: 100%; min-height: 180px; border: 1px solid #64748b;"></iframe>
+<script>
+const run = () => { document.querySelector("#preview").srcdoc = document.querySelector("#source").value; };
+document.querySelector("#run").addEventListener("click", run); run();
+</script>

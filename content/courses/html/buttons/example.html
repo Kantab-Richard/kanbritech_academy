@@ -1,0 +1,7 @@
+<button type="button" id="greet">Say hello</button>
+<p id="greeting" role="status"></p>
+<script>
+document.querySelector("#greet").addEventListener("click", () => {
+  document.querySelector("#greeting").textContent = "Hello, learner!";
+});
+</script>

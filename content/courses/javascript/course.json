@@ -1,0 +1,71 @@
+{
+  "title": "JAVASCRIPT",
+  "slug": "javascript",
+  "icon": "JS",
+  "color": "from-yellow-400 to-amber-500",
+  "category": "Frontend",
+  "description": "Make pages interactive with events, logic, data, and browser APIs.",
+  "estimated_hours": 18,
+  "difficulty": "Intermediate",
+  "position": 3,
+  "sections": [
+    {
+      "title": "JavaScript Basics",
+      "slug": "javascript-basics",
+      "description": "Start with variables, functions, events, and DOM updates.",
+      "position": 1,
+      "topics": [
+        {
+          "title": "Introduction to JavaScript",
+          "slug": "introduction",
+          "summary": "Learn what JavaScript does in the browser.",
+          "position": 1,
+          "lesson": "01-introduction/lesson.php",
+          "html": "01-introduction/example.html",
+          "css": "01-introduction/example.css",
+          "js": "01-introduction/example.js"
+        },
+        {
+          "title": "Variables and Types",
+          "slug": "variables-and-types",
+          "summary": "Store values, read basic data types, and reason about changing data.",
+          "position": 2,
+          "lesson": "02-variables-and-types/lesson.php",
+          "html": "02-variables-and-types/example.html",
+          "css": "02-variables-and-types/example.css",
+          "js": "02-variables-and-types/example.js"
+        },
+        {
+          "title": "Functions",
+          "slug": "functions",
+          "summary": "Group reusable logic with parameters, return values, and clear names.",
+          "position": 3,
+          "lesson": "03-functions/lesson.php",
+          "html": "03-functions/example.html",
+          "css": "03-functions/example.css",
+          "js": "03-functions/example.js"
+        },
+        {
+          "title": "DOM Events",
+          "slug": "dom-events",
+          "summary": "Respond to clicks, input, and page actions with event listeners.",
+          "position": 4,
+          "lesson": "04-dom-events/lesson.php",
+          "html": "04-dom-events/example.html",
+          "css": "04-dom-events/example.css",
+          "js": "04-dom-events/example.js"
+        },
+        {
+          "title": "Arrays and Objects",
+          "slug": "arrays-and-objects",
+          "summary": "Organize lists and structured records for real application data.",
+          "position": 5,
+          "lesson": "05-arrays-and-objects/lesson.php",
+          "html": "05-arrays-and-objects/example.html",
+          "css": "05-arrays-and-objects/example.css",
+          "js": "05-arrays-and-objects/example.js"
+        }
+      ]
+    }
+  ]
+}

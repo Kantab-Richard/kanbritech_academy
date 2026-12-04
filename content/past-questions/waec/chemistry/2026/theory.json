@@ -1,0 +1,353 @@
+{
+  "title": "WASSCE 2026 Chemistry - Theory",
+  "instructions": "Answer four questions in all: Question 1 in Section A and three questions from Section B. All questions carry equal marks. Credit will be given for clarity of expression and orderly presentation of material.",
+  "source_note": "All five essay questions, their subparts and the thermochemical data table are included from the supplied booklet. No official marking scheme was supplied.",
+  "sections": {
+    "A": {
+      "instructions": "Answer all the questions in this section."
+    },
+    "B": {
+      "instructions": "Answer three questions only from this section."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "",
+      "note": "The printed unit dm⁻³ for R in 1(f) is retained. The gas constant conventionally uses volume in the numerator (dm³).",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "State Hund's rule of maximum multiplicity. [2 marks]"
+        },
+        {
+          "label": "(b)",
+          "text": "State the type of bond that exists in each of the following compounds: [2 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "CaO"
+            },
+            {
+              "label": "(ii)",
+              "text": "H₂S"
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Name three gases that could cause acid rain. [3 marks]"
+        },
+        {
+          "label": "(d)",
+          "text": "Give two examples of an inert electrode. [2 marks]"
+        },
+        {
+          "label": "(e)",
+          "text": "Write the electron configuration of the ion ₁₅Z³⁻. [2 marks]"
+        },
+        {
+          "label": "(f)",
+          "text": "If 2.3 g of gas X occupies a volume of 640 cm³ at 25 °C and a pressure of 2 atm, calculate the molar mass of the gas. [R = 0.082 atm dm⁻³ mol⁻¹ K⁻¹] [4 marks]"
+        },
+        {
+          "label": "(g)",
+          "text": "Write the structural formulae of two possible isomers of pentane. [2 marks]"
+        },
+        {
+          "label": "(h)",
+          "text": "State three observed phenomena that support the statement 'matter is particulate'. [3 marks]"
+        },
+        {
+          "label": "(i)",
+          "text": "List three factors that influence the type of bond formed between two atoms. [3 marks]"
+        },
+        {
+          "label": "(j)",
+          "text": "Define atomic mass unit. [2 marks]"
+        }
+      ],
+      "section": "A"
+    },
+    {
+      "number": 2,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Hydroxides are compounds that could be represented as X–O–H, where X is an atom or group of bonded atoms. [6 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Write equations to show two types of dissociations that hydroxides could undergo in aqueous solution."
+            },
+            {
+              "label": "(ii)",
+              "text": "Classify the dissociations in (i) as acidic or basic."
+            },
+            {
+              "label": "(iii)",
+              "text": "Write an equation to show how amphoteric hydroxides dissociate in water."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "[9 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Write equations to show how metallic sodium reacts when exposed to the atmosphere."
+            },
+            {
+              "label": "(ii)",
+              "text": "Would aluminium undergo all the reactions of sodium stated in (i)?"
+            },
+            {
+              "label": "(iii)",
+              "text": "Explain briefly the answer given in (ii)."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "State the reagents and conditions for the following conversions: [6 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "C₆H₆ → C₆H₅Cl"
+            },
+            {
+              "label": "(ii)",
+              "text": "C₆H₆ → C₆H₁₂"
+            },
+            {
+              "label": "(iii)",
+              "text": "C₆H₆ → C₆H₆Cl₆"
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "text": "Write a balanced chemical equation for the reaction in (c)(i). [2 marks]"
+        },
+        {
+          "label": "(e)",
+          "text": "State the compound responsible for each of the following observations: [2 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "There is effervescence when saturated NaHCO₃₍aq₎ is added to alkanoic acid;"
+            },
+            {
+              "label": "(ii)",
+              "text": "A brick-red precipitate is formed when CH₃C≡CH is reacted with ammoniacal CuCl₂."
+            }
+          ]
+        }
+      ],
+      "section": "B"
+    },
+    {
+      "number": 3,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write balanced chemical equations to show how each of the following compounds is affected by heat: [5 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Na₂CO₃"
+            },
+            {
+              "label": "(ii)",
+              "text": "KNO₃"
+            },
+            {
+              "label": "(iii)",
+              "text": "Ca(NO₃)₂"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Consider the following classes of solids: covalent solids; metallic solids; ionic solids. For each type of solid, state the: [6 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "units at the lattice sites;"
+            },
+            {
+              "label": "(ii)",
+              "text": "forces that hold the units together."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "[8 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Chemical species may be represented as: \\sup{a}\\sub{b}X, X\\sup{c}, X\\sub{d}. State what each of the symbols represent."
+            },
+            {
+              "label": "(ii)",
+              "text": "The molar mass of Na is 23 g mol⁻¹. Calculate the mass of one atom of Na. [Nₐ = 6.02 × 10²³ mol⁻¹]"
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "text": "Classify each of the following hydrocarbons as alkanes, alkenes or alkynes: [4 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "C₁₂H₂₄"
+            },
+            {
+              "label": "(ii)",
+              "text": "C₁₆H₃₄"
+            },
+            {
+              "label": "(iii)",
+              "text": "C₈H₁₄"
+            },
+            {
+              "label": "(iv)",
+              "text": "C₁₄H₂₆"
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "text": "For the reaction 2A₍g₎ + B₍g₎ ⇌ A₂B₍g₎; ΔH > 0, state two conditions that would favour high yield of A₂B₍g₎. [2 marks]"
+        }
+      ],
+      "section": "B"
+    },
+    {
+      "number": 4,
+      "prompt": "",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "[15 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "If one mole of ethanoic acid was heated with one mole of ethanol at 50 °C until equilibrium was established, and 0.667 mol of ethyl ethanoate was produced at equilibrium, determine the equilibrium constant for the reaction at 50 °C."
+            },
+            {
+              "label": "(ii)",
+              "text": "What quantity of ethyl ethanoate would be obtained if 1.5 mol of ethanoic acid and 2.0 mol of ethanol were heated at the same temperature?"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Elements P and Q have atomic numbers 16 and 12 respectively. [4 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Write the chemical formula of the compound formed between P and Q."
+            },
+            {
+              "label": "(ii)",
+              "text": "State three properties of the compound formed in (i)."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "The relative rate of diffusion of two gases is 4:1. If the lighter gas is hydrogen, calculate the molar mass of the other gas. [H = 1.0] [3 marks]"
+        },
+        {
+          "label": "(d)",
+          "text": "Describe briefly the movement of the particles in each of the three physical states of matter. [3 marks]"
+        }
+      ],
+      "section": "B"
+    },
+    {
+      "number": 5,
+      "prompt": "Consider the data given below:",
+      "table": {
+        "headers": [
+          "Reaction",
+          "ΔH / kJ mol⁻¹"
+        ],
+        "rows": [
+          [
+            "Na₍s₎ + ½Cl₂₍g₎ → NaCl₍s₎",
+            "−410"
+          ],
+          [
+            "Na₍s₎ → Na₍g₎",
+            "+108"
+          ],
+          [
+            "½Cl₂₍g₎ → Cl₍g₎",
+            "+121"
+          ],
+          [
+            "Na₍g₎ → Na⁺₍g₎ + e⁻",
+            "+501"
+          ],
+          [
+            "Cl₍g₎ + e⁻ → Cl⁻₍g₎",
+            "−363"
+          ]
+        ]
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "[15 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Select from the data given, a reaction with a ΔH value representing each of the following energy changes: (α) heat of formation; (β) atomization energy; (γ) sublimation energy."
+            },
+            {
+              "label": "(ii)",
+              "text": "Draw a Born–Haber cycle for the formation of sodium chloride."
+            },
+            {
+              "label": "(iii)",
+              "text": "Using the diagram in (ii) and the given ΔH values, calculate the lattice energy of sodium chloride."
+            },
+            {
+              "label": "(iv)",
+              "text": "Name the law applied in (iii)."
+            },
+            {
+              "label": "(v)",
+              "text": "State the law named in (iv)."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "[6 marks]",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "Explain briefly why in an atom, the main shell with n = 2 can accommodate a maximum of eight electrons."
+            },
+            {
+              "label": "(ii)",
+              "text": "State the shape of an atomic orbital with the subsidiary quantum number: (α) l = 0; (β) l = 1."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Select the acid-base conjugate pairs from the following species: H₂O; HCO₃⁻; NH₄⁺; CO₃²⁻; OH⁻; NH₃; H₃O⁺. [4 marks]"
+        }
+      ],
+      "section": "B"
+    }
+  ]
+}
