@@ -4,7 +4,6 @@
     <div class="exam-paper-introduction">
         <p><strong><?= count($questionPaper['questions']); ?> questions</strong></p>
         <?php if (!empty($questionPaper['instructions'])): ?><p><?= kb_exam_inline($questionPaper['instructions']); ?></p><?php endif; ?>
-        <?php if (!empty($questionPaper['source_note'])): ?><p class="exam-import-note"><?= $escape($questionPaper['source_note']); ?></p><?php endif; ?>
     </div>
     <nav class="exam-question-index" aria-label="Jump to question">
         <?php foreach ($questionPaper['questions'] as $question): ?><a href="#question-<?= $question['number']; ?>" aria-label="Question <?= $question['number']; ?>"><?= $question['number']; ?></a><?php endforeach; ?>
@@ -72,7 +71,7 @@
         </div>
     <?php endforeach; ?>
     <div class="exam-paper-footer">
-        <?php if ($isObjectivePaper && (!empty($questionPaper['instructions']) || !empty($questionPaper['source_note']))): ?><details class="exam-paper-information"><summary>Paper information · <?= count($questionPaper['questions']); ?> questions</summary><?php if (!empty($questionPaper['instructions'])): ?><p><?= kb_exam_inline((string) $questionPaper['instructions']); ?></p><?php endif; ?><?php if (!empty($questionPaper['source_note'])): ?><p><?= $escape((string) $questionPaper['source_note']); ?></p><?php endif; ?></details><?php endif; ?>
+        <?php if ($isObjectivePaper && !empty($questionPaper['instructions'])): ?><details class="exam-paper-information"><summary>Paper information · <?= count($questionPaper['questions']); ?> questions</summary><p><?= kb_exam_inline((string) $questionPaper['instructions']); ?></p></details><?php endif; ?>
         <nav class="exam-step-navigation" data-exam-step-navigation aria-label="Question navigation" hidden>
             <p data-exam-progress aria-live="polite">Question 1 of <?= count($questionPaper['questions']); ?></p>
             <div>
