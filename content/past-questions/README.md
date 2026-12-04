@@ -11,14 +11,28 @@ exam's subject directory. Groups organise browsing; they do not enforce
 registration requirements or programme combinations.
 
 Inside an exam's `subjects`, each subject defines `title`, `icon`, `color`, and
-`years`. Add a year under `years`, with `objectives` and `theory` papers:
+`years`. Papers are grouped by year and version, so School and Private papers
+can coexist for the same subject, year, and paper type:
 
 ```json
 "2023": {
-  "objectives": {"file": "bece/mathematics/2023/objectives.txt"},
-  "theory": {"file": "bece/mathematics/2023/theory.txt"}
+  "school": {
+    "objectives": {"file": "waec/mathematics/2023/school/objectives.txt"},
+    "theory": {"file": "waec/mathematics/2023/school/theory.txt"}
+  },
+  "private": {
+    "objectives": {"file": "waec/mathematics/2023/private/objectives.txt"},
+    "theory": {"file": "waec/mathematics/2023/private/theory.txt"}
+  }
 }
 ```
+
+The learner page labels each version as, for example, “2026 School” or
+“2026 Private.” Existing papers without a separate version entry are treated
+as School papers. The admin paper editor requires a School or Private choice
+and allows both versions to use the same year and Objectives/Theory type.
+When editing an existing paper, changing the version reclassifies it while
+retaining its questions and file.
 
 Create the referenced text files underneath this folder and put the actual
 questions, options, and instructions in them. Paths are relative to this

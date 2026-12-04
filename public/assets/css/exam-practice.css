@@ -2,6 +2,11 @@
 .school-subject-learning .kb-course-lesson:has(.exam-structured-paper) h1 { font-size: 1.5rem; margin: 0.5rem 0; }
 .school-subject-learning .kb-course-lesson:has(.exam-structured-paper) .school-breadcrumb { margin-bottom: 1rem; }
 .school-subject-learning .kb-course-lesson:has(.exam-structured-paper) .exam-paper-tabs { margin-bottom: 1.25rem; }
+.exam-version-label{display:inline-flex;align-items:center;width:fit-content;margin:.2rem 0 1rem;padding:.35rem .7rem;border:1px solid color-mix(in srgb,var(--blue-2) 42%,var(--line));border-radius:999px;background:color-mix(in srgb,var(--blue-2) 10%,var(--surface));color:var(--blue-2);font:700 .9rem/1.35 Arial,sans-serif}
+.exam-version-tabs{display:flex;flex-wrap:wrap;gap:.55rem;margin:.1rem 0 1rem}
+.exam-version-tabs a{padding:.45rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font:600 .85rem/1.3 Arial,sans-serif;text-decoration:none}
+.exam-version-tabs a[aria-current=page]{border-color:var(--blue-2);background:var(--blue-2);color:#fff}
+.exam-version-tabs a:focus-visible{outline:2px solid var(--blue-2);outline-offset:2px}
 .exam-structured-paper { color: var(--text); font: 16px/1.5 "Times New Roman", Times, serif; }
 .exam-paper-format-title { text-align: center; font: bold 16px/1.4 "Times New Roman", Times, serif; margin: 0 0 1rem; }
 .exam-question { display: grid; grid-template-columns: 32px minmax(0,1fr); align-items: start; gap: 12px; padding: 0; margin: 0 0 12px; border: 0; }

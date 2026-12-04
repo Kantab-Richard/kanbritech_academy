@@ -87,10 +87,20 @@ function kb_education_validate(string $relative, string $text): void
                 if (!is_array($subject) || empty($subject['title'])) throw new InvalidArgumentException('Each exam subject requires a title.');
                 foreach ($subject['years'] ?? [] as $papers) {
                     if (!is_array($papers)) throw new InvalidArgumentException('Year papers must be a collection.');
-                    foreach ($papers as $paper) {
+                    foreach (array_keys($papers) as $paperGroup) if (!in_array($paperGroup, ['school', 'private', 'unspecified', 'objectives', 'theory'], true)) throw new InvalidArgumentException('Use the School or Private version for year papers.');
+                    $paperGroups = [];
+                    foreach (['school', 'private', 'unspecified'] as $version) {
+                        if (isset($papers[$version])) {
+                            if (!is_array($papers[$version])) throw new InvalidArgumentException('Paper version groups must be collections.');
+                            $paperGroups[] = $papers[$version];
+                        }
+                    }
+                    if (isset($papers['objectives']) || isset($papers['theory'])) $paperGroups[] = array_intersect_key($papers, ['objectives' => true, 'theory' => true]);
+                    foreach ($paperGroups as $paperGroup) foreach ($paperGroup as $paper) {
                         if (!is_array($paper)) throw new InvalidArgumentException('Each paper must be an object.');
-                        foreach (['questions_file', 'file'] as $field) {
-                            if (isset($paper[$field])) kb_education_file('past-questions/' . $paper[$field]);
+                        foreach (['questions_file', 'file'] as $field) if (isset($paper[$field])) {
+                            if (!is_string($paper[$field]) || str_contains($paper[$field], '..') || str_contains($paper[$field], '\\')) throw new InvalidArgumentException('Paper file paths must be safe relative paths.');
+                            kb_education_file('past-questions/' . $paper[$field]);
                         }
                     }
                 }

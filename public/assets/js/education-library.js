@@ -44,6 +44,7 @@
   const paperForm = document.querySelector('#new-paper-form');
   const paperExam = document.querySelector('#new-paper-exam');
   const paperSubject = document.querySelector('#new-paper-subject');
+  const paperVersion = document.querySelector('#new-paper-version');
   const paperType = document.querySelector('#new-paper-type');
   const existingPaperSelect = document.querySelector('#new-paper-existing');
   const questionList = document.querySelector('#new-paper-questions');
@@ -79,8 +80,9 @@
     const number = questionList.children.length + 1;
     const card = document.createElement('fieldset');
     card.className = 'new-paper-question';
+    card.dataset.originalQuestion = JSON.stringify(initial);
     const legend = document.createElement('legend');
-    legend.textContent = `Question ${number}`;
+    legend.textContent = `Question ${initial.number || number}`;
     const remove = document.createElement('button');
     remove.type = 'button'; remove.className = 'new-paper-remove'; remove.textContent = 'Remove';
     remove.addEventListener('click', () => { card.remove(); questionList.querySelectorAll('.new-paper-question legend').forEach((item, index) => { item.textContent = `Question ${index + 1}`; }); });
@@ -131,15 +133,21 @@
     card.append(diagram); questionList.append(card); refreshQuestionModes();
   };
 
-  const collectPaperQuestions = () => [...questionList.querySelectorAll('.new-paper-question')].map(card => {
+  const collectPaperQuestions = () => [...questionList.querySelectorAll('.new-paper-question')].map((card, index) => {
     const value = key => card.querySelector(`[data-question-field="${key}"]`)?.value.trim() || '';
-    const item = { prompt: value('prompt'), solution: value('solution') };
+    let original = {};
+    try { original = JSON.parse(card.dataset.originalQuestion || '{}'); } catch {}
+    const item = { ...original, number: Number.isInteger(original.number) ? original.number : index + 1, prompt: value('prompt'), solution: value('solution') };
     const diagramSrc = value('diagram-src');
     if (diagramSrc) item.diagram = { src: diagramSrc, alt: value('diagram-alt') };
+    else delete item.diagram;
     if (paperType.value === 'objectives') {
       item.options = Object.fromEntries(['A', 'B', 'C', 'D'].map(letter => [letter, value(`option-${letter}`)]).filter(([, option]) => option));
       item.answer = value('answer');
-    } else item.answer = value('theory-answer');
+    } else {
+      delete item.options;
+      item.answer = value('theory-answer');
+    }
     return item;
   });
 
@@ -148,6 +156,7 @@
     const warnings = [];
     if (!paperExam.value) errors.push('Choose an exam.');
     if (!paperSubject.value) errors.push('Choose a subject.');
+    if (!paperVersion.value) errors.push('Choose School or Private.');
     if (!/^\d{4}$/.test(paperForm.elements.year.value)) errors.push('Enter a four-digit year.');
     if (questions.length === 0) errors.push('Add at least one question.');
     questions.forEach((question, index) => {
@@ -180,7 +189,8 @@
     previewContent.replaceChildren();
     const examTitle = examsBySlug.get(paperExam.value)?.title || 'Exam';
     const subjectTitle = paperSubject.selectedOptions[0]?.textContent || 'Subject';
-    appendText(previewContent, 'p', `${examTitle} · ${subjectTitle} · ${paperForm.elements.year.value || 'Year'} · ${paperType.value === 'objectives' ? 'Objectives' : 'Theory'}`, 'paper-preview-kicker');
+    const versionLabel = paperVersion.value === 'private' ? 'Private' : 'School';
+    appendText(previewContent, 'p', `${examTitle} · ${subjectTitle} · ${paperForm.elements.year.value || 'Year'} ${versionLabel} · ${paperType.value === 'objectives' ? 'Objectives' : 'Theory'}`, 'paper-preview-kicker');
     appendText(previewContent, 'h3', `${questions.length} ${questions.length === 1 ? 'question' : 'questions'}`);
     if (paperForm.elements.instructions.value.trim()) appendText(previewContent, 'p', paperForm.elements.instructions.value.trim(), 'paper-preview-instructions');
     if (errors.length || warnings.length) {
@@ -233,7 +243,7 @@
   previewDialog.addEventListener('click', event => { if (event.target === previewDialog) previewDialog.close(); });
   const resetPaperForm = () => {
     paperForm.reset(); paperForm.elements.edit_file.value = ''; existingPaperSelect.value = '';
-    paperExam.value = ''; populateSubjects(); paperType.value = 'objectives';
+    paperExam.value = ''; populateSubjects(); paperVersion.value = ''; paperType.value = 'objectives';
     paperForm.querySelector('[name="status"]').value = 'draft';
     paperPanelSummary.textContent = 'New past paper'; createPaperButton.textContent = 'Create past paper';
     questionList.replaceChildren(); addQuestion(); refreshQuestionModes();
@@ -242,11 +252,12 @@
     const paper = availablePapers.find(item => item.file === existingPaperSelect.value);
     if (!paper) { resetPaperForm(); return; }
     paperExam.value = paper.exam; populateSubjects(); paperSubject.value = paper.subject;
-    paperForm.elements.year.value = paper.year; paperType.value = paper.type;
+    paperForm.elements.year.value = paper.year; paperVersion.value = paper.version || 'school'; paperType.value = paper.type;
     paperForm.elements.instructions.value = paper.instructions || '';
     paperForm.elements.status.value = paper.status;
     paperForm.elements.edit_file.value = paper.file;
-    paperPanelSummary.textContent = `Edit ${paper.exam.toUpperCase()} ${paper.year} ${paper.subject} ${paper.type}`;
+    const versionLabel = paper.version === 'private' ? 'Private' : 'School';
+    paperPanelSummary.textContent = `Edit ${paper.exam.toUpperCase()} ${paper.subject} ${paper.year} ${versionLabel} ${paper.type}`;
     createPaperButton.textContent = 'Save paper';
     questionList.replaceChildren(); (paper.questions || []).forEach(question => addQuestion(question));
     refreshQuestionModes();
@@ -263,7 +274,7 @@
     }
     createPaperButton.disabled = true;
     try {
-      const response = await fetch('/api/exam-papers.php', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ exam: paperExam.value, subject: paperSubject.value, year: paperForm.elements.year.value, type: paperType.value, instructions: paperForm.elements.instructions.value, status: paperForm.elements.status.value, edit_file: paperForm.elements.edit_file.value, questions, _csrf: config.csrf }) });
+      const response = await fetch('/api/exam-papers.php', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ exam: paperExam.value, subject: paperSubject.value, year: paperForm.elements.year.value, version: paperVersion.value, type: paperType.value, instructions: paperForm.elements.instructions.value, status: paperForm.elements.status.value, edit_file: paperForm.elements.edit_file.value, questions, _csrf: config.csrf }) });
       const result = await response.json();
       if (!response.ok || !result.success) throw new Error(result.message || 'Could not create this paper.');
       if (![...select.options].some(option => option.value === result.file)) select.add(new Option(result.file, result.file));
@@ -272,7 +283,7 @@
       const paperData = await api('/api/exam-papers.php');
       availablePapers = paperData.papers;
       existingPaperSelect.replaceChildren(new Option('Create a new paper', ''));
-      availablePapers.forEach(item => existingPaperSelect.add(new Option(`${item.title} · ${item.status}`, item.file)));
+      availablePapers.forEach(item => { const label = item.version === 'private' ? 'Private' : 'School'; existingPaperSelect.add(new Option(`${item.title} · ${label} · ${item.status}`, item.file)); });
       if (result.status === 'published') notify(result.message); else notify(result.message);
       if (!paperForm.elements.edit_file.value) resetPaperForm();
     } catch (error) { notify(error.message, true); }
@@ -284,6 +295,6 @@
     result.files.forEach(path => { const option = document.createElement('option'); option.value = path; option.textContent = path; select.append(option); });
     Object.values(paperData.exams).forEach(exam => { paperExam.add(new Option(exam.title, exam.slug)); examsBySlug.set(exam.slug, exam); });
     availablePapers = paperData.papers;
-    availablePapers.forEach(item => existingPaperSelect.add(new Option(`${item.title} · ${item.status}`, item.file)));
+    availablePapers.forEach(item => { const label = item.version === 'private' ? 'Private' : 'School'; existingPaperSelect.add(new Option(`${item.title} · ${label} · ${item.status}`, item.file)); });
   });
 })();

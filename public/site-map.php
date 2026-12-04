@@ -84,9 +84,9 @@ foreach (kb_exam_catalogue() as $exam) {
     $addItem($exam['title'] . ' past questions', $examRow['url']);
     foreach ($exam['subjects'] as $subject) {
         foreach ($subject['years'] as $year => $papers) {
-            foreach ($papers as $type => $_paper) {
-                $url = kb_exam_url($exam['slug'], $subject['slug'], (string) $year, $type);
-                $title = $subject['title'] . ' ' . $year . ' ' . ucfirst($type);
+            foreach ($papers as $version => $versionPapers) foreach ($versionPapers as $type => $_paper) {
+                $url = kb_exam_url($exam['slug'], $subject['slug'], (string) $year, $type, $version);
+                $title = $subject['title'] . ' ' . kb_exam_version_label($version, (string) $year) . ' ' . ucfirst($type);
                 $examRow['subjects'][] = ['title' => $title, 'url' => $url];
                 $addItem($exam['title'] . ' ' . $title . ' past questions', $url);
             }

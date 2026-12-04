@@ -10,21 +10,24 @@ $exam = $state['exam'];
 $subject = $state['subject'];
 $year = $state['year'];
 $paperType = $state['paper'];
+$paperVersion = $state['version'];
+$paperVersions = $state['versions'];
 $years = $state['years'];
 $error = $state['error'];
 if ($error) http_response_code(404);
 $escape = static fn (string $value): string => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 $paperTitle = $paperType === 'theory' ? 'Theory' : 'Objectives';
 $pageTitle = $error ?? ($subject ? $subject['title'] . ' Past Questions' : ($exam ? $exam['title'] . ' Past Questions' : 'Past Questions'));
-$paper = $subject && $year && $paperType ? ($subject['years'][$year][$paperType] ?? null) : null;
+$paper = $subject && $year && $paperType && $paperVersion ? ($subject['years'][$year][$paperVersion][$paperType] ?? null) : null;
+$versionLabel = $paperVersion && $year ? kb_exam_version_label($paperVersion, $year) : '';
 $subjectGroups = [];
 foreach ($exam['subjects'] ?? [] as $item) $subjectGroups[$item['group']][] = $item;
 $examName = (string) ($exam['title'] ?? 'BECE and WASSCE');
 $seoTitle = $pageTitle . ' | ' . $examName . ' Past Questions | Kanbritech Academy';
 $seoDescription = 'Browse ' . $examName . ' past questions by subject, year and paper type. Practise available questions and review answers on Kanbritech Academy.';
 if ($subject && $year && $paperType && $paper !== null) {
-    $seoTitle = $examName . ' ' . $subject['title'] . ' ' . $year . ' ' . $paperTitle . ' Past Questions | Kanbritech Academy';
-    $seoDescription = 'Practise the ' . $year . ' ' . $examName . ' ' . $subject['title'] . ' ' . strtolower($paperTitle) . ' past questions. Review available answers and explanations on Kanbritech Academy.';
+    $seoTitle = $examName . ' ' . $subject['title'] . ' ' . $versionLabel . ' ' . $paperTitle . ' Past Questions | Kanbritech Academy';
+    $seoDescription = 'Practise ' . $versionLabel . ' ' . $examName . ' ' . $subject['title'] . ' ' . strtolower($paperTitle) . ' past questions. Review available answers and explanations on Kanbritech Academy.';
 } elseif ($subject) {
     $seoTitle = $examName . ' ' . $subject['title'] . ' Past Questions | Kanbritech Academy';
     $seoDescription = 'Browse ' . $examName . ' past questions for ' . $subject['title'] . ' by year and paper type. Practise available questions and review answers on Kanbritech Academy.';
@@ -37,7 +40,7 @@ if ($subject && $year && $paperType && $paper !== null) {
     <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>try{if(localStorage.getItem('kb-theme')==='dark')document.documentElement.classList.add('dark')}catch(error){}</script>
     <title><?= $escape($seoTitle); ?></title>
-    <?php kb_seo_head(['title' => $seoTitle, 'description' => kb_seo_description($seoDescription), 'canonical' => $exam ? kb_exam_url($exam['slug'], $subject['slug'] ?? null, $subject ? $year : null, $subject ? $paperType : null) : kb_app_url('/past-questions'), 'indexable' => !$error && (!$subject || $paper !== null)]); ?>
+    <?php kb_seo_head(['title' => $seoTitle, 'description' => kb_seo_description($seoDescription), 'canonical' => $exam ? kb_exam_url($exam['slug'], $subject['slug'] ?? null, $subject ? $year : null, $subject ? $paperType : null, $subject && $year ? $paperVersion : null) : kb_app_url('/past-questions'), 'indexable' => !$error && (!$subject || $paper !== null)]); ?>
     <?php require __DIR__ . '/Views/components/analytics.php'; ?>
     <link rel="icon" href="<?= $escape(kb_brand_icon_url()); ?>">
     <link rel="stylesheet" href="assets/css/tailwind.css">
@@ -49,7 +52,7 @@ if ($subject && $year && $paperType && $paper !== null) {
     <?php if ($subject && !$error): ?>
         <link rel="stylesheet" href="assets/css/school-lesson.css">
         <link rel="stylesheet" href="assets/css/exam-layout.css">
-        <?php if (!empty($paper['question_paper'])): ?><link rel="stylesheet" href="assets/css/exam-practice.css"><?php endif; ?>
+        <link rel="stylesheet" href="assets/css/exam-practice.css">
     <?php endif; ?>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-white">
@@ -63,12 +66,12 @@ if ($subject && $year && $paperType && $paper !== null) {
             <?php
             $course = ['slug' => $exam['slug'] . '-' . $subject['slug']];
             $courseSections = kb_exam_outline($subject);
-            $activeTopic = $year && $paperType ? ['slug' => $year . '-' . $paperType] : null;
+            $activeTopic = $year && $paperType && $paperVersion ? ['slug' => $year . '-' . $paperVersion . '-' . $paperType] : null;
             $sidebarEmptyMessage = 'No exam papers added for this subject yet.';
             $sidebarCollapsible = true;
             $sidebarTopicUrl = static function (string $slug) use ($exam, $subject): string {
-                [$topicYear, $type] = array_pad(explode('-', $slug, 2), 2, null);
-                return kb_exam_url($exam['slug'], $subject['slug'], $topicYear, $type);
+                if (preg_match('/^(\d{4})-(school|private)-(objectives|theory)$/', $slug, $match)) return kb_exam_url($exam['slug'], $subject['slug'], $match[1], $match[3], $match[2]);
+                return kb_exam_url($exam['slug'], $subject['slug']);
             };
             require __DIR__ . '/Views/components/course-sidebar.php';
             ?>
@@ -77,17 +80,22 @@ if ($subject && $year && $paperType && $paper !== null) {
             <nav class="school-breadcrumb" aria-label="Breadcrumb">
                 <a href="<?= $escape(kb_app_url('/')); ?>">Home</a><span aria-hidden="true">/</span><a href="<?= $escape(kb_app_url('/past-questions')); ?>">Past Questions</a>
                 <?php if ($exam): ?><span aria-hidden="true">/</span><a href="<?= $escape(kb_exam_url($exam['slug'])); ?>"><?= $escape($exam['title']); ?></a><?php endif; ?>
-                <?php if ($subject): ?><span aria-hidden="true">/</span><a href="<?= $escape(kb_exam_subject_url($exam, $subject, $year)); ?>"><?= $escape($subject['title']); ?></a><?php endif; ?>
-                <?php if ($year && $subject): ?><span aria-hidden="true">/</span><span aria-current="page"><?= $escape($year . ' ' . $paperTitle); ?></span><?php endif; ?>
+                <?php if ($subject): ?><span aria-hidden="true">/</span><a href="<?= $escape(kb_exam_subject_url($exam, $subject, $year, $paperVersion)); ?>"><?= $escape($subject['title']); ?></a><?php endif; ?>
+                <?php if ($year && $subject): ?><span aria-hidden="true">/</span><span aria-current="page"><?= $escape($versionLabel . ' ' . $paperTitle); ?></span><?php endif; ?>
             </nav>
             <p class="school-level-label"><?= $escape($exam ? $exam['title'] . ' Past Questions' : 'Exam practice'); ?></p>
             <h1><?= $escape($pageTitle); ?></h1>
             <?php if ($error): ?>
                 <p>This exam, subject, or paper could not be found. Choose an exam below.</p>
             <?php elseif ($subject && $year): ?>
-                <h2 class="exam-paper-heading"><?= $escape($year . ' · ' . $paperTitle); ?></h2>
+                <h2 class="exam-paper-heading"><?= $escape($paperTitle); ?></h2>
+                <?php if (count($paperVersions) > 1): ?><nav class="exam-version-tabs" aria-label="Paper version">
+                    <?php foreach ($paperVersions as $availableVersion): $versionPapers = $subject['years'][$year][$availableVersion] ?? []; $versionPaper = isset($versionPapers[$paperType]) ? $paperType : (isset($versionPapers['objectives']) ? 'objectives' : 'theory'); ?>
+                        <a href="<?= $escape(kb_exam_url($exam['slug'], $subject['slug'], $year, $versionPaper, $availableVersion)); ?>" <?= $paperVersion === $availableVersion ? 'aria-current="page"' : ''; ?>><?= $escape(kb_exam_version_label($availableVersion, $year)); ?></a>
+                    <?php endforeach; ?>
+                </nav><?php else: ?><p class="exam-version-label"><?= $escape($versionLabel); ?></p><?php endif; ?>
                 <nav class="exam-paper-tabs" aria-label="Paper type">
-                    <?php foreach (['objectives' => 'Objectives', 'theory' => 'Theory'] as $type => $title): ?><a href="<?= $escape(kb_exam_url($exam['slug'], $subject['slug'], $year, $type)); ?>" <?= $paperType === $type ? 'aria-current="page"' : ''; ?>><?= $escape($title); ?></a><?php endforeach; ?>
+                    <?php foreach (['objectives' => 'Objectives', 'theory' => 'Theory'] as $type => $title): ?><a href="<?= $escape(kb_exam_url($exam['slug'], $subject['slug'], $year, $type, $paperVersion)); ?>" <?= $paperType === $type ? 'aria-current="page"' : ''; ?>><?= $escape($title); ?></a><?php endforeach; ?>
                 </nav>
                 <?php if ($paper): ?>
                     <?php if (!empty($paper['question_paper'])): require __DIR__ . '/Views/components/exam-question-paper.php'; endif; ?>
@@ -98,7 +106,7 @@ if ($subject && $year && $paperType && $paper !== null) {
                             <a href="<?= $escape($paper['source_url']); ?>" target="_blank" rel="noopener noreferrer">Open <?= $escape($year . ' ' . $subject['title'] . ' on ' . $paper['source_name']); ?> <span aria-hidden="true">&#8599;</span></a>
                         </section>
                     <?php endif; ?>
-                <?php else: ?><p>This <?= $escape(strtolower($paperTitle)); ?> paper has not been added yet. Choose another paper from the table of contents.</p><?php endif; ?>
+                <?php else: ?><p>This <?= $escape(strtolower($paperTitle)); ?> paper has not been added yet for <?= $escape(strtolower($versionLabel)); ?>. Choose another paper version.</p><?php endif; ?>
             <?php elseif ($subject): ?>
                 <section class="school-subject-empty"><h2>No past questions added yet</h2><p>Available years will appear in the dropdown and sidebar when papers are added. Each year will have Objectives and Theory.</p></section>
             <?php elseif ($exam): ?>

@@ -88,7 +88,7 @@ function kb_sitemap_entries(): array
         $entries[kb_exam_url($exam['slug'])] = $questionModified;
         foreach ($exam['subjects'] as $subject) {
             foreach ($subject['years'] as $year => $papers) {
-                foreach ($papers as $type => $paper) $entries[kb_exam_url($exam['slug'], $subject['slug'], (string) $year, $type)] = $questionModified;
+                foreach ($papers as $version => $versionPapers) foreach ($versionPapers as $type => $paper) $entries[kb_exam_url($exam['slug'], $subject['slug'], (string) $year, $type, $version)] = $questionModified;
             }
         }
     }

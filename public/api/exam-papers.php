@@ -16,6 +16,43 @@ function kb_exam_paper_write(string $path, string $contents): void
     if (!rename($temporary, $path)) { @unlink($temporary); throw new RuntimeException('Could not publish the paper file.'); }
 }
 
+function kb_exam_normalize_parts(mixed $parts, int $depth = 0): array
+{
+    if (!is_array($parts) || $depth > 4 || count($parts) > 40) throw new InvalidArgumentException('Question subparts must be a list with at most four levels.');
+    $normalized = [];
+    foreach (array_values($parts) as $part) {
+        if (!is_array($part) || !is_string($part['label'] ?? null) || !is_string($part['text'] ?? null)) throw new InvalidArgumentException('Each subpart needs a label and question text.');
+        $label = trim($part['label']); $text = trim($part['text']);
+        if ($label === '' || strlen($label) > 32 || $text === '' || strlen($text) > 12000) throw new InvalidArgumentException('Each subpart needs a short label and text under 12,000 characters.');
+        $item = ['label' => $label, 'text' => $text];
+        if (isset($part['parts'])) $item['parts'] = kb_exam_normalize_parts($part['parts'], $depth + 1);
+        $normalized[] = $item;
+    }
+    return $normalized;
+}
+
+function kb_exam_normalize_table(mixed $table): array
+{
+    if (!is_array($table) || !is_array($table['headers'] ?? null) || !is_array($table['rows'] ?? null) || count($table['headers']) < 1 || count($table['headers']) > 20 || count($table['rows']) > 40) throw new InvalidArgumentException('Question tables need up to 20 headings and 40 rows.');
+    $headers = [];
+    foreach ($table['headers'] as $cell) {
+        if (!is_string($cell) || strlen($cell) > 500) throw new InvalidArgumentException('Table headings must be text under 500 characters.');
+        $headers[] = $cell;
+    }
+    $rows = [];
+    foreach ($table['rows'] as $row) {
+        if (!is_array($row) || count($row) !== count($headers)) throw new InvalidArgumentException('Each table row must match its heading count.');
+        foreach ($row as $cell) if (!is_string($cell) || strlen($cell) > 500) throw new InvalidArgumentException('Table cells must be text under 500 characters.');
+        $rows[] = array_values($row);
+    }
+    $result = ['headers' => $headers, 'rows' => $rows];
+    if (isset($table['caption'])) {
+        if (!is_string($table['caption']) || strlen($table['caption']) > 500) throw new InvalidArgumentException('Table caption must be text under 500 characters.');
+        $result['caption'] = $table['caption'];
+    }
+    return $result;
+}
+
 function kb_exam_diagram_upload(array $upload): array
 {
     if (in_array($upload['error'] ?? null, [UPLOAD_ERR_INI_SIZE, UPLOAD_ERR_FORM_SIZE], true)) throw new InvalidArgumentException('The diagram exceeds the upload limit. Choose an image smaller than 4 MB.');
@@ -47,15 +84,19 @@ function kb_exam_admin_papers(array $catalogue): array
     foreach ($catalogue['exams'] ?? [] as $examSlug => $exam) {
         foreach ($exam['subjects'] ?? [] as $subjectSlug => $subject) {
             foreach ($subject['years'] ?? [] as $year => $yearPapers) {
-                foreach (['objectives', 'theory'] as $type) {
-                    $entry = $yearPapers[$type] ?? null;
+                $versionGroups = [];
+                foreach (['school', 'private'] as $version) if (is_array($yearPapers[$version] ?? null)) $versionGroups[$version] = $yearPapers[$version];
+                if (isset($yearPapers['objectives']) || isset($yearPapers['theory'])) $versionGroups['school'] = array_replace($versionGroups['school'] ?? [], array_intersect_key($yearPapers, ['objectives' => true, 'theory' => true]));
+                if (is_array($yearPapers['unspecified'] ?? null)) $versionGroups['school'] = array_replace($versionGroups['school'] ?? [], $yearPapers['unspecified']);
+                foreach ($versionGroups as $version => $versionPapers) foreach (['objectives', 'theory'] as $type) {
+                    $entry = $versionPapers[$type] ?? null;
                     $relative = is_array($entry) ? ($entry['questions_file'] ?? '') : '';
                     if (!is_string($relative) || $relative === '' || str_contains($relative, '..') || str_contains($relative, '\\')) continue;
                     $path = realpath($root . DIRECTORY_SEPARATOR . $relative);
                     if (!$path || !str_starts_with($path, $root . DIRECTORY_SEPARATOR) || !is_file($path) || is_link($root . DIRECTORY_SEPARATOR . $relative)) continue;
                     $paper = json_decode((string) file_get_contents($path), true);
                     if (!is_array($paper) || !is_array($paper['questions'] ?? null)) continue;
-                    $papers[] = ['exam' => (string) $examSlug, 'subject' => (string) $subjectSlug, 'year' => (string) $year, 'type' => $type, 'file' => 'past-questions/' . $relative, 'title' => (string) ($paper['title'] ?? strtoupper((string) $examSlug) . ' ' . $year . ' ' . ($subject['title'] ?? $subjectSlug) . ' ' . ucfirst($type)), 'status' => !array_key_exists('is_active', $entry) || $entry['is_active'] ? 'published' : 'draft', 'instructions' => (string) ($paper['instructions'] ?? ''), 'questions' => $paper['questions']];
+                    $papers[] = ['exam' => (string) $examSlug, 'subject' => (string) $subjectSlug, 'year' => (string) $year, 'version' => (string) $version, 'type' => $type, 'file' => 'past-questions/' . $relative, 'title' => (string) ($paper['title'] ?? strtoupper((string) $examSlug) . ' ' . $year . ' ' . ($subject['title'] ?? $subjectSlug) . ' ' . ucfirst($type)), 'status' => !array_key_exists('is_active', $entry) || $entry['is_active'] ? 'published' : 'draft', 'instructions' => (string) ($paper['instructions'] ?? ''), 'questions' => $paper['questions']];
                 }
             }
         }
@@ -63,7 +104,9 @@ function kb_exam_admin_papers(array $catalogue): array
     usort($papers, static function (array $a, array $b): int {
         foreach (['exam', 'subject'] as $key) { $order = strcmp($a[$key], $b[$key]); if ($order !== 0) return $order; }
         $yearOrder = (int) $b['year'] <=> (int) $a['year'];
-        return $yearOrder !== 0 ? $yearOrder : strcmp($a['type'], $b['type']);
+        if ($yearOrder !== 0) return $yearOrder;
+        $versionOrder = strcmp($a['version'], $b['version']);
+        return $versionOrder !== 0 ? $versionOrder : strcmp($a['type'], $b['type']);
     });
     return $papers;
 }
@@ -93,25 +136,41 @@ try {
     $examSlug = $input['exam'] ?? null;
     $subjectSlug = $input['subject'] ?? null;
     $year = $input['year'] ?? null;
+    $version = $input['version'] ?? 'school';
     $type = $input['type'] ?? null;
     $questions = $input['questions'] ?? null;
     $editFile = $input['edit_file'] ?? '';
     $status = $input['status'] ?? 'draft';
     if (!is_string($examSlug) || !preg_match('/^[a-z0-9-]+$/D', $examSlug) || !is_string($subjectSlug) || !preg_match('/^[a-z0-9-]+$/D', $subjectSlug)) throw new InvalidArgumentException('Choose an exam and subject.');
     if (!is_string($year) || !preg_match('/^\d{4}$/D', $year)) throw new InvalidArgumentException('Enter a four-digit paper year.');
+    if (!is_string($version) || !in_array($version, ['school', 'private'], true)) throw new InvalidArgumentException('Choose School or Private.');
     if (!is_string($type) || !in_array($type, ['objectives', 'theory'], true)) throw new InvalidArgumentException('Choose Objectives or Theory.');
     if (!is_string($status) || !in_array($status, ['draft', 'published'], true)) throw new InvalidArgumentException('Choose Draft or Published.');
     if (!is_string($editFile)) throw new InvalidArgumentException('Invalid paper selection.');
     if (!is_array($questions) || !$questions || count($questions) > 200) throw new InvalidArgumentException('Add between 1 and 200 questions.');
 
     $normalizedQuestions = [];
+    $usedNumbers = [];
     foreach (array_values($questions) as $index => $item) {
         if (!is_array($item)) throw new InvalidArgumentException('Each question needs a prompt.');
         $prompt = $item['prompt'] ?? null;
         if (!is_string($prompt)) throw new InvalidArgumentException('Every question needs a text prompt.');
         $prompt = trim($prompt);
         if ($prompt === '' || strlen($prompt) > 12000) throw new InvalidArgumentException('Every question needs a prompt under 12,000 characters.');
-        $question = ['number' => $index + 1, 'prompt' => $prompt];
+        $number = $item['number'] ?? ($index + 1);
+        if (!is_int($number) || $number < 1 || isset($usedNumbers[$number])) throw new InvalidArgumentException('Question numbers must be unique positive whole numbers.');
+        $usedNumbers[$number] = true;
+        $question = ['number' => $number, 'prompt' => $prompt];
+        if (isset($item['display_number'])) {
+            if (!is_int($item['display_number']) || $item['display_number'] < 1) throw new InvalidArgumentException('Printed question numbers must be positive whole numbers.');
+            $question['display_number'] = $item['display_number'];
+        }
+        foreach (['section', 'context', 'note', 'marking_unavailable'] as $textField) if (isset($item[$textField])) {
+            if (!is_string($item[$textField]) || strlen($item[$textField]) > 4000) throw new InvalidArgumentException('Question notes and labels must be text under 4,000 characters.');
+            $question[$textField] = $item[$textField];
+        }
+        if (isset($item['parts'])) $question['parts'] = kb_exam_normalize_parts($item['parts']);
+        if (isset($item['table'])) $question['table'] = kb_exam_normalize_table($item['table']);
         $options = [];
         if (isset($item['options']) && !is_array($item['options'])) throw new InvalidArgumentException('Question choices must be a list.');
         foreach (['A', 'B', 'C', 'D'] as $letter) {
@@ -161,23 +220,56 @@ try {
     if (!is_array($subject['years'])) throw new InvalidArgumentException('The selected subject has an invalid year list.');
     $subject['years'][$year] ??= [];
     if (!is_array($subject['years'][$year])) throw new InvalidArgumentException('The selected year has invalid paper data.');
-    $existingEntry = $subject['years'][$year][$type] ?? null;
+    $yearPapers =& $subject['years'][$year];
     $isEdit = $editFile !== '';
+    $sourceVersion = null;
+    $sourceLegacyEntry = false;
     if ($isEdit) {
-        if (!is_array($existingEntry) || ($existingEntry['questions_file'] ?? null) !== $editFile) throw new InvalidArgumentException('That paper is no longer available for editing. Reload the page and try again.');
+        $existingEntry = null;
+        if (is_array($yearPapers[$type] ?? null) && ($yearPapers[$type]['questions_file'] ?? null) === $editFile) {
+            $existingEntry = $yearPapers[$type]; $sourceVersion = 'school'; $sourceLegacyEntry = true;
+        }
+        foreach (['school', 'private'] as $storedVersion) {
+            $storedEntry = $yearPapers[$storedVersion][$type] ?? null;
+            if (is_array($storedEntry) && ($storedEntry['questions_file'] ?? null) === $editFile) {
+                $existingEntry = $storedEntry; $sourceVersion = $storedVersion; $sourceLegacyEntry = false; break;
+            }
+        }
+        if (!is_array($existingEntry)) throw new InvalidArgumentException('That paper is no longer available for editing. Reload the page and try again.');
+        if ($sourceVersion !== $version) {
+            $destinationEntry = $yearPapers[$version][$type] ?? null;
+            if ($version === 'school' && is_array($yearPapers[$type] ?? null)) $destinationEntry = $yearPapers[$type];
+            if (is_array($destinationEntry)) throw new InvalidArgumentException('A paper of this type already exists for that version.');
+        }
         $relativePaper = $editFile;
         if (str_contains($relativePaper, '..') || str_contains($relativePaper, '\\') || !str_starts_with($relativePaper, $examSlug . '/' . $subjectSlug . '/' . $year . '/')) throw new InvalidArgumentException('The selected paper path is invalid.');
     } else {
+        $legacySchoolEntry = $version === 'school' && !isset($yearPapers['school'][$type]) && is_array($yearPapers[$type] ?? null);
+        $existingEntry = $legacySchoolEntry ? $yearPapers[$type] : ($yearPapers[$version][$type] ?? null);
         if ($existingEntry !== null) throw new InvalidArgumentException('That year and paper type already exist. Choose it from Edit existing paper.');
-        $relativePaper = $examSlug . '/' . $subjectSlug . '/' . $year . '/' . $type . '.json';
+        $relativePaper = $examSlug . '/' . $subjectSlug . '/' . $year . '/' . $version . '/' . $type . '.json';
     }
     $paperPath = $catalogueRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $relativePaper);
     $existingPath = realpath($paperPath);
     if ($isEdit && (!$existingPath || !str_starts_with($existingPath, $catalogueRoot . DIRECTORY_SEPARATOR) || !is_file($existingPath) || is_link($paperPath))) throw new InvalidArgumentException('The paper file cannot be edited.');
     if (!$isEdit && (file_exists($paperPath) || is_link($paperPath))) throw new InvalidArgumentException('A file already exists for this paper.');
-    $paper = ['title' => strtoupper($examSlug) . ' ' . $year . ' ' . $subject['title'] . ' ' . ucfirst($type), 'instructions' => trim($instructions), 'questions' => $normalizedQuestions];
+    $paperMetadata = [];
+    if ($isEdit) {
+        $previousPaper = json_decode((string) file_get_contents($existingPath), true);
+        if (is_array($previousPaper)) foreach (['source_note', 'overview', 'attribution', 'sections', 'contexts'] as $field) if (array_key_exists($field, $previousPaper)) $paperMetadata[$field] = $previousPaper[$field];
+    }
+    $paper = array_replace($paperMetadata, ['title' => strtoupper($examSlug) . ' ' . $subject['title'] . ' ' . kb_exam_version_label($version, $year) . ' ' . ucfirst($type), 'instructions' => trim($instructions), 'questions' => $normalizedQuestions]);
     $paperText = json_encode($paper, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR) . PHP_EOL;
-    $subject['years'][$year][$type] = array_replace(is_array($existingEntry) ? $existingEntry : [], ['questions_file' => $relativePaper, 'is_active' => $status === 'published']);
+    $updatedEntry = array_replace(is_array($existingEntry) ? $existingEntry : [], ['questions_file' => $relativePaper, 'is_active' => $status === 'published']);
+    if ($isEdit && $sourceVersion !== $version) {
+        if ($sourceLegacyEntry) unset($yearPapers[$type]);
+        else {
+            unset($yearPapers[$sourceVersion][$type]);
+            if (empty($yearPapers[$sourceVersion])) unset($yearPapers[$sourceVersion]);
+        }
+    }
+    if ($isEdit && $sourceLegacyEntry && $version === 'school') $yearPapers[$type] = $updatedEntry;
+    else { $yearPapers[$version] ??= []; $yearPapers[$version][$type] = $updatedEntry; }
     $newCatalogueText = json_encode($catalogueData, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR) . PHP_EOL;
 
     $auditStarted = true;
@@ -202,7 +294,7 @@ try {
     }
     kb_audit_finish(true);
     $auditStarted = false;
-    kb_json_response(['success' => true, 'file' => 'past-questions/' . $relativePaper, 'url' => kb_exam_url($examSlug, $subjectSlug, $year, $type), 'status' => $status, 'message' => ($isEdit ? 'Past paper updated' : 'Past paper created') . ($status === 'published' ? ' and published.' : ' as a draft. It is hidden from learners until published.')]);
+    kb_json_response(['success' => true, 'file' => 'past-questions/' . $relativePaper, 'url' => kb_exam_url($examSlug, $subjectSlug, $year, $type, $version), 'status' => $status, 'message' => ($isEdit ? 'Past paper updated' : 'Past paper created') . ($status === 'published' ? ' and published.' : ' as a draft. It is hidden from learners until published.')]);
 } catch (UnexpectedValueException $error) {
     if ($paperWritten && is_string($paperPath)) { if (is_string($originalPaperText)) kb_exam_paper_write($paperPath, $originalPaperText); else @unlink($paperPath); }
     if ($auditStarted) kb_audit_finish(false);

@@ -82,6 +82,7 @@
                         <label>Exam<select name="exam" id="new-paper-exam" required><option value="">Choose an exam</option></select></label>
                         <label>Subject<select name="subject" id="new-paper-subject" required disabled><option value="">Choose a subject</option></select></label>
                         <label>Year<input name="year" type="number" min="1900" max="2100" step="1" placeholder="2027" required></label>
+                        <label>Paper version<select name="version" id="new-paper-version" required><option value="">Choose School or Private</option><option value="school">School</option><option value="private">Private</option></select><small>Choose School or Private. Both versions can have papers for the same subject and year.</small></label>
                         <label>Paper type<select name="type" id="new-paper-type" required><option value="objectives">Objectives</option><option value="theory">Theory</option></select></label>
                         <label>Publication status<select name="status"><option value="draft">Save as draft</option><option value="published">Publish for learners</option></select></label>
                         <label class="span-two">Instructions<textarea name="instructions" rows="2" placeholder="e.g. Answer all questions. Choose one answer, A–D."></textarea></label>

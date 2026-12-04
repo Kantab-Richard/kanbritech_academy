@@ -1,0 +1,268 @@
+{
+  "title": "Mathematics 2023 School — Theory",
+  "instructions": "Answer all questions. Show your working clearly and give answers to the stated degree of accuracy.",
+  "source_note": "Transcribed from the supplied “Maths (school) 2023 theory” DOCX, which includes examiner observations and worked guidance. The source has no question text under Question 12. In Question 4, the scan text for the 41° angle is inconsistent with its diagram and worked guidance; this transcription uses ∠KSP = 41°. In Question 6, the source repeats the name Kontor in its age statement; this transcription follows the included worked ratio Kontor:Gapson = 3:2. In Question 7(b), missing coordinate symbols were reconstructed as Q(−5, 7) from the included worked guidance. Question 13 has no worked answer in the source.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "A car travels a distance of 112 km at an average speed of 70 km/h. It then travels a further 60 km at an average speed of 50 km/h.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Calculate, for the entire journey, the total time taken."
+        },
+        {
+          "label": "(b)",
+          "text": "If x/y = 2 and y/z = 3, find the value of (x + y)/(y + z)."
+        }
+      ],
+      "solution": "(a) Time = 112/70 + 60/50 = 2.8 hours = 2 hours 48 minutes. (b) Let y be 1 unit. Then x = 2 and z = 1/3, so (x + y)/(y + z) = 3/(4/3) = 9/4 = 2 1/4."
+    },
+    {
+      "number": 2,
+      "prompt": "In a football match, tickets for children and adults were sold at D 3.00 and D 5.00 respectively. If 400 people attended the football match and D 1,700.00 was collected in ticket sales:",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "How many tickets were sold to adults?"
+        },
+        {
+          "label": "(b)",
+          "text": "Mr Sonko sold 250 tickets. If 175 of the tickets were for adults, how much sales did he make altogether?"
+        }
+      ],
+      "solution": "Let c be the number of children and a the number of adults. c + a = 400 and 3c + 5a = 1,700, giving a = 250. For Mr Sonko, 75 tickets were for children; sales = 3(75) + 5(175) = D 1,100.00."
+    },
+    {
+      "number": 3,
+      "prompt": "In the diagram, PQR is an equilateral triangle of side 18 cm. M is the midpoint of QR. An arc of a circle with centre P touches QR at M and meets PQ at A and PR at B. Calculate, correct to two decimal places, the area of the shaded region. Take π = 22/7.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2023/theory-3.png",
+        "alt": "Equilateral triangle PQR with midpoint M on QR and an arc centred at P from A to B; the shaded region is between the triangle base and the arc."
+      },
+      "solution": "The height PM of the equilateral triangle satisfies PM² + 9² = 18², so PM = 9√3 cm. Area of triangle PQR = (1/2)(18)(9√3) = 140.2961 cm². Area of sector PAMB = (60/360)(22/7)(9√3)² = 127.2857 cm². Shaded area = 140.2961 − 127.2857 = 13.01 cm²."
+    },
+    {
+      "number": 4,
+      "prompt": "In the diagram, P, Q, R and S are points on the circle with centre K. KR bisects ∠SRQ, ∠KSP = 41° and ∠SKR = 80°. Find:",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2023/theory-4.png",
+        "alt": "Cyclic quadrilateral PQRS with centre K, radii KR and KS forming an 80 degree central angle, and a 41 degree angle at S."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "∠RQP."
+        },
+        {
+          "label": "(b)",
+          "text": "∠SPQ."
+        }
+      ],
+      "solution": "Since KR = KS, triangle KRS is isosceles. Its base angles are (180° − 80°)/2 = 50°. The angle at S in triangle RSP is 50° + 41° = 91°, so the opposite angle ∠RQP = 180° − 91° = 89°. Also, KR bisects ∠SRQ, so ∠SRQ = 2(50°) = 100°. Opposite angles of cyclic quadrilateral RSPQ sum to 180°, hence ∠SPQ = 80°."
+    },
+    {
+      "number": 5,
+      "prompt": "A boy stands at a point M on the same horizontal level as the foot T of a vertical building. He observes an object at the top P of the building at an angle of elevation of 66°. He moves directly backwards to a new point C and observes the same object at an angle of elevation of 53°. If |MT| = 50 m:",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Illustrate the information in a diagram."
+        },
+        {
+          "label": "(b)",
+          "text": "Calculate, correct to one decimal place:",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "the height of the building;"
+            },
+            {
+              "label": "(ii)",
+              "text": "|MC|."
+            }
+          ]
+        }
+      ],
+      "solution": "The height PT = 50 tan 66° ≈ 112.3 m. Let CT = x + 50 and MC = x. From tan 53° = 112.3/(x + 50), x ≈ 34.6. Therefore, the building is about 112.3 m high and |MC| ≈ 34.6 m."
+    },
+    {
+      "number": 6,
+      "prompt": "(a) M = {n : 2n − 3 ≤ 37}, where n is a counting number.",
+      "parts": [
+        {
+          "label": "(i)",
+          "text": "Write down all the elements in M."
+        },
+        {
+          "label": "(ii)",
+          "text": "If a number is selected at random from M, find the probability that it is:",
+          "parts": [
+            {
+              "label": "(α)",
+              "text": "a multiple of 3;"
+            },
+            {
+              "label": "(β)",
+              "text": "a factor of 10."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "A shop owner gave an end-of-year bonus to two attendants, Kontor and Gapson, in the ratio of their ages. Kontor is one and a half times as old as Gapson, who is 20 years old. If Kontor received Le 200,000.00, find:",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "the total amount shared;"
+            },
+            {
+              "label": "(ii)",
+              "text": "Gapson’s share."
+            }
+          ]
+        }
+      ],
+      "solution": "(a) 2n − 3 ≤ 37 gives n ≤ 20, so M = {1, 2, 3, …, 20}. There are 6 multiples of 3, so the probability is 6/20 = 3/10. The factors of 10 in M are 1, 2, 5, 10, so the probability is 4/20 = 1/5. (b) The source’s worked guidance gives Kontor:Gapson = 3:2. Kontor’s 3 shares equal Le 200,000, so the total is Le 333,333.33 and Gapson receives Le 133,333.33."
+    },
+    {
+      "number": 7,
+      "prompt": "(a) The sum of three numbers is 81. The second number is twice the first. Given that the third number is 6 more than the second, find the three numbers.",
+      "parts": [
+        {
+          "label": "(b)",
+          "text": "Given the points P(3, 5) and Q(−5, 7) on the Cartesian plane such that R is the midpoint of PQ, find the equation of the line that passes through R and is perpendicular to PQ."
+        }
+      ],
+      "solution": "(a) Let the numbers be x, 2x and 2x + 6. Then 5x + 6 = 81, so x = 15. The numbers are 15, 30 and 36. (b) The midpoint is R(−1, 6). The gradient of PQ is (7 − 5)/(−5 − 3) = −1/4, so the perpendicular gradient is 4. The line through (−1, 6) is y − 6 = 4(x + 1), hence y = 4x + 10."
+    },
+    {
+      "number": 8,
+      "prompt": "For y = 2x² − x − 4, where −3 ≤ x ≤ 3:",
+      "table": {
+        "headers": [
+          "x",
+          "−3",
+          "−2",
+          "−1",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "y",
+            "17",
+            "6",
+            "−1",
+            "−4",
+            "−3",
+            "2",
+            "11"
+          ]
+        ]
+      },
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2023/theory-8-graph.png",
+        "alt": "Graph of y = 2x² − x − 4 for x from −3 to 3, with plotted values and a minimum near (0.3, −4)."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Copy and complete the table of values."
+        },
+        {
+          "label": "(b)",
+          "text": "Using a scale of 2 cm to 1 unit on the x-axis and 2 cm to 2 units on the y-axis, draw the graph."
+        },
+        {
+          "label": "(c)",
+          "text": "Use the graph to find:",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "the roots of 2x² − x − 4 = 0;"
+            },
+            {
+              "label": "(ii)",
+              "text": "the values of x for which y increases as x increases;"
+            },
+            {
+              "label": "(iii)",
+              "text": "the minimum point of y."
+            }
+          ]
+        }
+      ],
+      "solution": "The completed y-values for x = −3, −2, −1, 0, 1, 2, 3 are 17, 6, −1, −4, −3, 2, 11. From the graph, the roots are approximately −1.3 and 1.7; y increases for 0.3 ≤ x ≤ 3 on the stated domain; the minimum is approximately (0.3, −4)."
+    },
+    {
+      "number": 9,
+      "prompt": "The table shows the height of teak trees harvested by a farmer. Find the median height. Calculate, correct to one decimal place, the mean and standard deviation.",
+      "table": {
+        "headers": [
+          "Height (m)",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "rows": [
+          [
+            "Number of trees",
+            "4",
+            "6",
+            "4",
+            "5",
+            "6",
+            "2"
+          ]
+        ],
+        "caption": "Heights and frequencies of the harvested teak trees."
+      },
+      "solution": "There are 27 trees. The median is the 14th observation, which is 5 m. Σfx = 144 and Σfx² = 834, so the mean is 144/27 = 5.3 m (1 d.p.) and the standard deviation is √(834/27 − (144/27)²) ≈ 1.6 m (1 d.p.)."
+    },
+    {
+      "number": 10,
+      "prompt": "In a town, Chief X resides 60 m away on a bearing of 057° from palace P, while Chief Y resides on a bearing of 150° from the same palace P. The residences of X and Y are 180 m apart.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Illustrate the information in a diagram."
+        },
+        {
+          "label": "(b)",
+          "text": "Find, correct to three significant figures:",
+          "parts": [
+            {
+              "label": "(i)",
+              "text": "the bearing of X from Y;"
+            },
+            {
+              "label": "(ii)",
+              "text": "the distance between P and Y."
+            }
+          ]
+        }
+      ],
+      "solution": "The angle XPY is 150° − 57° = 93°. By the sine rule, sin(angle at Y)/180 = sin 93°/60, giving the angle at Y ≈ 19.44°. Following the supplied examiner’s working, the bearing of X from Y is approximately 349°. Applying the sine rule again gives PY ≈ 166.598 m, or 167 m (3 s.f.)."
+    },
+    {
+      "number": 11,
+      "prompt": "(a) Two regular polygons P and Q are such that the number of sides of P is twice the number of sides of Q. The difference between an exterior angle of Q and P is 45°. Find the number of sides of P.\n(b) The area of a semicircle is 32π. Find, in terms of π, the circumference of the semicircle.",
+      "solution": "(a) Let Q have x sides and P have 2x sides. Their exterior angles differ by 360/x − 360/(2x) = 45°, so x = 4. Therefore, P has 8 sides. (b) (πr²)/2 = 32π gives r = 8 cm. The semicircle circumference is its curved length plus diameter: πr + 2r = 8π + 16 cm."
+    },
+    {
+      "number": 13,
+      "prompt": "(a) In the diagram, the radius of the sector of a circle with centre O is 7 cm and ∠MON is 60°. Find, correct to one decimal place, the area of the shaded portion. Take π = 22/7.\n(b) The x- and y-intercepts of a straight line are −3/4 and 2/7 respectively. Find the equation of the line.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2023/theory-13.png",
+        "alt": "A 7 cm radius sector centred at O with angle MON of 60 degrees, a perpendicular segment NT to the baseline, and the curved region between NT and the arc shaded."
+      },
+      "note": "The supplied DOCX includes the question and diagram but does not include its worked answer."
+    }
+  ]
+}
