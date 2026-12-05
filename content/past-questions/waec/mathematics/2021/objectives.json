@@ -1,0 +1,653 @@
+{
+  "title": "WASSCE Core Mathematics 2021 — Paper 1 (Objectives)",
+  "instructions": "Choose the correct answer, A, B, C or D, for each question.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Correct 0.00798516 to three significant figures.",
+      "options": {
+        "A": "0.008",
+        "B": "0.0109",
+        "C": "0.08",
+        "D": "0.00799"
+      },
+      "answer": "D",
+      "solution": "The first three significant digits are 7, 9 and 8. The next digit is 5, so round 8 up: 0.00799."
+    },
+    {
+      "number": 2,
+      "prompt": "Simplify: ((11)₂)².",
+      "options": {
+        "A": "10001₂",
+        "B": "1001₂",
+        "C": "1101₂",
+        "D": "101₂"
+      },
+      "answer": "B",
+      "solution": "(11)₂ = 3 in base ten. Then 3² = 9 = 1001₂."
+    },
+    {
+      "number": 3,
+      "prompt": "Solve: 2^√(2x + 1) = 32.",
+      "options": {
+        "A": "11",
+        "B": "13",
+        "C": "24",
+        "D": "12"
+      },
+      "answer": "D",
+      "solution": "32 = 2⁵, so √(2x + 1) = 5. Thus 2x + 1 = 25 and x = 12."
+    },
+    {
+      "number": 4,
+      "prompt": "If log₁₀ 2 = m and log₁₀ 3 = n, find log₁₀ 24 in terms of m and n.",
+      "options": {
+        "A": "3m + n",
+        "B": "4mn",
+        "C": "m + 3n",
+        "D": "3mn"
+      },
+      "answer": "A",
+      "solution": "24 = 2³ × 3, so log₁₀ 24 = 3 log₁₀ 2 + log₁₀ 3 = 3m + n."
+    },
+    {
+      "number": 5,
+      "prompt": "Find the 5th term of the sequence 2, 5, 10, 17, …",
+      "options": {
+        "A": "24",
+        "B": "22",
+        "C": "26",
+        "D": "36"
+      },
+      "answer": "C",
+      "solution": "The successive differences are 3, 5 and 7; the next difference is 9. The fifth term is 17 + 9 = 26."
+    },
+    {
+      "number": 6,
+      "prompt": "If P = {x : −3 < x < 1} and Q = {x : −1 < x < 3}, where x is real, find P ∩ Q.",
+      "options": {
+        "A": "−1 ≤ x ≤ 1",
+        "B": "−1 < x < 1",
+        "C": "−3 ≤ x ≤ 1",
+        "D": "−3 < x ≤ 1"
+      },
+      "answer": "B",
+      "solution": "The intersection contains numbers in both intervals: −1 < x < 1."
+    },
+    {
+      "number": 7,
+      "prompt": "Factorize: 6pq − 3rs − 3ps + 6qr.",
+      "options": {
+        "A": "3(r − p)(s − 2q)",
+        "B": "3(p + r)(2q − s)",
+        "C": "3(p − r)(2q − s)",
+        "D": "3(r − p)(2q + s)"
+      },
+      "answer": "B",
+      "solution": "Group terms: 3[2pq − ps + 2qr − rs] = 3(p + r)(2q − s)."
+    },
+    {
+      "number": 8,
+      "prompt": "What number should be subtracted from the sum of 2 1/6 and 2 7/12 to give 3 1/4?",
+      "options": {
+        "A": "1/3",
+        "B": "1 1/2",
+        "C": "1 1/6",
+        "D": "1/2"
+      },
+      "answer": "B",
+      "solution": "The sum is 4 3/4. The required number is 4 3/4 − 3 1/4 = 1 1/2."
+    },
+    {
+      "number": 9,
+      "prompt": "Mensah is 5 years old and Joyce is thrice as old as Mensah. In how many years will Joyce be twice as old as Mensah?",
+      "options": {
+        "A": "3 years",
+        "B": "15 years",
+        "C": "5 years",
+        "D": "10 years"
+      },
+      "answer": "C",
+      "solution": "Joyce is 15 now. Solve 15 + t = 2(5 + t), giving t = 5 years."
+    },
+    {
+      "number": 10,
+      "prompt": "If 16 × 2^(x + 1) = 4^x × 8^(1 − x), find x.",
+      "options": {
+        "A": "−4",
+        "B": "−1",
+        "C": "1",
+        "D": "4"
+      },
+      "answer": "B",
+      "solution": "Write all terms as powers of 2: 2^(x+5) = 2^(3−x). Thus x + 5 = 3 − x, so x = −1."
+    },
+    {
+      "number": 11,
+      "prompt": "A circular track has circumference 9 km. A cyclist stops after covering 302 km. How far is the cyclist from the starting point?",
+      "options": {
+        "A": "5 km",
+        "B": "6 km",
+        "C": "7 km",
+        "D": "3 km"
+      },
+      "answer": "A",
+      "solution": "302 = 33 × 9 + 5, so 5 km of the final lap remains between the cyclist and the start."
+    },
+    {
+      "number": 12,
+      "prompt": "Simplify: 2√7 − 14/√7 + 7/√21.",
+      "options": {
+        "A": "3√21",
+        "B": "√21/21",
+        "C": "√21",
+        "D": "√21/3"
+      },
+      "answer": "D",
+      "solution": "14/√7 = 2√7, so those terms cancel. Then 7/√21 = 7√21/21 = √21/3."
+    },
+    {
+      "number": 13,
+      "prompt": "If 4x + 2y = 16 and 6x − 2y = 4, find y − x.",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "C",
+      "solution": "Adding the equations gives 10x = 20, so x = 2. Substituting gives y = 4; hence y − x = 2."
+    },
+    {
+      "number": 14,
+      "prompt": "R is directly proportional to L and inversely proportional to P. If R = 3 when L = 9 and P = 0.8, find R when L = 15 and P = 1.8.",
+      "options": {
+        "A": "6.6",
+        "B": "2.2",
+        "C": "3.3",
+        "D": "0.3"
+      },
+      "answer": "B",
+      "solution": "R = kL/P. From the first values, k = 3(0.8)/9. Then R = k(15)/1.8 = 2.2."
+    },
+    {
+      "number": 15,
+      "prompt": "In the diagram, ∠ABC and ∠BCD are right angles, ∠BAD = t and ∠EDF = 70°. Find t.",
+      "options": {
+        "A": "70°",
+        "B": "110°",
+        "C": "140°",
+        "D": "165°"
+      },
+      "answer": "B",
+      "solution": "AB and CD are both perpendicular to BC, so they are parallel. The interior angles on the same side of transversal ADF sum to 180°: t + 70° = 180°, so t = 110°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2021/objective-15.png",
+        "alt": "Parallel horizontal AB and CD are perpendicular to BC; transversal ADF makes a 70° angle with the extension DE."
+      }
+    },
+    {
+      "number": 16,
+      "prompt": "The sum of the interior angles of a regular polygon with k sides is (3k − 10) right angles. Find its exterior angle.",
+      "options": {
+        "A": "120°",
+        "B": "60°",
+        "C": "40°",
+        "D": "90°"
+      },
+      "answer": "B",
+      "solution": "(k − 2)180° = (3k − 10)90°. Solving gives k = 6, so each exterior angle is 360°/6 = 60°."
+    },
+    {
+      "number": 17,
+      "prompt": "Make U the subject: x = (2U − 3)/(3U + 2).",
+      "options": {
+        "A": "U = (2x − 3)/(3x − 2)",
+        "B": "U = (2x + 3)/(2 − 3x)",
+        "C": "U = (2x + 3)/(3x + 2)",
+        "D": "U = (2x + 3)/(3x − 2)"
+      },
+      "answer": "B",
+      "solution": "Cross-multiply: 3xU + 2x = 2U − 3. Therefore U(2 − 3x) = 2x + 3, giving U = (2x + 3)/(2 − 3x)."
+    },
+    {
+      "number": 18,
+      "prompt": "A trader paid import duty of 38 kobo per naira on the cost of an engine. If the duty paid was ₦22,800, calculate the engine cost.",
+      "options": {
+        "A": "₦18,000",
+        "B": "₦24,000",
+        "C": "₦120,000",
+        "D": "₦60,000"
+      },
+      "answer": "D",
+      "solution": "The duty is 38% of the cost. Cost = 22,800/0.38 = ₦60,000."
+    },
+    {
+      "number": 19,
+      "prompt": "The height of an equilateral triangle is 10√3 cm. Calculate its perimeter.",
+      "options": {
+        "A": "40 cm",
+        "B": "20 cm",
+        "C": "30 cm",
+        "D": "60 cm"
+      },
+      "answer": "D",
+      "solution": "For side s, height = s√3/2. Thus s = 20 cm and perimeter = 3s = 60 cm."
+    },
+    {
+      "number": 20,
+      "prompt": "In triangle LMN, LM = 6 cm, ∠LMN = 90°, ∠LNM = x and sin x = 3/5. Find the area of triangle LMN.",
+      "options": {
+        "A": "60 cm²",
+        "B": "48 cm²",
+        "C": "24 cm²",
+        "D": "30 cm²"
+      },
+      "answer": "C",
+      "solution": "sin x = LM/LN = 3/5, so LN = 10 cm. The other leg MN = 8 cm, giving area = 1/2 × 6 × 8 = 24 cm²."
+    },
+    {
+      "number": 21,
+      "prompt": "Consider the statements: P: All students offering Literature (L) also offer History (H). Q: Students offering History (H) do not offer Geography (G). Which Venn diagram correctly illustrates both statements.",
+      "note": "The supplied PDF contains placeholders instead of the four Venn diagram choices."
+    },
+    {
+      "number": 22,
+      "prompt": "Find the quadratic equation whose roots are −2q and 5q.",
+      "options": {
+        "A": "3x² + 3qx − 10q²",
+        "B": "x² + 3qx + 10q²",
+        "C": "x² − 3qx + 10q²",
+        "D": "x² − 3qx − 10q²"
+      },
+      "answer": "D",
+      "solution": "The sum of roots is 3q and the product is −10q². The monic quadratic is x² − 3qx − 10q² = 0."
+    },
+    {
+      "number": 23,
+      "prompt": "If tan θ = 3/4 and 180° < θ < 270°, find cos θ.",
+      "options": {
+        "A": "−4/5",
+        "B": "−3/5",
+        "C": "4/5",
+        "D": "3/5"
+      },
+      "answer": "A",
+      "solution": "The 3-4-5 triangle gives |cos θ| = 4/5. In quadrant III cosine is negative, so cos θ = −4/5."
+    },
+    {
+      "number": 24,
+      "prompt": "If 2/(x − 3) − 3/(x − 2) = p/((x − 3)(x − 2)), find p.",
+      "options": {
+        "A": "5x − 13",
+        "B": "−(5x − 13)",
+        "C": "13 − x",
+        "D": "5 − x"
+      },
+      "answer": "D",
+      "solution": "Combine the fractions: p = 2(x − 2) − 3(x − 3) = 5 − x."
+    },
+    {
+      "number": 25,
+      "prompt": "The diagonals of a rhombus are 12 cm and 5 cm. Calculate its perimeter.",
+      "options": {
+        "A": "24 cm",
+        "B": "17 cm",
+        "C": "34 cm",
+        "D": "26 cm"
+      },
+      "answer": "D",
+      "solution": "Half-diagonals are 6 cm and 2.5 cm. A side is √(6² + 2.5²) = 6.5 cm; perimeter = 26 cm."
+    },
+    {
+      "number": 26,
+      "prompt": "Triangle XYZ is produced to T. If XY = ZY and ∠XYT = 40°, find ∠XZT.",
+      "options": {
+        "A": "180°",
+        "B": "110°",
+        "C": "130°",
+        "D": "140°"
+      },
+      "answer": "B",
+      "solution": "Since YT is along YZ, the vertex angle at Y is 40°. The equal sides XY and ZY make the base angles 70° each. The exterior angle at Z is 180° − 70° = 110°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2021/objective-26.png",
+        "alt": "Triangle XYZ with XY = ZY, angle XYT = 40°, and side YZ extended through Z to T."
+      }
+    },
+    {
+      "number": 27,
+      "prompt": "A brass cube is melted and recast as a cone of height h and radius r. If the cube has height h, find r in terms of h.",
+      "options": {
+        "A": "r = h",
+        "B": "r = h√(3/h)",
+        "C": "r = πh",
+        "D": "r = √(3h²/π)"
+      },
+      "answer": "D",
+      "solution": "Equate volumes: h³ = (1/3)πr²h. Hence r² = 3h²/π and r = √(3h²/π)."
+    },
+    {
+      "number": 28,
+      "prompt": "Which is not an exterior angle of a regular polygon?",
+      "options": {
+        "A": "66°",
+        "B": "15°",
+        "C": "24°",
+        "D": "72°"
+      },
+      "answer": "A",
+      "solution": "An exterior angle must be 360° divided by an integer. 360/66 is not an integer."
+    },
+    {
+      "number": 29,
+      "prompt": "From T, a man moves 12 km west and then 12 km south to Q. Calculate the bearing of T from Q.",
+      "options": {
+        "A": "225°",
+        "B": "135°",
+        "C": "045°",
+        "D": "315°"
+      },
+      "answer": "C",
+      "solution": "From Q to T the direction is northeast at 45° from north, so the bearing is 045°."
+    },
+    {
+      "number": 30,
+      "prompt": "In the diagram, O is the centre of circle PQRS, ∠PQR = 72° and OR ∥ PS. Find ∠OPS.",
+      "options": {
+        "A": "18°",
+        "B": "36°",
+        "C": "54°",
+        "D": "108°"
+      },
+      "answer": "B",
+      "solution": "The angle at the centre subtending arc PSR is 2 × 72° = 144°. In isosceles triangle POR, each base angle is 18°. Since OR ∥ PS, the angle between OP and PS is 36°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2021/objective-30.png",
+        "alt": "Circle PQRS with centre O, ∠PQR = 72°, and radius OR parallel to chord PS."
+      }
+    },
+    {
+      "number": 31,
+      "prompt": "A trapezium with parallel sides 10 cm and 21 cm and height 8 cm is inscribed in a circle of radius 7 cm. Find the area not covered by the trapezium. [Take π = 22/7]",
+      "options": {
+        "A": "84 cm²",
+        "B": "80 cm²",
+        "C": "30 cm²",
+        "D": "94 cm²"
+      },
+      "answer": "C",
+      "solution": "Circle area = (22/7) × 7² = 154 cm². Trapezium area = (10 + 21) × 8/2 = 124 cm². Difference = 30 cm²."
+    },
+    {
+      "number": 32,
+      "prompt": "Find, correct to two decimal places, the mean of 1 1/2, 2 2/3, 3 3/4, 4 4/5 and 5 5/6.",
+      "options": {
+        "A": "3.69",
+        "B": "3.70",
+        "C": "3.71",
+        "D": "3.72"
+      },
+      "answer": "C",
+      "solution": "The sum is 18.55. Dividing by 5 gives 3.71."
+    },
+    {
+      "number": 33,
+      "prompt": "A cyclist travels at x km/h for 2 hours, then at (x + 2) km/h for 3 hours. If the total distance is 36 km, find x.",
+      "options": {
+        "A": "6 km/h",
+        "B": "4 km/h",
+        "C": "3 km/h",
+        "D": "12 km/h"
+      },
+      "answer": "A",
+      "solution": "2x + 3(x + 2) = 36. Thus 5x = 30 and x = 6 km/h."
+    },
+    {
+      "number": 34,
+      "prompt": "Find x + y in the diagram.",
+      "options": {
+        "A": "135°",
+        "B": "70°",
+        "C": "145°",
+        "D": "215°"
+      },
+      "answer": "D",
+      "solution": "For the rising transversal, x = 180° − 35° = 145°. For the descending transversal, y = 180° − 110° = 70°. Therefore x + y = 215°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2021/objective-34.png",
+        "alt": "Two parallel horizontal lines crossed by two diagonals; angles 35°, 110°, x and y are marked."
+      }
+    },
+    {
+      "number": 35,
+      "prompt": "MP is tangent to circle NQR. ∠PNQ = 64° and RQ = RN. Find the angle marked t.",
+      "options": {
+        "A": "130°",
+        "B": "58°",
+        "C": "115°",
+        "D": "68°"
+      },
+      "answer": "B",
+      "solution": "By the tangent-chord theorem, ∠NRQ = 64°. Since RQ = RN, the base angles at N and Q are (180° − 64°)/2 = 58°. The tangent-chord theorem gives t = ∠NQR = 58°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2021/objective-35.png",
+        "alt": "Circle NQR tangent to line MP at N; ∠PNQ = 64°, chords RQ and RN are equal, and t is between tangent NM and chord NR."
+      }
+    },
+    {
+      "number": 36,
+      "prompt": "Find the first quartile of 7, 8, 7, 9, 11, 8, 7, 9, 6 and 8.",
+      "options": {
+        "A": "8.5",
+        "B": "7.5",
+        "C": "8",
+        "D": "7"
+      },
+      "answer": "D",
+      "solution": "In order the values are 6, 7, 7, 7, 8, 8, 8, 9, 9, 11. The median of the lower half is 7."
+    },
+    {
+      "number": 37,
+      "prompt": "In the diagram, PQRS is a circle. Find x.",
+      "options": {
+        "A": "100°",
+        "B": "30°",
+        "C": "50°",
+        "D": "80°"
+      },
+      "answer": "C",
+      "solution": "Opposite angles of a cyclic quadrilateral sum to 180°: x + (x + y) = 180 and (2y − 30) + x = 180. Solving gives x = 50°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2021/objective-37.png",
+        "alt": "Cyclic quadrilateral PQRS with angles x at P and S, 2y − 30° at Q, and x + y at R."
+      }
+    },
+    {
+      "number": 38,
+      "prompt": "A cone has base radius 8 cm and height 11 cm. Calculate its curved surface area to two decimal places. [Take π = 22/7]",
+      "options": {
+        "A": "341.98 cm²",
+        "B": "276.57 cm²",
+        "C": "201.14 cm²",
+        "D": "477.71 cm²"
+      },
+      "answer": "A",
+      "solution": "Slant height l = √(8² + 11²) = √185. Curved area = πrl = (22/7) × 8 × √185 ≈ 341.98 cm²."
+    },
+    {
+      "number": 39,
+      "prompt": "Given sin x = 3/5 for 0° ≤ x ≤ 90°, evaluate tan x + 2 cos x.",
+      "options": {
+        "A": "2 11/20",
+        "B": "1/20",
+        "C": "11/20",
+        "D": "2 7/20"
+      },
+      "answer": "D",
+      "solution": "In the first quadrant cos x = 4/5 and tan x = 3/4. Their required combination is 3/4 + 2(4/5) = 47/20 = 2 7/20."
+    },
+    {
+      "number": 40,
+      "prompt": "In the diagram EC is a diameter of circle ABCDE. If ∠ABC = 158°, find ∠ADE.",
+      "options": {
+        "A": "68°",
+        "B": "112°",
+        "C": "22°",
+        "D": "90°"
+      },
+      "answer": "A",
+      "solution": "∠ABC subtends the major arc AC through E and D, measuring 316°. Since EC is a diameter, arc EDC is 180°, so arc AE is 136°. The inscribed angle ∠ADE is half of arc AE: 68°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2021/objective-40.png",
+        "alt": "Circle ABCDE with EC as a diameter and ∠ABC marked 158°; find inscribed angle ADE."
+      }
+    },
+    {
+      "number": 41,
+      "prompt": "The table shows the heights of 37 basketball players. Calculate the mean height, correct to one decimal place.",
+      "options": {
+        "A": "163 cm",
+        "B": "165 cm",
+        "C": "160 cm",
+        "D": "162 cm"
+      },
+      "answer": "A",
+      "solution": "Weighted mean = (160×4 + 161×6 + 162×3 + 163×7 + 164×8 + 165×9)/37 = 163.0 cm.",
+      "table": {
+        "headers": [
+          "Height (cm)",
+          "160",
+          "161",
+          "162",
+          "163",
+          "164",
+          "165"
+        ],
+        "rows": [
+          [
+            "Number of players",
+            "4",
+            "6",
+            "3",
+            "7",
+            "8",
+            "9"
+          ]
+        ]
+      }
+    },
+    {
+      "number": 42,
+      "prompt": "XY has endpoints X(−8, −12) and Y(p, q). If the midpoint is (−4, −2), find Y.",
+      "options": {
+        "A": "(0, 8)",
+        "B": "(−6, −10)",
+        "C": "(4, 10)",
+        "D": "(0, 4)"
+      },
+      "answer": "A",
+      "solution": "Using the midpoint formula: (−8 + p)/2 = −4 gives p = 0; (−12 + q)/2 = −2 gives q = 8."
+    },
+    {
+      "number": 43,
+      "prompt": "Five hundred adult and child tickets cost USD 4.50 and USD 3.00 respectively. If total receipts were USD 1,987.50, how many adult tickets were sold?",
+      "options": {
+        "A": "175",
+        "B": "400",
+        "C": "325",
+        "D": "235"
+      },
+      "answer": "C",
+      "solution": "Let a be adult tickets: 4.5a + 3(500 − a) = 1987.5. Thus 1.5a = 487.5 and a = 325."
+    },
+    {
+      "number": 44,
+      "prompt": "The distance d between two villages is more than 18 km but not more than 23 km. Which inequality represents this?",
+      "options": {
+        "A": "18 < d < 23",
+        "B": "18 ≤ d ≤ 23",
+        "C": "18 ≤ d < 23",
+        "D": "18 < d ≤ 23"
+      },
+      "answer": "D",
+      "solution": "“More than 18” means d > 18; “not more than 23” means d ≤ 23."
+    },
+    {
+      "number": 45,
+      "prompt": "The pie chart shows fruit distribution. If there are 60 apples, how many oranges are there?",
+      "options": {
+        "A": "80",
+        "B": "90",
+        "C": "120",
+        "D": "270"
+      },
+      "answer": "B",
+      "solution": "Apples occupy 80° and oranges 120°. The count is proportional to the angle: 60 × 120/80 = 90.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2021/objective-45.png",
+        "alt": "Pie chart: Apple 80°, Banana 60°, Pawpaw 100° and Orange is the remaining sector."
+      }
+    },
+    {
+      "number": 46,
+      "prompt": "A box contains 40 balls: 10 red and 12 blue. Find the probability that a randomly selected ball is neither red nor blue.",
+      "options": {
+        "A": "9/20",
+        "B": "1/4",
+        "C": "3/10",
+        "D": "11/20"
+      },
+      "answer": "A",
+      "solution": "There are 40 − 10 − 12 = 18 balls of other colours. Probability = 18/40 = 9/20."
+    },
+    {
+      "number": 47,
+      "prompt": "A fair die is tossed twice. What is the probability that the sum is at least 10?",
+      "options": {
+        "A": "5/18",
+        "B": "1/6",
+        "C": "2/3",
+        "D": "5/36"
+      },
+      "answer": "B",
+      "solution": "Sums 10, 11 and 12 occur in 3 + 2 + 1 = 6 of 36 equally likely outcomes. Probability = 6/36 = 1/6."
+    },
+    {
+      "number": 48,
+      "prompt": "A man will be (x + 10) years old in 8 years. If he was 63 years old 2 years ago, find x.",
+      "options": {
+        "A": "55",
+        "B": "67",
+        "C": "57",
+        "D": "63"
+      },
+      "answer": "D",
+      "solution": "His current age is 65, so in 8 years he will be 73. Thus x + 10 = 73 and x = 63."
+    },
+    {
+      "number": 49,
+      "prompt": "The line is 3x − 5y = 7. Find its gradient.",
+      "options": {
+        "A": "3/5",
+        "B": "−3/5",
+        "C": "−5/3",
+        "D": "5/3"
+      },
+      "answer": "A",
+      "solution": "Rearrange: y = (3/5)x − 7/5. The gradient is 3/5."
+    },
+    {
+      "number": 50,
+      "prompt": "For what value of x is 4 − 2x/(x + 1) undefined?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "−1",
+        "D": "−2"
+      },
+      "answer": "C",
+      "solution": "The denominator x + 1 is zero when x = −1."
+    }
+  ]
+}

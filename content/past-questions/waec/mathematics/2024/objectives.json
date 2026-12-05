@@ -1,0 +1,634 @@
+{
+  "title": "WASSCE Core Mathematics 2024 — Paper 1 (Objectives)",
+  "instructions": "Choose the correct answer, A, B, C or D, for each question.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The sum of the interior angles of a polygon is 1260°. Find the number of sides.",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "solution": "Use (n − 2) × 180° = 1260°. Then n − 2 = 7, so n = 9."
+    },
+    {
+      "number": 2,
+      "prompt": "A building is 12 m high. A football on the ground is 30 m away from the foot of the building. Find, correct to the nearest degree, the angle of depression of the ball from the top of the building.",
+      "options": {
+        "A": "22°",
+        "B": "68°",
+        "C": "66°",
+        "D": "24°"
+      },
+      "answer": "A",
+      "solution": "tan θ = 12/30, so θ ≈ 21.8°. To the nearest degree, θ = 22°."
+    },
+    {
+      "number": 3,
+      "prompt": "A number is chosen at random from the set {13, 14, …, 30}. What is the probability that it is a prime number?",
+      "options": {
+        "A": "1/3",
+        "B": "3/8",
+        "C": "5/18",
+        "D": "5/16"
+      },
+      "answer": "C",
+      "solution": "There are 18 integers from 13 to 30. The primes are 13, 17, 19, 23 and 29, so the probability is 5/18."
+    },
+    {
+      "number": 4,
+      "prompt": "Regina is 34 years old and her daughter is 5 years old. In n years, Regina will be twice as old as her daughter. Find n.",
+      "options": {
+        "A": "23",
+        "B": "24",
+        "C": "29",
+        "D": "30"
+      },
+      "answer": "B",
+      "solution": "34 + n = 2(5 + n). Solving gives n = 24."
+    },
+    {
+      "number": 5,
+      "prompt": "If P(−7, 8) is reflected in the line x − 2 = 0, find the coordinates of the image of P.",
+      "options": {
+        "A": "(11, 8)",
+        "B": "(8, −7)",
+        "C": "(11, −8)",
+        "D": "(5, 8)"
+      },
+      "answer": "A",
+      "solution": "The mirror line is x = 2. The image is 9 units to its right, at x = 11; y stays 8."
+    },
+    {
+      "number": 6,
+      "prompt": "If P is inversely proportional to Q² and P = 2.25 when Q = 6, find P when Q = 3.",
+      "options": {
+        "A": "9.5",
+        "B": "9",
+        "C": "8.5",
+        "D": "7.5"
+      },
+      "answer": "B",
+      "solution": "P = k/Q². Since k = 2.25 × 36 = 81, when Q = 3, P = 81/9 = 9."
+    },
+    {
+      "number": 7,
+      "prompt": "Make x the subject of the relation: y = √(px/r − r²x).",
+      "options": {
+        "A": "x = y²/(p − r²)",
+        "B": "x = ry²/(p − r³)",
+        "C": "x = ry/(p − r³)",
+        "D": "x = (p − r³)/(ry²)"
+      },
+      "answer": "B",
+      "solution": "Square both sides: y² = x(p/r − r²) = x(p − r³)/r. Hence x = ry²/(p − r³)."
+    },
+    {
+      "number": 8,
+      "prompt": "Seven men complete a certain work schedule in 6 days. How long will it take two of the men to complete the same work schedule if they work at the same rate?",
+      "options": {
+        "A": "14 days",
+        "B": "21 days",
+        "C": "35 days",
+        "D": "42 days"
+      },
+      "answer": "B",
+      "solution": "The job requires 7 × 6 = 42 man-days. With two men, it takes 42/2 = 21 days."
+    },
+    {
+      "number": 9,
+      "prompt": "If cos y is negative and sin y is negative, in which quadrant would y lie?",
+      "options": {
+        "A": "First",
+        "B": "Second",
+        "C": "Third",
+        "D": "Fourth"
+      },
+      "answer": "C",
+      "solution": "Sine and cosine are both negative in the third quadrant."
+    },
+    {
+      "number": 10,
+      "prompt": "The volume of a cone is 264 cm³. If the base radius is 6 cm, find the height. [Take π = 22/7]",
+      "options": {
+        "A": "8 cm",
+        "B": "7 cm",
+        "C": "6 cm",
+        "D": "5 cm"
+      },
+      "answer": "B",
+      "solution": "V = (1/3)πr²h. Thus h = 3 × 264 ÷ (π × 36) = 7 cm."
+    },
+    {
+      "number": 11,
+      "prompt": "Find the value of x for which (2x − 1)/(x² + 2x + 1) is not defined.",
+      "options": {
+        "A": "1/2",
+        "B": "1",
+        "C": "2",
+        "D": "−1"
+      },
+      "answer": "D",
+      "solution": "The denominator is (x + 1)². It is zero when x = −1."
+    },
+    {
+      "number": 12,
+      "prompt": "The range of a sample of 10 numbers is 5 and the largest value is 50. What is the least value?",
+      "options": {
+        "A": "60",
+        "B": "45",
+        "C": "55",
+        "D": "40"
+      },
+      "answer": "B",
+      "solution": "Range = largest − least, so least = 50 − 5 = 45."
+    },
+    {
+      "number": 13,
+      "prompt": "The mean of ten numbers is 16. When another number, k, is added, the mean becomes 18. Find k.",
+      "options": {
+        "A": "38",
+        "B": "36",
+        "C": "34",
+        "D": "32"
+      },
+      "answer": "A",
+      "solution": "The original total is 10 × 16 = 160. The new total is 11 × 18 = 198, so k = 38."
+    },
+    {
+      "number": 14,
+      "prompt": "The probabilities that John and James pass an examination are 3/4 and 3/5 respectively. Find the probability that both will fail.",
+      "options": {
+        "A": "3/10",
+        "B": "1/10",
+        "C": "11/20",
+        "D": "9/20"
+      },
+      "answer": "B",
+      "solution": "Their failure probabilities are 1/4 and 2/5. Assuming independent outcomes, both fail with probability (1/4)(2/5) = 1/10."
+    },
+    {
+      "number": 15,
+      "prompt": "The diagonals of a rhombus are 12 cm and 16 cm. Find the perimeter.",
+      "options": {
+        "A": "24 cm",
+        "B": "42 cm",
+        "C": "40 cm",
+        "D": "28 cm"
+      },
+      "answer": "C",
+      "solution": "The diagonals bisect at right angles, so a side is √(6² + 8²) = 10 cm. Perimeter = 4 × 10 = 40 cm."
+    },
+    {
+      "number": 16,
+      "prompt": "In the diagram, PQR is a circle with centre O and ∠OQR = 42°. Find ∠QPR.",
+      "options": {
+        "A": "48°",
+        "B": "54°",
+        "C": "56°",
+        "D": "42°"
+      },
+      "answer": "A",
+      "solution": "OQ = OR, so ∠ORQ = 42°. Therefore ∠QOR = 96°. The angle at the circumference is half the angle at the centre: ∠QPR = 48°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2024/objective-16.jpg",
+        "alt": "Circle PQR with centre O. The central triangle OQR has angle OQR = 42° and the inscribed angle QPR is marked."
+      }
+    },
+    {
+      "number": 17,
+      "prompt": "Solve: x(3x + 4) = 4.",
+      "options": {
+        "A": "x = 2/3 or x = −2",
+        "B": "x = −2/3 or x = 2",
+        "C": "x = 2/3 or x = 2",
+        "D": "x = −2/3 or x = −2"
+      },
+      "answer": "A",
+      "solution": "3x² + 4x − 4 = 0 = (3x − 2)(x + 2). Thus x = 2/3 or x = −2."
+    },
+    {
+      "number": 18,
+      "prompt": "If P = {−2, 0, 2, 4, 6} and Q = {−3, −1, 0, 2, 3, 5}, find P ∩ Q.",
+      "options": {
+        "A": "{}",
+        "B": "{−3, −1, 3, 5}",
+        "C": "{−2, 4, 6}",
+        "D": "{0, 2}"
+      },
+      "answer": "D",
+      "solution": "The elements common to P and Q are 0 and 2."
+    },
+    {
+      "number": 19,
+      "prompt": "An office equipment depreciates at 15% per annum. If the cost is GH₵1,200.00 when new, find its value after three years.",
+      "options": {
+        "A": "GH₵936.00",
+        "B": "GH₵876.00",
+        "C": "GH₵736.95",
+        "D": "GH₵867.95"
+      },
+      "answer": "C",
+      "solution": "Value = 1200(1 − 0.15)³ = 1200(0.85)³ = GH₵736.95."
+    },
+    {
+      "number": 20,
+      "prompt": "Solve: (x − 2)/4 − (2x − 4)/3 = 5/6.",
+      "options": {
+        "A": "x = 2",
+        "B": "x = 4",
+        "C": "x = 5",
+        "D": "x = 0"
+      },
+      "answer": "D",
+      "solution": "Multiply through by 12: 3(x − 2) − 4(2x − 4) = 10. Simplifying gives −5x = 0, so x = 0."
+    },
+    {
+      "number": 21,
+      "prompt": "Calculate the value of t in the diagram.",
+      "options": {
+        "A": "40°",
+        "B": "75°",
+        "C": "175°",
+        "D": "35°"
+      },
+      "answer": "B",
+      "solution": "The marked angles and the parallel lines give t = 35° + 40° = 75°."
+    },
+    {
+      "number": 22,
+      "prompt": "Given that 6 ⊗ 7 = y (modulo 8), find y.",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "2"
+      },
+      "answer": "D",
+      "solution": "6 × 7 = 42, and 42 divided by 8 leaves remainder 2."
+    },
+    {
+      "number": 23,
+      "prompt": "Express 0.0063075 correct to three significant figures.",
+      "options": {
+        "A": "0.006",
+        "B": "0.00631",
+        "C": "0.0063",
+        "D": "0.006"
+      },
+      "answer": "B",
+      "solution": "The first three significant digits are 6, 3 and 0. The next digit is 7, so round up: 0.00631."
+    },
+    {
+      "number": 24,
+      "prompt": "Given statements p and q, the statement p ∨ q is false only if",
+      "options": {
+        "A": "p is true and q is true",
+        "B": "p is false and q is false",
+        "C": "p is true and q is false",
+        "D": "p is false and q is true"
+      },
+      "answer": "B",
+      "solution": "A disjunction p ∨ q is false only when both statements are false."
+    },
+    {
+      "number": 25,
+      "prompt": "The table describes a linear relation between x and y. What is the gradient of the line?",
+      "options": {
+        "A": "1/2",
+        "B": "1",
+        "C": "2",
+        "D": "−2"
+      },
+      "answer": "A",
+      "solution": "From the table, y increases by 1 when x increases by 2. The gradient is Δy/Δx = 1/2.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2024/objective-25.png",
+        "alt": "Table of corresponding values: x is 0, 2, 4, 6 and y is 1, 2, 3, 4."
+      }
+    },
+    {
+      "number": 26,
+      "prompt": "The table describes the relation y = mx + c where m and c are constants. Find the equation of the line described in the table.",
+      "options": {
+        "A": "2y = x + 2",
+        "B": "y = 2x",
+        "C": "y = x",
+        "D": "y = x + 1"
+      },
+      "answer": "A",
+      "solution": "From the table, the gradient is 1/2 and the y-intercept is 1. Thus y = x/2 + 1, or 2y = x + 2.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2024/objective-26.png",
+        "alt": "Table of corresponding values: x is 0, 2, 4, 6 and y is 1, 2, 3, 4."
+      }
+    },
+    {
+      "number": 27,
+      "prompt": "The second term of a geometric progression is 9. If the fourth term is 81, find the common ratio.",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1"
+      },
+      "answer": "B",
+      "solution": "For consecutive terms, T₄/T₂ = r² = 81/9 = 9. Taking the positive listed ratio gives r = 3."
+    },
+    {
+      "number": 28,
+      "prompt": "In the diagram, ∆PQR is similar to ∆PWY. WY ∥ QR, QR = 15 cm, WY = 6 cm and WP = 4 cm. Find WQ.",
+      "options": {
+        "A": "8 cm",
+        "B": "6 cm",
+        "C": "12 cm",
+        "D": "10 cm"
+      },
+      "answer": "B",
+      "solution": "The scale factor of the smaller triangle is WY/QR = 6/15 = 2/5. Hence WP/PQ = 2/5, so PQ = 10 cm and WQ = 10 − 4 = 6 cm."
+    },
+    {
+      "number": 29,
+      "prompt": "A cylindrical container closed at both ends has a radius of 3 cm and height of 4 cm. What is its total surface area? [Take π = 22/7]",
+      "options": {
+        "A": "113.1 cm²",
+        "B": "103.7 cm²",
+        "C": "132.0 cm²",
+        "D": "125.7 cm²"
+      },
+      "answer": "C",
+      "solution": "Total surface area = 2πr(h + r) = 2 × (22/7) × 3 × 7 = 132 cm²."
+    },
+    {
+      "number": 30,
+      "prompt": "The diameter of a bicycle wheel is 21 cm. If the wheel makes 8 complete revolutions, what total distance does it cover? [Take π = 22/7]",
+      "options": {
+        "A": "132 cm",
+        "B": "1386 cm",
+        "C": "528 cm",
+        "D": "1056 cm"
+      },
+      "answer": "C",
+      "solution": "One revolution covers πd = (22/7) × 21 = 66 cm. In 8 revolutions, the distance is 528 cm."
+    },
+    {
+      "number": 31,
+      "prompt": "Find the value of x in the diagram.",
+      "options": {
+        "A": "36",
+        "B": "16",
+        "C": "44",
+        "D": "28"
+      },
+      "answer": "D",
+      "solution": "The exterior angles of a polygon sum to 360°. Thus 2x + (x + 10) + (4x + 50) + 20 + 3x = 360, giving x = 28."
+    },
+    {
+      "number": 32,
+      "prompt": "The interior angles of a triangle are (y + 10)°, (2y − 40)° and (3y − 90)°. Which of the following accurately describes the triangle?",
+      "options": {
+        "A": "scalene",
+        "B": "isosceles",
+        "C": "right-angled",
+        "D": "equilateral"
+      },
+      "answer": "D",
+      "solution": "The angle sum gives 6y − 120 = 180, so y = 50. Each angle is 60°, hence the triangle is equilateral."
+    },
+    {
+      "number": 33,
+      "prompt": "Given sin A = 3/5, 0° ≤ A ≤ 90°, find tan A − cos A.",
+      "options": {
+        "A": "−1/20",
+        "B": "7/20",
+        "C": "−3/20",
+        "D": "1/20"
+      },
+      "answer": "A",
+      "solution": "In the first quadrant, cos A = 4/5 and tan A = 3/4. Therefore tan A − cos A = 3/4 − 4/5 = −1/20."
+    },
+    {
+      "number": 34,
+      "prompt": "Simplify: 3 log x + log y − 2 log z.",
+      "options": {
+        "A": "log(x³yz²)",
+        "B": "log(3xyz²)",
+        "C": "log(3xy²z)",
+        "D": "log(x³y/z²)"
+      },
+      "answer": "D",
+      "solution": "Use log laws: 3 log x = log x³ and 2 log z = log z². The expression becomes log(x³y/z²)."
+    },
+    {
+      "number": 35,
+      "prompt": "Simplify: a^(−1/4) × a^(1/2) ÷ a^(−1/2).",
+      "options": {
+        "A": "a^(1/2)",
+        "B": "a^(−1/2)",
+        "C": "a^(−1/4)",
+        "D": "a^(3/4)"
+      },
+      "answer": "D",
+      "solution": "Add exponents for multiplication and subtract the divisor exponent: −1/4 + 1/2 − (−1/2) = 3/4."
+    },
+    {
+      "number": 36,
+      "prompt": "The area of a square parcel of land is 256 m². A rectangular field of length 20 m has the same perimeter as the parcel. Find the area of the field.",
+      "options": {
+        "A": "240 m²",
+        "B": "320 m²",
+        "C": "400 m²",
+        "D": "144 m²"
+      },
+      "answer": "A",
+      "solution": "The square side is 16 m, so its perimeter is 64 m. For the rectangle, 2(20 + w) = 64, giving w = 12 m. Area = 240 m²."
+    },
+    {
+      "number": 37,
+      "prompt": "Mr. Abban invested USD 1,200.00 for 3 years at 5% per annum compound interest. Find the interest earned.",
+      "options": {
+        "A": "USD 189.15",
+        "B": "USD 180.00",
+        "C": "USD 1,380.00",
+        "D": "USD 1,389.15"
+      },
+      "answer": "A",
+      "solution": "Interest = 1200[(1.05)³ − 1] = USD 189.15."
+    },
+    {
+      "number": 38,
+      "prompt": "In the diagram PR is tangent to the circle at Q. The centre is O and ∠QOS = 108°. Find ∠OSQ.",
+      "options": {
+        "A": "42°",
+        "B": "36°",
+        "C": "18°",
+        "D": "72°"
+      },
+      "answer": "B",
+      "solution": "OQ = OS, so the base angles are equal: (180° − 108°)/2 = 36°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2024/objective-38.png",
+        "alt": "Circle with centre O, tangent PR at Q, and radii OQ and OS forming central angle QOS = 108°; chord QS is drawn."
+      }
+    },
+    {
+      "number": 39,
+      "prompt": "In the diagram PR is tangent to the circle at Q. The centre is O and ∠QOS = 108°. Find ∠SQR.",
+      "options": {
+        "A": "36°",
+        "B": "42°",
+        "C": "54°",
+        "D": "72°"
+      },
+      "answer": "C",
+      "solution": "In isosceles triangle OQS, ∠OQS = 36°. The radius OQ is perpendicular to tangent QR, so ∠SQR = 90° − 36° = 54°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2024/objective-39.png",
+        "alt": "Circle with centre O, tangent PR at Q, and radii OQ and OS forming central angle QOS = 108°; chord QS is drawn."
+      }
+    },
+    {
+      "number": 40,
+      "prompt": "Find x that satisfies (2/3)(x + 5) = 1 − (x − 7)/2.",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "4",
+        "D": "3"
+      },
+      "answer": "B",
+      "solution": "Multiply through by 6: 4(x + 5) = 6 − 3(x − 7). Then 7x = 7, so x = 1."
+    },
+    {
+      "number": 41,
+      "prompt": "A closed cuboid has length 12 cm, width 7 cm and height 5 cm. Calculate its total surface area.",
+      "options": {
+        "A": "420 cm²",
+        "B": "358 cm²",
+        "C": "179 cm²",
+        "D": "210 cm²"
+      },
+      "answer": "B",
+      "solution": "Surface area = 2(lw + lh + wh) = 2(84 + 60 + 35) = 358 cm²."
+    },
+    {
+      "number": 42,
+      "prompt": "Mr. Amuzu sold his car through an agent who charged 9% commission on the selling price. If Amuzu received GH₵236,600.00 after the sale, find the selling price.",
+      "options": {
+        "A": "GH₵273,000.00",
+        "B": "GH₵260,000.00",
+        "C": "GH₵248,000.00",
+        "D": "GH₵238,400.00"
+      },
+      "answer": "B",
+      "solution": "The amount received is 91% of the selling price. Selling price = 236,600/0.91 = GH₵260,000."
+    },
+    {
+      "number": 43,
+      "prompt": "The diagram shows triangle MNP inscribed in a circle. MQ is tangent at M. Find ∠MPN.",
+      "options": {
+        "A": "131°",
+        "B": "58°",
+        "C": "73°",
+        "D": "49°"
+      },
+      "answer": "D",
+      "solution": "By the tangent-chord theorem, ∠MNP = 73°. The angle at M is 58°, so ∠MPN = 180° − 73° − 58° = 49°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2024/objective-43.png",
+        "alt": "Triangle MNP is inscribed in a circle. MQ is tangent at M. The marked angles at M are 58° and 73°."
+      }
+    },
+    {
+      "number": 44,
+      "prompt": "In an examination taken by 120 students, 90 passed Mathematics, 40 passed Science and 5 failed both subjects. How many students passed Science only?",
+      "options": {
+        "A": "15",
+        "B": "75",
+        "C": "25",
+        "D": "20"
+      },
+      "answer": "C",
+      "solution": "115 students passed at least one subject. Both = 90 + 40 − 115 = 15; Science only = 40 − 15 = 25."
+    },
+    {
+      "number": 45,
+      "prompt": "In an examination taken by 120 students, 90 passed Mathematics, 40 passed Science and 5 failed both subjects. Find the probability that a student selected at random passed only one subject.",
+      "options": {
+        "A": "1/6",
+        "B": "7/24",
+        "C": "5/6",
+        "D": "19/24"
+      },
+      "answer": "C",
+      "solution": "Both passed = 90 + 40 − 115 = 15. Mathematics only = 75 and Science only = 25, so 100/120 = 5/6 passed exactly one."
+    },
+    {
+      "number": 46,
+      "prompt": "In the diagram, PR is a diameter of circle PQS with centre O. Find ∠PQS.",
+      "options": {
+        "A": "45°",
+        "B": "37°",
+        "C": "90°",
+        "D": "55°"
+      },
+      "answer": "A",
+      "solution": "Equal chords PS and SR subtend equal arcs on semicircle PR, so arc PS is 90°. The inscribed angle ∠PQS is half of that: 45°.",
+      "diagram": {
+        "src": "/assets/images/past-questions/waec/mathematics/2024/objective-46.png",
+        "alt": "Circle PQS with PR as a diameter through centre O. Chords PS and SR are marked equal."
+      }
+    },
+    {
+      "number": 47,
+      "prompt": "If P(−7, 8) is reflected in the line x − 2 = 0, find the coordinates of the image of P.",
+      "options": {
+        "A": "(5, 8)",
+        "B": "(11, 8)",
+        "C": "(11, −8)",
+        "D": "(8, −7)"
+      },
+      "answer": "B",
+      "solution": "The mirror line is x = 2. Reflecting x = −7 across it gives x = 11; y remains 8."
+    },
+    {
+      "number": 48,
+      "prompt": "Find the product of 124₇ and 23₇.",
+      "options": {
+        "A": "3115₇",
+        "B": "3211₇",
+        "C": "3125₇",
+        "D": "3215₇"
+      },
+      "answer": "D",
+      "solution": "124₇ = 67 and 23₇ = 17. Their product is 1139₁₀ = 3215₇."
+    },
+    {
+      "number": 49,
+      "prompt": "Given m = 5, n = 3 and r = 2, evaluate ((m² − n²) + r²)/(m² + (n² − r²)).",
+      "options": {
+        "A": "1",
+        "B": "13",
+        "C": "4/3",
+        "D": "2/3"
+      },
+      "answer": "D",
+      "solution": "Numerator = 25 − 9 + 4 = 20. Denominator = 25 + 9 − 4 = 30. The value is 20/30 = 2/3."
+    },
+    {
+      "number": 50,
+      "prompt": "Three boys of ages 2, 4 and 10 shared 32 oranges in the ratio of their ages. What was the least share?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "4"
+      },
+      "answer": "D",
+      "solution": "The ratio totals 2 + 4 + 10 = 16 parts. Each part is 32/16 = 2 oranges; the least share is 2 × 2 = 4."
+    }
+  ]
+}

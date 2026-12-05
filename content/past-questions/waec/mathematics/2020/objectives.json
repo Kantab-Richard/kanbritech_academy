@@ -1,0 +1,601 @@
+{
+  "title": "WASSCE Core Mathematics 2020 — Paper 1 (Objectives)",
+  "instructions": "Choose the correct answer, A, B, C or D, for each question.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Evaluate 75.0785 − 34.624 + 9.83, correct to two decimal places.",
+      "options": {
+        "A": "50.28",
+        "B": "30.62",
+        "C": "30.60",
+        "D": "50.29"
+      },
+      "answer": "A",
+      "solution": "The value is 50.2845, which rounds to 50.28."
+    },
+    {
+      "number": 2,
+      "prompt": "If X = {x : x < 7} and Y is the set of factors of 24, with both subsets of μ = {1, 2, …, 10}, find X ∩ Y.",
+      "options": {
+        "A": "{1, 2, 3, 4, 6}",
+        "B": "{2, 3, 4, 6}",
+        "C": "{1, 2, 3, 4, 6, 8}",
+        "D": "{2, 3, 4, 6, 8}"
+      },
+      "answer": "A",
+      "solution": "The factors of 24 in μ are 1, 2, 3, 4, 6 and 8. Keeping only values below 7 gives {1, 2, 3, 4, 6}."
+    },
+    {
+      "number": 3,
+      "prompt": "Simplify: [(16/9)^(−3/2) × 16^(−3/4)]^(1/3).",
+      "options": {
+        "A": "1/4",
+        "B": "3/4",
+        "C": "9/16",
+        "D": "3/8"
+      },
+      "answer": "D",
+      "solution": "(16/9)^(−3/2) = 27/64 and 16^(−3/4) = 1/8. Their product is 27/512; its cube root is 3/8."
+    },
+    {
+      "number": 4,
+      "prompt": "Find the least value of x satisfying 4x ≡ 7 (mod 9).",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "4",
+        "D": "7"
+      },
+      "answer": "C",
+      "solution": "The inverse of 4 modulo 9 is 7. Thus x ≡ 7 × 7 ≡ 4 (mod 9); the least positive value is 4."
+    },
+    {
+      "number": 5,
+      "prompt": "Express 1 + 2 log₁₀ 3 in the form log₁₀ q.",
+      "options": {
+        "A": "log₁₀ 90",
+        "B": "log₁₀ 19",
+        "C": "log₁₀ 9",
+        "D": "log₁₀ 6"
+      },
+      "answer": "A",
+      "solution": "1 = log₁₀ 10 and 2 log₁₀ 3 = log₁₀ 9. Their sum is log₁₀ 90."
+    },
+    {
+      "number": 6,
+      "prompt": "If 101₂ + 12ᵧ = 23₅, find y.",
+      "options": {
+        "A": "8",
+        "B": "6",
+        "C": "5",
+        "D": "7"
+      },
+      "answer": "B",
+      "solution": "101₂ = 5 and 23₅ = 13. Therefore 12ᵧ = y + 2 = 8, so y = 6."
+    },
+    {
+      "number": 7,
+      "prompt": "An amount of ₦550,000 was realized when principal x was saved at 2% simple interest for 5 years. Find x.",
+      "options": {
+        "A": "₦490,000",
+        "B": "₦480,000",
+        "C": "₦470,000",
+        "D": "₦500,000"
+      },
+      "answer": "D",
+      "solution": "The accumulated amount is 1.1x. Hence x = 550,000/1.1 = ₦500,000."
+    },
+    {
+      "number": 8,
+      "prompt": "Given (√3 + √5)/√5 = x + y√15, find x + y.",
+      "options": {
+        "A": "1 3/5",
+        "B": "1 2/5",
+        "C": "1 1/5",
+        "D": "1/5"
+      },
+      "answer": "C",
+      "solution": "Rationalizing gives 1 + √15/5, so x = 1 and y = 1/5. Thus x + y = 1 1/5."
+    },
+    {
+      "number": 9,
+      "prompt": "If x = 3 and y = −1, evaluate 2(x² − y³).",
+      "options": {
+        "A": "24",
+        "B": "16",
+        "C": "20",
+        "D": "22"
+      },
+      "answer": "C",
+      "solution": "2(3² − (−1)³) = 2(9 + 1) = 20."
+    },
+    {
+      "number": 10,
+      "prompt": "Solve 3x − 2y = 10 and x + 3y = 7.",
+      "options": {
+        "A": "x = 4, y = 1",
+        "B": "x = 1, y = 4",
+        "C": "x = −1, y = −4",
+        "D": "x = −4, y = 1"
+      },
+      "answer": "A",
+      "solution": "Solving the simultaneous equations gives x = 4 and y = 1."
+    },
+    {
+      "number": 11,
+      "prompt": "The implication x ⇒ y is equivalent to which statement?",
+      "options": {
+        "A": "¬x ⇒ ¬y",
+        "B": "¬y ⇒ ¬x",
+        "C": "y ⇒ ¬x",
+        "D": "y ⇒ x"
+      },
+      "answer": "B",
+      "solution": "An implication is equivalent to its contrapositive: ¬y ⇒ ¬x."
+    },
+    {
+      "number": 12,
+      "prompt": "A geometric progression has first term 3 and fifth term 48. Find the common ratio.",
+      "options": {
+        "A": "16",
+        "B": "2",
+        "C": "4",
+        "D": "8"
+      },
+      "answer": "B",
+      "solution": "3r⁴ = 48, so r⁴ = 16. Of the listed values, r = 2."
+    },
+    {
+      "number": 13,
+      "prompt": "Solve: (1/3)(5 − 3x) < (2/5)(3 − 7x).",
+      "options": {
+        "A": "x > 7/22",
+        "B": "x < −7/27",
+        "C": "x > −7/27",
+        "D": "x < 7/22"
+      },
+      "answer": "B",
+      "solution": "Multiplying by 15 gives 25 − 15x < 18 − 42x, so 27x < −7 and x < −7/27."
+    },
+    {
+      "number": 14,
+      "prompt": "Make m the subject: k = √((m − y)/(m + 1)).",
+      "options": {
+        "A": "m = (y + k²)/(k² + 1)",
+        "B": "m = (y − k²)/(1 − k²)",
+        "C": "m = (y − k²)/(k² + 1)",
+        "D": "m = (y + k²)/(1 − k²)"
+      },
+      "answer": "D",
+      "solution": "Square both sides and rearrange: k²(m + 1) = m − y, so m = (y + k²)/(1 − k²)."
+    },
+    {
+      "number": 15,
+      "prompt": "Find the quadratic equation whose roots are 1/2 and −1/3.",
+      "options": {
+        "A": "3x² + x + 1 = 0",
+        "B": "6x² − x − 1 = 0",
+        "C": "3x² + x − 1 = 0",
+        "D": "6x² + x − 1 = 0"
+      },
+      "answer": "B",
+      "solution": "The sum of the roots is 1/6 and the product is −1/6. Thus x² − x/6 − 1/6 = 0; multiply by 6."
+    },
+    {
+      "number": 16,
+      "prompt": "x is directly proportional to y and inversely proportional to z. If x = 15 when y = 10 and z = 4, find the equation connecting x, y and z.",
+      "options": {
+        "A": "x = 6y/z",
+        "B": "x = 3y/(2z)",
+        "C": "x = 3y/z",
+        "D": "x = 12y/z"
+      },
+      "answer": "A",
+      "solution": "x = ky/z. Substituting 15, 10 and 4 gives k = 6, so x = 6y/z."
+    },
+    {
+      "number": 17,
+      "prompt": "Two buses leave the same station at 9:00 a.m. in opposite directions at 72 km/h and 48 km/h. At what time will they be 240 km apart?",
+      "options": {
+        "A": "1:00 p.m.",
+        "B": "10:00 a.m.",
+        "C": "11:00 a.m.",
+        "D": "12:00 noon"
+      },
+      "answer": "C",
+      "solution": "Their separation rate is 72 + 48 = 120 km/h. They need 2 hours to separate by 240 km, so it is 11:00 a.m."
+    },
+    {
+      "number": 18,
+      "prompt": "A cuboid has length 7 cm, width 5 cm and height 4 cm. Find its total surface area.",
+      "options": {
+        "A": "83 cm²",
+        "B": "280 cm²",
+        "C": "166 cm²",
+        "D": "140 cm²"
+      },
+      "answer": "C",
+      "solution": "Surface area = 2(lw + lh + wh) = 2(35 + 28 + 20) = 166 cm²."
+    },
+    {
+      "number": 19,
+      "prompt": "In the diagram, PQ ∥ SR. Find x.",
+      "options": {
+        "A": "57",
+        "B": "34",
+        "C": "46",
+        "D": "68"
+      },
+      "marking_unavailable": "The diagram containing the angle information is missing from the supplied PDF."
+    },
+    {
+      "number": 20,
+      "prompt": "Find the equation of the line parallel to 2y = 3(x − 2) and passing through (2, 3).",
+      "options": {
+        "A": "y = (3/2)x − 3",
+        "B": "y = (2/3)x − 2",
+        "C": "y = (3/2)x",
+        "D": "y = −(2/3)x"
+      },
+      "answer": "C",
+      "solution": "The line has gradient 3/2. Passing through (2,3) gives intercept 0, so y = (3/2)x."
+    },
+    {
+      "number": 21,
+      "prompt": "The expression (5x + 3)/(6x(x + 1)) is undefined when x equals which values?",
+      "options": {
+        "A": "{−3, 0}",
+        "B": "{0, 1}",
+        "C": "{0, −1}",
+        "D": "{−3, −1}"
+      },
+      "answer": "C",
+      "solution": "The denominator is zero when x = 0 or x + 1 = 0, so x = 0 or −1."
+    },
+    {
+      "number": 22,
+      "prompt": "A man is five times as old as his son. In four years, the product of their ages will be 340. If the son’s age is y, express the condition as an equation.",
+      "options": {
+        "A": "5y² + 24y − 324 = 0",
+        "B": "5y² − 16y − 330 = 0",
+        "C": "5y² + 24y − 308 = 0",
+        "D": "5y² − 16y − 380 = 0"
+      },
+      "answer": "A",
+      "solution": "(y + 4)(5y + 4) = 340. Expanding and rearranging gives 5y² + 24y − 324 = 0."
+    },
+    {
+      "number": 23,
+      "prompt": "Simplify: a/b − b/a − c/b.",
+      "options": {
+        "A": "(ab − bc − ac)/(ab)",
+        "B": "(a − b + c)/(ab)",
+        "C": "(a² − b² + ac)/(ab)",
+        "D": "(a² − b² − ac)/(ab)"
+      },
+      "answer": "D",
+      "solution": "Using denominator ab gives (a² − b² − ac)/(ab)."
+    },
+    {
+      "number": 24,
+      "prompt": "In an equilateral triangle XZY of side 6 cm, T is the midpoint of XY. Find tan(∠XZT).",
+      "options": {
+        "A": "√3",
+        "B": "1/√3",
+        "C": "√3/2",
+        "D": "1/2"
+      },
+      "answer": "B",
+      "solution": "ZT is a median and altitude, so ∠XZT = 30°. Therefore tan(30°) = 1/√3."
+    },
+    {
+      "number": 25,
+      "prompt": "A 2.4 m fence is 10 m from a 16 m tree. Find the angle of elevation of the top of the tree from the top of the fence.",
+      "options": {
+        "A": "52.40°",
+        "B": "51.32°",
+        "C": "76.11°",
+        "D": "53.67°"
+      },
+      "answer": "D",
+      "solution": "The vertical rise is 16 − 2.4 = 13.6 m. tan θ = 13.6/10, so θ ≈ 53.67°."
+    },
+    {
+      "number": 26,
+      "prompt": "Fati buys milk at ₦x per tin and sells each at a profit of ₦y. How much does she receive from selling 10 tins?",
+      "options": {
+        "A": "₦(xy + 10)",
+        "B": "₦(x + 10y)",
+        "C": "₦(10x + y)",
+        "D": "₦10(x + y)"
+      },
+      "answer": "D",
+      "solution": "Each tin sells for ₦(x + y). For 10 tins the total is ₦10(x + y)."
+    },
+    {
+      "number": 27,
+      "prompt": "If tan y is positive and sin y is negative, in which quadrant does y lie?",
+      "options": {
+        "A": "First and second only",
+        "B": "Second only",
+        "C": "Third only",
+        "D": "First and third only"
+      },
+      "answer": "C",
+      "solution": "Sine is negative in quadrants III and IV; tangent is positive in I and III. The common quadrant is III."
+    },
+    {
+      "number": 28,
+      "prompt": "A right pyramid has a rectangular base 9 cm by 5 cm and volume 105 cm³. Find its height.",
+      "options": {
+        "A": "7 cm",
+        "B": "10 cm",
+        "C": "6 cm",
+        "D": "8 cm"
+      },
+      "answer": "A",
+      "solution": "105 = (1/3)(9 × 5)h, so h = 7 cm."
+    },
+    {
+      "number": 29,
+      "prompt": "Each interior angle of a regular polygon is 168°. Find the number of sides.",
+      "options": {
+        "A": "18",
+        "B": "30",
+        "C": "36",
+        "D": "24"
+      },
+      "answer": "B",
+      "solution": "Each exterior angle is 180° − 168° = 12°. The polygon has 360°/12° = 30 sides."
+    },
+    {
+      "number": 30,
+      "prompt": "In the diagram, MN ∥ PQ, ∠MNP = 2x and ∠NPQ = (3x − 50°). Find ∠NPQ.",
+      "options": {
+        "A": "120°",
+        "B": "200°",
+        "C": "150°",
+        "D": "100°"
+      },
+      "answer": "D",
+      "solution": "These are alternate interior angles, so 2x = 3x − 50. Thus x = 50 and ∠NPQ = 100°."
+    },
+    {
+      "number": 31,
+      "prompt": "An arc of a circle of radius 3.5 cm has length 1 19/36 cm. Find the angle it subtends at the centre, to the nearest degree. [Take π = 22/7]",
+      "options": {
+        "A": "55°",
+        "B": "36°",
+        "C": "25°",
+        "D": "22°"
+      },
+      "answer": "C",
+      "solution": "θ in radians = s/r = (55/36)/(7/2) = 55/126. Converting to degrees using π = 22/7 gives 25°."
+    },
+    {
+      "number": 32,
+      "prompt": "In the diagram, PU ∥ SR, PS ∥ TR and QS ∥ UR. Given UR = 15 cm, SR = 8 cm, PS = 10 cm and area of △SUR = 24 cm², find area of PTRS.",
+      "options": {
+        "A": "40 cm²",
+        "B": "120 cm²",
+        "C": "80 cm²",
+        "D": "48 cm²"
+      },
+      "answer": "D",
+      "solution": "△SUR and parallelogram PTRS share base SR and the same height between the parallel lines. The parallelogram area is twice the triangle area: 2 × 24 = 48 cm²."
+    },
+    {
+      "number": 33,
+      "prompt": "In the diagram, PQR is a circle with centre O. If ∠OPQ = 48°, find m.",
+      "options": {
+        "A": "42°",
+        "B": "68°",
+        "C": "90°",
+        "D": "96°"
+      },
+      "marking_unavailable": "The diagram is missing, so the position and meaning of angle m cannot be confirmed."
+    },
+    {
+      "number": 34,
+      "prompt": "The pie chart shows the population of men, women and children in a city. If the total population is 1,800,000, how many are men?",
+      "options": {
+        "A": "250,000",
+        "B": "355,000",
+        "C": "600,000",
+        "D": "845,000"
+      },
+      "marking_unavailable": "The pie chart needed to identify the men’s share is missing from the supplied PDF."
+    },
+    {
+      "number": 35,
+      "prompt": "The mean of 15, 21, 17, 26, 18 and 29 is 21. Calculate the standard deviation.",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "6",
+        "D": "9"
+      },
+      "answer": "B",
+      "solution": "The squared deviations from 21 sum to 150. Population variance = 150/6 = 25, so standard deviation = 5."
+    },
+    {
+      "number": 36,
+      "prompt": "O is the centre of the circle. SOQ is a diameter and ∠SRP = 37°. Find ∠PSQ.",
+      "options": {
+        "A": "53°",
+        "B": "65°",
+        "C": "127°",
+        "D": "37°"
+      },
+      "answer": "A",
+      "solution": "Because SQ is a diameter, ∠SPQ = 90°. Inscribed angles ∠SRP and ∠SQP subtend chord SP, so ∠SQP = 37°. Therefore ∠PSQ = 53°."
+    },
+    {
+      "number": 37,
+      "prompt": "Find the sum of the interior angles of a pentagon.",
+      "options": {
+        "A": "350°",
+        "B": "540°",
+        "C": "550°",
+        "D": "340°"
+      },
+      "answer": "B",
+      "solution": "The sum is (5 − 2) × 180° = 540°."
+    },
+    {
+      "number": 38,
+      "prompt": "A sphere has diameter 12 cm. Calculate its volume to the nearest cm³. [Take π = 22/7]",
+      "options": {
+        "A": "905 cm³",
+        "B": "904 cm³",
+        "C": "903 cm³",
+        "D": "906 cm³"
+      },
+      "answer": "A",
+      "solution": "Radius = 6 cm. Volume = (4/3)π(6³) = 288π ≈ 905.14 cm³, which rounds to 905 cm³."
+    },
+    {
+      "number": 39,
+      "prompt": "A box has 12 balls: 5 red, 4 blue and the rest green. Find the probability of selecting a green ball.",
+      "options": {
+        "A": "1/3",
+        "B": "3/4",
+        "C": "1/2",
+        "D": "1/4"
+      },
+      "answer": "D",
+      "solution": "There are 12 − 5 − 4 = 3 green balls. Probability = 3/12 = 1/4."
+    },
+    {
+      "number": 40,
+      "prompt": "A box has 12 balls, 5 red and 4 blue. With replacement, find the probability that two successive selections are both red.",
+      "options": {
+        "A": "103/132",
+        "B": "25/144",
+        "C": "5/33",
+        "D": "5/6"
+      },
+      "answer": "B",
+      "solution": "With replacement, the probability is (5/12)² = 25/144."
+    },
+    {
+      "number": 41,
+      "prompt": "PQ is a straight line. If m = 1/2(x + y + z), find m.",
+      "options": {
+        "A": "90°",
+        "B": "100°",
+        "C": "45°",
+        "D": "60°"
+      },
+      "answer": "A",
+      "solution": "The adjacent angles x, y and z on a straight line sum to 180°. Thus m = 180°/2 = 90°."
+    },
+    {
+      "number": 42,
+      "prompt": "The points on a linear graph are shown in a table. Find the gradient (slope) of the line.",
+      "options": {
+        "A": "2 1/2",
+        "B": "2",
+        "C": "1/2",
+        "D": "1"
+      },
+      "marking_unavailable": "The table of coordinate values is missing from the supplied PDF."
+    },
+    {
+      "number": 43,
+      "prompt": "O is the centre of the circle, and PQ and RS are tangents. Find m + n.",
+      "options": {
+        "A": "90°",
+        "B": "60°",
+        "C": "75°",
+        "D": "120°"
+      },
+      "marking_unavailable": "The tangent diagram showing angles m and n is missing from the supplied PDF."
+    },
+    {
+      "number": 44,
+      "prompt": "In the diagram, ∠NLM = 74°, ∠LMN = 39° and ∠LOM = x, where O is the centre. Find x.",
+      "options": {
+        "A": "106°",
+        "B": "113°",
+        "C": "126°",
+        "D": "134°"
+      },
+      "answer": "D",
+      "solution": "In triangle LNM, ∠LNM = 180° − 74° − 39° = 67°. The central angle subtending LM is twice the inscribed angle: x = 134°."
+    },
+    {
+      "number": 45,
+      "prompt": "Which is not a sufficient condition for two triangles to be congruent?",
+      "options": {
+        "A": "AAS",
+        "B": "SSS",
+        "C": "SAS",
+        "D": "SSA"
+      },
+      "answer": "D",
+      "solution": "SSA does not guarantee congruence in general."
+    },
+    {
+      "number": 46,
+      "prompt": "A woman received a 20% discount on a piece of cloth and paid USD 525. Find the original price.",
+      "options": {
+        "A": "USD 616.25",
+        "B": "USD 656.25",
+        "C": "USD 660.25",
+        "D": "USD 675.25"
+      },
+      "answer": "B",
+      "solution": "USD 525 is 80% of the original price. Original price = 525/0.8 = USD 656.25."
+    },
+    {
+      "number": 47,
+      "prompt": "The interquartile range is 7. If the 25th percentile is 16, find the upper quartile.",
+      "options": {
+        "A": "35",
+        "B": "23",
+        "C": "30",
+        "D": "9"
+      },
+      "answer": "B",
+      "solution": "IQR = Q3 − Q1, so Q3 = 7 + 16 = 23."
+    },
+    {
+      "number": 48,
+      "prompt": "The graphs y = 2x + 5 and y = 2x² + x − 1 intersect at which points?",
+      "options": {
+        "A": "(2, 7.5) and (−1.5, 2.5)",
+        "B": "(2, 8) and (−1.5, 2.5)",
+        "C": "(2, 8.5) and (−1.5, 2)",
+        "D": "(2, 9) and (−1.5, 2)"
+      },
+      "answer": "D",
+      "solution": "Set the equations equal: 2x + 5 = 2x² + x − 1. Roots are x = 2 and −1.5; substituting into y = 2x + 5 gives (2, 9) and (−1.5, 2)."
+    },
+    {
+      "number": 49,
+      "prompt": "For the curve y = 2x² + x − 1, find y when x = −2.5.",
+      "options": {
+        "A": "8.0",
+        "B": "8.5",
+        "C": "9.0",
+        "D": "9.5"
+      },
+      "answer": "C",
+      "solution": "y = 2(−2.5)² − 2.5 − 1 = 9.0."
+    },
+    {
+      "number": 50,
+      "prompt": "If (x + 2) is a factor of x² + px − 10, find p.",
+      "options": {
+        "A": "3",
+        "B": "−3",
+        "C": "7",
+        "D": "−7"
+      },
+      "answer": "B",
+      "solution": "Substitute x = −2: 4 − 2p − 10 = 0, so p = −3."
+    }
+  ]
+}
