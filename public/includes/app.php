@@ -161,6 +161,7 @@ if (!function_exists('kb_database_connection')) {
                     [
                         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
                         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+                        PDO::ATTR_EMULATE_PREPARES => false,
                     ]
                 );
             } catch (Throwable $exception) {
@@ -1861,6 +1862,7 @@ if (!function_exists('kb_course_adjacent_topics')) {
 if (!function_exists('kb_current_user')) {
     function kb_current_user(): ?array
     {
+        require_once __DIR__ . '/account-status.php';
         kb_start_session();
 
         $userId = isset($_SESSION['user_id']) ? (int) $_SESSION['user_id'] : 0;
@@ -1869,7 +1871,12 @@ if (!function_exists('kb_current_user')) {
             return null;
         }
 
-        $statement = kb_database_connection()->prepare(
+        $pdo = kb_database_connection();
+        if (kb_account_is_suspended($pdo, $userId)) {
+            unset($_SESSION['user_id']);
+            return null;
+        }
+        $statement = $pdo->prepare(
             'SELECT id, name, email, role, created_at
              FROM users
              WHERE id = :id

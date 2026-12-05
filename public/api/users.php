@@ -2,11 +2,13 @@
 declare(strict_types=1);
 
 require dirname(__DIR__) . '/includes/app.php';
+require_once dirname(__DIR__) . '/includes/account-status.php';
 
 kb_start_session();
 
 $currentUser = kb_require_admin_user(true);
 $pdo = kb_database_connection();
+kb_account_status_schema($pdo);
 $method = strtoupper($_SERVER['REQUEST_METHOD'] ?? 'GET');
 $input = kb_request_input();
 
@@ -14,8 +16,8 @@ if (!function_exists('kb_users_list')) {
     function kb_users_list(PDO $pdo): array
     {
         $statement = $pdo->query(
-            'SELECT id, name, email, role, created_at
-             FROM users
+            'SELECT u.id, u.name, u.email, u.role, u.created_at, s.created_at AS suspended_at
+             FROM users u LEFT JOIN account_suspensions s ON s.user_id = u.id
              ORDER BY created_at DESC, id DESC'
         );
 
@@ -91,7 +93,7 @@ kb_consume_rate_limit('admin:users:' . (int) $currentUser['id'] . ':' . kb_clien
 
 $action = strtolower((string) ($input['action'] ?? ''));
 $userId = max(0, (int) ($input['user_id'] ?? 0));
-if (in_array($action, ['update_profile', 'update_role', 'delete'], true)) {
+if (in_array($action, ['update_profile', 'update_role', 'suspend', 'restore', 'delete'], true)) {
     $auditUserId = $action === 'update_profile' ? (int) $currentUser['id'] : $userId;
     $auditRead = 0;
     $securityChange = $action === 'update_profile' && (string) ($input['new_password'] ?? '') !== '';
@@ -269,16 +271,23 @@ if ($action === 'delete') {
         ], 422);
     }
 
-    $statement = $pdo->prepare('SELECT id FROM users WHERE id = :id LIMIT 1');
+    $statement = $pdo->prepare('SELECT id, role FROM users WHERE id = :id LIMIT 1');
     $statement->execute(['id' => $userId]);
 
-    if (!$statement->fetch()) {
+    $target = $statement->fetch();
+    if (!$target) {
         kb_json_response([
             'success' => false,
             'message' => 'User not found.',
         ], 404);
     }
 
+    if ($target['role'] === 'admin') {
+        $admins = (int) $pdo->query("SELECT COUNT(*) FROM users u WHERE u.role = 'admin' AND NOT EXISTS (SELECT 1 FROM account_suspensions s WHERE s.user_id = u.id)")->fetchColumn();
+        if ($admins <= 1) kb_json_response(['success' => false, 'message' => 'You cannot delete the last active administrator account.'], 409);
+    }
+
+    kb_delete_user_learning_data($userId);
     $delete = $pdo->prepare('DELETE FROM users WHERE id = :id');
     $delete->execute(['id' => $userId]);
 
@@ -290,6 +299,29 @@ if ($action === 'delete') {
             'stats' => kb_users_stats($pdo),
         ],
     ]);
+}
+
+if ($action === 'suspend' || $action === 'restore') {
+    if ($userId <= 0) kb_json_response(['success' => false, 'message' => 'User id is required.'], 422);
+    if ($userId === (int) ($currentUser['id'] ?? 0)) kb_json_response(['success' => false, 'message' => 'You cannot suspend your own administrator account.'], 422);
+    $targetQuery = $pdo->prepare('SELECT id, role FROM users WHERE id = :id LIMIT 1');
+    $targetQuery->execute(['id' => $userId]); $target = $targetQuery->fetch();
+    if (!$target) kb_json_response(['success' => false, 'message' => 'User not found.'], 404);
+    if ($action === 'suspend' && $target['role'] === 'admin') {
+        $activeAdmins = (int) $pdo->query("SELECT COUNT(*) FROM users u WHERE u.role = 'admin' AND NOT EXISTS (SELECT 1 FROM account_suspensions s WHERE s.user_id = u.id)")->fetchColumn();
+        if ($activeAdmins <= 1) kb_json_response(['success' => false, 'message' => 'You cannot suspend the last active administrator.'], 409);
+    }
+    if ($action === 'suspend') {
+        $reason = trim((string) ($input['reason'] ?? ''));
+        if (mb_strlen($reason) > 500) kb_json_response(['success' => false, 'message' => 'Suspension reason must be 500 characters or fewer.'], 422);
+        $change = $pdo->prepare('REPLACE INTO account_suspensions (user_id, suspended_by, reason) VALUES (:user_id, :admin_id, :reason)');
+        $change->execute(['user_id' => $userId, 'admin_id' => (int) $currentUser['id'], 'reason' => $reason]);
+        $message = 'Account suspended. The user will be signed out and cannot sign in.';
+    } else {
+        $change = $pdo->prepare('DELETE FROM account_suspensions WHERE user_id = :user_id'); $change->execute(['user_id' => $userId]);
+        $message = 'Account restored. The user can sign in again.';
+    }
+    kb_json_response(['success' => true, 'message' => $message, 'data' => ['users' => kb_users_list($pdo), 'stats' => kb_users_stats($pdo)]]);
 }
 
 kb_json_response([

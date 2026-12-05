@@ -137,7 +137,7 @@
             <div class="footer-manager-actions"><span id="footer-save-state" role="status">Loading...</span><button type="button" class="primary" id="footer-save" disabled>Save footer</button></div>
         </section>
         <?php elseif ($adminView === 'users'): ?>
-        <section class="studio-content"><div class="studio-heading"><div><p class="eyebrow">ACADEMY ACCOUNTS</p><h1>People</h1></div><span id="people-count"></span></div><div class="studio-filters"><label class="search-label">Search people<input type="search" id="people-search" placeholder="Search name or email"></label></div><div class="table-scroll"><table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Joined</th></tr></thead><tbody id="people-body"><tr><td colspan="4">Loading accounts...</td></tr></tbody></table></div></section>
+        <section class="studio-content"><div class="studio-heading"><div><p class="eyebrow">ACADEMY ACCOUNTS</p><h1>People</h1></div><span id="people-count"></span></div><div class="studio-filters"><label class="search-label">Search people<input type="search" id="people-search" placeholder="Search name or email"></label></div><div class="table-scroll"><table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Account status</th><th>Joined</th><th>Actions</th></tr></thead><tbody id="people-body"><tr><td colspan="6">Loading accounts...</td></tr></tbody></table></div></section>
         <?php elseif ($adminView === 'enrollments'): ?>
         <section class="studio-content">
             <div class="studio-heading"><h1>Enrollments</h1></div>

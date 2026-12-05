@@ -477,7 +477,7 @@
   const renderPeople = () => {
     const query = $('#people-search').value.toLowerCase();
     $('#people-count').textContent = `${users.length} accounts`;
-    $('#people-body').innerHTML = users.filter(user => `${user.name} ${user.email}`.toLowerCase().includes(query)).map(user => `<tr><td><strong>${escape(user.name)}</strong></td><td>${escape(user.email)}</td><td><select aria-label="Role for ${escape(user.name)}" data-user-role="${user.id}" ${Number(user.id) === Number(config.user.id) ? 'disabled' : ''}><option value="student" ${user.role === 'student' ? 'selected' : ''}>Student</option><option value="admin" ${user.role === 'admin' ? 'selected' : ''}>Administrator</option></select></td><td>${escape(date(user.created_at))}</td></tr>`).join('') || '<tr><td colspan="4">No matching accounts.</td></tr>';
+    $('#people-body').innerHTML = users.filter(user => `${user.name} ${user.email}`.toLowerCase().includes(query)).map(user => { const self = Number(user.id) === Number(config.user.id), suspended = Boolean(user.suspended_at); return `<tr><td><strong>${escape(user.name)}</strong></td><td>${escape(user.email)}</td><td><select aria-label="Role for ${escape(user.name)}" data-user-role="${user.id}" ${self ? 'disabled' : ''}><option value="student" ${user.role === 'student' ? 'selected' : ''}>Student</option><option value="admin" ${user.role === 'admin' ? 'selected' : ''}>Administrator</option></select></td><td>${suspended ? 'Suspended' : 'Active'}</td><td>${escape(date(user.created_at))}</td><td class="account-actions">${self ? 'Current account' : `<button type="button" data-account-action="${suspended ? 'restore' : 'suspend'}" data-user-id="${user.id}">${suspended ? 'Restore' : 'Suspend'}</button> <button type="button" class="danger-text" data-account-action="delete" data-user-id="${user.id}">Delete</button>`}</td></tr>`; }).join('') || '<tr><td colspan="6">No matching accounts.</td></tr>';
   };
   $('#people-search')?.addEventListener('input', renderPeople);
   $('#people-body')?.addEventListener('change', event => {
@@ -485,6 +485,15 @@
     const previous = users.find(user => Number(user.id) === Number(select.dataset.userRole)).role;
     if (busy || !confirm(`Change this account role to ${select.value}?`)) { select.value = previous; return; }
     run(async () => { select.disabled = true; try { const result = await api(config.usersApi, { action: 'update_role', user_id: select.dataset.userRole, role: select.value }); users = result.data.users; renderPeople(); message(result.message); } catch (error) { select.value = previous; throw error; } finally { select.disabled = false; } });
+  });
+  $('#people-body')?.addEventListener('click', event => {
+    const button = event.target.closest('[data-account-action]'); if (!button || busy) return;
+    const action = button.dataset.accountAction, target = users.find(item => Number(item.id) === Number(button.dataset.userId)); if (!target) return;
+    if (action === 'delete' && !confirm(`Permanently delete ${target.name} (${target.email})? Their learning progress and enrollments will also be deleted. This cannot be undone.`)) return;
+    let reason = '';
+    if (action === 'suspend') reason = prompt(`Why are you suspending ${target.name}? (Optional)`, '') ?? null;
+    if (reason === null) return;
+    run(async () => { button.disabled = true; const result = await api(config.usersApi, { action, user_id: target.id, reason }); users = result.data.users; renderPeople(); message(result.message); });
   });
   $('#account-form')?.addEventListener('submit', event => {
     event.preventDefault(); const form = event.currentTarget;

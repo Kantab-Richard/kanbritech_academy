@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 require dirname(__DIR__, 3) . '/includes/app.php';
 require_once dirname(__DIR__, 3) . '/includes/google-auth.php';
+require_once dirname(__DIR__, 3) . '/includes/email-verification.php';
+require_once dirname(__DIR__, 3) . '/includes/account-status.php';
 
 kb_start_session();
 
@@ -89,6 +91,10 @@ try {
         header('Location: ' . kb_app_url('/login.php?social_error=google_email_not_verified'));
         exit;
     }
+    if (kb_disposable_email_domain($email)) {
+        header('Location: ' . kb_app_url('/login.php?social_error=disposable_email'));
+        exit;
+    }
 
     $pdo = kb_database_connection();
     $select = $pdo->prepare(
@@ -115,6 +121,15 @@ try {
         $select->execute(['email' => $email]);
         $user = $select->fetch();
     }
+
+    if (kb_account_is_suspended($pdo, (int) $user['id'])) {
+        header('Location: ' . kb_app_url('/login.php?social_error=account_suspended'));
+        exit;
+    }
+
+    kb_email_verification_table($pdo);
+    $verifiedPending = $pdo->prepare('DELETE FROM email_verification_tokens WHERE user_id = :id');
+    $verifiedPending->execute(['id' => (int) $user['id']]);
 
     if (!is_array($user)) {
         header('Location: ' . kb_app_url('/login.php?social_error=google_account_create_failed'));

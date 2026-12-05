@@ -61,6 +61,7 @@ if ($currentUser !== null) {
                                 'google_token_exchange_failed' => 'Google token exchange failed. Check the redirect URI and client credentials.',
                                 'google_profile_fetch_failed' => 'We could not read your Google profile.',
                                 'google_email_not_verified' => 'Your Google account email must be verified before signing in.',
+                                'disposable_email' => 'Temporary email providers are not accepted. Use a permanent email address.',
                                 'google_account_create_failed' => 'We could not create your account from Google sign-in.',
                                 'google_request_failed' => 'Google sign-in request failed. Please try again.',
                             ];
@@ -98,6 +99,7 @@ if ($currentUser !== null) {
                     <?php endif; ?>
 
                     <p class="auth-footer">Don't have an account yet? <a href="register">Register for free</a></p>
+                    <details class="auth-footer"><summary>Need another verification email?</summary><form id="resend-verification-form" class="auth-form" action="<?= htmlspecialchars(kb_app_url('/api/auth.php?action=resend-verification'), ENT_QUOTES, 'UTF-8'); ?>" method="post"><input type="hidden" name="_csrf" value="<?= htmlspecialchars(kb_csrf_token(), ENT_QUOTES, 'UTF-8'); ?>"><label for="resend-email">Email address</label><input id="resend-email" type="email" name="email" required><button class="primary-action" type="submit">Resend verification</button><p class="auth-message" id="resend-message" role="status" hidden></p></form></details>
                 </article>
             </section>
         </div>
@@ -105,5 +107,8 @@ if ($currentUser !== null) {
 
     <script src="/assets/js/navigation.js" defer></script>
     <script src="/assets/js/auth.js" defer></script>
+    <script>
+    document.getElementById('resend-verification-form')?.addEventListener('submit', async event => { event.preventDefault(); const form=event.currentTarget, box=document.getElementById('resend-message'), button=form.querySelector('button'); button.disabled=true; try { const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}); const result=await response.json(); box.hidden=false; box.className='auth-message '+(result.success?'auth-message-success':'auth-message-error'); box.textContent=result.message||'Unable to send the message.'; } catch { box.hidden=false; box.className='auth-message auth-message-error'; box.textContent='Unable to reach the server. Please try again.'; } finally { button.disabled=false; } });
+    </script>
 </body>
 </html>

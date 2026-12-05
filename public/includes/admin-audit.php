@@ -87,7 +87,7 @@ function kb_audit_row(PDO $pdo, string $table, string $column, string|int $value
 {
     $allowed = ['users' => ['id'], 'courses' => ['id', 'slug'], 'course_categories' => ['slug']];
     if (!in_array($column, $allowed[$table] ?? [], true)) throw new InvalidArgumentException('Unsupported audit record.');
-    $fields = $table === 'users' ? 'id, name, email, role' : '*';
+    $fields = $table === 'users' ? 'id, name, email, role, EXISTS (SELECT 1 FROM account_suspensions s WHERE s.user_id = users.id) AS is_suspended' : '*';
     $query = $pdo->prepare("SELECT $fields FROM $table WHERE $column = ? LIMIT 1");
     $query->execute([$value]);
     return $query->fetch(PDO::FETCH_ASSOC) ?: null;
