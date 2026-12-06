@@ -1,0 +1,586 @@
+{
+  "title": "WASSCE English Language 2024 — Paper 1",
+  "instructions": "Choose the best answer, A, B, C or D, for each question.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The headmistress is academically ...... but inept as a leader.",
+      "options": {
+        "A": "capable",
+        "B": "reliable",
+        "C": "likeable",
+        "D": "vibrant"
+      },
+      "answer": "A",
+      "solution": "Capable means competent; the sentence contrasts academic ability with poor leadership."
+    },
+    {
+      "number": 2,
+      "prompt": "While most regional capitals are densely populated, a number of them are ...... populated.",
+      "options": {
+        "A": "sparsely",
+        "B": "rarely",
+        "C": "scarcely",
+        "D": "hardly"
+      },
+      "answer": "A",
+      "solution": "Sparsely populated is the direct opposite of densely populated."
+    },
+    {
+      "number": 3,
+      "prompt": "All the ancient schools were demolished to be replaced with ...... ones.",
+      "options": {
+        "A": "current",
+        "B": "new",
+        "C": "modern",
+        "D": "fashionable"
+      },
+      "answer": "C",
+      "solution": "Modern is the most natural contrast with ancient in this context."
+    },
+    {
+      "number": 4,
+      "prompt": "The judge acquitted Blewu of the murder charge instead of ...... him.",
+      "options": {
+        "A": "discharging",
+        "B": "prosecuting",
+        "C": "convicting",
+        "D": "condemning"
+      },
+      "answer": "C",
+      "solution": "Acquitted means found not guilty; convicting means found guilty."
+    },
+    {
+      "number": 5,
+      "prompt": "The students were dispersed yesterday and ordered to ...... the next day.",
+      "options": {
+        "A": "assemble",
+        "B": "start",
+        "C": "resume",
+        "D": "return"
+      },
+      "answer": "C",
+      "solution": "Resume means continue an activity after a break."
+    },
+    {
+      "number": 6,
+      "prompt": "All the people held in captivity last year are now given the ...... to go home.",
+      "options": {
+        "A": "ability",
+        "B": "right",
+        "C": "freedom",
+        "D": "chance"
+      },
+      "answer": "C",
+      "solution": "People released from captivity are given freedom to go home."
+    },
+    {
+      "number": 7,
+      "prompt": "Your tie is crooked; make it ......",
+      "options": {
+        "A": "long",
+        "B": "flat",
+        "C": "straight",
+        "D": "neat"
+      },
+      "answer": "C",
+      "solution": "A crooked tie should be made straight."
+    },
+    {
+      "number": 8,
+      "prompt": "For this election, the electorate will prefer transparent ballot boxes to ...... ones.",
+      "options": {
+        "A": "painted",
+        "B": "invisible",
+        "C": "sealed",
+        "D": "opaque"
+      },
+      "answer": "D",
+      "solution": "Opaque means not transparent."
+    },
+    {
+      "number": 9,
+      "prompt": "While the District Director is incompetent, his deputy is ......",
+      "options": {
+        "A": "punctual",
+        "B": "efficient",
+        "C": "strict",
+        "D": "honest"
+      },
+      "answer": "B",
+      "solution": "Efficient contrasts with incompetent in ability to do a job well."
+    },
+    {
+      "number": 10,
+      "prompt": "Your answers contain redundant details; next time be ......",
+      "options": {
+        "A": "logical",
+        "B": "concise",
+        "C": "short",
+        "D": "sincere"
+      },
+      "answer": "B",
+      "solution": "Concise means brief and free of unnecessary detail."
+    },
+    {
+      "number": 11,
+      "prompt": "If given the chance, I ...... love to live my life all over again, said the convict.",
+      "options": {
+        "A": "shall",
+        "B": "should",
+        "C": "will",
+        "D": "would"
+      },
+      "answer": "D",
+      "solution": "Would expresses a hypothetical wish."
+    },
+    {
+      "number": 12,
+      "prompt": "Every human being has a right ...... life.",
+      "options": {
+        "A": "of",
+        "B": "on",
+        "C": "to",
+        "D": "for"
+      },
+      "answer": "C",
+      "solution": "The correct phrase is “a right to life.”"
+    },
+    {
+      "number": 13,
+      "prompt": "The drowning man's scream made people ...... their attention to him.",
+      "options": {
+        "A": "to directing",
+        "B": "directed",
+        "C": "to direct",
+        "D": "direct"
+      },
+      "answer": "D",
+      "solution": "After “made” + object, use the bare infinitive: “made people direct”."
+    },
+    {
+      "number": 14,
+      "prompt": "Ofori ...... through the window to see who was outside.",
+      "options": {
+        "A": "glanced",
+        "B": "peeped",
+        "C": "saw",
+        "D": "scanned"
+      },
+      "answer": "B",
+      "solution": "Peeped means looked quickly or secretly through an opening."
+    },
+    {
+      "number": 15,
+      "prompt": "The pilot was trapped in the ...... for almost seven days.",
+      "options": {
+        "A": "damage",
+        "B": "debris",
+        "C": "collision",
+        "D": "wreckage"
+      },
+      "answer": "D",
+      "solution": "Wreckage is the damaged remains of a vehicle or aircraft."
+    },
+    {
+      "number": 16,
+      "prompt": "The manager has already ...... the leave allowance to the workers.",
+      "options": {
+        "A": "distributed",
+        "B": "disbursed",
+        "C": "dispersed",
+        "D": "dispatched"
+      },
+      "answer": "B",
+      "solution": "Disbursed means paid out money."
+    },
+    {
+      "number": 17,
+      "prompt": "For his constipation, the doctor prescribed a ......",
+      "options": {
+        "A": "sedative",
+        "B": "preservative",
+        "C": "purgative",
+        "D": "palliative"
+      },
+      "answer": "C",
+      "solution": "A purgative helps empty the bowels."
+    },
+    {
+      "number": 18,
+      "prompt": "The phone is outmoded; you must ...... it and buy a modern one.",
+      "options": {
+        "A": "discard",
+        "B": "swap",
+        "C": "dismantle",
+        "D": "eliminate"
+      },
+      "answer": "A",
+      "solution": "Discard means get rid of something no longer wanted."
+    },
+    {
+      "number": 19,
+      "prompt": "The more writing one does, the ...... one's chance of becoming a prolific writer.",
+      "options": {
+        "A": "best",
+        "B": "more better",
+        "C": "better",
+        "D": "very best"
+      },
+      "answer": "C",
+      "solution": "The comparative construction is “the more … the better.”"
+    },
+    {
+      "number": 20,
+      "prompt": "We try always to maintain discipline, ......?",
+      "options": {
+        "A": "won't we",
+        "B": "don't we",
+        "C": "haven't we",
+        "D": "isn't it"
+      },
+      "answer": "B",
+      "solution": "The positive simple-present clause takes the negative tag “don't we?”."
+    },
+    {
+      "number": 21,
+      "prompt": "It has been a pleasant evening; we enjoyed the dinner.",
+      "options": {
+        "A": "productive",
+        "B": "cool",
+        "C": "satisfying",
+        "D": "unique"
+      },
+      "answer": "C",
+      "solution": "A pleasant evening in which dinner was enjoyed was satisfying."
+    },
+    {
+      "number": 22,
+      "prompt": "The goal keeper's rude behaviour on the field infuriated the referee.",
+      "options": {
+        "A": "disgraced",
+        "B": "shocked",
+        "C": "angered",
+        "D": "embarrassed"
+      },
+      "answer": "C",
+      "solution": "Infuriated means made extremely angry."
+    },
+    {
+      "number": 23,
+      "prompt": "The moderator made the panelist retract his offensive statement.",
+      "options": {
+        "A": "withdraw",
+        "B": "deny",
+        "C": "reverse",
+        "D": "change"
+      },
+      "answer": "A",
+      "solution": "Retract means take back or withdraw a statement."
+    },
+    {
+      "number": 24,
+      "prompt": "Because of his hard work, the Head of Languages Department is revered by the other teachers.",
+      "options": {
+        "A": "praised",
+        "B": "preferred",
+        "C": "favoured",
+        "D": "respected"
+      },
+      "answer": "D",
+      "solution": "Revered means deeply respected."
+    },
+    {
+      "number": 25,
+      "prompt": "The government is taking tentative steps towards tackling the country's economic problems.",
+      "options": {
+        "A": "conditional",
+        "B": "irregular",
+        "C": "abnormal",
+        "D": "provisional"
+      },
+      "answer": "D",
+      "solution": "Tentative means provisional or not yet final."
+    },
+    {
+      "number": 26,
+      "prompt": "The witness made inconsequential statements which were dismissed by the judge.",
+      "options": {
+        "A": "unreliable",
+        "B": "unimportant",
+        "C": "damaging",
+        "D": "additional"
+      },
+      "answer": "B",
+      "solution": "Inconsequential means unimportant or insignificant."
+    },
+    {
+      "number": 27,
+      "prompt": "For any partnership to work, respect must be reciprocal.",
+      "options": {
+        "A": "complementary",
+        "B": "sincere",
+        "C": "given",
+        "D": "mutual"
+      },
+      "answer": "D",
+      "solution": "Reciprocal means mutual or shared by both sides."
+    },
+    {
+      "number": 28,
+      "prompt": "Doctors warn that smoking is injurious to our health.",
+      "options": {
+        "A": "unprofitable",
+        "B": "expensive",
+        "C": "unnecessary",
+        "D": "harmful"
+      },
+      "answer": "D",
+      "solution": "Injurious means harmful."
+    },
+    {
+      "number": 29,
+      "prompt": "The affable host entertained us in his own inimitable way, as expected.",
+      "options": {
+        "A": "unique",
+        "B": "great",
+        "C": "hospital",
+        "D": "friendly"
+      },
+      "answer": "D",
+      "solution": "Affable means friendly and easy to talk to."
+    },
+    {
+      "number": 30,
+      "prompt": "Nobody doubts the fact that the air we breathe is ubiquitous.",
+      "options": {
+        "A": "paramount",
+        "B": "everywhere",
+        "C": "natural",
+        "D": "inevitable"
+      },
+      "answer": "B",
+      "solution": "Ubiquitous means present or found everywhere."
+    },
+    {
+      "number": 31,
+      "prompt": "What my wife told you about me is a skeleton in the cupboard. This means that what my wife told you about me is something ......",
+      "options": {
+        "A": "I am proud of",
+        "B": "I feel bad about",
+        "C": "I do not want revealed",
+        "D": "I love to hear"
+      },
+      "answer": "C",
+      "solution": "A skeleton in the cupboard is a secret or embarrassing fact one wants kept hidden."
+    },
+    {
+      "number": 32,
+      "prompt": "For our party to remain in power, all hands must be on deck. This means that ......",
+      "options": {
+        "A": "members must pay their dues",
+        "B": "everybody must be at peace with the leaders",
+        "C": "members must attend meetings regularly",
+        "D": "everybody must get involved"
+      },
+      "answer": "D",
+      "solution": "All hands on deck means everyone must contribute or participate."
+    },
+    {
+      "number": 33,
+      "prompt": "Mensah and Ato have been at daggers drawn for the past three months. This means that Mensah and Ato are ......",
+      "options": {
+        "A": "dependent on each other",
+        "B": "unfriendly to each other",
+        "C": "caring about each other",
+        "D": "envious of each other"
+      },
+      "answer": "B",
+      "solution": "At daggers drawn means in serious disagreement or hostility."
+    },
+    {
+      "number": 34,
+      "prompt": "Felicia stole the show at the beauty pageant. This means that Felicia ......",
+      "options": {
+        "A": "bribed the judges",
+        "B": "attracted great attention",
+        "C": "was not very disciplined",
+        "D": "was punctual"
+      },
+      "answer": "B",
+      "solution": "To steal the show means attract the most attention or admiration."
+    },
+    {
+      "number": 35,
+      "prompt": "The hotel is only a stone's throw from the beach. This means that the hotel is ......",
+      "options": {
+        "A": "on the opposite side of the beach",
+        "B": "built on a hill near the beach",
+        "C": "separated from the sea by a mountain",
+        "D": "very close to the beach"
+      },
+      "answer": "D",
+      "solution": "A stone's throw means a very short distance."
+    },
+    {
+      "number": 36,
+      "prompt": "Kofi was at his wit's end when pressed to answer that sensitive question. This means that Kofi was ......",
+      "options": {
+        "A": "sad",
+        "B": "frightened",
+        "C": "discouraged",
+        "D": "confused"
+      },
+      "answer": "D",
+      "solution": "At one's wit's end means unable to think of what to do or say."
+    },
+    {
+      "number": 37,
+      "prompt": "The evidence did not come to light until after the trial. This means that the evidence was not ......",
+      "options": {
+        "A": "verified",
+        "B": "known",
+        "C": "accepted",
+        "D": "helpful"
+      },
+      "answer": "B",
+      "solution": "To come to light means to become known."
+    },
+    {
+      "number": 38,
+      "prompt": "Even though his grandson is light fingered, he loves him. This means that the man's grandson is ......",
+      "options": {
+        "A": "a thief",
+        "B": "a bully",
+        "C": "careless",
+        "D": "lazy"
+      },
+      "answer": "A",
+      "solution": "Light-fingered means inclined to steal."
+    },
+    {
+      "number": 39,
+      "prompt": "The Manager left Philip off the hook after reviewing the Committee's report. This means that the Manager ...... him.",
+      "options": {
+        "A": "freed",
+        "B": "transferred",
+        "C": "promoted",
+        "D": "suspended"
+      },
+      "answer": "A",
+      "solution": "To let someone off the hook is to release them from blame or punishment."
+    },
+    {
+      "number": 40,
+      "prompt": "Despite his defeat, Opoku put up a brave face. This means that Opoku ......",
+      "options": {
+        "A": "hid his true feelings",
+        "B": "was disturbed",
+        "C": "remained energetic",
+        "D": "was cheerful"
+      },
+      "answer": "A",
+      "solution": "To put on a brave face is to conceal disappointment or distress."
+    },
+    {
+      "number": 41,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "admirers",
+        "B": "fans",
+        "C": "viewers",
+        "D": "watchers"
+      }
+    },
+    {
+      "number": 42,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "signals",
+        "B": "circuits",
+        "C": "frequencies",
+        "D": "channels"
+      }
+    },
+    {
+      "number": 43,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "discussions",
+        "B": "agenda",
+        "C": "topics",
+        "D": "programmes"
+      }
+    },
+    {
+      "number": 44,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "broadcast",
+        "B": "objectives",
+        "C": "news",
+        "D": "documentation"
+      }
+    },
+    {
+      "number": 45,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "producer",
+        "B": "host",
+        "C": "editor",
+        "D": "director"
+      }
+    },
+    {
+      "number": 46,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "invitees",
+        "B": "guests",
+        "C": "audience",
+        "D": "talkers"
+      }
+    },
+    {
+      "number": 47,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "locations",
+        "B": "houses",
+        "C": "stations",
+        "D": "establishments"
+      }
+    },
+    {
+      "number": 48,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "come",
+        "B": "tap",
+        "C": "phone",
+        "D": "drive"
+      }
+    },
+    {
+      "number": 49,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "food",
+        "B": "power",
+        "C": "water",
+        "D": "stationery"
+      }
+    },
+    {
+      "number": 50,
+      "prompt": "Choose from the options provided, the word most suitable to fill the gap.",
+      "options": {
+        "A": "management",
+        "B": "detection",
+        "C": "condition",
+        "D": "forecast"
+      }
+    }
+  ]
+}

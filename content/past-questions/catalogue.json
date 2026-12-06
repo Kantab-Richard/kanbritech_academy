@@ -164,6 +164,44 @@
               "school": {
                 "objectives": {
                   "questions_file": "waec/english/2026/objectives.json"
+                },
+                "theory": {
+                  "questions_file": "waec/english/2026/theory.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/english/2025/objectives.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/english/2024/objectives.json"
+                }
+              }
+            },
+            "2023": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/english/2023/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/english/2022/objectives.json"
+                }
+              }
+            },
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/english/2021/objectives.json"
                 }
               }
             }
@@ -235,7 +273,50 @@
           "title": "Integrated Science",
           "icon": "IS",
           "color": "#2563eb",
-          "years": {},
+          "years": {
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2026/objectives.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2024/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2025/objectives.json"
+                }
+              }
+            },
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2021/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2022/objectives.json"
+                }
+              }
+            },
+            "2023": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2023/objectives.json"
+                }
+              }
+            }
+          },
           "group": "Core Subjects"
         },
         "social-studies": {
@@ -247,6 +328,41 @@
               "school": {
                 "objectives": {
                   "questions_file": "waec/social-studies/2026/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/social-studies/2025/objectives.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/social-studies/2024/objectives.json"
+                }
+              }
+            },
+            "2023": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/social-studies/2023/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/social-studies/2022/objectives.json"
+                }
+              }
+            },
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/social-studies/2021/objectives.json"
                 }
               }
             }

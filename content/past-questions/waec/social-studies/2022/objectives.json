@@ -1,0 +1,607 @@
+{
+  "title": "WASSCE 2022 Social Studies - Objectives",
+  "instructions": "Choose one answer, A, B, C or D, for each question.",
+  "source_note": "WASSCE Social Studies Paper 1, 2022.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Social unrest and breakdown of law and order in society are effects of",
+      "options": {
+        "A": "environmental challenges.",
+        "B": "deviant behaviours.",
+        "C": "cultural practices.",
+        "D": "strained family ties."
+      },
+      "answer": "B",
+      "solution": "Deviant behaviour can undermine social order and contribute to unrest."
+    },
+    {
+      "number": 2,
+      "prompt": "Political independence is fully realized when there is a buoyant economy and",
+      "options": {
+        "A": "a dominant political party.",
+        "B": "sustainable development.",
+        "C": "ability to access foreign loans.",
+        "D": "deficit balance of payment."
+      },
+      "answer": "B",
+      "solution": "Political independence is more meaningful when a country can sustain development with a strong economy."
+    },
+    {
+      "number": 3,
+      "prompt": "Democratic leadership promotes sustainable development because it",
+      "options": {
+        "A": "guarantees accountability and transparency.",
+        "B": "creates separation of powers of organs of government.",
+        "C": "is an arbitration mechanism in society.",
+        "D": "generates ethnic sentiments and love in politics."
+      },
+      "answer": "A",
+      "solution": "Accountability and transparency help democratic leadership use resources responsibly for lasting development."
+    },
+    {
+      "number": 4,
+      "prompt": "Reliable weather forecasting, improved medical services and efficient transportation systems are examples",
+      "options": {
+        "A": "efforts towards national integration.",
+        "B": "proper management of the physical environment.",
+        "C": "roles played by science and technology in development.",
+        "D": "social services for infrastructural development."
+      },
+      "answer": "C",
+      "solution": "Science and technology support forecasting, healthcare and transport improvements."
+    },
+    {
+      "number": 5,
+      "prompt": "The process of socialization in every society starts from the",
+      "options": {
+        "A": "community.",
+        "B": "school.",
+        "C": "family.",
+        "D": "church."
+      },
+      "answer": "C",
+      "solution": "Socialization begins in the family, where children first learn norms and behaviour."
+    },
+    {
+      "number": 6,
+      "prompt": "The need for governments to provide more schools, hospitals and other social amenities is that",
+      "options": {
+        "A": "citizens desire to become literates.",
+        "B": "health issues have become more of international concern.",
+        "C": "election campaign promises must be fulfilled.",
+        "D": "there is increase in the population."
+      },
+      "answer": "D",
+      "solution": "Population growth increases demand for schools, hospitals and other public amenities."
+    },
+    {
+      "number": 7,
+      "prompt": "Which of the following factors forms the basis of technological development of a country?",
+      "options": {
+        "A": "Buoyant economy",
+        "B": "Political stability",
+        "C": "Vocational education",
+        "D": "Scientific research"
+      },
+      "answer": "D",
+      "solution": "Scientific research creates knowledge and innovation that underpin technological progress."
+    },
+    {
+      "number": 8,
+      "prompt": "The ultimate aim of education is to provide",
+      "options": {
+        "A": "occupational skills.",
+        "B": "values.",
+        "C": "knowledge.",
+        "D": "scientific ideas."
+      },
+      "answer": "C",
+      "solution": "Education develops knowledge that people use to understand the world and solve problems."
+    },
+    {
+      "number": 9,
+      "prompt": "National economic life is made up of three elements namely",
+      "options": {
+        "A": "mining, manufacturing and transport.",
+        "B": "manufacturing, agriculture and transport.",
+        "C": "agriculture, mining and industry.",
+        "D": "agriculture, industry and services."
+      },
+      "answer": "D",
+      "solution": "The national economy includes agriculture, industry and services."
+    },
+    {
+      "number": 10,
+      "prompt": "Which of the following statements is true about the activities of man in relation to the environment?",
+      "options": {
+        "A": "Proper waste management promotes family re-union",
+        "B": "Poor farming methods deprive the land of its vegetative cover",
+        "C": "Indiscriminate bush burning ensures livestock rearing",
+        "D": "Surface mining destroys marine life"
+      },
+      "answer": "B",
+      "solution": "Poor farming methods can remove vegetation and expose land to degradation."
+    },
+    {
+      "number": 11,
+      "prompt": "Ghanaians need to perform their responsibilities in order to",
+      "options": {
+        "A": "prevent criminal acts.",
+        "B": "raise funds for infrastructural development.",
+        "C": "serve in the security services.",
+        "D": "promote presidential system of government."
+      },
+      "answer": "A",
+      "solution": "Citizens’ responsibilities, such as obeying laws, help prevent criminal acts."
+    },
+    {
+      "number": 12,
+      "prompt": "Any form of material and human capacity used in the production of goods and services best explain",
+      "options": {
+        "A": "resources.",
+        "B": "utilization.",
+        "C": "development.",
+        "D": "productivity."
+      },
+      "answer": "A",
+      "solution": "Resources are human and material inputs used to produce goods and services."
+    },
+    {
+      "number": 13,
+      "prompt": "The socio-economic well-being of a people is enhanced through",
+      "options": {
+        "A": "development.",
+        "B": "periodic elections.",
+        "C": "governance.",
+        "D": "exchange rate."
+      },
+      "answer": "A",
+      "solution": "Development improves people’s social and economic well-being."
+    },
+    {
+      "number": 14,
+      "prompt": "A responsible member of a community is the one who",
+      "options": {
+        "A": "obeys all the laws and regulations of the community.",
+        "B": "knows all the laws and customs of the community.",
+        "C": "learns all the customs and traditions of the community.",
+        "D": "is employed to criticize social vices in the community."
+      },
+      "answer": "A",
+      "solution": "Obeying community laws and regulations is a basic responsibility of a responsible member."
+    },
+    {
+      "number": 15,
+      "prompt": "International community consists of all people living",
+      "options": {
+        "A": "within a defined territory.",
+        "B": "in the world.",
+        "C": "together in peace.",
+        "D": "in foreign countries."
+      },
+      "answer": "B",
+      "solution": "The international community includes people and nations across the world."
+    },
+    {
+      "number": 16,
+      "prompt": "The movement of the youth to the cities for greener pastures",
+      "options": {
+        "A": "reduces their quest for economic freedom.",
+        "B": "enhance higher productivity.",
+        "C": "creates more avenues for employment.",
+        "D": "weakens their socialization process."
+      },
+      "answer": "D",
+      "solution": "Moving away from familiar communities can weaken young people’s social ties and socialization."
+    },
+    {
+      "number": 17,
+      "prompt": "An outstanding obligation of adult-children to their parents is to",
+      "options": {
+        "A": "take care of them in their old age.",
+        "B": "accept parental control and authority.",
+        "C": "avoid getting into trouble.",
+        "D": "be humble and respectful."
+      },
+      "answer": "A",
+      "solution": "Adult children have a responsibility to care for parents in old age."
+    },
+    {
+      "number": 18,
+      "prompt": "Which of the following options cannot be classified among types of community?",
+      "options": {
+        "A": "Rural community",
+        "B": "Fishing community",
+        "C": "Housing community",
+        "D": "Christian community"
+      },
+      "answer": "C",
+      "solution": "A housing community is not a recognized community type in this classification."
+    },
+    {
+      "number": 19,
+      "prompt": "A family that is made up of parents, siblings, grandparents, aunts, uncles and cousins, etc. is known as",
+      "options": {
+        "A": "extended family.",
+        "B": "clan",
+        "C": "nuclear family",
+        "D": "lineage."
+      },
+      "answer": "A",
+      "solution": "An extended family includes relatives beyond parents and children, such as grandparents, aunts and cousins."
+    },
+    {
+      "number": 20,
+      "prompt": "A residential arrangement in Ghanaian traditional society in which couples live separately in their own homes after marriage is",
+      "options": {
+        "A": "virilocal.",
+        "B": "matrilocal.",
+        "C": "neolocal.",
+        "D": "duolocal."
+      },
+      "answer": "D",
+      "solution": "Duolocal residence means spouses maintain separate homes after marriage."
+    },
+    {
+      "number": 21,
+      "prompt": "One way by which the behaviour of children can expose the irresponsibility of their parents is",
+      "options": {
+        "A": "flouting authority.",
+        "B": "working hard in school.",
+        "C": "showing excessive humility.",
+        "D": "being polite."
+      },
+      "answer": "A",
+      "solution": "Flouting authority may reflect poor discipline and inadequate parental guidance."
+    },
+    {
+      "number": 22,
+      "prompt": "Which of the following options describes the age structure of a population?",
+      "options": {
+        "A": "The proportion of females to that of males in the population",
+        "B": "Number of males in the different age groups of the population",
+        "C": "Number of live births in the population",
+        "D": "The proportion of the people that belongs to the different age groups"
+      },
+      "answer": "D",
+      "solution": "Age structure describes how a population is distributed among age groups."
+    },
+    {
+      "number": 23,
+      "prompt": "One social characteristics of adolescents is that they",
+      "options": {
+        "A": "attempt to distance themselves from parents.",
+        "B": "increase in intellectual development.",
+        "C": "increase in weight and height.",
+        "D": "become anxious, moody and aggressive."
+      },
+      "answer": "A",
+      "solution": "Adolescents commonly seek greater independence and distance from their parents."
+    },
+    {
+      "number": 24,
+      "prompt": "Which of the following preparations is needed in selecting a potential spouse?",
+      "options": {
+        "A": "Companionship",
+        "B": "Engagement",
+        "C": "Libation",
+        "D": "Investigation"
+      },
+      "answer": "D",
+      "solution": "Investigating a prospective spouse helps people learn about compatibility and background before marriage."
+    },
+    {
+      "number": 25,
+      "prompt": "Financial security enables a nation to depend on its own resources for",
+      "options": {
+        "A": "political activities.",
+        "B": "development projects",
+        "C": "paying workers.",
+        "D": "educational reforms."
+      },
+      "answer": "B",
+      "solution": "Financial security allows a nation to fund its own development projects."
+    },
+    {
+      "number": 26,
+      "prompt": "The uninterrupted effort to maintain harmonious living and improvement in the quality of life of a people explains the concept of",
+      "options": {
+        "A": "rule of law.",
+        "B": "leadership.",
+        "C": "nation building.",
+        "D": "democracy."
+      },
+      "answer": "C",
+      "solution": "Nation building is the continuing work of improving quality of life and maintaining social harmony."
+    },
+    {
+      "number": 27,
+      "prompt": "The commonwealth supports education in Ghana mainly through",
+      "options": {
+        "A": "free textbook supplies.",
+        "B": "provision of science equipment.",
+        "C": "award of scholarships.",
+        "D": "sports and games."
+      },
+      "answer": "C",
+      "solution": "The Commonwealth supports education in Ghana through scholarship awards."
+    },
+    {
+      "number": 28,
+      "prompt": "People can avoid incurring unmanageable debts by I. considering the payment plan. II. considering the bank's interest rate. III. taking loans from money lenders. IV. taking loans from suitable banks.",
+      "options": {
+        "A": "III and IV only",
+        "B": "II, III and IV only",
+        "C": "I, II and IV only",
+        "D": "I and II only"
+      },
+      "answer": "C",
+      "solution": "Considering repayment plans and interest, while choosing suitable lenders, helps people avoid unmanageable debt."
+    },
+    {
+      "number": 29,
+      "prompt": "Ghana's development agenda is faced with the following major challenges except",
+      "options": {
+        "A": "inadequate foreign exchange.",
+        "B": "inadequate cash crop production.",
+        "C": "reliance on foreign loans.",
+        "D": "bribery and corruption."
+      },
+      "answer": "B",
+      "solution": "Insufficient cash-crop production is the exception among the listed national development challenges."
+    },
+    {
+      "number": 30,
+      "prompt": "In order to ensure sustainability in life, the individual should seek",
+      "options": {
+        "A": "good education and training.",
+        "B": "political freedom from dictators.",
+        "C": "protection of his or her rights.",
+        "D": "employment from the government."
+      },
+      "answer": "A",
+      "solution": "Education and training build the skills people need to sustain themselves."
+    },
+    {
+      "number": 31,
+      "prompt": "A major avenue for accessing employment opportunities for the youth with skills in modern times is",
+      "options": {
+        "A": "local newspapers.",
+        "B": "internet websites.",
+        "C": "labour offices.",
+        "D": "radio broadcasts."
+      },
+      "answer": "B",
+      "solution": "Online job websites provide a broad way for skilled young people to find employment opportunities."
+    },
+    {
+      "number": 32,
+      "prompt": "Which of the following cultural practices serves as a unifying force in Ghana?",
+      "options": {
+        "A": "Female circumcision",
+        "B": "Festivals",
+        "C": "Trokosi system",
+        "D": "Early marriages"
+      },
+      "answer": "B",
+      "solution": "Festivals bring people together around shared heritage and can foster national unity."
+    },
+    {
+      "number": 33,
+      "prompt": "An entrepreneur can ensure the sustainability of his or her business by",
+      "options": {
+        "A": "maintaining high quality products.",
+        "B": "selling shares to the public.",
+        "C": "relying on unskilled labour.",
+        "D": "depending on bank loans."
+      },
+      "answer": "A",
+      "solution": "High-quality products attract customers and support a business’s long-term survival."
+    },
+    {
+      "number": 34,
+      "prompt": "A step that can best be taken to conserve the physical environment is promoting",
+      "options": {
+        "A": "deforestation.",
+        "B": "aquaculture.",
+        "C": "bush burning.",
+        "D": "agro-forestry."
+      },
+      "answer": "D",
+      "solution": "Agro-forestry combines trees with farming and helps conserve soil and other environmental resources."
+    },
+    {
+      "number": 35,
+      "prompt": "Which of the following responsibilities is not expected of a citizen?",
+      "options": {
+        "A": "Payment of taxes regularly",
+        "B": "Showing respect to the elderly",
+        "C": "Engaging in communal labour",
+        "D": "Determining the market prices of commodities"
+      },
+      "answer": "D",
+      "solution": "Setting market prices is not a standard civic responsibility of individual citizens."
+    },
+    {
+      "number": 36,
+      "prompt": "Chastity is a highly cherished virtue in the Ghanaian traditional society because it",
+      "options": {
+        "A": "makes the adolescent girl shy.",
+        "B": "promotes trust and respect in marriage.",
+        "C": "leads to fertility in women.",
+        "D": "encourages safety of pregnancies."
+      },
+      "answer": "B",
+      "solution": "Chastity is valued because it can support trust and respect within marriage."
+    },
+    {
+      "number": 37,
+      "prompt": "A body of knowledge acquired through reasoning, observation, experimentation and analysis is an appropriate definition of",
+      "options": {
+        "A": "science.",
+        "B": "technology.",
+        "C": "social studies.",
+        "D": "socialization."
+      },
+      "answer": "A",
+      "solution": "Science is systematic knowledge developed through observation, reasoning and experimentation."
+    },
+    {
+      "number": 38,
+      "prompt": "One way by which the youth can contribute to national development is",
+      "options": {
+        "A": "establishing community centres.",
+        "B": "organizing cultural festivals.",
+        "C": "accepting posting to rural communities.",
+        "D": "believing in development theories."
+      },
+      "answer": "C",
+      "solution": "Accepting professional postings in rural communities helps extend services and skills across the country."
+    },
+    {
+      "number": 39,
+      "prompt": "One way of fostering good gender relations is by",
+      "options": {
+        "A": "providing more economic opportunities for girls.",
+        "B": "allowing both sexes to choose their friends.",
+        "C": "providing equal opportunities for both sexes.",
+        "D": "admitting more girls into tertiary institutions."
+      },
+      "answer": "C",
+      "solution": "Equal opportunities for both sexes promote fair and respectful gender relations."
+    },
+    {
+      "number": 40,
+      "prompt": "Which of the following measures is put in place to settle quarrels in the society?",
+      "options": {
+        "A": "Litigation",
+        "B": "Revolution",
+        "C": "Instigation",
+        "D": "Arbitration"
+      },
+      "answer": "D",
+      "solution": "Arbitration settles disagreements through an impartial third party."
+    },
+    {
+      "number": 41,
+      "prompt": "An individual's loyalty to a nation is known as",
+      "options": {
+        "A": "national identity.",
+        "B": "citizenship.",
+        "C": "allegiance.",
+        "D": "national awareness."
+      },
+      "answer": "C",
+      "solution": "Allegiance means loyalty or commitment to a nation."
+    },
+    {
+      "number": 42,
+      "prompt": "A leader with vision, drive, a fair sense of judgement and initiative could be described as",
+      "options": {
+        "A": "progressive and efficient.",
+        "B": "benevolent and progressive.",
+        "C": "revolutionary and possessive.",
+        "D": "authoritative and strong willed."
+      },
+      "answer": "A",
+      "solution": "A leader who is effective, forward-looking and fair can be described as progressive and efficient."
+    },
+    {
+      "number": 43,
+      "prompt": "Attitudes and values relevant to peace building include",
+      "options": {
+        "A": "forgiveness and charity.",
+        "B": "forgiveness and hardwork.",
+        "C": "tolerance and fairness.",
+        "D": "honesty and purity."
+      },
+      "answer": "C",
+      "solution": "Tolerance and fairness help conflicting parties coexist and resolve disputes peacefully."
+    },
+    {
+      "number": 44,
+      "prompt": "An individual can develop his or her capabilities through",
+      "options": {
+        "A": "apprenticeship and anxiety.",
+        "B": "education and perseverance.",
+        "C": "discipline and popularity.",
+        "D": "knowledge and physique."
+      },
+      "answer": "B",
+      "solution": "Education and perseverance help people build and apply their capabilities."
+    },
+    {
+      "number": 45,
+      "prompt": "Which of the following attitudes would employers expect from their employees?",
+      "options": {
+        "A": "Pilfering at the work place",
+        "B": "Malingering at work",
+        "C": "Commitment to duty",
+        "D": "Disloyalty to colleagues"
+      },
+      "answer": "C",
+      "solution": "Employers value employees who are committed to their duties."
+    },
+    {
+      "number": 46,
+      "prompt": "Which of the following statements is true about self?",
+      "options": {
+        "A": "Ability to create things on one's own initiative",
+        "B": "Good judgement and taking concrete decision",
+        "C": "Absolute willingness to take calculated risk in life",
+        "D": "The totality of the individual's behaviour"
+      },
+      "answer": "D",
+      "solution": "The self refers to the totality of a person’s behaviour and identity."
+    },
+    {
+      "number": 47,
+      "prompt": "Parent and child conflict can be prevented through",
+      "options": {
+        "A": "cordial relationship.",
+        "B": "family education.",
+        "C": "family re-union.",
+        "D": "child pampering."
+      },
+      "answer": "A",
+      "solution": "A cordial relationship encourages communication and helps prevent conflict between parents and children."
+    },
+    {
+      "number": 48,
+      "prompt": "Which of the following leadership styles encourages indiscipline in society?",
+      "options": {
+        "A": "Paternalistic",
+        "B": "Democratic",
+        "C": "Laissez-fair",
+        "D": "Autocratic"
+      },
+      "answer": "C",
+      "solution": "Laissez-faire leadership can encourage indiscipline when it gives followers too little guidance or oversight."
+    },
+    {
+      "number": 49,
+      "prompt": "Social change is effectively achieved when the people are",
+      "options": {
+        "A": "indoctrinated.",
+        "B": "enlightened.",
+        "C": "politicized.",
+        "D": "organized."
+      },
+      "answer": "B",
+      "solution": "People who are informed and enlightened can understand and participate in social change."
+    },
+    {
+      "number": 50,
+      "prompt": "Indiscriminate cutting of trees, water pollution and bush fires",
+      "options": {
+        "A": "result in overcropping and afforestation.",
+        "B": "cause flooding in big towns and cities.",
+        "C": "add aesthetic value to the environment.",
+        "D": "threaten the environment for human survival."
+      },
+      "answer": "D",
+      "solution": "Deforestation, pollution and bush fires damage ecosystems and threaten human survival."
+    }
+  ]
+}

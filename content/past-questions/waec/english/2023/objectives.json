@@ -1,0 +1,1378 @@
+{
+  "title": "WASSCE English Language 2023 — Paper 1",
+  "instructions": "Choose the best answer, A, B, C or D, for each question.",
+  "sections": {
+    "I": {
+      "title": "Section I · Opposites",
+      "instructions": "In each sentence, choose the word that is nearly opposite in meaning to the underlined word and correctly fills the gap."
+    },
+    "II": {
+      "title": "Section II · Sentence Completion",
+      "instructions": "Choose the word that best completes each sentence."
+    },
+    "III": {
+      "title": "Section III · Word and Expression Meaning",
+      "instructions": "Choose the alternative nearest in meaning to the underlined word or expression, or the word that best completes the expression."
+    },
+    "IV": {
+      "title": "Section IV · Interpretation",
+      "instructions": "Choose the most appropriate interpretation of each sentence."
+    },
+    "V": {
+      "title": "Section V · Cloze Passage",
+      "instructions": "Read the football passage and choose the most suitable word for each numbered gap."
+    },
+    "Prose II": {
+      "title": "Prose · Section II",
+      "instructions": "Read the extract(s) and answer the questions that follow by choosing the correct option from A to D."
+    },
+    "Poetry I": {
+      "title": "Poetry · Section I",
+      "instructions": "Choose the correct option from A to D for each item."
+    },
+    "Drama II": {
+      "title": "Drama · Section II",
+      "instructions": "Read the extract(s) and answer the questions that follow by choosing the correct option from A to D."
+    },
+    "Prose I": {
+      "title": "Prose · Section I",
+      "instructions": "Read the extract(s) and answer the questions that follow by choosing the correct option from A to D."
+    },
+    "Poetry II": {
+      "title": "Poetry · Section II",
+      "instructions": "Choose the correct option from A to D for each item."
+    },
+    "Drama I": {
+      "title": "Drama · Section I",
+      "instructions": "Read the extract(s) and answer the questions that follow by choosing the correct option from A to D."
+    }
+  },
+  "contexts": {
+    "football": {
+      "title": "Cloze passage: Football",
+      "text": "Football is a game which pits one [41] against the other. At [42] each is made up of eleven [43] whose aim is to win the game by ensuring that they score more [44]. In order to ensure fairness, there is the [45] whose duty is to insist that the [46] of the game are obeyed. On each side of the [47], there is a goal post which is guarded by a keeper who stops the ball from entering the net. If any other person touches the ball with the hand, that will be a [48]. There is always a reserve [49] which coaches rely on for substitutions. No football match is complete without [50]."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "I",
+      "prompt": "The \\u{diverse} groups became ............. in a common course.",
+      "options": {
+        "A": "united",
+        "B": "assimilated",
+        "C": "concentrated",
+        "D": "liberated"
+      },
+      "answer": "A",
+      "solution": "The opposite of diverse is united: the groups became united in a common course."
+    },
+    {
+      "number": 2,
+      "section": "I",
+      "prompt": "Aku's mood changed from the \\u{dismal} to the .............",
+      "options": {
+        "A": "ecstatic",
+        "B": "gentle",
+        "C": "frivolous",
+        "D": "amorous"
+      },
+      "answer": "A",
+      "solution": "Dismal means very gloomy; ecstatic is an opposite mood."
+    },
+    {
+      "number": 3,
+      "section": "I",
+      "prompt": "The \\u{invigorating} drinks served at the party made us forget how ............. the trip had been.",
+      "options": {
+        "A": "sagging",
+        "B": "depressing",
+        "C": "degenerating",
+        "D": "enervating"
+      },
+      "answer": "D",
+      "solution": "Invigorating means energising; enervating means draining or weakening."
+    },
+    {
+      "number": 4,
+      "section": "I",
+      "prompt": "Whereas tourism is \\u{thriving}, other local businesses are .............",
+      "options": {
+        "A": "dropping",
+        "B": "drowning",
+        "C": "declining",
+        "D": "descending"
+      },
+      "answer": "C",
+      "solution": "Declining contrasts with thriving."
+    },
+    {
+      "number": 5,
+      "section": "I",
+      "prompt": "Although now a \\u{renowned} doctor, Johnny rose from ............. beginnings.",
+      "options": {
+        "A": "humble",
+        "B": "servile",
+        "C": "unidentified",
+        "D": "unrecognizable"
+      },
+      "answer": "C",
+      "solution": "Renowned means widely known; unidentified is the closest opposite among the choices."
+    },
+    {
+      "number": 6,
+      "section": "I",
+      "prompt": "The efforts to \\u{defuse} the tension, rather ............. it.",
+      "options": {
+        "A": "aggravated",
+        "B": "persisted",
+        "C": "progressed",
+        "D": "revived"
+      },
+      "answer": "A",
+      "solution": "Defuse means reduce tension; aggravate means make it worse."
+    },
+    {
+      "number": 7,
+      "section": "I",
+      "prompt": "Her condition may \\u{worsen} rather than ............. if she continues to brood over the incident.",
+      "options": {
+        "A": "abate",
+        "B": "improve",
+        "C": "reduce",
+        "D": "subside"
+      },
+      "answer": "B",
+      "solution": "Improve is the clearest opposite of worsen in this sentence."
+    },
+    {
+      "number": 8,
+      "section": "I",
+      "prompt": "\\u{Charitable} actions can influence ............. people to change.",
+      "options": {
+        "A": "cautious",
+        "B": "selfish",
+        "C": "notorious",
+        "D": "indifferent"
+      },
+      "answer": "B",
+      "solution": "Selfish is the best opposite of charitable in this context."
+    },
+    {
+      "number": 9,
+      "section": "I",
+      "prompt": "No one knows the \\u{origin} of this group, but we are sure of its .............",
+      "options": {
+        "A": "extinction",
+        "B": "demise",
+        "C": "demolition",
+        "D": "evasion"
+      },
+      "answer": "B",
+      "solution": "Demise means the end or death of something, contrasting with its origin."
+    },
+    {
+      "number": 10,
+      "section": "I",
+      "prompt": "It is interesting that \\u{minute} creatures survive alongside ............. ones in the same habitat.",
+      "options": {
+        "A": "violent",
+        "B": "large",
+        "C": "cunning",
+        "D": "strong"
+      },
+      "answer": "B",
+      "solution": "Minute means very small; large is its opposite."
+    },
+    {
+      "number": 11,
+      "section": "II",
+      "prompt": "The students tried every means to secure permission, .............?",
+      "options": {
+        "A": "haven't they",
+        "B": "couldn't they",
+        "C": "didn't they",
+        "D": "shouldn't they"
+      },
+      "answer": "C",
+      "solution": "The positive past-tense clause takes the tag “didn't they?”"
+    },
+    {
+      "number": 12,
+      "section": "II",
+      "prompt": "At the last P.T.A. meeting, tempers ............. between the parents and the teachers.",
+      "options": {
+        "A": "rose",
+        "B": "rise",
+        "C": "arose",
+        "D": "arise"
+      },
+      "answer": "C",
+      "solution": "“Tempers arose” is the correct past-tense expression."
+    },
+    {
+      "number": 13,
+      "section": "II",
+      "prompt": "Every human being has a right ............. education.",
+      "options": {
+        "A": "for",
+        "B": "of",
+        "C": "on",
+        "D": "to"
+      },
+      "answer": "D",
+      "solution": "The correct collocation is “a right to education.”"
+    },
+    {
+      "number": 14,
+      "section": "II",
+      "prompt": "The article ............. the attention of scholars everywhere.",
+      "options": {
+        "A": "embraced",
+        "B": "assured",
+        "C": "attracted",
+        "D": "excited"
+      },
+      "answer": "C",
+      "solution": "The standard expression is “attracted the attention.”"
+    },
+    {
+      "number": 15,
+      "section": "II",
+      "prompt": "The building remains an ............. testimony to the ingenuity of ancient architecture.",
+      "options": {
+        "A": "inscribed",
+        "B": "intact",
+        "C": "eloquent",
+        "D": "imminent"
+      },
+      "answer": "C",
+      "solution": "“Eloquent testimony” means powerful or expressive evidence."
+    },
+    {
+      "number": 16,
+      "section": "II",
+      "prompt": "The manager said ............. criticisms would work for the good of the company.",
+      "options": {
+        "A": "commendable",
+        "B": "clarified",
+        "C": "constructive",
+        "D": "plausible"
+      },
+      "answer": "C",
+      "solution": "Constructive criticism is intended to help improve something."
+    },
+    {
+      "number": 17,
+      "section": "II",
+      "prompt": "The pastor's honesty is ............. question.",
+      "options": {
+        "A": "against",
+        "B": "without",
+        "C": "beside",
+        "D": "aside"
+      },
+      "answer": "B",
+      "solution": "“Beyond/without question” expresses that something is certain; “without question” is the available phrase."
+    },
+    {
+      "number": 18,
+      "section": "II",
+      "prompt": "But for the timely intervention of the police, the thief ............. lynched.",
+      "options": {
+        "A": "will have been",
+        "B": "had been",
+        "C": "has been",
+        "D": "would have been"
+      },
+      "answer": "D",
+      "solution": "This unreal past condition takes “would have been.”"
+    },
+    {
+      "number": 19,
+      "section": "III",
+      "prompt": "People the world ............. are benefitting from technology.",
+      "options": {
+        "A": "across",
+        "B": "around",
+        "C": "over",
+        "D": "upon"
+      },
+      "answer": "B",
+      "solution": "The fixed phrase is “around the world.”"
+    },
+    {
+      "number": 20,
+      "section": "III",
+      "prompt": "In a civilized society, one has the chance to express ............. opinion.",
+      "options": {
+        "A": "my",
+        "B": "your",
+        "C": "our",
+        "D": "one's"
+      },
+      "answer": "D",
+      "solution": "The pronoun “one” agrees with the possessive “one's.”"
+    },
+    {
+      "number": 21,
+      "section": "III",
+      "prompt": "The school was not surprised that Ama felt \\u{dejected} at seeing her results.",
+      "options": {
+        "A": "frustrated",
+        "B": "disappointed",
+        "C": "disorganized",
+        "D": "embittered"
+      },
+      "answer": "B",
+      "solution": "Dejected means sad or disappointed."
+    },
+    {
+      "number": 22,
+      "section": "III",
+      "prompt": "Serwaa wonders why Koomson has suddenly become \\u{conceited} after his promotion.",
+      "options": {
+        "A": "selfish",
+        "B": "irritating",
+        "C": "haughty",
+        "D": "disrespectful"
+      },
+      "answer": "C",
+      "solution": "Haughty means arrogantly proud, like conceited."
+    },
+    {
+      "number": 23,
+      "section": "III",
+      "prompt": "The government should arrest \\u{quack} doctors in the country.",
+      "options": {
+        "A": "uneducated",
+        "B": "unprofessional",
+        "C": "unknown",
+        "D": "fraudulent"
+      },
+      "answer": "D",
+      "solution": "A quack doctor fraudulently claims medical expertise."
+    },
+    {
+      "number": 24,
+      "section": "III",
+      "prompt": "Many people \\u{deserted} the area because of armed robbers.",
+      "options": {
+        "A": "abandoned",
+        "B": "destroyed",
+        "C": "rejected",
+        "D": "neglected"
+      },
+      "answer": "A",
+      "solution": "Deserted means left or abandoned."
+    },
+    {
+      "number": 25,
+      "section": "III",
+      "prompt": "Issah has shown much \\u{dedication} to our cause.",
+      "options": {
+        "A": "enthusiasm",
+        "B": "support",
+        "C": "commitment",
+        "D": "attachment"
+      },
+      "answer": "C",
+      "solution": "Dedication means commitment."
+    },
+    {
+      "number": 26,
+      "section": "III",
+      "prompt": "The Minister gets angry when you express your \\u{candid} opinion.",
+      "options": {
+        "A": "honest",
+        "B": "firm",
+        "C": "right",
+        "D": "open"
+      },
+      "answer": "A",
+      "solution": "Candid means honest and frank."
+    },
+    {
+      "number": 27,
+      "section": "III",
+      "prompt": "Stephen's performance in the game was \\u{sterling}.",
+      "options": {
+        "A": "famous",
+        "B": "remarkable",
+        "C": "invisible",
+        "D": "visible"
+      },
+      "answer": "B",
+      "solution": "Sterling means excellent or outstanding; remarkable is closest."
+    },
+    {
+      "number": 28,
+      "section": "III",
+      "prompt": "In 1940, Cape Coast Castle was so \\u{fortified} that no enemy could attack it.",
+      "options": {
+        "A": "reinforced",
+        "B": "defended",
+        "C": "preserved",
+        "D": "fenced"
+      },
+      "answer": "A",
+      "solution": "Fortified means strengthened or reinforced for defence."
+    },
+    {
+      "number": 29,
+      "section": "III",
+      "prompt": "In some secondary schools, new students are \\u{harassed} by their prefects.",
+      "options": {
+        "A": "threatened",
+        "B": "questioned",
+        "C": "embarrassed",
+        "D": "troubled"
+      },
+      "answer": "D",
+      "solution": "Harassed means troubled or repeatedly intimidated."
+    },
+    {
+      "number": 30,
+      "section": "III",
+      "prompt": "The thief has gained \\u{notoriety} for his corrupt activities.",
+      "options": {
+        "A": "disrespect",
+        "B": "ill-will",
+        "C": "infamy",
+        "D": "enemies"
+      },
+      "answer": "C",
+      "solution": "Notoriety is fame for something bad; infamy is disgraceful notoriety."
+    },
+    {
+      "number": 31,
+      "section": "IV",
+      "prompt": "Joan made heavy weather of her new position in the office. This means that Joan .............",
+      "options": {
+        "A": "had no knowledge about her work",
+        "B": "behaved arrogantly",
+        "C": "experienced difficulty",
+        "D": "intimidated her staff"
+      },
+      "answer": "C",
+      "solution": "To make heavy weather of something is to find it difficult."
+    },
+    {
+      "number": 32,
+      "section": "IV",
+      "prompt": "Alma told her sister not to be afraid for she has her back always. This means that Alma .............",
+      "options": {
+        "A": "will defend her sister",
+        "B": "will provide for her sister's needs",
+        "C": "consoles her sister",
+        "D": "likes her sister"
+      },
+      "answer": "A",
+      "solution": "“Have your back” means support or defend you."
+    },
+    {
+      "number": 33,
+      "section": "IV",
+      "prompt": "I have half a mind to apply for this post. This means that I .............",
+      "options": {
+        "A": "am not sure if I should apply",
+        "B": "am not sure if I will be successful",
+        "C": "will not like the job",
+        "D": "will not apply now"
+      },
+      "answer": "A",
+      "solution": "“Half a mind” indicates uncertainty about whether to do something."
+    },
+    {
+      "number": 34,
+      "section": "IV",
+      "prompt": "Afi cannot make head or tail of what you are saying. This means that she doesn't .............",
+      "options": {
+        "A": "accept your view",
+        "B": "hear you",
+        "C": "condemn you",
+        "D": "understand you"
+      },
+      "answer": "D",
+      "solution": "To make neither head nor tail of something is to fail to understand it."
+    },
+    {
+      "number": 35,
+      "section": "IV",
+      "prompt": "No matter what difficulty you are facing now, there's always a silver lining at the end. This means that there is .............",
+      "options": {
+        "A": "a happy ending",
+        "B": "an unknown future",
+        "C": "more work to do",
+        "D": "a difficulty to meet"
+      },
+      "answer": "A",
+      "solution": "A silver lining is a hopeful or positive outcome."
+    },
+    {
+      "number": 36,
+      "section": "IV",
+      "prompt": "In the last year in office, the director became a lame duck. This means that he .............",
+      "options": {
+        "A": "became a failure",
+        "B": "became isolated",
+        "C": "was disrespected",
+        "D": "was weak"
+      },
+      "answer": "D",
+      "solution": "A lame duck is a person with diminished power or effectiveness."
+    },
+    {
+      "number": 37,
+      "section": "IV",
+      "prompt": "After he lost his election, Thomas withdrew to the village to lick his wounds. This means that he went to the village to .............",
+      "options": {
+        "A": "recover from his defeat",
+        "B": "console his supporters",
+        "C": "organize a protest",
+        "D": "recover his loss"
+      },
+      "answer": "A",
+      "solution": "To lick one's wounds is to recover emotionally from a setback."
+    },
+    {
+      "number": 38,
+      "section": "IV",
+      "prompt": "In less than three months, the new MD has managed to bring the rebellious union members into line. This means that the new MD has succeeded in .............",
+      "options": {
+        "A": "maintaining cordial relations with the union members",
+        "B": "making the union members conform to his dictates",
+        "C": "persuading the union members to avoid strikes",
+        "D": "encouraging the union members to work harder"
+      },
+      "answer": "B",
+      "solution": "To bring people into line is to make them conform or obey."
+    },
+    {
+      "number": 39,
+      "section": "IV",
+      "prompt": "Despite his low wages, Mawuli was able to make ends meet. This means that Mawuli .............",
+      "options": {
+        "A": "was very generous",
+        "B": "managed his income",
+        "C": "lived as a rich man",
+        "D": "was a happy man"
+      },
+      "answer": "B",
+      "solution": "Making ends meet means managing one's money to cover expenses."
+    },
+    {
+      "number": 40,
+      "section": "IV",
+      "prompt": "The building project failed because the company cut corners. This means that the company .............",
+      "options": {
+        "A": "did not have enough money",
+        "B": "was involved in corruption",
+        "C": "spent fewer resources on the project",
+        "D": "did not use the correct design"
+      },
+      "answer": "C",
+      "solution": "Cutting corners means reducing cost or effort, often at the expense of quality."
+    },
+    {
+      "number": 41,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 41 in the passage.",
+      "options": {
+        "A": "group",
+        "B": "squad",
+        "C": "team",
+        "D": "side"
+      },
+      "answer": "D",
+      "solution": "“One side against the other” is the conventional expression for opposing teams.",
+      "context": "football"
+    },
+    {
+      "number": 42,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 42 in the passage.",
+      "options": {
+        "A": "start off",
+        "B": "kick off",
+        "C": "set off",
+        "D": "take off"
+      },
+      "answer": "B",
+      "solution": "The expression is “at kick-off.”",
+      "context": "football"
+    },
+    {
+      "number": 43,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 43 in the passage.",
+      "options": {
+        "A": "opponents",
+        "B": "participants",
+        "C": "players",
+        "D": "contestants"
+      },
+      "answer": "C",
+      "solution": "A football side is made up of players.",
+      "context": "football"
+    },
+    {
+      "number": 44,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 44 in the passage.",
+      "options": {
+        "A": "points",
+        "B": "goals",
+        "C": "runs",
+        "D": "baskets"
+      },
+      "answer": "B",
+      "solution": "Football teams score goals.",
+      "context": "football"
+    },
+    {
+      "number": 45,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 45 in the passage.",
+      "options": {
+        "A": "umpire",
+        "B": "referee",
+        "C": "manager",
+        "D": "commissioner"
+      },
+      "answer": "B",
+      "solution": "The referee enforces the rules of a football match.",
+      "context": "football"
+    },
+    {
+      "number": 46,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 46 in the passage.",
+      "options": {
+        "A": "rules",
+        "B": "orders",
+        "C": "regulations",
+        "D": "laws"
+      },
+      "answer": "A",
+      "solution": "The standard phrase is “the rules of the game.”",
+      "context": "football"
+    },
+    {
+      "number": 47,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 47 in the passage.",
+      "options": {
+        "A": "turf",
+        "B": "pitch",
+        "C": "ground",
+        "D": "area"
+      },
+      "answer": "B",
+      "solution": "A football match is played on a pitch.",
+      "context": "football"
+    },
+    {
+      "number": 48,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 48 in the passage.",
+      "options": {
+        "A": "foul",
+        "B": "misdemeanor",
+        "C": "violation",
+        "D": "mistake"
+      },
+      "answer": "A",
+      "solution": "An illegal handball is a foul.",
+      "context": "football"
+    },
+    {
+      "number": 49,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 49 in the passage.",
+      "options": {
+        "A": "bench",
+        "B": "arena",
+        "C": "place",
+        "D": "column"
+      },
+      "answer": "A",
+      "solution": "The reserve bench is where substitute players sit.",
+      "context": "football"
+    },
+    {
+      "number": 50,
+      "section": "V",
+      "prompt": "Choose the word that best completes gap 50 in the passage.",
+      "options": {
+        "A": "supporters",
+        "B": "spectators",
+        "C": "audience",
+        "D": "viewers"
+      },
+      "answer": "B",
+      "solution": "Spectators watch the match at the venue.",
+      "context": "football"
+    },
+    {
+      "number": 51,
+      "section": "Prose I",
+      "prompt": "The expression, “that personage”, refers to",
+      "options": {
+        "A": "the man with one leg",
+        "B": "the dead seafarer",
+        "C": "the parson of the inn",
+        "D": "the nut-brown man"
+      }
+    },
+    {
+      "number": 52,
+      "section": "Prose I",
+      "prompt": "“The surf roared along the cove” is an example of",
+      "options": {
+        "A": "personification",
+        "B": "oxymoron",
+        "C": "metaphor",
+        "D": "alliteration"
+      }
+    },
+    {
+      "number": 53,
+      "section": "Prose I",
+      "prompt": "The general atmosphere in the extract is that of",
+      "options": {
+        "A": "fear",
+        "B": "chaos",
+        "C": "anxiety",
+        "D": "gloom"
+      }
+    },
+    {
+      "number": 54,
+      "section": "Prose I",
+      "prompt": "Patrons of the Admiral Benbow sang with the man because they",
+      "options": {
+        "A": "were drunk",
+        "B": "enjoyed the song",
+        "C": "loved the song",
+        "D": "were afraid of him"
+      }
+    },
+    {
+      "number": 55,
+      "section": "Prose I",
+      "prompt": "The speaker is",
+      "options": {
+        "A": "Captain Smollett",
+        "B": "Trelawney",
+        "C": "John Silver",
+        "D": "Jim Hawkins"
+      }
+    },
+    {
+      "number": 56,
+      "section": "Prose I",
+      "prompt": "The speaker's mood is that of",
+      "options": {
+        "A": "despair",
+        "B": "sorrow",
+        "C": "anger",
+        "D": "indifference"
+      }
+    },
+    {
+      "number": 57,
+      "section": "Prose I",
+      "prompt": "The figure of speech used in the underlined expression is",
+      "options": {
+        "A": "metaphor",
+        "B": "symbolism",
+        "C": "simile",
+        "D": "allusion"
+      }
+    },
+    {
+      "number": 58,
+      "section": "Prose I",
+      "prompt": "The parrot is",
+      "options": {
+        "A": "Black Dog",
+        "B": "Billy Bones",
+        "C": "Captain Smollett",
+        "D": "John Silver"
+      }
+    },
+    {
+      "number": 59,
+      "section": "Prose II",
+      "prompt": "The story is about buccaneers and the",
+      "options": {
+        "A": "buried gold",
+        "B": "autocratic rule",
+        "C": "lost treasure",
+        "D": "hidden treasure"
+      }
+    },
+    {
+      "number": 60,
+      "section": "Prose II",
+      "prompt": "The character associated with heroism is",
+      "options": {
+        "A": "Jim Hawkins",
+        "B": "Israel Hands",
+        "C": "Captain Flint",
+        "D": "Dr Livesey"
+      }
+    },
+    {
+      "number": 61,
+      "section": "Prose II",
+      "prompt": "“They” refers to",
+      "options": {
+        "A": "Abena's parents",
+        "B": "the district education officers",
+        "C": "the community",
+        "D": "the family"
+      }
+    },
+    {
+      "number": 62,
+      "section": "Prose II",
+      "prompt": "The award ceremony was for",
+      "options": {
+        "A": "good behaviour",
+        "B": "exceptional performance in BECE",
+        "C": "the best athlete",
+        "D": "exceptional performance in WASSCE"
+      }
+    },
+    {
+      "number": 63,
+      "section": "Prose II",
+      "prompt": "The speaker got for her award a",
+      "options": {
+        "A": "book",
+        "B": "holiday abroad",
+        "C": "scholarship",
+        "D": "car"
+      }
+    },
+    {
+      "number": 64,
+      "section": "Prose II",
+      "prompt": "The listener described the speaker as",
+      "options": {
+        "A": "brave",
+        "B": "victorious",
+        "C": "brilliant",
+        "D": "humble"
+      }
+    },
+    {
+      "number": 65,
+      "section": "Prose II",
+      "prompt": "The listener felt",
+      "options": {
+        "A": "superior",
+        "B": "jealous",
+        "C": "proud",
+        "D": "embarrassed"
+      }
+    },
+    {
+      "number": 66,
+      "section": "Prose II",
+      "prompt": "The speaker is",
+      "options": {
+        "A": "Asana",
+        "B": "cousin Lydia",
+        "C": "Aunty",
+        "D": "Abena"
+      }
+    },
+    {
+      "number": 67,
+      "section": "Prose II",
+      "prompt": "The extract shows that the speaker is",
+      "options": {
+        "A": "flattering",
+        "B": "discriminatory",
+        "C": "disrespectful",
+        "D": "ungrateful"
+      }
+    },
+    {
+      "number": 68,
+      "section": "Prose II",
+      "prompt": "The customer's reaction was that of",
+      "options": {
+        "A": "indifference",
+        "B": "anger",
+        "C": "sadness",
+        "D": "ingratitude"
+      }
+    },
+    {
+      "number": 69,
+      "section": "Prose II",
+      "prompt": "In the meanwhile, Faiza had",
+      "options": {
+        "A": "disappeared",
+        "B": "entered the store",
+        "C": "slept",
+        "D": "called for help"
+      }
+    },
+    {
+      "number": 70,
+      "section": "Drama I",
+      "prompt": "In the extract, “she” is described as always",
+      "options": {
+        "A": "happy",
+        "B": "fashionable",
+        "C": "boastful",
+        "D": "complaining"
+      }
+    },
+    {
+      "number": 71,
+      "section": "Drama I",
+      "prompt": "The speaker is",
+      "options": {
+        "A": "Petra Stockmann",
+        "B": "Morten Kiil",
+        "C": "Katherine Stockmann",
+        "D": "Thomas Stockmann"
+      }
+    },
+    {
+      "number": 72,
+      "section": "Drama I",
+      "prompt": "The Badger is",
+      "options": {
+        "A": "Petra Stockmann",
+        "B": "Thomas Stockmann",
+        "C": "Morten Kiil",
+        "D": "Katherine Stockmann"
+      }
+    },
+    {
+      "number": 73,
+      "section": "Drama I",
+      "prompt": "“That” refers to",
+      "options": {
+        "A": "being a friend to Peter",
+        "B": "editing the bath",
+        "C": "changing his will",
+        "D": "writing an article"
+      }
+    },
+    {
+      "number": 74,
+      "section": "Drama I",
+      "prompt": "Peter is the speaker's",
+      "options": {
+        "A": "brother",
+        "B": "husband",
+        "C": "grandson",
+        "D": "best friend"
+      }
+    },
+    {
+      "number": 75,
+      "section": "Drama I",
+      "prompt": "The protagonist of the play is",
+      "options": {
+        "A": "Dr Thomas Stockmann",
+        "B": "Captain Horster",
+        "C": "Mayor Peter Stockmann",
+        "D": "Mr Morten Kiil"
+      }
+    },
+    {
+      "number": 76,
+      "section": "Drama I",
+      "prompt": "The antagonist of the play is",
+      "options": {
+        "A": "Thomas Stockmann",
+        "B": "Peter Stockmann",
+        "C": "Captain Horster",
+        "D": "Morten Kiil"
+      }
+    },
+    {
+      "number": 77,
+      "section": "Drama I",
+      "prompt": "The speaker is",
+      "options": {
+        "A": "Captain Horster",
+        "B": "Thomas Stockmann",
+        "C": "Morten Kiil",
+        "D": "Petra Stockmann"
+      }
+    },
+    {
+      "number": 78,
+      "section": "Drama I",
+      "prompt": "The addressee's grandfather is",
+      "options": {
+        "A": "Peter Stockmann",
+        "B": "Kiil",
+        "C": "Morten Kiil",
+        "D": "Thomas Stockmann"
+      }
+    },
+    {
+      "number": 79,
+      "section": "Drama I",
+      "prompt": "“Not right in the upper storey” is a",
+      "options": {
+        "A": "hyperbole",
+        "B": "paradox",
+        "C": "metaphor",
+        "D": "simile"
+      }
+    },
+    {
+      "number": 80,
+      "section": "Drama II",
+      "prompt": "What the speaker blames the tannery for is the",
+      "options": {
+        "A": "crossing number of high buildings",
+        "B": "corruption of the people",
+        "C": "invading profits of the newspaper",
+        "D": "pollution of the Municipal Baths"
+      }
+    },
+    {
+      "number": 81,
+      "section": "Drama II",
+      "prompt": "The character that abducts himself is",
+      "options": {
+        "A": "Joshua",
+        "B": "Attu",
+        "C": "Benko",
+        "D": "Zekey"
+      }
+    },
+    {
+      "number": 82,
+      "section": "Drama II",
+      "prompt": "The character who appreciates Joshua's love is",
+      "options": {
+        "A": "Sumako",
+        "B": "Benko",
+        "C": "Dede",
+        "D": "Zekey"
+      }
+    },
+    {
+      "number": 83,
+      "section": "Drama II",
+      "prompt": "The setting is a",
+      "options": {
+        "A": "hut in the forest",
+        "B": "farming village",
+        "C": "fishing village",
+        "D": "large city"
+      }
+    },
+    {
+      "number": 84,
+      "section": "Drama II",
+      "prompt": "The speaker is",
+      "options": {
+        "A": "Sumako",
+        "B": "Zekey",
+        "C": "Joshua",
+        "D": "Attu"
+      }
+    },
+    {
+      "number": 85,
+      "section": "Drama II",
+      "prompt": "The addressee is",
+      "options": {
+        "A": "Attu",
+        "B": "Sumako",
+        "C": "Benko",
+        "D": "Joshua"
+      }
+    },
+    {
+      "number": 86,
+      "section": "Drama II",
+      "prompt": "The speaker comes from a ............. family.",
+      "options": {
+        "A": "rich",
+        "B": "generous",
+        "C": "poor",
+        "D": "religious"
+      }
+    },
+    {
+      "number": 87,
+      "section": "Drama II",
+      "prompt": "“Even my special world” is",
+      "options": {
+        "A": "personification",
+        "B": "metaphor",
+        "C": "simile",
+        "D": "symbol"
+      }
+    },
+    {
+      "number": 88,
+      "section": "Drama II",
+      "prompt": "“They” refers to",
+      "options": {
+        "A": "Joshua and Duella",
+        "B": "the gods",
+        "C": "the fishing nets",
+        "D": "sons of Sumako"
+      }
+    },
+    {
+      "number": 89,
+      "section": "Drama II",
+      "prompt": "The speaker is",
+      "options": {
+        "A": "Sumako",
+        "B": "Attu",
+        "C": "Benko",
+        "D": "Duella"
+      }
+    },
+    {
+      "number": 90,
+      "section": "Drama II",
+      "prompt": "The speaker is being",
+      "options": {
+        "A": "generous",
+        "B": "humorous",
+        "C": "brave",
+        "D": "partial"
+      }
+    },
+    {
+      "number": 91,
+      "section": "Poetry I",
+      "prompt": "The poem is about",
+      "options": {
+        "A": "war",
+        "B": "religion",
+        "C": "life",
+        "D": "happiness"
+      }
+    },
+    {
+      "number": 92,
+      "section": "Poetry I",
+      "prompt": "The line “Only the stuttering rifles' rapid rattle” illustrates",
+      "options": {
+        "A": "alliteration",
+        "B": "metaphor",
+        "C": "pun",
+        "D": "simile"
+      }
+    },
+    {
+      "number": 93,
+      "section": "Poetry I",
+      "prompt": "The dominant theme is",
+      "options": {
+        "A": "parenthood",
+        "B": "friendship",
+        "C": "life's disappointments",
+        "D": "marital relations"
+      }
+    },
+    {
+      "number": 94,
+      "section": "Poetry I",
+      "prompt": "In the poem, the speaker is",
+      "options": {
+        "A": "depressed",
+        "B": "forgiving",
+        "C": "upset",
+        "D": "detached"
+      }
+    },
+    {
+      "number": 95,
+      "section": "Poetry I",
+      "prompt": "The poem is about",
+      "options": {
+        "A": "loyalty",
+        "B": "love",
+        "C": "betrayal",
+        "D": "faith"
+      }
+    },
+    {
+      "number": 96,
+      "section": "Poetry I",
+      "prompt": "The above lines illustrate",
+      "options": {
+        "A": "irony",
+        "B": "personification",
+        "C": "alliteration",
+        "D": "paradox"
+      }
+    },
+    {
+      "number": 97,
+      "section": "Poetry I",
+      "prompt": "The poem is about",
+      "options": {
+        "A": "a little child's pranks",
+        "B": "recollecting the past",
+        "C": "weeping",
+        "D": "a piano"
+      }
+    },
+    {
+      "number": 98,
+      "section": "Poetry I",
+      "prompt": "The setting is",
+      "options": {
+        "A": "autumn",
+        "B": "winter",
+        "C": "summer",
+        "D": "spring"
+      }
+    },
+    {
+      "number": 99,
+      "section": "Poetry II",
+      "prompt": "The poem is a",
+      "options": {
+        "A": "lyric",
+        "B": "sonnet",
+        "C": "ballad",
+        "D": "dirge"
+      }
+    },
+    {
+      "number": 100,
+      "section": "Poetry II",
+      "prompt": "The poem ends with the issue of",
+      "options": {
+        "A": "repression",
+        "B": "war",
+        "C": "oppression",
+        "D": "animals"
+      }
+    },
+    {
+      "number": 101,
+      "section": "Poetry II",
+      "prompt": "The poem is about",
+      "options": {
+        "A": "disaster in society",
+        "B": "the negative effect of darkness",
+        "C": "insecurity in society",
+        "D": "disease in daylight"
+      }
+    },
+    {
+      "number": 102,
+      "section": "Poetry II",
+      "prompt": "The dominant figure of speech is",
+      "options": {
+        "A": "simile",
+        "B": "hyperbole",
+        "C": "personification",
+        "D": "oxymoron"
+      }
+    },
+    {
+      "number": 103,
+      "section": "Poetry II",
+      "prompt": "The weaver bird symbolizes",
+      "options": {
+        "A": "colonialism",
+        "B": "religion",
+        "C": "fishing",
+        "D": "recreation"
+      }
+    },
+    {
+      "number": 104,
+      "section": "Poetry II",
+      "prompt": "“And laid its egg on our only tree.” The above expression suggests",
+      "options": {
+        "A": "breeding",
+        "B": "betrayal",
+        "C": "invasion",
+        "D": "hospitality"
+      }
+    },
+    {
+      "number": 105,
+      "section": "Poetry II",
+      "prompt": "The poem deals with the issue of",
+      "options": {
+        "A": "competition",
+        "B": "deliverance",
+        "C": "maintenance",
+        "D": "poverty"
+      }
+    },
+    {
+      "number": 106,
+      "section": "Poetry II",
+      "prompt": "The setting is the",
+      "options": {
+        "A": "bags and vats",
+        "B": "countryside",
+        "C": "city",
+        "D": "rain"
+      }
+    },
+    {
+      "number": 107,
+      "section": "Poetry II",
+      "prompt": "The poem is about the power of",
+      "options": {
+        "A": "women",
+        "B": "children",
+        "C": "man",
+        "D": "nature"
+      }
+    },
+    {
+      "number": 108,
+      "section": "Poetry II",
+      "prompt": "The atmosphere is one of",
+      "options": {
+        "A": "peace",
+        "B": "hope",
+        "C": "delight",
+        "D": "confusion"
+      }
+    },
+    {
+      "number": 109,
+      "section": "Poetry II",
+      "prompt": "The poem can be described as",
+      "options": {
+        "A": "a narrative monologue",
+        "B": "a dramatic irony",
+        "C": "a soliloquy",
+        "D": "a dramatic monologue"
+      }
+    },
+    {
+      "number": 110,
+      "section": "Poetry II",
+      "prompt": "The tone of the poem can be described as",
+      "options": {
+        "A": "nostalgic",
+        "B": "indifferent",
+        "C": "happy",
+        "D": "sad"
+      }
+    }
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "title": "WASSCE Integrated Science 2026 — Objective Test",
+  "instructions": "Answer all questions. Choose the correct option, A, B, C or D.",
+  "sections": {
+    "Objective": {
+      "title": "Objective Test",
+      "instructions": "Answer all questions. Choose the correct option, A, B, C or D."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "Objective",
+      "prompt": "Mercury has a relative density of 13.6. Determine its density. [Density of water = 1.0 × 10³ kg m⁻³]",
+      "options": {
+        "A": "13,600 kg m⁻³",
+        "B": "999.136 kg m ⁻ ³",
+        "C": "0.0136 kg m ⁻ ³ 1.0 × 10  kg m3 −3",
+        "D": "1000.136 kg m ⁻ ³"
+      },
+      "answer": "A",
+      "solution": "Density = relative density × density of water = 13.6 × 1000 = 13,600 kg m⁻³."
+    },
+    {
+      "number": 2,
+      "section": "Objective",
+      "prompt": "An example of a plant with runners is",
+      "options": {
+        "A": "cana lily.",
+        "B": "cocoyam.",
+        "C": "banana.",
+        "D": "sweet potato."
+      },
+      "answer": "D",
+      "solution": "Sweet potato plants can spread through creeping stems (runners)."
+    },
+    {
+      "number": 3,
+      "section": "Objective",
+      "prompt": "Which of the following instrument(s) is/are classified as percussion instruments? I. Cymbals II. Violin III. Gong gong",
+      "options": {
+        "A": "I only",
+        "B": "I, II and III",
+        "C": "I and II only",
+        "D": "I and III only"
+      },
+      "answer": "D",
+      "solution": "Cymbals and gong gong are percussion instruments; the violin is a string instrument."
+    },
+    {
+      "number": 4,
+      "section": "Objective",
+      "prompt": "Thrombocytes are produced in the",
+      "options": {
+        "A": "bone marrow.",
+        "B": "blood plasma.",
+        "C": "lymph nodes.",
+        "D": "blood cells."
+      },
+      "answer": "A",
+      "solution": "Thrombocytes (platelets) are formed in the bone marrow."
+    },
+    {
+      "number": 5,
+      "section": "Objective",
+      "prompt": "The systematic name of the compound SO₃ is",
+      "options": {
+        "A": "Sulphur(VI) trioxide",
+        "B": "Sulphur trioxide.",
+        "C": "Sulphur(VI) oxide.",
+        "D": "Trioxide sulphur(V)."
+      },
+      "answer": "C",
+      "solution": "In SO₃, sulphur has oxidation state +6, so the systematic name is sulphur(VI) oxide."
+    },
+    {
+      "number": 6,
+      "section": "Objective",
+      "prompt": "Which of the following statements about pests and parasites are correct? I. Pests are always found in crops and animals. II. All parasites are not pests. III. Parasites attack only animals.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I and II only"
+      },
+      "solution": "The statements and choices do not identify a single clearly correct combination as written; statement II is ambiguous, and parasites can affect plants as well as animals."
+    },
+    {
+      "number": 7,
+      "section": "Objective",
+      "prompt": "",
+      "options": {
+        "A": "3000 J",
+        "B": "3 J",
+        "C": "300 J",
+        "D": "30 J"
+      },
+      "answer": "D",
+      "solution": "Convert 250 g to 0.25 kg. Potential energy = mgh = 0.25 × 10 × 12 = 30 J."
+    },
+    {
+      "number": 8,
+      "section": "Objective",
+      "prompt": "Which of the following practices is not used for identifying farm animals?",
+      "options": {
+        "A": "Branding",
+        "B": "Ear-tagging",
+        "C": "Culling",
+        "D": "Tattooing"
+      },
+      "answer": "C",
+      "solution": "Culling removes animals; it is not an identification method."
+    },
+    {
+      "number": 9,
+      "section": "Objective",
+      "prompt": "The layer of the atmosphere in which air moves in a horizontal direction is",
+      "options": {
+        "A": "Stratosphere.",
+        "B": "Troposphere.",
+        "C": "Mesosphere.",
+        "D": "Biosphere."
+      },
+      "answer": "A",
+      "solution": "The troposphere has substantial horizontal air movement."
+    },
+    {
+      "number": 10,
+      "section": "Objective",
+      "prompt": "The most important role of legumes in soil conservation is",
+      "options": {
+        "A": "fixing nitrogen in the soil.",
+        "B": "adding humus to the soil.",
+        "C": "promotion of run-off.",
+        "D": "checking erosion."
+      },
+      "answer": "D",
+      "solution": "Legumes help conserve soil by covering it and checking erosion."
+    },
+    {
+      "number": 11,
+      "section": "Objective",
+      "prompt": "Which of the following structures is found in the middle ear of humans?",
+      "options": {
+        "A": "Malleus",
+        "B": "Tympanic membrane",
+        "C": "Semi-circular canal",
+        "D": "Cochlea"
+      },
+      "answer": "A",
+      "solution": "The malleus is one of the ossicles in the middle ear."
+    },
+    {
+      "number": 12,
+      "section": "Objective",
+      "prompt": "One effect of acid rain on humans is that it",
+      "options": {
+        "A": "can cause respiratory diseases.",
+        "B": "causes damage to the respiratory system.",
+        "C": "causes skin cancer.",
+        "D": "damages the immune system."
+      },
+      "solution": "Options A and B both describe respiratory effects of acid rain, so the question has duplicate correct meanings as supplied."
+    },
+    {
+      "number": 13,
+      "section": "Objective",
+      "prompt": "Which of the following statements about small scale industry is correct? It",
+      "options": {
+        "A": "is always in rural areas.",
+        "B": "makes use of advanced technology.",
+        "C": "operates with minimum input of materials.",
+        "D": "is always capital intensive."
+      },
+      "answer": "C",
+      "solution": "Small-scale industry typically uses limited inputs and resources; option C is the closest given."
+    },
+    {
+      "number": 14,
+      "section": "Objective",
+      "prompt": "When the p-n junction diode is forward-biased, then I. the positive terminal of a cell is connected to the p-type of the diode. II. the junction becomes narrower. III. electric current flows across the junction.",
+      "options": {
+        "A": "I and III only",
+        "B": "I and II only",
+        "C": "I, II and III",
+        "D": "II and III only"
+      },
+      "answer": "C",
+      "solution": "Forward bias connects positive to p-type, narrows the depletion region and allows current to flow."
+    },
+    {
+      "number": 15,
+      "section": "Objective",
+      "prompt": "The following activities lead to global warming except",
+      "options": {
+        "A": "afforestation.",
+        "B": "deforestation.",
+        "C": "breeding of cattle.",
+        "D": "cooking of food."
+      },
+      "answer": "A",
+      "solution": "Afforestation removes carbon dioxide and does not cause global warming."
+    },
+    {
+      "number": 16,
+      "section": "Objective",
+      "prompt": "The product of mass and velocity of a body is known as its",
+      "options": {
+        "A": "newton.",
+        "B": "inertia.",
+        "C": "moment.",
+        "D": "momentum."
+      },
+      "answer": "D",
+      "solution": "Momentum is the product of mass and velocity."
+    },
+    {
+      "number": 17,
+      "section": "Objective",
+      "prompt": "The term supplying as used in crop production means",
+      "options": {
+        "A": "distributing bagged maize to wholesalers.",
+        "B": "watering the crop during the dry season.",
+        "C": "application of fertilizer to crops.",
+        "D": "re-planting of ungerminated stands."
+      },
+      "answer": "D",
+      "solution": "Supplying means replacing stands that failed to germinate."
+    },
+    {
+      "number": 18,
+      "section": "Objective",
+      "prompt": "The following alloys contain copper except",
+      "options": {
+        "A": "bronze.",
+        "B": "steel.",
+        "C": "brass.",
+        "D": "duralumin."
+      },
+      "answer": "B",
+      "solution": "Steel is primarily an iron alloy and does not contain copper as a defining component."
+    },
+    {
+      "number": 19,
+      "section": "Objective",
+      "prompt": "Which of the following organisms converts ammonium compounds into nitrites?",
+      "options": {
+        "A": "Nitrosomonas",
+        "B": "Azotobacter",
+        "C": "Rhizobium",
+        "D": "Nitrobacter"
+      },
+      "answer": "A",
+      "solution": "Nitrosomonas oxidizes ammonium compounds to nitrites."
+    },
+    {
+      "number": 20,
+      "section": "Objective",
+      "prompt": "The pressure at the point in water is 560 kPa. If the density of water is 1000 kg m ⁻ ³, determine the depth of the point below the surface. [g = 10 m s ⁻ ²]",
+      "options": {
+        "A": "1785.0 m",
+        "B": "56.0 m",
+        "C": "0.0178 m",
+        "D": "560.0 m"
+      },
+      "answer": "B",
+      "solution": "Using P = ρgh, h = 560000 ÷ (1000 × 10) = 56 m."
+    },
+    {
+      "number": 21,
+      "section": "Objective",
+      "prompt": "Which of the following organs removes bile pigments from the blood in humans?",
+      "options": {
+        "A": "Kidneys",
+        "B": "Gall bladder",
+        "C": "Lungs",
+        "D": "Liver"
+      },
+      "answer": "D",
+      "solution": "The liver removes bile pigments from the blood."
+    },
+    {
+      "number": 22,
+      "section": "Objective",
+      "prompt": "Which of the following items is/are recommended to extinguish small fires? I. Fire blanket II. Sand bucket III. Carbon(IV) oxide",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "A fire blanket, sand and carbon dioxide can each be used on suitable small fires."
+    },
+    {
+      "number": 23,
+      "section": "Objective",
+      "prompt": "A hydrocarbon with the formula C₃H₄ is an example of",
+      "options": {
+        "A": "alkyne",
+        "B": "alkanoate.",
+        "C": "alkene.",
+        "D": "alkane."
+      },
+      "answer": "C",
+      "solution": "C₃H₄ fits the general formula CₙH₂ₙ₋₂ for an alkyne."
+    },
+    {
+      "number": 24,
+      "section": "Objective",
+      "prompt": "The mode of heat transfer which does not need a material medium is I. convection. II. conduction. III. radiation.",
+      "options": {
+        "A": "I only",
+        "B": "II and III only",
+        "C": "III only",
+        "D": "I, II and III"
+      },
+      "answer": "C",
+      "solution": "Radiation transfers heat without requiring a material medium."
+    },
+    {
+      "number": 25,
+      "section": "Objective",
+      "prompt": "The expressed characteristics of an organism is referred to as",
+      "options": {
+        "A": "variation.",
+        "B": "phenotype.",
+        "C": "allele.",
+        "D": "genotype."
+      },
+      "answer": "B",
+      "solution": "An organism’s expressed characteristics make up its phenotype."
+    },
+    {
+      "number": 26,
+      "section": "Objective",
+      "prompt": "One of the gases responsible for global warming is",
+      "options": {
+        "A": "oxygen.",
+        "B": "carbon dioxide.",
+        "C": "nitrogen.",
+        "D": "water vapour."
+      },
+      "answer": "B",
+      "solution": "Carbon dioxide is a major greenhouse gas."
+    },
+    {
+      "number": 27,
+      "section": "Objective",
+      "prompt": "The branch of the posterior vena cava into the kidney is called",
+      "options": {
+        "A": "hepatic portal vein.",
+        "B": "renal artery.",
+        "C": "hepatic vein.",
+        "D": "renal vein."
+      },
+      "answer": "D",
+      "solution": "The renal vein is a branch returning blood from the kidney to the posterior vena cava."
+    },
+    {
+      "number": 28,
+      "section": "Objective",
+      "prompt": "One advantage of soft water is its",
+      "options": {
+        "A": "source of essential minerals such as calcium.",
+        "B": "difficulty to lather with soap.",
+        "C": "ease with which it lathers with soap.",
+        "D": "abundance in nature."
+      },
+      "answer": "C",
+      "solution": "Soft water lathers readily with soap."
+    },
+    {
+      "number": 29,
+      "section": "Objective",
+      "prompt": "Which of the following parasites could be controlled by drenching?",
+      "options": {
+        "A": "Lice",
+        "B": "Flukes",
+        "C": "Fleas",
+        "D": "Ticks"
+      },
+      "answer": "B",
+      "solution": "Drenching is used to treat internal parasites such as flukes."
+    },
+    {
+      "number": 30,
+      "section": "Objective",
+      "prompt": "The earth wire I. is coloured red. II. carries charges to earth. III. is buried in the earth in the home.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I and II only"
+      },
+      "answer": "C",
+      "solution": "The earth wire carries fault current to earth and is connected to an earth conductor; statements II and III are correct."
+    },
+    {
+      "number": 31,
+      "section": "Objective",
+      "prompt": "Isotopes of carbon have proton number",
+      "options": {
+        "A": "6.",
+        "B": "12.",
+        "C": "8.",
+        "D": "14."
+      },
+      "answer": "A",
+      "solution": "All carbon isotopes have proton number 6."
+    },
+    {
+      "number": 32,
+      "section": "Objective",
+      "prompt": "The energy transformation that takes place when batteries are operating is",
+      "options": {
+        "A": "chemical to light.",
+        "B": "electrical to chemical.",
+        "C": "chemical to electrical.",
+        "D": "electrical to light."
+      },
+      "answer": "C",
+      "solution": "A battery converts chemical energy to electrical energy while operating."
+    },
+    {
+      "number": 33,
+      "section": "Objective",
+      "prompt": "The chemical formula of iron(II) trioxosulphate (IV) is",
+      "options": {
+        "A": "Fe ₂ (SO ₄ ) ₃",
+        "B": "Fe ₂ (SO ₃ ) ₃",
+        "C": "Fe ₃ (SO ₃ ) ₂",
+        "D": "FeSO ₃"
+      },
+      "answer": "D",
+      "solution": "Iron(II) is Fe²⁺ and trioxosulphate(IV) is SO₃²⁻, giving FeSO₃."
+    },
+    {
+      "number": 34,
+      "section": "Objective",
+      "prompt": "In the human skeleton the humerus is joined posteriorly to the",
+      "options": {
+        "A": "ulna.",
+        "B": "clavicle.",
+        "C": "scapula.",
+        "D": "radius."
+      },
+      "answer": "C",
+      "solution": "The humerus articulates with the scapula at the shoulder."
+    },
+    {
+      "number": 35,
+      "section": "Objective",
+      "prompt": "Which of the following pairs of elements form an ionic compound?",
+      "options": {
+        "A": "Fluorine and magnesium",
+        "B": "Boron and silicon",
+        "C": "Carbon and hydrogen",
+        "D": "Sodium and lithium"
+      },
+      "answer": "A",
+      "solution": "Magnesium (a metal) and fluorine (a non-metal) form an ionic compound."
+    },
+    {
+      "number": 36,
+      "section": "Objective",
+      "prompt": "Which of the following activities are benefits of radioisotopes in agriculture? I. Food preservation II. Plant breeding III. Pest control IV. Sterilization",
+      "options": {
+        "A": "I, II, III and IV",
+        "B": "II and IV only",
+        "C": "I, III and IV only",
+        "D": "I and II only"
+      },
+      "answer": "A",
+      "solution": "Radioisotopes can be used in food preservation, plant breeding, pest control and sterilization."
+    },
+    {
+      "number": 37,
+      "section": "Objective",
+      "prompt": "Which force is mainly reduced when a lubricant is applied to the moving parts of an engine?",
+      "options": {
+        "A": "Gravitational force",
+        "B": "Magnetic force",
+        "C": "Frictional force",
+        "D": "Centripetal force"
+      },
+      "answer": "C",
+      "solution": "Lubricants reduce friction between moving surfaces."
+    },
+    {
+      "number": 38,
+      "section": "Objective",
+      "prompt": "Coronary thrombosis is a blood circulatory disorder that occurs when",
+      "options": {
+        "A": "systolic blood pressure is higher than diastolic blood pressure.",
+        "B": "an artery bursts in the brain under high pressure.",
+        "C": "low blood pressure reduces cardiac output.",
+        "D": "a blood clot blocks the arteries supplying blood to the heart."
+      },
+      "answer": "D",
+      "solution": "Coronary thrombosis involves a clot blocking arteries that supply the heart."
+    },
+    {
+      "number": 39,
+      "section": "Objective",
+      "prompt": "The term coitus interruptus, used in family planning means",
+      "options": {
+        "A": "applying creams inside the vagina before sexual intercourse to kill sperm.",
+        "B": "cutting off the sperm ducts and tying them through surgical operation.",
+        "C": "avoiding sexual intercourse.",
+        "D": "withdrawing the penis from the vagina just before ejaculation."
+      },
+      "answer": "D",
+      "solution": "Coitus interruptus is withdrawal before ejaculation."
+    },
+    {
+      "number": 40,
+      "section": "Objective",
+      "prompt": "Damping-off is a common disease of",
+      "options": {
+        "A": "yam sett.",
+        "B": "seedlings.",
+        "C": "groundnut.",
+        "D": "maize grains."
+      },
+      "answer": "B",
+      "solution": "Damping-off is a disease that attacks seedlings."
+    },
+    {
+      "number": 41,
+      "section": "Objective",
+      "prompt": "The best instrument to be used to measure the internal diameter of a pipe is the",
+      "options": {
+        "A": "micrometer screw gauge.",
+        "B": "vernier calipers.",
+        "C": "metre rule.",
+        "D": "mathematical set rule."
+      },
+      "answer": "B",
+      "solution": "The inside jaws of vernier calipers measure internal diameter."
+    },
+    {
+      "number": 42,
+      "section": "Objective",
+      "prompt": "Generation of electrical power is possible using",
+      "options": {
+        "A": "biogas.",
+        "B": "compost preparation.",
+        "C": "incineration.",
+        "D": "recycling of waste materials."
+      },
+      "answer": "A",
+      "solution": "Biogas can fuel generators to produce electrical power."
+    },
+    {
+      "number": 43,
+      "section": "Objective",
+      "prompt": "Which of the following feedstuffs are main sources of energy for poultry? I. Barley II. Copra cake III. Wheat bran",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I and III only"
+      },
+      "answer": "D",
+      "solution": "Barley and wheat bran are cereal-based energy feedstuffs; copra cake is mainly a protein supplement."
+    },
+    {
+      "number": 44,
+      "section": "Objective",
+      "prompt": "Which of the following functions is not associated with soil water?",
+      "options": {
+        "A": "Source of water for soil organisms",
+        "B": "Dissolving soil nutrients",
+        "C": "Reducing soil temperature",
+        "D": "Decomposition of organic matter"
+      },
+      "solution": "All four listed effects can be associated with soil water as worded, so no unique “not associated” choice is clear in the supplied item."
+    },
+    {
+      "number": 45,
+      "section": "Objective",
+      "prompt": "One difference between arteries and veins is that arteries generally",
+      "options": {
+        "A": "have large lumen and veins have smaller lumen.",
+        "B": "carry blood under high pressure and veins carry blood under low pressure.",
+        "C": "carry blood to the heart and veins carry blood away from the heart.",
+        "D": "have valves and veins do not have valves."
+      },
+      "answer": "B",
+      "solution": "Arteries carry blood at higher pressure than veins."
+    },
+    {
+      "number": 46,
+      "section": "Objective",
+      "prompt": "",
+      "options": {
+        "A": "cyan.",
+        "B": "yellow.",
+        "C": "black.",
+        "D": "white."
+      },
+      "answer": "C",
+      "solution": "A blue shirt reflects blue light; under red light it reflects little light and appears black."
+    },
+    {
+      "number": 47,
+      "section": "Objective",
+      "prompt": "Canned food containers are prevented from rusting by coating with",
+      "options": {
+        "A": "copper.",
+        "B": "zinc.",
+        "C": "tin.",
+        "D": "steel."
+      },
+      "answer": "C",
+      "solution": "Tin coating protects steel food cans from rusting."
+    },
+    {
+      "number": 48,
+      "section": "Objective",
+      "prompt": "",
+      "options": {
+        "A": "8.0 M",
+        "B": "0.6 M",
+        "C": "0.8 M",
+        "D": "0.4 M"
+      },
+      "answer": "C",
+      "solution": "Moles = 8 ÷ 40 = 0.2; volume = 0.25 dm³; concentration = 0.2 ÷ 0.25 = 0.8 mol dm⁻³."
+    },
+    {
+      "number": 49,
+      "section": "Objective",
+      "prompt": "Ammonia gas produced in the laboratory cannot be collected over water because the gas is",
+      "options": {
+        "A": "highly combustible.",
+        "B": "lighter than air.",
+        "C": "denser than air.",
+        "D": "extremely soluble in water."
+      },
+      "answer": "D",
+      "solution": "Ammonia is extremely soluble in water, so it cannot be collected over water."
+    },
+    {
+      "number": 50,
+      "section": "Objective",
+      "prompt": "Which of the following structures is not part of the embryo sac in a flowering plant?",
+      "options": {
+        "A": "Synergids",
+        "B": "Polar nuclei",
+        "C": "Pollen tube",
+        "D": "Egg nucleus"
+      },
+      "answer": "C",
+      "solution": "A pollen tube is not a structure of the embryo sac."
+    }
+  ]
+}

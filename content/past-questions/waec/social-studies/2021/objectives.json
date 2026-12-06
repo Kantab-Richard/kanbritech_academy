@@ -1,0 +1,607 @@
+{
+  "title": "WASSCE 2021 Social Studies - Objectives",
+  "instructions": "Choose one answer, A, B, C or D, for each question.",
+  "source_note": "WASSCE Social Studies Paper 1, 2021.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The basic capability of a person is the ability to",
+      "options": {
+        "A": "think.",
+        "B": "create.",
+        "C": "invent.",
+        "D": "remember."
+      },
+      "answer": "A",
+      "solution": "Thinking is the basic mental ability used to understand situations and make judgments."
+    },
+    {
+      "number": 2,
+      "prompt": "People who exhibit false identity do so in order to",
+      "options": {
+        "A": "achieve higher goals.",
+        "B": "please their peers.",
+        "C": "obtain gainful employment.",
+        "D": "escape the realities of life."
+      },
+      "answer": "D",
+      "solution": "False identity can be a way of avoiding or escaping difficult realities."
+    },
+    {
+      "number": 3,
+      "prompt": "Inappropriate behaviour of an individual is likely to result in",
+      "options": {
+        "A": "child labour.",
+        "B": "strain family ties.",
+        "C": "justifiable actions.",
+        "D": "inferiority complex."
+      },
+      "answer": "B",
+      "solution": "Inappropriate conduct can damage trust and relationships among family members."
+    },
+    {
+      "number": 4,
+      "prompt": "The knowledge of reproductive features of adolescent enables them to be aware of",
+      "options": {
+        "A": "how to select the right partner.",
+        "B": "their realities for reproduction.",
+        "C": "the needed care and hygiene of the body.",
+        "D": "how to practice sex."
+      },
+      "answer": "C",
+      "solution": "Knowledge of adolescent reproductive development helps young people care for their changing bodies and maintain hygiene."
+    },
+    {
+      "number": 5,
+      "prompt": "To promote national identity, it is important to",
+      "options": {
+        "A": "ensure high standard of living.",
+        "B": "protect the young generation.",
+        "C": "provide avenues for social mobility.",
+        "D": "maintain a strong cultural heritage."
+      },
+      "answer": "D",
+      "solution": "A shared cultural heritage helps people identify with their nation."
+    },
+    {
+      "number": 6,
+      "prompt": "National symbols instil in the Ghanaian a sense of",
+      "options": {
+        "A": "royalty.",
+        "B": "patriotism.",
+        "C": "modesty.",
+        "D": "ethnicity."
+      },
+      "answer": "B",
+      "solution": "National symbols represent the country and encourage patriotism."
+    },
+    {
+      "number": 7,
+      "prompt": "Puberty rite should be institutionalized in Ghana because it",
+      "options": {
+        "A": "promotes adolescent fertility.",
+        "B": "grants undue freedom for sex.",
+        "C": "enables people to get married.",
+        "D": "acts as a check on pre-marital sex."
+      },
+      "answer": "D",
+      "solution": "Traditional puberty rites are intended to guide adolescents and discourage premarital sexual activity."
+    },
+    {
+      "number": 8,
+      "prompt": "One outstanding socio-cultural practice in Ghana society is",
+      "options": {
+        "A": "nuclear family system.",
+        "B": "communal living.",
+        "C": "problems solving skills.",
+        "D": "sense of individual values."
+      },
+      "answer": "B",
+      "solution": "Communal living reflects the Ghanaian value of cooperation and shared responsibility."
+    },
+    {
+      "number": 9,
+      "prompt": "Marriage can be sustained by",
+      "options": {
+        "A": "interference in the affairs of the people.",
+        "B": "infatuation of the couple.",
+        "C": "incompatibility of the people.",
+        "D": "fulfilment of the responsibility of the people."
+      },
+      "answer": "D",
+      "solution": "Marriage is strengthened when partners fulfil their responsibilities to each other."
+    },
+    {
+      "number": 10,
+      "prompt": "One reason for which people contract marriage is to",
+      "options": {
+        "A": "escape from hard work.",
+        "B": "secure traditional inheritance.",
+        "C": "gain permanent employment.",
+        "D": "bear and nurture children."
+      },
+      "answer": "D",
+      "solution": "One purpose of marriage is to have and nurture children."
+    },
+    {
+      "number": 11,
+      "prompt": "A consequence of broken home is",
+      "options": {
+        "A": "child delinquency.",
+        "B": "incompatibility.",
+        "C": "domestic violence.",
+        "D": "infidelity."
+      },
+      "answer": "A",
+      "solution": "Children in a broken home may lack stable support and be more vulnerable to delinquent behaviour."
+    },
+    {
+      "number": 12,
+      "prompt": "Provision of financial and physical needs of the family by the father helps to ensure",
+      "options": {
+        "A": "harmonious living among members.",
+        "B": "control over members.",
+        "C": "effective use of leisure time by children.",
+        "D": "equitable distribution of property."
+      },
+      "answer": "A",
+      "solution": "Providing family needs supports security and harmonious relations at home."
+    },
+    {
+      "number": 13,
+      "prompt": "The family as an institution is important because it",
+      "options": {
+        "A": "gives financial support to members.",
+        "B": "provides identity and sense of belonging.",
+        "C": "provides for children's education.",
+        "D": "caters for both nuclear and extended members."
+      },
+      "answer": "B",
+      "solution": "Family membership gives people identity and a sense of belonging."
+    },
+    {
+      "number": 14,
+      "prompt": "The term parenting refers to the",
+      "options": {
+        "A": "state of being a biological mother.",
+        "B": "activity of bringing up a child.",
+        "C": "act of giving birth to a child.",
+        "D": "act of feeding a child."
+      },
+      "answer": "B",
+      "solution": "Parenting means the ongoing work of raising and caring for a child."
+    },
+    {
+      "number": 15,
+      "prompt": "Provision of security, sense of belonging, language acquisition and character formation are all socialization roles primarily played by the",
+      "options": {
+        "A": "family.",
+        "B": "peer group.",
+        "C": "school.",
+        "D": "church."
+      },
+      "answer": "A",
+      "solution": "The family is the first agency that provides security, belonging and early social learning."
+    },
+    {
+      "number": 16,
+      "prompt": "A role that is inseparable and shared by all agencies of socialization is",
+      "options": {
+        "A": "skills development.",
+        "B": "character formation.",
+        "C": "intellectual development.",
+        "D": "language acquisition."
+      },
+      "answer": "B",
+      "solution": "Character formation is a shared outcome of the different agencies that socialize people."
+    },
+    {
+      "number": 17,
+      "prompt": "Which of the following options is not part of the physical environment?",
+      "options": {
+        "A": "Tourism",
+        "B": "Landforms",
+        "C": "Vegetation",
+        "D": "Buildings"
+      },
+      "answer": "A",
+      "solution": "Tourism is a human activity, while buildings, landforms and vegetation are physical features."
+    },
+    {
+      "number": 18,
+      "prompt": "A major environmental problem facing towns and cities in Ghana in recent times is",
+      "options": {
+        "A": "water pollution.",
+        "B": "waste disposal.",
+        "C": "sound pollution.",
+        "D": "land degradation."
+      },
+      "answer": "B",
+      "solution": "Poor waste disposal is a major urban environmental problem and can create health risks."
+    },
+    {
+      "number": 19,
+      "prompt": "Which of the following statements best describes social change? The process of",
+      "options": {
+        "A": "transforming society to meet new challenges and aspirations.",
+        "B": "modifying the political system of a society.",
+        "C": "altering the behaviour of people in society.",
+        "D": "transforming the society through education and training."
+      },
+      "answer": "A",
+      "solution": "Social change is the transformation of society in response to new challenges and aspirations."
+    },
+    {
+      "number": 20,
+      "prompt": "One major impact of formal education on national development is",
+      "options": {
+        "A": "respect for our traditional institutions.",
+        "B": "cross-cultural understanding and national unity.",
+        "C": "intellectual upbringing of the girl-child.",
+        "D": "preservation of our cultural heritage."
+      },
+      "answer": "B",
+      "solution": "Formal education helps people understand other cultures and strengthens national unity."
+    },
+    {
+      "number": 21,
+      "prompt": "One way of applying independence and self-reliance to one's life is",
+      "options": {
+        "A": "insisting on doing things all by oneself.",
+        "B": "soliciting votes from friends to become a leader.",
+        "C": "having good education and professional skills to improve one's life.",
+        "D": "leaving the care of parents early in life to fend for oneself."
+      },
+      "answer": "C",
+      "solution": "Education and professional skills help a person improve their life through self-reliance."
+    },
+    {
+      "number": 22,
+      "prompt": "Political independence means gaining",
+      "options": {
+        "A": "freedom from autocratic leaders.",
+        "B": "self-rule from European traders.",
+        "C": "self-rule from colonial masters.",
+        "D": "freedom from one party rule."
+      },
+      "answer": "C",
+      "solution": "Political independence means a country governs itself after colonial rule."
+    },
+    {
+      "number": 23,
+      "prompt": "Declaration of state of emergency by governments is a",
+      "options": {
+        "A": "short term solution to conflict.",
+        "B": "lasting solution for resolving conflicts.",
+        "C": "partisan way of ensuring peace.",
+        "D": "way of testing the efficiency of the people."
+      },
+      "answer": "A",
+      "solution": "A state of emergency is a temporary measure used to address an urgent conflict or crisis."
+    },
+    {
+      "number": 24,
+      "prompt": "Peace building is effectively realized when the feuding parties are",
+      "options": {
+        "A": "generous.",
+        "B": "humble.",
+        "C": "patriotic.",
+        "D": "tolerant."
+      },
+      "answer": "D",
+      "solution": "Tolerance allows opposing parties to accommodate differences and build peace."
+    },
+    {
+      "number": 25,
+      "prompt": "The most disastrous effect of ethnic conflicts in Ghana is",
+      "options": {
+        "A": "loss of human life.",
+        "B": "destruction of property.",
+        "C": "displacement of people.",
+        "D": "interruption of projects."
+      },
+      "answer": "A",
+      "solution": "Loss of life is the most serious consequence of ethnic conflict."
+    },
+    {
+      "number": 26,
+      "prompt": "Which of the following statements best explains laissez-faire leadership? The leader",
+      "options": {
+        "A": "treats followers like children who could least reason for themselves.",
+        "B": "gives orders without consulting but expects his or her orders to be obeyed.",
+        "C": "does not interfere in activities, plans and decisions of followers.",
+        "D": "involves followers in decision about the affairs of the organization."
+      },
+      "answer": "C",
+      "solution": "Laissez-faire leaders allow followers considerable freedom to make plans and decisions."
+    },
+    {
+      "number": 27,
+      "prompt": "An autocratic leadership must be avoided in society because",
+      "options": {
+        "A": "of its inability to handle emergency situations.",
+        "B": "followers are granted complete freedom.",
+        "C": "it makes subordinates feel discontented.",
+        "D": "it identifies problems for followers."
+      },
+      "answer": "C",
+      "solution": "Autocratic leadership can create resentment because subordinates have little voice."
+    },
+    {
+      "number": 28,
+      "prompt": "Unity and development are more sustainable in democracy because the people",
+      "options": {
+        "A": "elect their own local government officials.",
+        "B": "enjoy high standard of living,",
+        "C": "are given the right to form political parties.",
+        "D": "are actively involved in decision-making."
+      },
+      "answer": "D",
+      "solution": "Public involvement in decisions gives people ownership of democratic development."
+    },
+    {
+      "number": 29,
+      "prompt": "Which of the following options is a feature of democracy?",
+      "options": {
+        "A": "Controlled media",
+        "B": "Constitutional rule",
+        "C": "Unitary party system",
+        "D": "Primary socialization"
+      },
+      "answer": "B",
+      "solution": "Constitutional rule limits government authority and is a key democratic feature."
+    },
+    {
+      "number": 30,
+      "prompt": "Regular payment of taxes mainly helps the government to",
+      "options": {
+        "A": "prevent internal borrowing.",
+        "B": "provide social amenities.",
+        "C": "pay internal revenue workers.",
+        "D": "pay treasury bills."
+      },
+      "answer": "B",
+      "solution": "Tax revenue enables government to fund public services and social amenities."
+    },
+    {
+      "number": 31,
+      "prompt": "Prohibition against the entry into military security zones curtails the individual's",
+      "options": {
+        "A": "freedom of expression.",
+        "B": "right to self-confidence.",
+        "C": "right to privacy.",
+        "D": "freedom of movement."
+      },
+      "answer": "D",
+      "solution": "Restricting entry to military security zones limits a person’s freedom of movement."
+    },
+    {
+      "number": 32,
+      "prompt": "Sharing of ideas, cultures and increased interaction among peoples facilitated by technological skills refers to",
+      "options": {
+        "A": "co-operating.",
+        "B": "peace building.",
+        "C": "modernization.",
+        "D": "globalization."
+      },
+      "answer": "D",
+      "solution": "Globalization involves increased interaction and exchange of ideas and cultures across countries."
+    },
+    {
+      "number": 33,
+      "prompt": "The term international community refers to",
+      "options": {
+        "A": "the industrialized countries.",
+        "B": "all other countries aside Ghana.",
+        "C": "all countries outside Africa.",
+        "D": "the platform of all nations and their people."
+      },
+      "answer": "D",
+      "solution": "The international community refers to the nations and peoples of the world."
+    },
+    {
+      "number": 34,
+      "prompt": "Which of the following statements is not an objective of the New Partnership for Africa's Development (NEPAD)?",
+      "options": {
+        "A": "Accelerating the empowerment of women in Africa",
+        "B": "Halting the marginalization of Africa in the global world.",
+        "C": "Establishing of single government in Africa",
+        "D": "Eradicating poverty in African countries."
+      },
+      "answer": "C",
+      "solution": "NEPAD promotes development goals; creating a single African government is not one of its objectives."
+    },
+    {
+      "number": 35,
+      "prompt": "Which of the following options is a good avenue for saving in Ghana?",
+      "options": {
+        "A": "Family members",
+        "B": "Susu Collectors",
+        "C": "Colleagues at workplace",
+        "D": "Credit Unions"
+      },
+      "answer": "D",
+      "solution": "Credit unions provide an organized and regulated place for members to save."
+    },
+    {
+      "number": 36,
+      "prompt": "Which of the following options is not an avenue for youth training in Ghana?",
+      "options": {
+        "A": "Political vigilante groups",
+        "B": "Youth wing of political parties",
+        "C": "Educational institutions",
+        "D": "Religious youth organizations"
+      },
+      "answer": "A",
+      "solution": "Political vigilante groups are not legitimate youth training institutions."
+    },
+    {
+      "number": 37,
+      "prompt": "One benefit of financial security to the individual is the ability to",
+      "options": {
+        "A": "regulate one's expenses without a budget.",
+        "B": "grow money through lending to friends.",
+        "C": "meet both unexpected and planned expenses.",
+        "D": "borrow from other places to keep for the future."
+      },
+      "answer": "C",
+      "solution": "Financial security helps people meet both planned costs and unexpected emergencies."
+    },
+    {
+      "number": 38,
+      "prompt": "The body of knowledge acquired through systematic enquiry and considerable mental effort is termed",
+      "options": {
+        "A": "technical knowledge.",
+        "B": "science.",
+        "C": "technology.",
+        "D": "research finding."
+      },
+      "answer": "B",
+      "solution": "Science is knowledge developed through systematic inquiry and investigation."
+    },
+    {
+      "number": 39,
+      "prompt": "The promotion of science and technology education has reduced Ghana's dependence on",
+      "options": {
+        "A": "World Bank loans.",
+        "B": "Commonwealth scholarship awards.",
+        "C": "foreign consumer goods.",
+        "D": "expatriate skilled labour."
+      },
+      "answer": "C",
+      "solution": "Science and technology education can reduce reliance on imported consumer goods by building local capacity."
+    },
+    {
+      "number": 40,
+      "prompt": "One factor that best explains insufficient exploitation and utilization of national resources in Ghana is the lack of",
+      "options": {
+        "A": "industrial companies to employ more people.",
+        "B": "training and retraining programmes for the people.",
+        "C": "capital to purchase equipment.",
+        "D": "indigenous human resource at the rural areas."
+      },
+      "answer": "B",
+      "solution": "Training and retraining equip people with skills to use natural resources productively."
+    },
+    {
+      "number": 41,
+      "prompt": "Which of the following measures is an appropriate way of preventing the lose of quality human resource in Ghana?",
+      "options": {
+        "A": "Adopting road safety measures",
+        "B": "Improving quality food security.",
+        "C": "Encouraging in-service training for workers",
+        "D": "Providing more recreational facilities"
+      },
+      "answer": "C",
+      "solution": "In-service training improves workers’ skills and helps retain valuable human resources."
+    },
+    {
+      "number": 42,
+      "prompt": "A major source of development problem in Ghana is",
+      "options": {
+        "A": "inadequate international grants.",
+        "B": "World Bank loans.",
+        "C": "poor prioritization.",
+        "D": "foreigners working in the country."
+      },
+      "answer": "C",
+      "solution": "Poor prioritization can direct limited resources away from the country’s most important needs."
+    },
+    {
+      "number": 43,
+      "prompt": "The most essential factor needed in accomplishing community computer laboratory project is",
+      "options": {
+        "A": "the support of the youth.",
+        "B": "identification of the project.",
+        "C": "sensitization of the people.",
+        "D": "financial resources."
+      },
+      "answer": "D",
+      "solution": "Funding is essential for purchasing equipment and completing a community computer laboratory."
+    },
+    {
+      "number": 44,
+      "prompt": "In order to overcome high cost of living in Ghana,",
+      "options": {
+        "A": "the population growth should remain at the present rate.",
+        "B": "interest on bank loans must be maintained.",
+        "C": "there must be an increase in the production of goods and services.",
+        "D": "the rate of inflation must be allowed to adjust itself."
+      },
+      "answer": "C",
+      "solution": "Increasing the supply of goods and services can ease shortages that contribute to high living costs."
+    },
+    {
+      "number": 45,
+      "prompt": "Ghana's economy is current not buoyant because it is",
+      "options": {
+        "A": "highly politicized.",
+        "B": "heavily dependent on primary products.",
+        "C": "heavily dependent on export of synthetic products.",
+        "D": "highly industrialized."
+      },
+      "answer": "B",
+      "solution": "Heavy reliance on primary exports leaves the economy exposed to price changes and limits diversification."
+    },
+    {
+      "number": 46,
+      "prompt": "High level of education is cited as one of the causes of low population growth because",
+      "options": {
+        "A": "school years push child birth to later age.",
+        "B": "educated men are selective in their marriage partners.",
+        "C": "highly educated women usually avoided marriage.",
+        "D": "school years encourage young men to marry."
+      },
+      "answer": "A",
+      "solution": "Longer years in education often delay childbearing and can reduce population growth rates."
+    },
+    {
+      "number": 47,
+      "prompt": "The youthful nature of Ghana's population implies",
+      "options": {
+        "A": "potential manpower for industrial growth.",
+        "B": "reduced unemployment in the country.",
+        "C": "adequate skilled human resource for exportation.",
+        "D": "low dependency burden for the country."
+      },
+      "answer": "A",
+      "solution": "A youthful population can provide future workers for industrial growth when given education and jobs."
+    },
+    {
+      "number": 48,
+      "prompt": "People work mainly for",
+      "options": {
+        "A": "money to promote national development.",
+        "B": "money for personal use and charity.",
+        "C": "financial reward and donation to the needy.",
+        "D": "financial reward and unplanned expenses."
+      },
+      "answer": "B",
+      "solution": "People generally work to earn money for personal needs and to support others through charity."
+    },
+    {
+      "number": 49,
+      "prompt": "An entrepreneur can ensure sustainability of business through",
+      "options": {
+        "A": "dependence on bank loans.",
+        "B": "sales of shares to the public.",
+        "C": "reliance on unskilled labour.",
+        "D": "maintenance of high quality products."
+      },
+      "answer": "D",
+      "solution": "Consistently high-quality products help an enterprise retain customers and remain viable."
+    },
+    {
+      "number": 50,
+      "prompt": "Ploughing profit back enables the entrepreneur to",
+      "options": {
+        "A": "pay back bank loans.",
+        "B": "improve and expand business.",
+        "C": "benefit from tax exemptions.",
+        "D": "pay workers attractive wages."
+      },
+      "answer": "B",
+      "solution": "Reinvesting profit gives a business funds to improve operations and expand."
+    }
+  ]
+}

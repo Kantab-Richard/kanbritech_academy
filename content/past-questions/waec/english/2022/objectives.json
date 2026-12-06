@@ -1,0 +1,586 @@
+{
+  "title": "WASSCE English Language 2022 — Paper 1",
+  "instructions": "Choose the best answer, A, B, C or D, for each question.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Long John fell from affluence to ...... due to his recklessness.",
+      "options": {
+        "A": "starvation",
+        "B": "liability",
+        "C": "penury",
+        "D": "misery"
+      },
+      "answer": "C",
+      "solution": "Penury means extreme poverty, the opposite of affluence."
+    },
+    {
+      "number": 2,
+      "prompt": "Billy said he would do only ...... business and stay away from illegal ones.",
+      "options": {
+        "A": "commercial",
+        "B": "justifiable",
+        "C": "profitable",
+        "D": "legitimate"
+      },
+      "answer": "D",
+      "solution": "Legitimate business is lawful business."
+    },
+    {
+      "number": 3,
+      "prompt": "FIFA advised all referees to be impartial and not ......",
+      "options": {
+        "A": "biased",
+        "B": "considerate",
+        "C": "careless",
+        "D": "intolerant"
+      },
+      "answer": "A",
+      "solution": "Impartial means unbiased."
+    },
+    {
+      "number": 4,
+      "prompt": "New security features on the currency notes differentiate the fake from the ...... ones.",
+      "options": {
+        "A": "old",
+        "B": "genuine",
+        "C": "normal",
+        "D": "clear"
+      },
+      "answer": "B",
+      "solution": "Genuine means authentic, the opposite of fake."
+    },
+    {
+      "number": 5,
+      "prompt": "Though the workers think the manager is callous, he is really ......",
+      "options": {
+        "A": "powerful",
+        "B": "considerate",
+        "C": "effective",
+        "D": "frank"
+      },
+      "answer": "B",
+      "solution": "Considerate means caring about other people, unlike callous."
+    },
+    {
+      "number": 6,
+      "prompt": "The team was hailed when it triumphed but ...... when it lost the cup.",
+      "options": {
+        "A": "abandoned",
+        "B": "heckled",
+        "C": "booed",
+        "D": "charged"
+      },
+      "answer": "C",
+      "solution": "Spectators commonly boo a team after a loss."
+    },
+    {
+      "number": 7,
+      "prompt": "Older people prefer the serenity of the countryside to the ...... in the city.",
+      "options": {
+        "A": "aggression",
+        "B": "turmoil",
+        "C": "bustle",
+        "D": "crowding"
+      },
+      "answer": "B",
+      "solution": "Turmoil means disorder or disturbance, contrasting with serenity."
+    },
+    {
+      "number": 8,
+      "prompt": "While some people laud the government for constructing roads, others ...... it.",
+      "options": {
+        "A": "castigate",
+        "B": "pacify",
+        "C": "proclaim",
+        "D": "favour"
+      },
+      "answer": "A",
+      "solution": "To castigate is to criticize or condemn; it contrasts with laud."
+    },
+    {
+      "number": 9,
+      "prompt": "Though Mansa has an ...... smile, her behaviour is repulsive.",
+      "options": {
+        "A": "elusive",
+        "B": "enduring",
+        "C": "alluring",
+        "D": "amicable"
+      },
+      "answer": "C",
+      "solution": "Alluring means attractive or charming."
+    },
+    {
+      "number": 10,
+      "prompt": "While Peter was dismissed for being negligent, his brother was promoted for being ......",
+      "options": {
+        "A": "obedient",
+        "B": "realistic",
+        "C": "humble",
+        "D": "meticulous"
+      },
+      "answer": "D",
+      "solution": "Meticulous means careful and attentive to detail, contrasting with negligent."
+    },
+    {
+      "number": 11,
+      "prompt": "The president ...... the criminal libel law.",
+      "options": {
+        "A": "tabled",
+        "B": "vetoed",
+        "C": "cancelled",
+        "D": "repealed"
+      },
+      "answer": "D",
+      "solution": "To repeal a law is to revoke it."
+    },
+    {
+      "number": 12,
+      "prompt": "The government said the measures were meant to ...... inflation.",
+      "options": {
+        "A": "arrest",
+        "B": "fight",
+        "C": "check",
+        "D": "defeat"
+      },
+      "answer": "C",
+      "solution": "To check inflation is to restrain or control it."
+    },
+    {
+      "number": 13,
+      "prompt": "The doctor ...... the disease as measles.",
+      "options": {
+        "A": "diagnosed",
+        "B": "investigated",
+        "C": "examined",
+        "D": "discovered"
+      },
+      "answer": "A",
+      "solution": "A doctor diagnoses a disease by identifying it."
+    },
+    {
+      "number": 14,
+      "prompt": "One of the feuding factions has ...... its claim to the throne.",
+      "options": {
+        "A": "renounced",
+        "B": "revised",
+        "C": "altered",
+        "D": "repealed"
+      },
+      "answer": "A",
+      "solution": "To renounce a claim is to formally give it up."
+    },
+    {
+      "number": 15,
+      "prompt": "Akos was reduced ...... tears when she lost the election.",
+      "options": {
+        "A": "with",
+        "B": "into",
+        "C": "to",
+        "D": "by"
+      },
+      "answer": "C",
+      "solution": "The correct expression is “reduced to tears.”"
+    },
+    {
+      "number": 16,
+      "prompt": "Her new novel is ...... interesting than the previous one.",
+      "options": {
+        "A": "so much",
+        "B": "more so",
+        "C": "much more",
+        "D": "much so"
+      },
+      "answer": "C",
+      "solution": "“Much more interesting” is the correct comparative phrase."
+    },
+    {
+      "number": 17,
+      "prompt": "He had hardly stepped out of the house ...... the news arrived.",
+      "options": {
+        "A": "as",
+        "B": "and",
+        "C": "then",
+        "D": "when"
+      },
+      "answer": "D",
+      "solution": "The fixed construction is “hardly … when.”"
+    },
+    {
+      "number": 18,
+      "prompt": "You dare not complain, ......?",
+      "options": {
+        "A": "isn't it",
+        "B": "you dare",
+        "C": "will you",
+        "D": "dare you"
+      },
+      "answer": "D",
+      "solution": "A negative statement with “dare not” takes the positive tag “dare you?”"
+    },
+    {
+      "number": 19,
+      "prompt": "Delanyo and ...... went through hard times in school.",
+      "options": {
+        "A": "him",
+        "B": "I",
+        "C": "me",
+        "D": "her"
+      },
+      "answer": "B",
+      "solution": "The pronoun is part of the compound subject, so “I” is correct."
+    },
+    {
+      "number": 20,
+      "prompt": "I wouldn't have married you ..... for your humility.",
+      "options": {
+        "A": "but",
+        "B": "nevertheless",
+        "C": "if not",
+        "D": "however"
+      },
+      "answer": "A",
+      "solution": "“But for” means “if it were not for.”"
+    },
+    {
+      "number": 21,
+      "prompt": "Araba was voted the most outstanding speaker at the conference.",
+      "options": {
+        "A": "persuasive",
+        "B": "remarkable",
+        "C": "conspicuous",
+        "D": "respected"
+      },
+      "answer": "B",
+      "solution": "Outstanding means remarkable or exceptionally good."
+    },
+    {
+      "number": 22,
+      "prompt": "Many indigenous songs were composed by anonymous musicians.",
+      "options": {
+        "A": "unpopular",
+        "B": "unprofessional",
+        "C": "archaic",
+        "D": "unknown"
+      },
+      "answer": "D",
+      "solution": "Anonymous means of unknown authorship or identity."
+    },
+    {
+      "number": 23,
+      "prompt": "All the members gave their candid opinion on the matter.",
+      "options": {
+        "A": "frank",
+        "B": "strong",
+        "C": "kind",
+        "D": "certain"
+      },
+      "answer": "A",
+      "solution": "Candid means frank and honest."
+    },
+    {
+      "number": 24,
+      "prompt": "At last, the infamous armed robber has been caught by the police.",
+      "options": {
+        "A": "popular",
+        "B": "notorious",
+        "C": "callous",
+        "D": "dangerous"
+      },
+      "answer": "B",
+      "solution": "Infamous means notorious for a bad reputation."
+    },
+    {
+      "number": 25,
+      "prompt": "We won the match because our defence was impregnable.",
+      "options": {
+        "A": "experienced",
+        "B": "unbeatable",
+        "C": "determined",
+        "D": "powerful"
+      },
+      "answer": "B",
+      "solution": "Impregnable means impossible to defeat or break through."
+    },
+    {
+      "number": 26,
+      "prompt": "He could not be trusted because of his erratic behaviour.",
+      "options": {
+        "A": "unstable",
+        "B": "extravagant",
+        "C": "inflexible",
+        "D": "unfriendly"
+      },
+      "answer": "A",
+      "solution": "Erratic means unpredictable or unstable."
+    },
+    {
+      "number": 27,
+      "prompt": "Some bosses are fond of harassing their staff.",
+      "options": {
+        "A": "fighting",
+        "B": "mocking",
+        "C": "condemning",
+        "D": "intimidating"
+      },
+      "answer": "D",
+      "solution": "Harassing includes persistently intimidating or troubling someone."
+    },
+    {
+      "number": 28,
+      "prompt": "The congregation disliked the haughty manner in which the minister spoke.",
+      "options": {
+        "A": "harsh",
+        "B": "commanding",
+        "C": "arrogant",
+        "D": "insulting"
+      },
+      "answer": "C",
+      "solution": "Haughty means arrogantly superior."
+    },
+    {
+      "number": 29,
+      "prompt": "The man was despondent when the judge sentenced his son to jail.",
+      "options": {
+        "A": "deserted",
+        "B": "alarmed",
+        "C": "angered",
+        "D": "dejected"
+      },
+      "answer": "D",
+      "solution": "Despondent means deeply discouraged or dejected."
+    },
+    {
+      "number": 30,
+      "prompt": "The teacher didn't like it when his students tried to mimic him.",
+      "options": {
+        "A": "mock",
+        "B": "portray",
+        "C": "imitate",
+        "D": "paint"
+      },
+      "answer": "C",
+      "solution": "To mimic is to imitate."
+    },
+    {
+      "number": 31,
+      "prompt": "Suley's sudden success seems to have gone into his head. This means that he has become ......",
+      "options": {
+        "A": "intolerant",
+        "B": "uncontrollable",
+        "C": "disrespectful",
+        "D": "proud"
+      },
+      "answer": "D",
+      "solution": "When success goes to someone's head, the person becomes conceited or proud."
+    },
+    {
+      "number": 32,
+      "prompt": "After the captain was dismissed from the team, he decided to keep his distance. This means that he ......",
+      "options": {
+        "A": "became lonely",
+        "B": "avoided company",
+        "C": "became hostile",
+        "D": "decided to travel"
+      },
+      "answer": "B",
+      "solution": "To keep one's distance means to avoid company or involvement."
+    },
+    {
+      "number": 33,
+      "prompt": "Though the man felt the wife was not telling the truth, he decided to give her the benefit of the doubt. This means that he ......",
+      "options": {
+        "A": "presumed that she was innocent",
+        "B": "doubted her statement",
+        "C": "decided to try her for some time",
+        "D": "lost trust in her"
+      },
+      "answer": "A",
+      "solution": "Giving someone the benefit of the doubt means assuming they are innocent or truthful without proof otherwise."
+    },
+    {
+      "number": 34,
+      "prompt": "Adamu was admired because he had his heart in the right place. This means that he was ......",
+      "options": {
+        "A": "submissive",
+        "B": "humorous",
+        "C": "happy and healthy",
+        "D": "kind and generous"
+      },
+      "answer": "D",
+      "solution": "Having one's heart in the right place means being kind and well-intentioned."
+    },
+    {
+      "number": 35,
+      "prompt": "Kafui's attack on me in public touched a raw nerve. This means that ......",
+      "options": {
+        "A": "I was exposed to ridicule",
+        "B": "I resented what he said",
+        "C": "Kafui upset me",
+        "D": "Kafui physically assaulted me"
+      },
+      "answer": "C",
+      "solution": "To touch a raw nerve is to upset or offend someone deeply."
+    },
+    {
+      "number": 36,
+      "prompt": "The winner rewarded all those who stood by him during the election. This means that he rewarded those who ......",
+      "options": {
+        "A": "saved him",
+        "B": "respected him",
+        "C": "supported him",
+        "D": "comforted him"
+      },
+      "answer": "C",
+      "solution": "To stand by someone means to support them."
+    },
+    {
+      "number": 37,
+      "prompt": "The player was in two minds about playing for his country. This means that he ......",
+      "options": {
+        "A": "was called up the second time",
+        "B": "had doubts about his chances of being selected",
+        "C": "had played twice for his country",
+        "D": "couldn't decide whether to play or not"
+      },
+      "answer": "D",
+      "solution": "Being in two minds means being undecided."
+    },
+    {
+      "number": 38,
+      "prompt": "The forecast is that trade will pick up in the next few months after the slump. This means that ......",
+      "options": {
+        "A": "business will thrive soon",
+        "B": "business will not suffer",
+        "C": "trading will commence",
+        "D": "trading will peak"
+      },
+      "answer": "A",
+      "solution": "Trade picking up means business activity will improve."
+    },
+    {
+      "number": 39,
+      "prompt": "The worker's salary is nothing to write home about. This means that it ......",
+      "options": {
+        "A": "has not been paid",
+        "B": "should be kept secret",
+        "C": "is paid to the bank",
+        "D": "is very low"
+      },
+      "answer": "D",
+      "solution": "“Nothing to write home about” means unimpressive or poor; here, the salary is very low."
+    },
+    {
+      "number": 40,
+      "prompt": "Ayeley kept her cards close to her chest. This means that Ayeley ......",
+      "options": {
+        "A": "was crafty",
+        "B": "kept her plans secret",
+        "C": "cheated in the game",
+        "D": "was selfish"
+      },
+      "answer": "B",
+      "solution": "To keep one's cards close to one's chest is to keep plans or intentions secret."
+    },
+    {
+      "number": 41,
+      "prompt": "Choose the best word to complete gap 41 in the passage.",
+      "options": {
+        "A": "right",
+        "B": "privilege",
+        "C": "duty",
+        "D": "benefit"
+      }
+    },
+    {
+      "number": 42,
+      "prompt": "Choose the best word to complete gap 42 in the passage.",
+      "options": {
+        "A": "rallies",
+        "B": "crusades",
+        "C": "meetings",
+        "D": "conventions"
+      }
+    },
+    {
+      "number": 43,
+      "prompt": "Choose the best word to complete gap 43 in the passage.",
+      "options": {
+        "A": "contest",
+        "B": "lobby",
+        "C": "compete",
+        "D": "campaign"
+      }
+    },
+    {
+      "number": 44,
+      "prompt": "Choose the best word to complete gap 44 in the passage.",
+      "options": {
+        "A": "assemblies",
+        "B": "constituencies",
+        "C": "districts",
+        "D": "localities"
+      }
+    },
+    {
+      "number": 45,
+      "prompt": "Choose the best word to complete gap 45 in the passage.",
+      "options": {
+        "A": "manifesto",
+        "B": "propaganda",
+        "C": "message",
+        "D": "constitution"
+      }
+    },
+    {
+      "number": 46,
+      "prompt": "Choose the best word to complete gap 46 in the passage.",
+      "options": {
+        "A": "vision",
+        "B": "activities",
+        "C": "proposals",
+        "D": "projection"
+      }
+    },
+    {
+      "number": 47,
+      "prompt": "Choose the best word to complete gap 47 in the passage.",
+      "options": {
+        "A": "affidavit",
+        "B": "oath",
+        "C": "undertaking",
+        "D": "agreement"
+      }
+    },
+    {
+      "number": 48,
+      "prompt": "Choose the best word to complete gap 48 in the passage.",
+      "options": {
+        "A": "time",
+        "B": "term",
+        "C": "period",
+        "D": "duration"
+      }
+    },
+    {
+      "number": 49,
+      "prompt": "Choose the best word to complete gap 49 in the passage.",
+      "options": {
+        "A": "permitted",
+        "B": "competent",
+        "C": "eligible",
+        "D": "capable"
+      }
+    },
+    {
+      "number": 50,
+      "prompt": "Choose the best word to complete gap 50 in the passage.",
+      "options": {
+        "A": "electorate",
+        "B": "citizens",
+        "C": "masses",
+        "D": "people"
+      }
+    }
+  ]
+}

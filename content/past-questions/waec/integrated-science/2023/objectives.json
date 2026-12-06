@@ -1,0 +1,662 @@
+{
+  "title": "WASSCE Integrated Science 2023 — Objective Test",
+  "instructions": "Answer all questions. Choose the correct option, A, B, C or D.",
+  "sections": {
+    "Objective": {
+      "title": "Objective Test",
+      "instructions": "Answer all questions. Choose the correct option, A, B, C or D."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "Objective",
+      "prompt": "Which of the following symptoms is an indication of fungal infection in vegetable nursery?",
+      "options": {
+        "A": "Wilting of leaves",
+        "B": "Curling of leaves",
+        "C": "Rotting of stems",
+        "D": "Swellings of stems"
+      },
+      "answer": "C",
+      "solution": "Fungal seedling diseases commonly rot or girdle the stems."
+    },
+    {
+      "number": 2,
+      "section": "Objective",
+      "prompt": "Which of the following statements about an atoms is correct?",
+      "options": {
+        "A": "Protons out number electrons in a neutral atom",
+        "B": "The L-shell is closest to the nucleus",
+        "C": "Neutrons are found in the nucleus",
+        "D": "The atomic number is greater than the mass number"
+      },
+      "answer": "C",
+      "solution": "Neutrons are located in the atom’s nucleus."
+    },
+    {
+      "number": 3,
+      "section": "Objective",
+      "prompt": "A machine is rated 5.30 W. In how many seconds will it do 212.0 J of work?",
+      "options": {
+        "A": "25.0 s",
+        "B": "40.0 s",
+        "C": "0.03 s",
+        "D": "4.25 s"
+      },
+      "answer": "B",
+      "solution": "Power = work ÷ time, so time = 212 ÷ 5.30 = 40 s."
+    },
+    {
+      "number": 4,
+      "section": "Objective",
+      "prompt": "Carbon (IV) oxide is used to extinguish fires because it",
+      "options": {
+        "A": "occurs naturally.",
+        "B": "is a reducing agent.",
+        "C": "is heavier than air.",
+        "D": "is fully oxidized."
+      },
+      "answer": "C",
+      "solution": "Carbon dioxide is non-flammable and denser than air, so it can blanket a fire and limit oxygen."
+    },
+    {
+      "number": 5,
+      "section": "Objective",
+      "prompt": "A deep litter house measuring 45.0 m by 2.2 m is stocked at the rate of one bird per 0.25 m2. Determine the number of birds stocked.",
+      "options": {
+        "A": "1584 birds",
+        "B": "99 birds",
+        "C": "396 birds",
+        "D": "180 birds"
+      },
+      "answer": "C",
+      "solution": "Floor area = 45.0 × 2.2 = 99 m². At one bird per 0.25 m², 99 ÷ 0.25 = 396 birds."
+    },
+    {
+      "number": 6,
+      "section": "Objective",
+      "prompt": "An athlete weighs 750 N. Determine the athlete's mass. [g = 10 m s-2]",
+      "options": {
+        "A": "75 kg",
+        "B": "750 kg",
+        "C": "375 kg",
+        "D": "7500 kg"
+      },
+      "answer": "A",
+      "solution": "Mass = weight ÷ g = 750 ÷ 10 = 75 kg."
+    },
+    {
+      "number": 7,
+      "section": "Objective",
+      "prompt": "A child has a fever, runny nose, red sore eyes and a rash inside the mouth. Which of the following diseases is the child likely to be suffering from?",
+      "options": {
+        "A": "Poliomyelitis",
+        "B": "Malaria",
+        "C": "Measles",
+        "D": "Whooping cough"
+      },
+      "answer": "C",
+      "solution": "Fever, runny nose, sore red eyes and a mouth rash are characteristic of measles."
+    },
+    {
+      "number": 8,
+      "section": "Objective",
+      "prompt": "An example of a leafy vegetable is",
+      "options": {
+        "A": "cabbage.",
+        "B": "bean.",
+        "C": "okro.",
+        "D": "carrot."
+      },
+      "answer": "A",
+      "solution": "Cabbage is a leafy vegetable; bean is a seed, okro a fruit and carrot a root."
+    },
+    {
+      "number": 9,
+      "section": "Objective",
+      "prompt": "It is compulsory to wear goggles when handling substances that",
+      "options": {
+        "A": "emit sparks.",
+        "B": "are poisonous.",
+        "C": "are corrosive.",
+        "D": "are highly flammable."
+      },
+      "answer": "C",
+      "solution": "Corrosive chemicals can injure eyes, so goggles are required."
+    },
+    {
+      "number": 10,
+      "section": "Objective",
+      "prompt": "Excess amino acids in the body undergo the process of",
+      "options": {
+        "A": "digestion.",
+        "B": "detoxification.",
+        "C": "deamination.",
+        "D": "osmosis."
+      },
+      "answer": "C",
+      "solution": "Excess amino acids are deaminated, mainly in the liver."
+    },
+    {
+      "number": 11,
+      "section": "Objective",
+      "prompt": "An electric heater rated 60 W is connected to 240 V mains. Determine the current in its filament.",
+      "options": {
+        "A": "4.00 A",
+        "B": "0.25 A",
+        "C": "1440.00 A",
+        "D": "60.00 A"
+      },
+      "answer": "B",
+      "solution": "Current = power ÷ voltage = 60 ÷ 240 = 0.25 A."
+    },
+    {
+      "number": 12,
+      "section": "Objective",
+      "prompt": "Which of the following statements about sea breeze is/are correct? It I. occurs during the night. II. occurs during the day. III. blows towards the sea.",
+      "options": {
+        "A": "II only",
+        "B": "II and III only",
+        "C": "I only",
+        "D": "I and III only"
+      },
+      "answer": "A",
+      "solution": "Sea breeze occurs in daytime and blows from sea toward land; only statement II is correct."
+    },
+    {
+      "number": 13,
+      "section": "Objective",
+      "prompt": "Nutrient required in large quantities by leafy vegetables is",
+      "options": {
+        "A": "calcium.",
+        "B": "phosphorus.",
+        "C": "potassium.",
+        "D": "nitrogen."
+      },
+      "answer": "D",
+      "solution": "Leafy crops need nitrogen for chlorophyll and vegetative growth."
+    },
+    {
+      "number": 14,
+      "section": "Objective",
+      "prompt": "The most effective way of controlling lice on fowls is by",
+      "options": {
+        "A": "dusting.",
+        "B": "spraying.",
+        "C": "drenching.",
+        "D": "dipping."
+      },
+      "answer": "A",
+      "solution": "Dusting applies an insecticide powder directly to fowls to control lice."
+    },
+    {
+      "number": 15,
+      "section": "Objective",
+      "prompt": "In the vacuum flask, the vacuum between the polished walls minimizes heat transfer by I. conduction. II. radiation. III. convection. Which of the statements above are correct?",
+      "options": {
+        "A": "I and III only",
+        "B": "I, II and III",
+        "C": "I and II only",
+        "D": "II and III only"
+      },
+      "answer": "A",
+      "solution": "A vacuum prevents conduction and convection; polished surfaces reduce radiation, so I and III describe the vacuum itself."
+    },
+    {
+      "number": 16,
+      "section": "Objective",
+      "prompt": "Which of the following blood groups in humans does not contain antigen?",
+      "options": {
+        "A": "A",
+        "B": "AB",
+        "C": "B",
+        "D": "O"
+      },
+      "answer": "D",
+      "solution": "Type O red blood cells lack A and B antigens."
+    },
+    {
+      "number": 17,
+      "section": "Objective",
+      "prompt": "Which of the following diseases is caused by vitamin deficiency?",
+      "options": {
+        "A": "Night blindness",
+        "B": "Hypertension",
+        "C": "Tuberculosis",
+        "D": "Dysentery"
+      },
+      "answer": "A",
+      "solution": "Night blindness can result from vitamin A deficiency."
+    },
+    {
+      "number": 18,
+      "section": "Objective",
+      "prompt": "The normal period for a human pregnancy is",
+      "options": {
+        "A": "52 weeks.",
+        "B": "32 weeks.",
+        "C": "28 weeks",
+        "D": "40 weeks"
+      },
+      "answer": "D",
+      "solution": "Human pregnancy normally lasts about 40 weeks."
+    },
+    {
+      "number": 19,
+      "section": "Objective",
+      "prompt": "Which of the following pairs of crops is grown for their roots?",
+      "options": {
+        "A": "Carrot and shallot",
+        "B": "Cassava and carrot",
+        "C": "Cocoyam and onion",
+        "D": "Cocoyam and shallot"
+      },
+      "answer": "B",
+      "solution": "Cassava and carrot are crops grown for their roots."
+    },
+    {
+      "number": 20,
+      "section": "Objective",
+      "prompt": "The presence of methane and carbon (IV) oxide in the air is the main cause of",
+      "options": {
+        "A": "high and low tides.",
+        "B": "thunder storm.",
+        "C": "movement of air masses.",
+        "D": "global warming."
+      },
+      "answer": "D",
+      "solution": "Methane and carbon dioxide trap heat and contribute to global warming."
+    },
+    {
+      "number": 21,
+      "section": "Objective",
+      "prompt": "Sickle-cell anaemia is an example of",
+      "options": {
+        "A": "sex-linkage.",
+        "B": "blood grouping.",
+        "C": "multiple alleles.",
+        "D": "partial dominance."
+      },
+      "answer": "C",
+      "solution": "Sickle-cell inheritance involves multiple alleles of the haemoglobin gene."
+    },
+    {
+      "number": 22,
+      "section": "Objective",
+      "prompt": "Which of the following statements are correct about semiconductors? They I. are used to make transistors. II. do not obey Ohm's law. III. are group (IV) elements.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I and II only"
+      },
+      "answer": "A",
+      "solution": "Semiconductors are used in transistors, show non-ohmic behaviour and commonly use group IV materials; all three are intended."
+    },
+    {
+      "number": 23,
+      "section": "Objective",
+      "prompt": "An example of a simple machine is",
+      "options": {
+        "A": "car.",
+        "B": "wheel and axle.",
+        "C": "bicycle.",
+        "D": "sewing machine."
+      },
+      "answer": "B",
+      "solution": "A wheel and axle is a simple machine."
+    },
+    {
+      "number": 24,
+      "section": "Objective",
+      "prompt": "During digestion, rennin in the stomach",
+      "options": {
+        "A": "digests carbohydrates,",
+        "B": "coagulates milk protein.",
+        "C": "emulsifies fat.",
+        "D": "provides acidic medium."
+      },
+      "answer": "B",
+      "solution": "Rennin coagulates milk protein in the stomach."
+    },
+    {
+      "number": 25,
+      "section": "Objective",
+      "prompt": "It is more advantageous to use solar energy than fossil fuel energy because",
+      "options": {
+        "A": "fossil fuel energy is renewable.",
+        "B": "solar energy is renewable.",
+        "C": "fossil fuel produces carbon (IV) oxide.",
+        "D": "solar energy causes pollution."
+      },
+      "answer": "B",
+      "solution": "Solar energy is renewable, whereas fossil fuels are finite."
+    },
+    {
+      "number": 26,
+      "section": "Objective",
+      "prompt": "The protoplasm of a cell is made up of",
+      "options": {
+        "A": "cytoplasm and vacuole.",
+        "B": "nucleus and vacuole.",
+        "C": "cytoplasm and nucleus.",
+        "D": "mitochondria and cell membrane."
+      },
+      "answer": "C",
+      "solution": "Protoplasm consists of the cytoplasm and nucleus."
+    },
+    {
+      "number": 27,
+      "section": "Objective",
+      "prompt": "Which of the following deductions cannot be made from the nuclide symbol ¹²₆C?",
+      "options": {
+        "A": "Number of neutrons in the nucleus",
+        "B": "Mass number of the element",
+        "C": "Atomic number of the element",
+        "D": "Relative atomic mass of the element"
+      },
+      "answer": "D",
+      "solution": "The isotope symbol gives mass number and atomic number; the relative atomic mass of a natural sample cannot be inferred from one isotope alone."
+    },
+    {
+      "number": 28,
+      "section": "Objective",
+      "prompt": "The size of the pupil of the eye is controlled by the",
+      "options": {
+        "A": "conjunctiva.",
+        "B": "cornea.",
+        "C": "lens.",
+        "D": "iris."
+      },
+      "answer": "D",
+      "solution": "The iris changes pupil diameter by contracting or relaxing its muscles."
+    },
+    {
+      "number": 29,
+      "section": "Objective",
+      "prompt": "Which of the following conditions could cause aflatoxin in groundnuts?",
+      "options": {
+        "A": "Storage of pods of groundnut n humid conditions",
+        "B": "Excessive treatment of harvested pods with chemicals",
+        "C": "Infection of groundnut plants by rosette disease",
+        "D": "Growing groundnut in poor soils"
+      },
+      "answer": "A",
+      "solution": "Aflatoxin-producing mould grows readily on groundnuts stored in warm, humid conditions."
+    },
+    {
+      "number": 30,
+      "section": "Objective",
+      "prompt": "Crop residue left on farms to conserve soil moisture are referred to as",
+      "options": {
+        "A": "waste materials.",
+        "B": "stable mulch.",
+        "C": "hay.",
+        "D": "silage"
+      },
+      "answer": "B",
+      "solution": "Crop residues left on the soil surface form a stable mulch."
+    },
+    {
+      "number": 31,
+      "section": "Objective",
+      "prompt": "A body is more stable when its centre of gravity is",
+      "options": {
+        "A": "at the centre.",
+        "B": "at its top.",
+        "C": "outside the body.",
+        "D": "close to the ground."
+      },
+      "answer": "D",
+      "solution": "A low centre of gravity makes an object harder to topple."
+    },
+    {
+      "number": 32,
+      "section": "Objective",
+      "prompt": "Ash from burnt plants is widely used in Ghana",
+      "options": {
+        "A": "for preparing salt.",
+        "B": "for improving soil texture.",
+        "C": "as bleaching powder.",
+        "D": "for preparing soap."
+      },
+      "answer": "D",
+      "solution": "Plant ash is alkaline and is traditionally used in soap preparation."
+    },
+    {
+      "number": 33,
+      "section": "Objective",
+      "prompt": "The principle of flotation states that",
+      "options": {
+        "A": "a floating body displaces its own weight of fluid in which it floats.",
+        "B": "a floating body experiences an upward force equal to its weight.",
+        "C": "a body immersed in a fluid does not displace the fluid.",
+        "D": "the upthrust on a floating body exceeds the body's weight."
+      },
+      "answer": "A",
+      "solution": "For a floating body, the weight of displaced fluid equals the body’s weight."
+    },
+    {
+      "number": 34,
+      "section": "Objective",
+      "prompt": "Which of the following materials is magnetic?",
+      "options": {
+        "A": "Cobalt",
+        "B": "Platinum",
+        "C": "Brass",
+        "D": "Aluminium"
+      },
+      "answer": "A",
+      "solution": "Cobalt is magnetic; brass and aluminium are not ferromagnetic."
+    },
+    {
+      "number": 35,
+      "section": "Objective",
+      "prompt": "Biogas is produced from",
+      "options": {
+        "A": "anaerobic fermentation of organic waste.",
+        "B": "anaerobic fermentation of inorganic waste.",
+        "C": "aerobic fermentation of inorganic waste.",
+        "D": "aerobic fermentation of organic waste."
+      },
+      "answer": "A",
+      "solution": "Biogas is formed when microorganisms digest organic waste anaerobically."
+    },
+    {
+      "number": 36,
+      "section": "Objective",
+      "prompt": "The practice whereby shade is gradually removed from seedlings before transplanting is referred to as",
+      "options": {
+        "A": "shading off.",
+        "B": "rogueing.",
+        "C": "hardening off.",
+        "D": "thinning."
+      },
+      "answer": "C",
+      "solution": "Gradually removing shade before transplanting is hardening off."
+    },
+    {
+      "number": 37,
+      "section": "Objective",
+      "prompt": "The substance formed when carbon (IV) oxide s bubbled through lime water for a long time is",
+      "options": {
+        "A": "CaCO3.",
+        "B": "Ca(HCO3)2.",
+        "C": "Na2CO3.",
+        "D": "NaHCO3."
+      },
+      "answer": "B",
+      "solution": "With prolonged bubbling, carbon dioxide converts calcium carbonate into soluble calcium hydrogencarbonate."
+    },
+    {
+      "number": 38,
+      "section": "Objective",
+      "prompt": "One advantage of weaning lambs early is that the",
+      "options": {
+        "A": "mothers grow faster.",
+        "B": "rams are not able to mate with the ewes easily.",
+        "C": "ewes come on heat within a short period.",
+        "D": "lambs become sexually matured easily."
+      },
+      "answer": "C",
+      "solution": "Early weaning allows ewes to return to heat sooner."
+    },
+    {
+      "number": 39,
+      "section": "Objective",
+      "prompt": "The manufacture of plastics involves the scientific process known as",
+      "options": {
+        "A": "crystallization.",
+        "B": "vulcanization.",
+        "C": "fermentation.",
+        "D": "Polymerization."
+      },
+      "answer": "D",
+      "solution": "Polymerization joins small molecules (monomers) into long-chain plastics."
+    },
+    {
+      "number": 40,
+      "section": "Objective",
+      "prompt": "A solution contains 5.3 g of sodium trioxocarbonate (IV) per dm³. Determine its molarity. [Na₂CO₃ = 106]",
+      "options": {
+        "A": "0.040 mol dm⁻³",
+        "B": "0.030 mol dm⁻³",
+        "C": "0.050 mol dm⁻³",
+        "D": "0.020 mol dm⁻³"
+      },
+      "answer": "C",
+      "solution": "Moles = 5.3 ÷ 106 = 0.05 mol; in 1 dm³, concentration is 0.050 mol dm⁻³."
+    },
+    {
+      "number": 41,
+      "section": "Objective",
+      "prompt": "The energy output of a system is 40 J and the efficiency is 60%. Determine the energy input of the system.",
+      "options": {
+        "A": "75.4 J",
+        "B": "50.0 J",
+        "C": "66.7 J",
+        "D": "24.0 J"
+      },
+      "answer": "C",
+      "solution": "Efficiency = output ÷ input; input = 40 ÷ 0.60 = 66.7 J."
+    },
+    {
+      "number": 42,
+      "section": "Objective",
+      "prompt": "Which of the following factors contribute to tidal waves experienced on the sea? The I. gravitational force of the sun and moon on the sea II. centripetal force created by the rotation of the earth around its axis III. occurrence of cyclones",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "I, II and III",
+        "D": "II and III only"
+      },
+      "answer": "A",
+      "solution": "The Sun and Moon’s gravity and Earth-related centrifugal effects contribute to tides; cyclones are not the normal cause."
+    },
+    {
+      "number": 43,
+      "section": "Objective",
+      "prompt": "Myopia s an eye defect that makes a sufferer to",
+      "options": {
+        "A": "feel dizzy continuously",
+        "B": "view far away objects but not near objects.",
+        "C": "view normally.",
+        "D": "view near objects but not far away objects."
+      },
+      "answer": "D",
+      "solution": "Myopia makes distant objects blurry while near objects remain clearer."
+    },
+    {
+      "number": 44,
+      "section": "Objective",
+      "prompt": "A quantity of NaCl was dissolved in 100 cm3 of solution to obtain 0.50 moldm-3 NaCl solution. Determine the mass of NaCl used. [NaCl = 58.5]",
+      "options": {
+        "A": "29.35 g",
+        "B": "2.93 g",
+        "C": "25.40 g",
+        "D": "2.54 g"
+      },
+      "answer": "B",
+      "solution": "Moles of NaCl = 0.50 × 0.100 = 0.050 mol; mass = 0.050 × 58.5 = 2.93 g."
+    },
+    {
+      "number": 45,
+      "section": "Objective",
+      "prompt": "The weather on earth is determined by changes in temperature, pressure and winds that take place in the",
+      "options": {
+        "A": "thermosphere.",
+        "B": "strastosphere.",
+        "C": "mesophere.",
+        "D": "troposphere."
+      },
+      "answer": "D",
+      "solution": "Most weather occurs in the troposphere."
+    },
+    {
+      "number": 46,
+      "section": "Objective",
+      "prompt": "A farmer planted 2400 cuttings of cassava of which 85% survived grasscutter invasion. Determine the number of cassava plants that was destroyed.",
+      "options": {
+        "A": "135",
+        "B": "204",
+        "C": "150",
+        "D": "360"
+      },
+      "answer": "D",
+      "solution": "15% did not survive; 0.15 × 2400 = 360 plants were destroyed."
+    },
+    {
+      "number": 47,
+      "section": "Objective",
+      "prompt": "Which of the following statements about wind are correct? I. It is an air mass II. It moves from an area of high pressure to an area of low pressure III. It moves from an area of low pressure to an area of high pressure",
+      "options": {
+        "A": "II and III only",
+        "B": "I and III only",
+        "C": "I and II only",
+        "D": "I, II and III"
+      },
+      "answer": "C",
+      "solution": "Wind is moving air and moves from high pressure to low pressure; statement III is false, so I and II are intended."
+    },
+    {
+      "number": 48,
+      "section": "Objective",
+      "prompt": "Given that Avogadro's constant is 6.02 × 10²³ mol⁻¹, determine the number of atoms in 0.001 mol of aluminium metal.",
+      "options": {
+        "A": "6.02 × 10²³",
+        "B": "6.02 × 10²⁰",
+        "C": "3.01 × 10²⁰",
+        "D": "12.30 × 10²³"
+      },
+      "answer": "B",
+      "solution": "Atoms = 0.001 × 6.02 × 10²³ = 6.02 × 10²⁰ atoms."
+    },
+    {
+      "number": 49,
+      "section": "Objective",
+      "prompt": "Which of the following combinations of elements do all carbohydrates contain?",
+      "options": {
+        "A": "Carbon, hydrogen and oxygen",
+        "B": "Carbon, phosphorus, oxygen and hydrogen",
+        "C": "Carbon, hydrogen and nitrogen",
+        "D": "Sulphur, carbon, hydrogen and oxygen"
+      },
+      "answer": "A",
+      "solution": "Carbohydrates contain carbon, hydrogen and oxygen."
+    },
+    {
+      "number": 50,
+      "section": "Objective",
+      "prompt": "Setts are planting materials used for the cultivation of",
+      "options": {
+        "A": "yam.",
+        "B": "pineapple.",
+        "C": "ginger.",
+        "D": "radish."
+      },
+      "answer": "A",
+      "solution": "Setts are pieces of yam tuber used to propagate yam."
+    }
+  ]
+}

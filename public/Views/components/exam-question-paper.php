@@ -49,7 +49,7 @@
                 <?php $canMark = isset($question['answer'], $question['options'][$question['answer']]) && empty($question['marking_unavailable']); ?>
                 <div class="exam-question-actions">
                     <button type="button" class="exam-mark-button" data-exam-mark<?= $canMark ? ' data-answer="' . $escape($question['answer']) . '"' : ' disabled'; ?>>Mark</button>
-                    <button type="button" class="exam-solution-button" data-exam-solution aria-expanded="false" aria-controls="solution-<?= $question['number']; ?>"<?= empty($question['solution']) ? ' disabled' : ''; ?>>Solution</button>
+                    <button type="button" class="exam-solution-button" data-exam-solution aria-expanded="false" aria-controls="solution-<?= $question['number']; ?>"<?= empty($question['solution']) && !$canMark ? ' disabled' : ''; ?>>Solution</button>
                 </div>
                 <?php if (!$canMark): ?><p class="exam-question-note"><?= $escape($question['marking_unavailable'] ?? 'An answer key has not been added for this question.'); ?></p><?php endif; ?>
                 <p class="exam-mark-feedback" data-exam-feedback role="status" aria-live="polite" hidden></p>

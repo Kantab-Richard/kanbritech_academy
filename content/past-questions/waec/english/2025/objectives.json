@@ -1,0 +1,1186 @@
+{
+  "title": "WASSCE English Language 2025 — Paper 1",
+  "instructions": "Choose the best answer, A, B, C or D, for each question.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "You are too arrogant, you must learn to be …",
+      "options": {
+        "A": "humble",
+        "B": "honest",
+        "C": "weak",
+        "D": "timid"
+      },
+      "answer": "A",
+      "solution": "Humble means modest and is the best contrast with arrogant."
+    },
+    {
+      "number": 2,
+      "prompt": "These traders must not mix fake currency notes with … ones.",
+      "options": {
+        "A": "genuine",
+        "B": "lawful",
+        "C": "true",
+        "D": "good"
+      },
+      "answer": "A",
+      "solution": "Genuine means real or authentic."
+    },
+    {
+      "number": 3,
+      "prompt": "In her annual report, the CEO scolded the lazy workers but … the diligent ones.",
+      "options": {
+        "A": "admired",
+        "B": "commended",
+        "C": "recommended",
+        "D": "remembered"
+      },
+      "answer": "B",
+      "solution": "To commend someone is to praise them."
+    },
+    {
+      "number": 4,
+      "prompt": "The weather is always severe in some countries, but …",
+      "options": {
+        "A": "unkind",
+        "B": "volatile",
+        "C": "turbulent",
+        "D": "strong"
+      },
+      "solution": "The sentence appears to require an opposite of severe, such as mild, but none of the supplied options clearly has that meaning.",
+      "marking_unavailable": "The sentence appears to require an opposite of severe, such as mild, but none of the supplied options clearly has that meaning."
+    },
+    {
+      "number": 5,
+      "prompt": "Follow the specific instructions and forget about the … ones.",
+      "options": {
+        "A": "reliable",
+        "B": "general",
+        "C": "familiar",
+        "D": "detailed"
+      },
+      "answer": "B",
+      "solution": "General instructions contrast with specific instructions."
+    },
+    {
+      "number": 6,
+      "prompt": "We live in a time that unscrupulous people take advantage of the …",
+      "options": {
+        "A": "simple",
+        "B": "upright",
+        "C": "capable",
+        "D": "cautious"
+      },
+      "answer": "A",
+      "solution": "Simple here means innocent or unsophisticated, making such people easier to exploit."
+    },
+    {
+      "number": 7,
+      "prompt": "Instead of … the thief, his kinsmen actually hailed him.",
+      "options": {
+        "A": "protecting",
+        "B": "denouncing",
+        "C": "attacking",
+        "D": "despising"
+      },
+      "answer": "B",
+      "solution": "To denounce is to condemn or publicly accuse."
+    },
+    {
+      "number": 8,
+      "prompt": "Most radio stations broadcast on obsolete equipment; only few use … ones.",
+      "options": {
+        "A": "present",
+        "B": "modern",
+        "C": "civilized",
+        "D": "refurbished"
+      },
+      "answer": "B",
+      "solution": "Modern equipment contrasts with obsolete equipment."
+    },
+    {
+      "number": 9,
+      "prompt": "Some of the people think the murder of the child was premeditated; others think it was …",
+      "options": {
+        "A": "unintentional",
+        "B": "unfortunate",
+        "C": "needless",
+        "D": "hidden"
+      },
+      "answer": "A",
+      "solution": "Premeditated means planned beforehand; unintentional means not deliberate."
+    },
+    {
+      "number": 10,
+      "prompt": "Are you passed all your compulsory subjects and failed the … one surprises me.",
+      "options": {
+        "A": "easy",
+        "B": "basic",
+        "C": "optional",
+        "D": "popular"
+      },
+      "answer": "C",
+      "solution": "Optional is the natural contrast to compulsory."
+    },
+    {
+      "number": 11,
+      "prompt": "All delegates voted in … of the motion.",
+      "options": {
+        "A": "agreement",
+        "B": "favour",
+        "C": "compliance",
+        "D": "acceptance"
+      },
+      "answer": "B",
+      "solution": "The standard expression is “vote in favour of” a motion."
+    },
+    {
+      "number": 12,
+      "prompt": "In spite of her busy schedule, the boss was … enough to visit the janitor at the hospital.",
+      "options": {
+        "A": "considerate",
+        "B": "forthright",
+        "C": "gentle",
+        "D": "courteous"
+      },
+      "answer": "A",
+      "solution": "Considerate describes showing concern for another person."
+    },
+    {
+      "number": 13,
+      "prompt": "Advertisers use various means to entice … buyers to purchase their goods.",
+      "options": {
+        "A": "prosperous",
+        "B": "suitable",
+        "C": "expectant",
+        "D": "prospective"
+      },
+      "answer": "D",
+      "solution": "Prospective buyers are people who may become customers."
+    },
+    {
+      "number": 14,
+      "prompt": "The date of many historical artefacts cannot be … with certainty.",
+      "options": {
+        "A": "reclaimed",
+        "B": "deduced",
+        "C": "reviewed",
+        "D": "determined"
+      },
+      "answer": "D",
+      "solution": "To determine a date is to establish it."
+    },
+    {
+      "number": 15,
+      "prompt": "I do not have the … doubt about Loki’s integrity.",
+      "options": {
+        "A": "little",
+        "B": "least",
+        "C": "very",
+        "D": "less"
+      },
+      "answer": "B",
+      "solution": "“The least doubt” is the correct fixed expression."
+    },
+    {
+      "number": 16,
+      "prompt": "Clever students … ambitious aspirations for the future.",
+      "options": {
+        "A": "contain",
+        "B": "programme",
+        "C": "harbour",
+        "D": "predict"
+      },
+      "answer": "C",
+      "solution": "To harbour an aspiration is to hold or cherish it."
+    },
+    {
+      "number": 17,
+      "prompt": "If given the chance, I … love to live my life all over again.",
+      "options": {
+        "A": "shall",
+        "B": "should",
+        "C": "will",
+        "D": "would"
+      },
+      "answer": "D",
+      "solution": "“Would love” expresses a hypothetical wish."
+    },
+    {
+      "number": 18,
+      "prompt": "Their building project was … for lack of funds.",
+      "options": {
+        "A": "renounced",
+        "B": "forgotten",
+        "C": "rejected",
+        "D": "abandoned"
+      },
+      "answer": "D",
+      "solution": "A project stopped because of insufficient funds is abandoned."
+    },
+    {
+      "number": 19,
+      "prompt": "Good wine is a … to a good meal.",
+      "options": {
+        "A": "completion",
+        "B": "companion",
+        "C": "complement",
+        "D": "compliment"
+      },
+      "answer": "C",
+      "solution": "A complement completes or enhances something well."
+    },
+    {
+      "number": 20,
+      "prompt": "Many studies have been conducted to … the problem of depression.",
+      "options": {
+        "A": "express",
+        "B": "attack",
+        "C": "address",
+        "D": "broaden"
+      },
+      "answer": "C",
+      "solution": "To address a problem is to deal with it."
+    },
+    {
+      "number": 21,
+      "prompt": "To get the best from the team, the coach integrated the old players and the young ones.",
+      "options": {
+        "A": "fitted",
+        "B": "joined",
+        "C": "added",
+        "D": "blended"
+      },
+      "answer": "D",
+      "solution": "Integrated means combined or blended together."
+    },
+    {
+      "number": 22,
+      "prompt": "Some people parade their wealth in order to gain popularity.",
+      "options": {
+        "A": "manage",
+        "B": "give out",
+        "C": "display",
+        "D": "share"
+      },
+      "answer": "C",
+      "solution": "To parade wealth is to display it publicly."
+    },
+    {
+      "number": 23,
+      "prompt": "Robert succeeded through perseverance.",
+      "options": {
+        "A": "knowledge",
+        "B": "accomplishment",
+        "C": "inspiration",
+        "D": "persistence"
+      },
+      "answer": "D",
+      "solution": "Perseverance means persistence."
+    },
+    {
+      "number": 24,
+      "prompt": "Though their prefect, I am impotent when it comes to applying the rules.",
+      "options": {
+        "A": "proud",
+        "B": "unworthy",
+        "C": "unsuccessful",
+        "D": "powerful"
+      },
+      "answer": "C",
+      "solution": "In this context, impotent means unable or ineffective; unsuccessful is the closest choice."
+    },
+    {
+      "number": 25,
+      "prompt": "Aging wonders why Koomi has suddenly become conceited after his promotion.",
+      "options": {
+        "A": "irritating",
+        "B": "selfish",
+        "C": "haughty",
+        "D": "disrespectful"
+      },
+      "answer": "C",
+      "solution": "Haughty means arrogantly proud or conceited."
+    },
+    {
+      "number": 26,
+      "prompt": "Writing articles became the focal point of Abu’s life after his retirement.",
+      "options": {
+        "A": "central",
+        "B": "chosen",
+        "C": "actual",
+        "D": "singular"
+      },
+      "answer": "A",
+      "solution": "Focal means central or most important."
+    },
+    {
+      "number": 27,
+      "prompt": "Some teenagers are devastated by the slightest criticism.",
+      "options": {
+        "A": "defeated",
+        "B": "distressed",
+        "C": "deceived",
+        "D": "derailed"
+      },
+      "answer": "B",
+      "solution": "Devastated means deeply upset or distressed."
+    },
+    {
+      "number": 28,
+      "prompt": "Buba was stubborn in his refusal to meet the delegation.",
+      "options": {
+        "A": "strong",
+        "B": "hard",
+        "C": "changeless",
+        "D": "unyielding"
+      },
+      "answer": "D",
+      "solution": "Unyielding means stubborn or unwilling to give way."
+    },
+    {
+      "number": 29,
+      "prompt": "I wish Jojo would stop pestering me about decorating the room.",
+      "options": {
+        "A": "bothering",
+        "B": "reminding",
+        "C": "involving",
+        "D": "compelling"
+      },
+      "answer": "A",
+      "solution": "To pester is to bother repeatedly."
+    },
+    {
+      "number": 30,
+      "prompt": "Whenever revenge rears its ugly head, it should be avoided.",
+      "options": {
+        "A": "anger",
+        "B": "selfishness",
+        "C": "greed",
+        "D": "antagonism"
+      },
+      "answer": "D",
+      "solution": "Antagonism is hostility or opposition, the closest choice to revenge here."
+    },
+    {
+      "number": 31,
+      "prompt": "Aba spent the day sorting through a box full of odds and ends. This means the box held …",
+      "options": {
+        "A": "unimportant items",
+        "B": "reserved materials",
+        "C": "unusual materials",
+        "D": "assorted items"
+      },
+      "answer": "D",
+      "solution": "Odds and ends are a varied collection of miscellaneous items."
+    },
+    {
+      "number": 32,
+      "prompt": "In spite of the insults from the students, the headmaster kept his balance during the meeting. This means that the headmaster …",
+      "options": {
+        "A": "did not yield",
+        "B": "proved stubborn",
+        "C": "remained calm",
+        "D": "stood still"
+      },
+      "answer": "C",
+      "solution": "To keep one’s balance in this context means to remain calm and composed."
+    },
+    {
+      "number": 33,
+      "prompt": "At the conference yesterday, we covered much ground. This means that we …",
+      "options": {
+        "A": "refused to discuss many things",
+        "B": "treated a lot of issues",
+        "C": "used a lot of space",
+        "D": "forgot many issues"
+      },
+      "answer": "B",
+      "solution": "To cover much ground in a discussion is to deal with many issues."
+    },
+    {
+      "number": 34,
+      "prompt": "The findings are at odds with what is going on in the rest of the country. This means that the findings are …",
+      "options": {
+        "A": "made public",
+        "B": "out of the ordinary",
+        "C": "different from the reality",
+        "D": "under the direction of the government"
+      },
+      "answer": "C",
+      "solution": "At odds with means in conflict with or different from."
+    },
+    {
+      "number": 35,
+      "prompt": "Alice was tickled pink when her prodigal sister arrived home from Canada. This means that Alice was …",
+      "options": {
+        "A": "very happy",
+        "B": "very sad",
+        "C": "indifferent",
+        "D": "jealous"
+      },
+      "answer": "A",
+      "solution": "Tickled pink means very pleased or happy."
+    },
+    {
+      "number": 36,
+      "prompt": "We arrived at the party late and saw our father, of all people, dancing. This means that we …",
+      "options": {
+        "A": "did not know our father was there",
+        "B": "were surprised to find our father dancing",
+        "C": "found our father dancing with everybody",
+        "D": "should have gone to the party earlier"
+      },
+      "answer": "B",
+      "solution": "“Of all people” signals surprise at seeing him dance."
+    },
+    {
+      "number": 37,
+      "prompt": "Adoko wore his heart on his sleeve. This means that Adoko …",
+      "options": {
+        "A": "allowed his feelings to be seen by outsiders",
+        "B": "followed his heart desires",
+        "C": "brought his feelings under control",
+        "D": "kept strictly to himself at most times"
+      },
+      "answer": "A",
+      "solution": "To wear one’s heart on one’s sleeve is to show one’s emotions openly."
+    },
+    {
+      "number": 38,
+      "prompt": "Driving is not difficult once you get the hang of it. This means that it is not difficult once you …",
+      "options": {
+        "A": "live with it",
+        "B": "understand it",
+        "C": "display it openly",
+        "D": "operate it well"
+      },
+      "answer": "B",
+      "solution": "To get the hang of something is to understand how it works."
+    },
+    {
+      "number": 39,
+      "prompt": "The manager returned to find that his secretary had packed in her job. This means that she had …",
+      "options": {
+        "A": "resigned her post",
+        "B": "run away",
+        "C": "closed the office",
+        "D": "fallen ill"
+      },
+      "answer": "A",
+      "solution": "To pack in a job is to quit or resign."
+    },
+    {
+      "number": 40,
+      "prompt": "The politician rewarded all those who stood by him during the election. This means that the politician rewarded those who …",
+      "options": {
+        "A": "respected him",
+        "B": "saved him",
+        "C": "comforted him",
+        "D": "supported him"
+      },
+      "answer": "D",
+      "solution": "To stand by someone is to support them."
+    },
+    {
+      "number": 41,
+      "prompt": "Choose the word that best completes gap 41 in the passage.",
+      "options": {
+        "A": "situations",
+        "B": "manners",
+        "C": "affections",
+        "D": "emotions"
+      }
+    },
+    {
+      "number": 42,
+      "prompt": "Choose the word that best completes gap 42 in the passage.",
+      "options": {
+        "A": "mood",
+        "B": "tone",
+        "C": "rhythm",
+        "D": "rhyme"
+      }
+    },
+    {
+      "number": 43,
+      "prompt": "Choose the word that best completes gap 43 in the passage.",
+      "options": {
+        "A": "themes",
+        "B": "lyrics",
+        "C": "registers",
+        "D": "contents"
+      }
+    },
+    {
+      "number": 44,
+      "prompt": "Choose the word that best completes gap 44 in the passage.",
+      "options": {
+        "A": "compose",
+        "B": "structure",
+        "C": "build",
+        "D": "designs"
+      }
+    },
+    {
+      "number": 45,
+      "prompt": "Choose the word that best completes gap 45 in the passage.",
+      "options": {
+        "A": "talents",
+        "B": "attributes",
+        "C": "skills",
+        "D": "desires"
+      }
+    },
+    {
+      "number": 46,
+      "prompt": "Choose the word that best completes gap 46 in the passage.",
+      "options": {
+        "A": "genres",
+        "B": "approaches",
+        "C": "categories",
+        "D": "styles"
+      }
+    },
+    {
+      "number": 47,
+      "prompt": "Choose the word that best completes gap 47 in the passage.",
+      "options": {
+        "A": "leagues",
+        "B": "handles",
+        "C": "numbers",
+        "D": "charts"
+      }
+    },
+    {
+      "number": 48,
+      "prompt": "Choose the word that best completes gap 48 in the passage.",
+      "options": {
+        "A": "originator",
+        "B": "inventor",
+        "C": "director",
+        "D": "artiste"
+      }
+    },
+    {
+      "number": 49,
+      "prompt": "Choose the word that best completes gap 49 in the passage.",
+      "options": {
+        "A": "advertising",
+        "B": "formation",
+        "C": "production",
+        "D": "manufacturing"
+      }
+    },
+    {
+      "number": 50,
+      "prompt": "Choose the word that best completes gap 50 in the passage.",
+      "options": {
+        "A": "winners",
+        "B": "personalities",
+        "C": "celebrities",
+        "D": "champions"
+      }
+    },
+    {
+      "number": 51,
+      "prompt": "The parrot refers to ........",
+      "options": {
+        "A": "John Silver",
+        "B": "Jim Hawkins",
+        "C": "Trelawney",
+        "D": "Israel Hands"
+      }
+    },
+    {
+      "number": 52,
+      "prompt": "The speaker in the extract is ........",
+      "options": {
+        "A": "Jim Hawkins",
+        "B": "John Silver",
+        "C": "Captain Smollett",
+        "D": "Dr. Livesey"
+      }
+    },
+    {
+      "number": 53,
+      "prompt": "The mood of the speaker is that of ........",
+      "options": {
+        "A": "indifference",
+        "B": "sorrow",
+        "C": "anger",
+        "D": "despair"
+      }
+    },
+    {
+      "number": 54,
+      "prompt": "“...I don’t like...I don’t like...” is an example of ........",
+      "options": {
+        "A": "an allusion",
+        "B": "a repetition",
+        "C": "a rhetorical question",
+        "D": "an alliteration"
+      }
+    },
+    {
+      "number": 55,
+      "prompt": "The point of view employed by the narrator is ........",
+      "options": {
+        "A": "3rd person(omniscient)",
+        "B": "3rd person(limited)",
+        "C": "1st person",
+        "D": "2nd person"
+      }
+    },
+    {
+      "number": 56,
+      "prompt": "The main antagonist in Treasure Island is ........",
+      "options": {
+        "A": "John Silver",
+        "B": "Captain Smollett",
+        "C": "Dr. Livesey",
+        "D": "Jim Hawkins"
+      }
+    },
+    {
+      "number": 57,
+      "prompt": "The person being referred to as “he” in the extract is ........",
+      "options": {
+        "A": "Jim",
+        "B": "Pew",
+        "C": "Dr. Livesey",
+        "D": "John Silver"
+      }
+    },
+    {
+      "number": 58,
+      "prompt": "The speaker is ........",
+      "options": {
+        "A": "Flint",
+        "B": "Jim Hawkins",
+        "C": "John Silver",
+        "D": "Pew"
+      }
+    },
+    {
+      "number": 59,
+      "prompt": "The underlined indicates the speaker is ........",
+      "options": {
+        "A": "in shock",
+        "B": "angry",
+        "C": "happy",
+        "D": "in agreement"
+      }
+    },
+    {
+      "number": 60,
+      "prompt": "“Where is he now?” is an example of ........",
+      "options": {
+        "A": "an allusion",
+        "B": "a litote",
+        "C": "a rhetorical question",
+        "D": "an idiomatic expression"
+      }
+    },
+    {
+      "number": 61,
+      "prompt": "The underlined is an example of ........",
+      "options": {
+        "A": "hyperbole",
+        "B": "synecdoche",
+        "C": "antithesis",
+        "D": "metonymy"
+      }
+    },
+    {
+      "number": 62,
+      "prompt": "“She” in the extract refers to ........",
+      "options": {
+        "A": "Rakya",
+        "B": "Auntie Fatima",
+        "C": "Auntie Lydia",
+        "D": "Faiza"
+      }
+    },
+    {
+      "number": 63,
+      "prompt": "The speaker is ........",
+      "options": {
+        "A": "Mike",
+        "B": "Asana",
+        "C": "Malik",
+        "D": "Abena"
+      }
+    },
+    {
+      "number": 64,
+      "prompt": "The extract contains an example of a ........",
+      "options": {
+        "A": "rhyme",
+        "B": "metaphor",
+        "C": "simile",
+        "D": "pun"
+      }
+    },
+    {
+      "number": 65,
+      "prompt": "“Others” in the extract refers to ........",
+      "options": {
+        "A": "pans",
+        "B": "English bowls",
+        "C": "costume jewellery",
+        "D": "pots"
+      }
+    },
+    {
+      "number": 66,
+      "prompt": "The speaker in the extract is ........",
+      "options": {
+        "A": "Auntie Lydia",
+        "B": "Abena",
+        "C": "Faiza",
+        "D": "Auntie Omotola"
+      }
+    },
+    {
+      "number": 67,
+      "prompt": "“Them” refers to ........",
+      "options": {
+        "A": "Nkrika and Stephen",
+        "B": "shiny clothes",
+        "C": "the dinosaur",
+        "D": "Rakya and Asana"
+      }
+    },
+    {
+      "number": 68,
+      "prompt": "The market where Abena and Faiza met for the first time is ........",
+      "options": {
+        "A": "Kaneshie",
+        "B": "Makola",
+        "C": "Malata",
+        "D": "Kejetia"
+      }
+    },
+    {
+      "number": 69,
+      "prompt": "The one who eventually marries Abena in the book is ........",
+      "options": {
+        "A": "Steve",
+        "B": "Mike",
+        "C": "Alhaji Brown Teeth",
+        "D": "Mr. Blankson"
+      }
+    },
+    {
+      "number": 70,
+      "prompt": "In the text, Abena’s father is a ........",
+      "options": {
+        "A": "lawyer",
+        "B": "musician",
+        "C": "teacher",
+        "D": "doctor"
+      }
+    },
+    {
+      "number": 71,
+      "prompt": "The characters, X and Y are ........",
+      "options": {
+        "A": "Horster and Dr. Stockmann",
+        "B": "Horster and Peter Stockmann",
+        "C": "Hovstad and Peter Stockmann",
+        "D": "Hovstad and Dr. Stockmann"
+      }
+    },
+    {
+      "number": 72,
+      "prompt": "The person they are talking about is ........",
+      "options": {
+        "A": "Ejlif",
+        "B": "Peter Stockmann",
+        "C": "Billing",
+        "D": "Horster"
+      }
+    },
+    {
+      "number": 73,
+      "prompt": "“Sweet temper” illustrates the use of ........",
+      "options": {
+        "A": "pathos",
+        "B": "sarcasm",
+        "C": "pun",
+        "D": "parody"
+      }
+    },
+    {
+      "number": 74,
+      "prompt": "The setting of the above dialogue is Dr. Stockmann’s ........",
+      "options": {
+        "A": "dining room",
+        "B": "kitchen",
+        "C": "bedroom",
+        "D": "sitting room"
+      }
+    },
+    {
+      "number": 75,
+      "prompt": "“It is stomach. He has wretched digestion.” This is an example of ........",
+      "options": {
+        "A": "verbal irony",
+        "B": "sarcasm",
+        "C": "situational irony",
+        "D": "humour"
+      }
+    },
+    {
+      "number": 76,
+      "prompt": "The enemy of the people, in the eyes of the society, is ........",
+      "options": {
+        "A": "Horster",
+        "B": "Peter Stockmann",
+        "C": "Hovstad",
+        "D": "Dr. Stockmann"
+      }
+    },
+    {
+      "number": 77,
+      "prompt": "The editor of The People’s Herald is ........",
+      "options": {
+        "A": "Billing",
+        "B": "Hovstad",
+        "C": "Petra",
+        "D": "Peter"
+      }
+    },
+    {
+      "number": 78,
+      "prompt": "“Ah” is an example of ........",
+      "options": {
+        "A": "a pun",
+        "B": "onomatopoeia",
+        "C": "synecdoche",
+        "D": "parody"
+      }
+    },
+    {
+      "number": 79,
+      "prompt": "The speaker are running away from ........",
+      "options": {
+        "A": "the rage of the people",
+        "B": "the epidemic",
+        "C": "their benefactors",
+        "D": "their wrongdoings"
+      }
+    },
+    {
+      "number": 80,
+      "prompt": "The extract is an example of ........",
+      "options": {
+        "A": "soliloquy",
+        "B": "aside",
+        "C": "monologue",
+        "D": "dialogue"
+      }
+    },
+    {
+      "number": 81,
+      "prompt": "“They” refers to ........",
+      "options": {
+        "A": "the fisherman",
+        "B": "men and women",
+        "C": "sons and daughters",
+        "D": "the fishermen"
+      }
+    },
+    {
+      "number": 82,
+      "prompt": "The utter the speaker is under to ........",
+      "options": {
+        "A": "be given some fish free of charge",
+        "B": "blame all the fish to them",
+        "C": "buy some of the fish on credit",
+        "D": "buy fish for the fish they buy"
+      }
+    },
+    {
+      "number": 83,
+      "prompt": "The speaker’s attitude towards them is one of ........",
+      "options": {
+        "A": "scorn",
+        "B": "disappointment",
+        "C": "indifference",
+        "D": "mistrust"
+      }
+    },
+    {
+      "number": 84,
+      "prompt": "The underlined is an example of ........",
+      "options": {
+        "A": "a rhetorical question",
+        "B": "sarcasm",
+        "C": "an epithet",
+        "D": "verbal irony"
+      }
+    },
+    {
+      "number": 85,
+      "prompt": "The speaker (X) is ........",
+      "options": {
+        "A": "Eko",
+        "B": "Ataa",
+        "C": "Sumako",
+        "D": "Zikey"
+      }
+    },
+    {
+      "number": 86,
+      "prompt": "“What is the matter with you people?” suggests an atmosphere of ........",
+      "options": {
+        "A": "frustration",
+        "B": "expectation",
+        "C": "happiness",
+        "D": "excitement"
+      }
+    },
+    {
+      "number": 87,
+      "prompt": "The addressee (Y) is ........",
+      "options": {
+        "A": "Jekula",
+        "B": "Sumako",
+        "C": "Joaku",
+        "D": "Dazie"
+      }
+    },
+    {
+      "number": 88,
+      "prompt": "The speaker (X) is a ........",
+      "options": {
+        "A": "fisherwoman",
+        "B": "diver",
+        "C": "fisherman",
+        "D": "lifeguard"
+      }
+    },
+    {
+      "number": 89,
+      "prompt": "The Son of Umbele is a play divided into ........ acts.",
+      "options": {
+        "A": "five",
+        "B": "four",
+        "C": "three",
+        "D": "two"
+      }
+    },
+    {
+      "number": 90,
+      "prompt": "The play is a ........",
+      "options": {
+        "A": "comedy",
+        "B": "melodrama",
+        "C": "tragedy",
+        "D": "satire"
+      }
+    },
+    {
+      "number": 91,
+      "prompt": "The following are examples of themes addressed in the poem except ........",
+      "options": {
+        "A": "religion",
+        "B": "love",
+        "C": "anger",
+        "D": "war"
+      }
+    },
+    {
+      "number": 92,
+      "prompt": "The tone of the persona towards people who have died in war is that of ........",
+      "options": {
+        "A": "lament",
+        "B": "anger",
+        "C": "sarcasm",
+        "D": "praise"
+      }
+    },
+    {
+      "number": 93,
+      "prompt": "The persona is merely ........",
+      "options": {
+        "A": "a companion",
+        "B": "an observer",
+        "C": "an antagonist",
+        "D": "a protagonist"
+      }
+    },
+    {
+      "number": 94,
+      "prompt": "The point of view employed by the persona is ........",
+      "options": {
+        "A": "first person",
+        "B": "omniscient",
+        "C": "second person",
+        "D": "third person"
+      }
+    },
+    {
+      "number": 95,
+      "prompt": "By using “your”, the persona appeals to ........",
+      "options": {
+        "A": "God",
+        "B": "demons",
+        "C": "angels",
+        "D": "Satan"
+      }
+    },
+    {
+      "number": 96,
+      "prompt": "The underlined illustrates the use of ........",
+      "options": {
+        "A": "alliteration",
+        "B": "onomatopoeia",
+        "C": "assonance",
+        "D": "pun"
+      }
+    },
+    {
+      "number": 97,
+      "prompt": "What takes the poet down back the vista of years is ........",
+      "options": {
+        "A": "a song",
+        "B": "the house",
+        "C": "the piano",
+        "D": "a memory"
+      }
+    },
+    {
+      "number": 98,
+      "prompt": "The setting of the poem is ........",
+      "options": {
+        "A": "afternoon",
+        "B": "morning",
+        "C": "dawn",
+        "D": "dusk"
+      }
+    },
+    {
+      "number": 99,
+      "prompt": "The simile conveys the idea of dying as ........",
+      "options": {
+        "A": "inhuman",
+        "B": "unpatriotic",
+        "C": "unforgivable",
+        "D": "strange"
+      }
+    },
+    {
+      "number": 100,
+      "prompt": "The extract shows that the poet is ........",
+      "options": {
+        "A": "frightened",
+        "B": "joyful",
+        "C": "defiant",
+        "D": "indifferent"
+      }
+    },
+    {
+      "number": 101,
+      "prompt": "The lines show ........",
+      "options": {
+        "A": "that the persona is homeless",
+        "B": "how persistent the violence is",
+        "C": "how very weak the persona is",
+        "D": "that only the persona is targeted"
+      }
+    },
+    {
+      "number": 102,
+      "prompt": "The effect of the lines is conveyed by the use of ........",
+      "options": {
+        "A": "assonance",
+        "B": "antithesis",
+        "C": "hyperbole",
+        "D": "irony"
+      }
+    },
+    {
+      "number": 103,
+      "prompt": "The above lines show the people were ........",
+      "options": {
+        "A": "hospitable",
+        "B": "forgiving",
+        "C": "optimistic",
+        "D": "gullible"
+      }
+    },
+    {
+      "number": 104,
+      "prompt": "“We” refers most likely to ........",
+      "options": {
+        "A": "the individual",
+        "B": "a community",
+        "C": "a colonist",
+        "D": "the colonized"
+      }
+    },
+    {
+      "number": 105,
+      "prompt": "The line “it is drumming hard here” refers to ........",
+      "options": {
+        "A": "noise from neighbours",
+        "B": "torrential rain",
+        "C": "rhythm of a drum",
+        "D": "strong heart-beat"
+      }
+    },
+    {
+      "number": 106,
+      "prompt": "The expression “like some fish” is ........",
+      "options": {
+        "A": "an assonance",
+        "B": "a simile",
+        "C": "an alliteration",
+        "D": "a metaphor"
+      }
+    },
+    {
+      "number": 107,
+      "prompt": "“As jagged blinding flashes Rumble, tremble and crack” The lines appeal to the reader’s sense of ........",
+      "options": {
+        "A": "taste and sound",
+        "B": "sight and smell",
+        "C": "sound and sight",
+        "D": "touch and sight"
+      }
+    },
+    {
+      "number": 108,
+      "prompt": "The lines convey the force of ........",
+      "options": {
+        "A": "rain",
+        "B": "lightning",
+        "C": "clouds",
+        "D": "wind"
+      }
+    },
+    {
+      "number": 109,
+      "prompt": "The poem can be described as ........",
+      "options": {
+        "A": "a narrative monologue",
+        "B": "a dramatic irony",
+        "C": "a soliloquy",
+        "D": "a dramatic monologue"
+      }
+    },
+    {
+      "number": 110,
+      "prompt": "The tone of the poem can be described as ........",
+      "options": {
+        "A": "nostalgic",
+        "B": "indifferent",
+        "C": "happy",
+        "D": "sad"
+      }
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "title": "WASSCE Integrated Science 2021 — Objective Test",
+  "instructions": "Answer all questions. Choose the correct option, A, B, C or D.",
+  "sections": {
+    "Objective": {
+      "title": "Objective Test",
+      "instructions": "Answer all questions. Choose the correct option, A, B, C or D."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "Objective",
+      "prompt": "Natural fats are composed of",
+      "options": {
+        "A": "carbon, hydrogen and oxygen.",
+        "B": "hydrogen, oxygen and nitrogen,",
+        "C": "carbon, oxygen and nitrogen.",
+        "D": "carbon, hydrogen and nitrogen."
+      },
+      "answer": "A",
+      "solution": "Fats are lipids built mainly from carbon, hydrogen and oxygen."
+    },
+    {
+      "number": 2,
+      "section": "Objective",
+      "prompt": "Ash from burnt plant material can be used to prepare local soap because it contains",
+      "options": {
+        "A": "ammonia.",
+        "B": "potassium chloride.",
+        "C": "potassium hydroxide.",
+        "D": "hydrogen sulphide."
+      },
+      "answer": "C",
+      "solution": "Plant ash provides alkaline potash compounds used to make soap; potassium hydroxide is the intended option."
+    },
+    {
+      "number": 3,
+      "section": "Objective",
+      "prompt": "Excessive amount of nitrogen in the soil leads to",
+      "options": {
+        "A": "proper growth of plants.",
+        "B": "well-developed stems of crops.",
+        "C": "delayed maturity of crops.",
+        "D": "increased photosynthesis in plants."
+      },
+      "answer": "C",
+      "solution": "Excess nitrogen promotes leafy growth and can delay crop maturity."
+    },
+    {
+      "number": 4,
+      "section": "Objective",
+      "prompt": "The SI unit of electric charge is",
+      "options": {
+        "A": "coulomb.",
+        "B": "ampere.",
+        "C": "volt.",
+        "D": "ohm."
+      },
+      "answer": "A",
+      "solution": "Electric charge is measured in coulombs; amperes measure current."
+    },
+    {
+      "number": 5,
+      "section": "Objective",
+      "prompt": "Which of the following gases is a greenhouse gas?",
+      "options": {
+        "A": "Carbon dioxide",
+        "B": "Nitrous oxide",
+        "C": "Ozone",
+        "D": "Sulphur dioxide"
+      },
+      "answer": "A",
+      "solution": "Carbon dioxide is the intended key. Nitrous oxide and ozone can also contribute to the greenhouse effect, so the item is not uniquely worded."
+    },
+    {
+      "number": 6,
+      "section": "Objective",
+      "prompt": "The instrument most suitable for the measurement of the thickness of a sheet of paper is",
+      "options": {
+        "A": "micrometer screw gauge.",
+        "B": "Vernier callipers.",
+        "C": "engineers callipers.",
+        "D": "metre rule."
+      },
+      "answer": "A",
+      "solution": "A micrometer screw gauge measures very small thicknesses such as a sheet of paper."
+    },
+    {
+      "number": 7,
+      "section": "Objective",
+      "prompt": "Which of the following indicators can measure pH values?",
+      "options": {
+        "A": "Litmus",
+        "B": "Methyl orange",
+        "C": "Phenolphthalein",
+        "D": "Universal indicator"
+      },
+      "answer": "D",
+      "solution": "Universal indicator shows a range of pH values by changing colour across the pH scale."
+    },
+    {
+      "number": 8,
+      "section": "Objective",
+      "prompt": "The main function of the rumen is to",
+      "options": {
+        "A": "serve as storage chamber.",
+        "B": "produce digestive juices.",
+        "C": "absorb excess water.",
+        "D": "act as a chamber of digestion."
+      },
+      "answer": "D",
+      "solution": "The rumen is a chamber where microbial digestion of fibrous plant food takes place."
+    },
+    {
+      "number": 9,
+      "section": "Objective",
+      "prompt": "The fibrous mesocarp of coconut aids its dispersal by",
+      "options": {
+        "A": "wildlife.",
+        "B": "explosion.",
+        "C": "insects.",
+        "D": "water."
+      },
+      "answer": "D",
+      "solution": "The fibrous husk helps a coconut float and disperse by water."
+    },
+    {
+      "number": 10,
+      "section": "Objective",
+      "prompt": "Which of the following radiations are particles? I. Alpha II. Beta III. Gamma",
+      "options": {
+        "A": "I, II and III",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I and II only"
+      },
+      "answer": "D",
+      "solution": "Alpha and beta radiation are particles; gamma radiation is electromagnetic energy, so I and II are correct."
+    },
+    {
+      "number": 11,
+      "section": "Objective",
+      "prompt": "A substance that contains 10 electrons and 11 protons is",
+      "options": {
+        "A": "a halogen.",
+        "B": "a noble gas.",
+        "C": "an ion.",
+        "D": "an atom."
+      },
+      "answer": "C",
+      "solution": "Eleven protons and ten electrons give a net positive charge, so the substance is an ion."
+    },
+    {
+      "number": 12,
+      "section": "Objective",
+      "prompt": "Which of the following practices reduces the speed of run-off along sloped lands?",
+      "options": {
+        "A": "Manuring",
+        "B": "Mixed cropping",
+        "C": "Strip cropping",
+        "D": "Mulching"
+      },
+      "answer": "C",
+      "solution": "Strip cropping across a slope slows and intercepts surface runoff."
+    },
+    {
+      "number": 13,
+      "section": "Objective",
+      "prompt": "Methods of reducing friction in machines include I. use of ball bearings II. use of lubricants III. use of cooling agents Which of the following statements above are correct?",
+      "options": {
+        "A": "II and III only",
+        "B": "I, II and III",
+        "C": "I and III only",
+        "D": "I and II only"
+      },
+      "answer": "D",
+      "solution": "Ball bearings and lubricants reduce friction; cooling agents do not directly reduce friction, so I and II are correct."
+    },
+    {
+      "number": 14,
+      "section": "Objective",
+      "prompt": "Leguminous fodder crops are included in pastures to ensure that animals are supplied with",
+      "options": {
+        "A": "proteins.",
+        "B": "minerals.",
+        "C": "vitamins.",
+        "D": "lipids."
+      },
+      "answer": "A",
+      "solution": "Leguminous fodder is rich in protein, which supports animal growth and production."
+    },
+    {
+      "number": 15,
+      "section": "Objective",
+      "prompt": "Which of the following pollutants affect weather conditions? I. Sulphur dioxide II. Ozone III. CFC",
+      "options": {
+        "A": "I and III only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "Sulphur dioxide, ozone and CFCs can alter atmospheric conditions, so all three are intended."
+    },
+    {
+      "number": 16,
+      "section": "Objective",
+      "prompt": "Fresh tomato seeds only germinate after they dry up. This may be due to",
+      "options": {
+        "A": "hard testa.",
+        "B": "absence of hormones.",
+        "C": "unstable pH.",
+        "D": "the presence of inhibitors."
+      },
+      "answer": "D",
+      "solution": "Germination inhibitors in fresh tomato seeds can prevent immediate sprouting until they are reduced or removed."
+    },
+    {
+      "number": 17,
+      "section": "Objective",
+      "prompt": "The work done by a machine in moving a body is 450 J. If the force applied is 30.0 N, calculate the distance through which the body moved.",
+      "options": {
+        "A": "15 m",
+        "B": "1.5 m",
+        "C": "1.35 x 104 m",
+        "D": "6.7 x 10-2 m"
+      },
+      "answer": "A",
+      "solution": "Work = force × distance; distance = 450 ÷ 30 = 15 m."
+    },
+    {
+      "number": 18,
+      "section": "Objective",
+      "prompt": "In the reflex arc, the",
+      "options": {
+        "A": "sensory nerve sends stimulus to the spinal cord.",
+        "B": "intermediate neurone transmits impulse from the sensory neurone to the motor neurone.",
+        "C": "motor neurone receives the stimulus.",
+        "D": "sensory neurone receives impulse from the motor neurone via"
+      },
+      "answer": "B",
+      "solution": "A relay (intermediate) neurone carries the impulse from the sensory neurone to the motor neurone."
+    },
+    {
+      "number": 19,
+      "section": "Objective",
+      "prompt": "How many moles of oxygen are present in 4.0 g of the gas?",
+      "options": {
+        "A": "0.25",
+        "B": "1.00",
+        "C": "0.75",
+        "D": "0.50"
+      },
+      "answer": "A",
+      "solution": "The paper’s intended option is A (0.25 mol). If “oxygen gas” means O₂, 4.0 ÷ 32 = 0.125 mol, which is not listed; the source item appears inconsistent."
+    },
+    {
+      "number": 20,
+      "section": "Objective",
+      "prompt": "An athlete runs an 800 m race in 4 minutes and 40 seconds. Calculate the average speed of the athlete.",
+      "options": {
+        "A": "2.86 m s⁻¹",
+        "B": "6.28 m s⁻¹",
+        "C": "4.25 m s⁻¹",
+        "D": "3.33 m s⁻¹"
+      },
+      "answer": "A",
+      "solution": "Convert 4 min 40 s to 280 s. Speed = 800 ÷ 280 = 2.86 m s⁻¹."
+    },
+    {
+      "number": 21,
+      "section": "Objective",
+      "prompt": "The volume occupied by 0.02 moles of a gas at standard temperature and pressure is",
+      "options": {
+        "A": "0.224 dm3",
+        "B": "4.480 dm3",
+        "C": "0.448 dm3",
+        "D": "0.240 dm3"
+      },
+      "answer": "C",
+      "solution": "At STP, 1 mol occupies 22.4 dm³; 0.02 × 22.4 = 0.448 dm³."
+    },
+    {
+      "number": 22,
+      "section": "Objective",
+      "prompt": "Which of the following activities best describe soil conservation? I. Ensuring presence of water in the soil. II. Maintaining nutrient in the soil. III. Practicing crop rotation on the soil. IV. Protecting the structure of the soil.",
+      "options": {
+        "A": "I and II only",
+        "B": "I, II and III only",
+        "C": "I, III and IV only",
+        "D": "I, II and IV only"
+      },
+      "answer": "B",
+      "solution": "The intended key is B, covering water, nutrients and crop rotation. Protecting soil structure is also a conservation aim, so the source options are imperfect."
+    },
+    {
+      "number": 23,
+      "section": "Objective",
+      "prompt": "Oil dipped on the surface of water bodies kills mosquito larvae through",
+      "options": {
+        "A": "suffocation",
+        "B": "dehydration",
+        "C": "poisoning",
+        "D": "starvation"
+      },
+      "answer": "A",
+      "solution": "The oil film blocks larvae from obtaining oxygen at the water surface, causing suffocation."
+    },
+    {
+      "number": 24,
+      "section": "Objective",
+      "prompt": "An object weighs 20 N in air and when immersed in a liquid it displaces 0.5 kg of the liquid. Calculate the upthrust on the object. [g = 10 ms-2]",
+      "options": {
+        "A": "5.0 N",
+        "B": "10.0 N",
+        "C": "15.0 N",
+        "D": "40.0 N"
+      },
+      "answer": "A",
+      "solution": "Upthrust equals the weight of displaced liquid: 0.5 × 10 = 5 N."
+    },
+    {
+      "number": 25,
+      "section": "Objective",
+      "prompt": "Alkanoic acid + alkanol ⇋ H2SO4 alkyl alkanoate + water Use the equation above to answer the question below The reaction is called",
+      "options": {
+        "A": "dehydration.",
+        "B": "esterification.",
+        "C": "hydrolysis.",
+        "D": "hydration."
+      },
+      "answer": "B",
+      "solution": "An alkanoic acid and an alkanol form an ester and water; this is esterification."
+    },
+    {
+      "number": 26,
+      "section": "Objective",
+      "prompt": "Alkanoic acid + alkanol ⇋ H2SO4 alkyl alkanoate + water Use the equation above to answer the question below The H2SO4 is acting as",
+      "options": {
+        "A": "enzyme.",
+        "B": "catalyst.",
+        "C": "drying agent",
+        "D": "dehydrating agent."
+      },
+      "answer": "B",
+      "solution": "Sulphuric acid speeds up ester formation without being used up, so it acts as a catalyst."
+    },
+    {
+      "number": 27,
+      "section": "Objective",
+      "prompt": "In which of the following applications is cooling by evaporation used? I. Temperature regulation in humans II. Cooling of water in an alcohol clay pot III. Cooling by an air conditioner",
+      "options": {
+        "A": "I and III only",
+        "B": "II and III only",
+        "C": "I, II and III",
+        "D": "I and II only"
+      },
+      "answer": "D",
+      "solution": "Evaporation cools the body through sweating and cools water in a porous clay pot; the intended combination is I and II."
+    },
+    {
+      "number": 28,
+      "section": "Objective",
+      "prompt": "The earthworm is important to the farmer because it",
+      "options": {
+        "A": "improves soil texture.",
+        "B": "destroys soil pathogen.",
+        "C": "improves soil structure.",
+        "D": "reduces amount of air in the soil."
+      },
+      "answer": "C",
+      "solution": "Earthworms loosen and mix soil, improving its structure and aeration."
+    },
+    {
+      "number": 29,
+      "section": "Objective",
+      "prompt": "Which of the following blood types are safe to use for a person with type B blood? I.",
+      "options": {
+        "A": "II. B III. O A I, II and III",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I and II only"
+      },
+      "answer": "B",
+      "solution": "A person with type B blood can receive type B or O blood; II and III are compatible."
+    },
+    {
+      "number": 30,
+      "section": "Objective",
+      "prompt": "Smoke is a mixture of",
+      "options": {
+        "A": "gases.",
+        "B": "solid, liquid and gas.",
+        "C": "solid and gas.",
+        "D": "liquid and gas."
+      },
+      "answer": "B",
+      "solution": "Smoke contains suspended solids and liquid droplets carried in gases."
+    },
+    {
+      "number": 31,
+      "section": "Objective",
+      "prompt": "Which of the following crops is a fruit vegetable?",
+      "options": {
+        "A": "Cabbage",
+        "B": "Onion",
+        "C": "Cucumber",
+        "D": "Carrot"
+      },
+      "answer": "C",
+      "solution": "Cucumber develops from a flower and contains seeds, so it is a fruit vegetable."
+    },
+    {
+      "number": 32,
+      "section": "Objective",
+      "prompt": "The elements in bronze are",
+      "options": {
+        "A": "copper and lead.",
+        "B": "copper and nickel.",
+        "C": "copper and tin.",
+        "D": "copper and zinc."
+      },
+      "answer": "C",
+      "solution": "Bronze is an alloy of copper and tin."
+    },
+    {
+      "number": 33,
+      "section": "Objective",
+      "prompt": "The acrosome in the sperm cell",
+      "options": {
+        "A": "carries the genetic material from the father to the foetus.",
+        "B": "serves as a source of nutrients for the sperm.",
+        "C": "facilitates the penetration of the sperm into the egg cell.",
+        "D": "provides energy required by the sperm to swim."
+      },
+      "answer": "C",
+      "solution": "The acrosome releases enzymes that help the sperm penetrate the egg cell."
+    },
+    {
+      "number": 34,
+      "section": "Objective",
+      "prompt": "Which of the following pollutants cause(s) acid rain? I. CO2 II. NO2 III. SO3",
+      "options": {
+        "A": "II only",
+        "B": "I only",
+        "C": "I, II and III",
+        "D": "II and III only"
+      },
+      "answer": "D",
+      "solution": "Nitrogen dioxide and sulphur trioxide form acids in atmospheric moisture; II and III are responsible."
+    },
+    {
+      "number": 35,
+      "section": "Objective",
+      "prompt": "The part of the human ear that helps to balance pressure between the ear and the atmosphere is",
+      "options": {
+        "A": "pinna.",
+        "B": "cochlea.",
+        "C": "Eustachian tube.",
+        "D": "malleus."
+      },
+      "answer": "C",
+      "solution": "The Eustachian tube equalizes pressure between the middle ear and the atmosphere."
+    },
+    {
+      "number": 36,
+      "section": "Objective",
+      "prompt": "Digestion of food is completed in the",
+      "options": {
+        "A": "small intestine.",
+        "B": "liver.",
+        "C": "stomach.",
+        "D": "large intestine."
+      },
+      "answer": "A",
+      "solution": "Most final digestion is completed in the small intestine."
+    },
+    {
+      "number": 37,
+      "section": "Objective",
+      "prompt": "A maize cob showing large mass of black spores on some of the grains indicates infection of",
+      "options": {
+        "A": "maize smut.",
+        "B": "maize streak.",
+        "C": "maize rust.",
+        "D": "maize blight."
+      },
+      "answer": "A",
+      "solution": "Black spore masses on maize kernels are characteristic of maize smut."
+    },
+    {
+      "number": 38,
+      "section": "Objective",
+      "prompt": "Which of the following unit(s) is/are derived? I. Ohm II. Volt III. Ampere",
+      "options": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "solution": "Ohm and volt are derived units; ampere is an SI base unit, so I and II are derived."
+    },
+    {
+      "number": 39,
+      "section": "Objective",
+      "prompt": "When anaerobic respiration and aerobic respiration are compared, the energy yield",
+      "options": {
+        "A": "is less in anaerobic respiration",
+        "B": "are the same.",
+        "C": "cannot be compared.",
+        "D": "is less in aerobic respiration."
+      },
+      "answer": "A",
+      "solution": "Anaerobic respiration releases less energy because glucose is only partially broken down."
+    },
+    {
+      "number": 40,
+      "section": "Objective",
+      "prompt": "An example of a unisexual flower is",
+      "options": {
+        "A": "Hibiscus.",
+        "B": "watermelon.",
+        "C": "flamboyant.",
+        "D": "Pride of Barbados."
+      },
+      "answer": "B",
+      "solution": "Watermelon flowers are unisexual, with male and female flowers occurring separately."
+    },
+    {
+      "number": 41,
+      "section": "Objective",
+      "prompt": "Which of the following materials is non-magnetic?",
+      "options": {
+        "A": "Steel",
+        "B": "Cobalt",
+        "C": "Nickel",
+        "D": "Brass"
+      },
+      "answer": "D",
+      "solution": "Brass is a copper alloy and is non-magnetic; steel, cobalt and nickel are magnetic."
+    },
+    {
+      "number": 42,
+      "section": "Objective",
+      "prompt": "Plastics have become important substitutes for metals n manufacturing industries because of their I. anti-rust properties. II. relative cheapness. III. ability to be moulded into shapes. Which of the statements above are correct?",
+      "options": {
+        "A": "I and III only",
+        "B": "II and III only",
+        "C": "I, II and III",
+        "D": "I and II only"
+      },
+      "answer": "C",
+      "solution": "Plastics resist rust, are relatively inexpensive and can be moulded, so all three statements apply."
+    },
+    {
+      "number": 43,
+      "section": "Objective",
+      "prompt": "Species, genus and family are examples of",
+      "options": {
+        "A": "phyla.",
+        "B": "taxa.",
+        "C": "binomial classification.",
+        "D": "genera."
+      },
+      "answer": "B",
+      "solution": "Species, genus and family are taxonomic groups, collectively called taxa."
+    },
+    {
+      "number": 44,
+      "section": "Objective",
+      "prompt": "The correct order in which food moves through the digestive system of a fowl is",
+      "options": {
+        "A": "crop →  gizzard →  proventriculus →  duodenum.",
+        "B": "proventriculus →  crop →  gizzard →  duodenum.",
+        "C": "crop →  proventriculus →  gizzard →  duodenum.",
+        "D": "proventriculus →  gzzard →  crop →  duodenum."
+      },
+      "answer": "C",
+      "solution": "In a fowl, food passes through the crop, proventriculus, gizzard and then duodenum."
+    },
+    {
+      "number": 45,
+      "section": "Objective",
+      "prompt": "If the genotype of the parents are Aa and Aa, the offsprint most probably will be",
+      "options": {
+        "A": "AA,  Aa and  aa.",
+        "B": "AA and  aa.",
+        "C": "all Aa.",
+        "D": "AA and  aa."
+      },
+      "answer": "A",
+      "solution": "Aa × Aa produces the genotypes AA, Aa and aa in a 1:2:1 ratio."
+    },
+    {
+      "number": 46,
+      "section": "Objective",
+      "prompt": "Sound waves travel fastest in",
+      "options": {
+        "A": "solid.",
+        "B": "liquid.",
+        "C": "gas.",
+        "D": "vacuum."
+      },
+      "answer": "A",
+      "solution": "Sound travels fastest in solids because their particles transmit vibrations efficiently."
+    },
+    {
+      "number": 47,
+      "section": "Objective",
+      "prompt": "Which of the following properties of carbon dioxide is useful in fire fighting? I. It does not support combustion. II. It is heavier than air. III. It does not produce toxic compounds.",
+      "options": {
+        "A": "II and III only",
+        "B": "I, II and III",
+        "C": "I and III only",
+        "D": "I and II only"
+      },
+      "answer": "B",
+      "solution": "Carbon dioxide does not support combustion, is denser than air and can blanket a small fire; all three listed properties are intended."
+    },
+    {
+      "number": 48,
+      "section": "Objective",
+      "prompt": "Pricking of yam is done to",
+      "options": {
+        "A": "prevent disease infestation.",
+        "B": "prevent vegetative growth.",
+        "C": "encourage development of clusters of tubers.",
+        "D": "prevent hardening of tubers."
+      },
+      "answer": "C",
+      "solution": "Pricking removes unwanted buds so the planted yam can direct growth into better tuber clusters."
+    },
+    {
+      "number": 49,
+      "section": "Objective",
+      "prompt": "An example of a wind instrument is",
+      "options": {
+        "A": "guitar.",
+        "B": "cymbals.",
+        "C": "flute.",
+        "D": "xylophone."
+      },
+      "answer": "C",
+      "solution": "A flute produces sound by vibrating an air column, so it is a wind instrument."
+    },
+    {
+      "number": 50,
+      "section": "Objective",
+      "prompt": "Which of the following descriptions best fit the structure of the incisor in humans?",
+      "options": {
+        "A": "Pointed and chiseled",
+        "B": "Sharp and chiseled",
+        "C": "Sharp and pointed",
+        "D": "Flat and cusped"
+      },
+      "answer": "B",
+      "solution": "Incisors have sharp, chisel-shaped edges for cutting and biting food."
+    }
+  ]
+}

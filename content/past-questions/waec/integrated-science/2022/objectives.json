@@ -1,0 +1,662 @@
+{
+  "title": "WASSCE Integrated Science 2022 — Objective Test",
+  "instructions": "Answer all questions. Choose the correct option, A, B, C or D.",
+  "sections": {
+    "Objective": {
+      "title": "Objective Test",
+      "instructions": "Answer all questions. Choose the correct option, A, B, C or D."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "Objective",
+      "prompt": "Which of the following statements about resistors connected in parallel is correct? The total resistance is",
+      "options": {
+        "A": "the addition of the resistance.",
+        "B": "greater than any one of them.",
+        "C": "equal to the greatest resistance.",
+        "D": "less than any one of them."
+      },
+      "answer": "D",
+      "solution": "In a parallel circuit, adding branches lowers the equivalent resistance below the resistance of every individual branch."
+    },
+    {
+      "number": 2,
+      "section": "Objective",
+      "prompt": "The pigment in the skin responsible for skin colouration is",
+      "options": {
+        "A": "xanthophyll.",
+        "B": "carotene",
+        "C": "velamin.",
+        "D": "melanin."
+      },
+      "answer": "D",
+      "solution": "Melanin is the main pigment that gives human skin its colour."
+    },
+    {
+      "number": 3,
+      "section": "Objective",
+      "prompt": "Which of the following alloys contain copper? I. Brass II. Bronze III. Duralumin",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "Brass and bronze contain copper, and duralumin also contains copper; therefore all three alloys qualify."
+    },
+    {
+      "number": 4,
+      "section": "Objective",
+      "prompt": "A body has a weight of 720 N. Calculate the mass of the body [g = 10 ms-2]",
+      "options": {
+        "A": "720 kg",
+        "B": "7.2 kg",
+        "C": "72 kg",
+        "D": "7200 kg"
+      },
+      "answer": "C",
+      "solution": "Mass = weight ÷ gravitational field strength = 720 ÷ 10 = 72 kg."
+    },
+    {
+      "number": 5,
+      "section": "Objective",
+      "prompt": "The burdizzo is purposely used for",
+      "options": {
+        "A": "castrating farm animals.",
+        "B": "ear notching farm animals.",
+        "C": "trimming crop plants.",
+        "D": "earthening-up."
+      },
+      "answer": "A",
+      "solution": "A burdizzo crushes the spermatic cords to castrate farm animals without cutting the skin."
+    },
+    {
+      "number": 6,
+      "section": "Objective",
+      "prompt": "An electrical component that is used to vary electric current is the",
+      "options": {
+        "A": "rheostat.",
+        "B": "amplifier.",
+        "C": "ammeter.",
+        "D": "voltmeter."
+      },
+      "answer": "A",
+      "solution": "A rheostat changes circuit resistance and is used to vary current."
+    },
+    {
+      "number": 7,
+      "section": "Objective",
+      "prompt": "An example of fungal disease of stored grains is",
+      "options": {
+        "A": "damping off.",
+        "B": "maize smut.",
+        "C": "mould.",
+        "D": "soft rot."
+      },
+      "answer": "C",
+      "solution": "Mould is a fungus that can grow on stored grains."
+    },
+    {
+      "number": 8,
+      "section": "Objective",
+      "prompt": "Aluminium is used for making high tension cables because it is I. light. II. highly conducting. III. brittle.",
+      "options": {
+        "A": "I and III only",
+        "B": "I and II only",
+        "C": "I, II and III",
+        "D": "II and III only"
+      },
+      "answer": "B",
+      "solution": "Aluminium is light and conducts electricity well; it is not brittle, so I and II are correct."
+    },
+    {
+      "number": 9,
+      "section": "Objective",
+      "prompt": "Which of the following forces is mainly reduced when a lubricant is applied to the moving parts of an engine?",
+      "options": {
+        "A": "Magnetic force",
+        "B": "Gravitational force",
+        "C": "Centripetal force",
+        "D": "Frictional force"
+      },
+      "answer": "D",
+      "solution": "Lubricant separates moving surfaces and reduces friction."
+    },
+    {
+      "number": 10,
+      "section": "Objective",
+      "prompt": "An instrument that could be used to measure the relative density of an acid is",
+      "options": {
+        "A": "barometer.",
+        "B": "hygrometer.",
+        "C": "anemometer.",
+        "D": "hydrometer."
+      },
+      "answer": "D",
+      "solution": "A hydrometer measures the relative density of liquids such as acid."
+    },
+    {
+      "number": 11,
+      "section": "Objective",
+      "prompt": "The potential difference across the terminals of a resistor is 24 V. Determine the current which will flow through the resistor with resistance 15 Ω .",
+      "options": {
+        "A": "1.6 A",
+        "B": "10.0 A",
+        "C": "40.0 A",
+        "D": "0.6 A"
+      },
+      "answer": "A",
+      "solution": "Ohm’s law gives I = V ÷ R = 24 ÷ 15 = 1.6 A."
+    },
+    {
+      "number": 12,
+      "section": "Objective",
+      "prompt": "The component of air used for welding is",
+      "options": {
+        "A": "O₂",
+        "B": "C₂H₂",
+        "C": "CO₂",
+        "D": "N₂"
+      },
+      "answer": "A",
+      "solution": "Oxygen from air supports combustion and is used with fuel gases in welding."
+    },
+    {
+      "number": 13,
+      "section": "Objective",
+      "prompt": "In a step-down transformer,",
+      "options": {
+        "A": "there are more turns in the secondary coil than in the primary.",
+        "B": "there are more turns in the primary coil than in the secondary.",
+        "C": "the voltage of the secondary coil is higher than that of the primary.",
+        "D": "the current in the primary coil is more than the current in the secondary coil."
+      },
+      "answer": "B",
+      "solution": "A step-down transformer has more turns in its primary coil than in its secondary coil."
+    },
+    {
+      "number": 14,
+      "section": "Objective",
+      "prompt": "One function of water in the germination of seeds is that it",
+      "options": {
+        "A": "causes the seed to produce auxins.",
+        "B": "terminates the period of dormancy.",
+        "C": "activates the enzymes to breakdown stored food.",
+        "D": "kills the germs in the seed."
+      },
+      "answer": "C",
+      "solution": "Water activates enzymes that break down stored food for the growing embryo."
+    },
+    {
+      "number": 15,
+      "section": "Objective",
+      "prompt": "An important function of organic matter in the soil is to",
+      "options": {
+        "A": "supply both micro and macro nutrients.",
+        "B": "improve texture of the soil.",
+        "C": "control harmful bacteria in the soil.",
+        "D": "serve as a mulch."
+      },
+      "answer": "B",
+      "solution": "Organic matter adds humus and improves soil structure and water retention."
+    },
+    {
+      "number": 16,
+      "section": "Objective",
+      "prompt": "A car of mass 1600 kg moves with a velocity of 80 ms-1. Determine the momentum of the car.",
+      "options": {
+        "A": "3.2 x 104 kg ms-1",
+        "B": "1.28 x 105 kg ms-1",
+        "C": "6.4 x 104 kg ms-1",
+        "D": "1.28 x 106 kg ms-1"
+      },
+      "answer": "B",
+      "solution": "Momentum = mass × velocity = 1600 × 80 = 128,000 kg m s⁻¹ (1.28 × 10⁵)."
+    },
+    {
+      "number": 17,
+      "section": "Objective",
+      "prompt": "The gas in the stratosphere that absorbs ultraviolet rays to minimize the heat reaching the earth's surface is",
+      "options": {
+        "A": "chlorofluorocarbons.",
+        "B": "carbon (IV) dioxide.",
+        "C": "oxygen.",
+        "D": "ozone."
+      },
+      "answer": "D",
+      "solution": "Ozone in the stratosphere absorbs ultraviolet radiation."
+    },
+    {
+      "number": 18,
+      "section": "Objective",
+      "prompt": "A mating ratio of 1 : 50 in goat breeding means that 800 females could be serviced by",
+      "options": {
+        "A": "60 males",
+        "B": "16 males",
+        "C": "50 males",
+        "D": "6 males"
+      },
+      "answer": "B",
+      "solution": "At one male per 50 females, 800 ÷ 50 = 16 males are required."
+    },
+    {
+      "number": 19,
+      "section": "Objective",
+      "prompt": "Which of the following substances contribute(s) to the depletion of the ozone layer? I. Carbon (II) oxide II. Chlorofluorocarbon III. Carbon (IV) oxide",
+      "options": {
+        "A": "I only",
+        "B": "II and III only",
+        "C": "I and II only",
+        "D": "II only"
+      },
+      "answer": "D",
+      "solution": "CFCs release chlorine compounds that destroy stratospheric ozone; II only is correct."
+    },
+    {
+      "number": 20,
+      "section": "Objective",
+      "prompt": "The gas used in the welding torch belongs to the family of",
+      "options": {
+        "A": "alkenes.",
+        "B": "alkanoates.",
+        "C": "alkanes.",
+        "D": "alkynes."
+      },
+      "answer": "D",
+      "solution": "Acetylene, the fuel commonly used in welding torches, is an alkyne."
+    },
+    {
+      "number": 21,
+      "section": "Objective",
+      "prompt": "Which of the following metals is a liquid at room temperature?",
+      "options": {
+        "A": "Aluminium",
+        "B": "Mercury",
+        "C": "Silver",
+        "D": "Lead"
+      },
+      "answer": "B",
+      "solution": "Mercury is liquid at ordinary room temperature."
+    },
+    {
+      "number": 22,
+      "section": "Objective",
+      "prompt": "The essential parts of a flower are the",
+      "options": {
+        "A": "pistil and corolla.",
+        "B": "stamen and ovule.",
+        "C": "pistil and stamen.",
+        "D": "stamen and sepal."
+      },
+      "answer": "C",
+      "solution": "The essential reproductive parts of a flower are the pistil and stamen."
+    },
+    {
+      "number": 23,
+      "section": "Objective",
+      "prompt": "The blood vessel that carries oxygenated blood to the heart is",
+      "options": {
+        "A": "pulmonary vein.",
+        "B": "pulmonary artery.",
+        "C": "aorta.",
+        "D": "vena cava."
+      },
+      "answer": "A",
+      "solution": "The pulmonary vein carries oxygenated blood from the lungs to the heart."
+    },
+    {
+      "number": 24,
+      "section": "Objective",
+      "prompt": "Addition of an atom of a pentavalent element to a tetravalent element I. is known as doping. II. forms an n-type semiconductor. III. forms a p- type semiconductor.",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "solution": "Adding a pentavalent dopant supplies extra electrons and forms an n-type semiconductor; I and II are correct."
+    },
+    {
+      "number": 25,
+      "section": "Objective",
+      "prompt": "Which of the following structures in plants prevents water loss?",
+      "options": {
+        "A": "Cuticle",
+        "B": "Phloem",
+        "C": "Mesophyll",
+        "D": "Xylem"
+      },
+      "answer": "A",
+      "solution": "The waxy cuticle reduces water loss from the plant surface."
+    },
+    {
+      "number": 26,
+      "section": "Objective",
+      "prompt": "The fraction of petroleum distillation used as fuel for heavy duty engine is",
+      "options": {
+        "A": "kerosene.",
+        "B": "gasoline.",
+        "C": "diesel.",
+        "D": "bitumen."
+      },
+      "answer": "C",
+      "solution": "Diesel is the petroleum fraction used in many heavy-duty engines."
+    },
+    {
+      "number": 27,
+      "section": "Objective",
+      "prompt": "Members of the same species living in the same place at the same time make up the",
+      "options": {
+        "A": "trophic level.",
+        "B": "community.",
+        "C": "ecosystem.",
+        "D": "population."
+      },
+      "answer": "D",
+      "solution": "A group of individuals of the same species in one place at one time is a population."
+    },
+    {
+      "number": 28,
+      "section": "Objective",
+      "prompt": "Thinning out means",
+      "options": {
+        "A": "spacing out seedlings when planting.",
+        "B": "removing extra seedlings from a stand.",
+        "C": "spacing out seedlings in the nursery.",
+        "D": "removing diseased crops from the farm."
+      },
+      "answer": "B",
+      "solution": "Thinning removes extra seedlings so the remaining plants have enough space and resources."
+    },
+    {
+      "number": 29,
+      "section": "Objective",
+      "prompt": "Terracing checks soil erosion by",
+      "options": {
+        "A": "increasing slope of water flow.",
+        "B": "alternating strips of grass-covered ground.",
+        "C": "reducing speed of run-off water.",
+        "D": "increasing speed of run-off water."
+      },
+      "answer": "C",
+      "solution": "Terraces break a slope into steps and slow runoff."
+    },
+    {
+      "number": 30,
+      "section": "Objective",
+      "prompt": "The vacuum flask minimizes heat loss by I. having a vacuum between the two surfaces. II. polishing the two surfaces. III. using a cork stopper. Which of the statements above are correct?",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and II only",
+        "C": "I and III only",
+        "D": "II and III only"
+      },
+      "answer": "A",
+      "solution": "The vacuum suppresses conduction and convection, polished surfaces reduce radiation, and a cork stopper limits heat transfer; all three help."
+    },
+    {
+      "number": 31,
+      "section": "Objective",
+      "prompt": "The radioactive radiation with the least penetration power is",
+      "options": {
+        "A": "X-ray.",
+        "B": "alpha particle.",
+        "C": "gamma rays.",
+        "D": "beta particle."
+      },
+      "answer": "B",
+      "solution": "Alpha particles have the least penetrating power among alpha, beta and gamma radiation."
+    },
+    {
+      "number": 32,
+      "section": "Objective",
+      "prompt": "Lime juice tastes sour because it contains",
+      "options": {
+        "A": "acid.",
+        "B": "double salt.",
+        "C": "alkali.",
+        "D": "basic salt."
+      },
+      "answer": "A",
+      "solution": "Lime juice contains acids, which give it a sour taste."
+    },
+    {
+      "number": 33,
+      "section": "Objective",
+      "prompt": "Good quality seeds should be",
+      "options": {
+        "A": "free from dirt, weed seeds and pest.",
+        "B": "dressed with recommended chemicals.",
+        "C": "hard seed coat with small micropyle.",
+        "D": "brightly coloured."
+      },
+      "answer": "A",
+      "solution": "Good seed lots are clean and free from weeds, dirt and pests."
+    },
+    {
+      "number": 34,
+      "section": "Objective",
+      "prompt": "Which of the following statements about small scale industry is correct? It",
+      "options": {
+        "A": "makes use of advanced technology.",
+        "B": "operates with minimum input of materials.",
+        "C": "is always in rural areas.",
+        "D": "is always capital intensive."
+      },
+      "answer": "B",
+      "solution": "Small-scale industries commonly operate with limited material and capital inputs."
+    },
+    {
+      "number": 35,
+      "section": "Objective",
+      "prompt": "The most important climate factor affecting crop production in West Africa is",
+      "options": {
+        "A": "sunlight.",
+        "B": "temperature.",
+        "C": "wind.",
+        "D": "rainfall."
+      },
+      "answer": "D",
+      "solution": "Rainfall is a key climate factor controlling water availability for crop production in West Africa."
+    },
+    {
+      "number": 36,
+      "section": "Objective",
+      "prompt": "Fertilization in flowering plants is known as double because",
+      "options": {
+        "A": "the female nucleus is double penetrated by one male gamete while the other regenerate",
+        "B": "two cotyledons are formed.",
+        "C": "two embryo nucleus are formed.",
+        "D": "one male gamete fertilizes the egg while the second fuses"
+      },
+      "answer": "D",
+      "solution": "Double fertilization involves one male gamete joining the egg and the other joining the polar nuclei."
+    },
+    {
+      "number": 37,
+      "section": "Objective",
+      "prompt": "Which of the following scientists is associated with the study of inheritance?",
+      "options": {
+        "A": "Mendel",
+        "B": "Linnaeus",
+        "C": "Larmarck",
+        "D": "Darwin"
+      },
+      "answer": "A",
+      "solution": "Gregor Mendel’s experiments established foundational rules of inheritance."
+    },
+    {
+      "number": 38,
+      "section": "Objective",
+      "prompt": "During thunderstorm, lightning is seen before the sound is heard although both occur at the same time. This is because",
+      "options": {
+        "A": "light waves are mechanical.",
+        "B": "sound waves are longitudinal whereas light waves are transverse.",
+        "C": "light travels faster than sound.",
+        "D": "sounds needs a material medium for propagation."
+      },
+      "answer": "C",
+      "solution": "Light travels much faster than sound, so lightning is seen before thunder is heard."
+    },
+    {
+      "number": 39,
+      "section": "Objective",
+      "prompt": "In the periodic table, all the elements within the same group have the same",
+      "options": {
+        "A": "number of isotopes.",
+        "B": "number of electrons available for bonding.",
+        "C": "atomic number.",
+        "D": "number of neutrons in the nuclei."
+      },
+      "answer": "B",
+      "solution": "Elements in the same group have the same number of outer-shell (valence) electrons."
+    },
+    {
+      "number": 40,
+      "section": "Objective",
+      "prompt": "The term used to describe all chemical reactions occurring inside an organism is",
+      "options": {
+        "A": "condensation.",
+        "B": "polymerization.",
+        "C": "oxidation.",
+        "D": "metabolism."
+      },
+      "answer": "D",
+      "solution": "Metabolism is the sum of chemical reactions inside an organism."
+    },
+    {
+      "number": 41,
+      "section": "Objective",
+      "prompt": "The gas produced when dilute hydrochloric acid reacts with trioxocarbonate (IV) salt is",
+      "options": {
+        "A": "carbon (IV) oxide.",
+        "B": "ammonia.",
+        "C": "hydrogen.",
+        "D": "Carbon (II) oxide."
+      },
+      "answer": "A",
+      "solution": "An acid reacting with a carbonate releases carbon dioxide gas."
+    },
+    {
+      "number": 42,
+      "section": "Objective",
+      "prompt": "The following substance are air pollutants except",
+      "options": {
+        "A": "fertilizer.",
+        "B": "sulphur(Iv) oxide.",
+        "C": "dust.",
+        "D": "exhaust fumes"
+      },
+      "answer": "A",
+      "solution": "Fertilizer is not an air pollutant; sulphur dioxide, dust and exhaust fumes pollute air."
+    },
+    {
+      "number": 43,
+      "section": "Objective",
+      "prompt": "A disadvantage of practicing mixed cropping is the",
+      "options": {
+        "A": "competition for soil nutrients among crops.",
+        "B": "destruction of virgin forests.",
+        "C": "high rate of disease spread.",
+        "D": "establishment of weeds among crops."
+      },
+      "answer": "A",
+      "solution": "Mixed crops can compete with one another for soil nutrients."
+    },
+    {
+      "number": 44,
+      "section": "Objective",
+      "prompt": "DNA testing is used to determine",
+      "options": {
+        "A": "the sex of a baby.",
+        "B": "whether twins will be born.",
+        "C": "when a baby is to be born.",
+        "D": "the father of a child."
+      },
+      "answer": "D",
+      "solution": "DNA profiling can establish biological paternity."
+    },
+    {
+      "number": 45,
+      "section": "Objective",
+      "prompt": "One of the advantages of the free range system of poultry is that",
+      "options": {
+        "A": "elaborate housing is required.",
+        "B": "green feed is always not available.",
+        "C": "record keeping becomes a challenge.",
+        "D": "birds can exercise their bodies."
+      },
+      "answer": "D",
+      "solution": "Free-range birds can move and exercise while foraging."
+    },
+    {
+      "number": 46,
+      "section": "Objective",
+      "prompt": "The largest excretory organ of the human body is the",
+      "options": {
+        "A": "skin.",
+        "B": "liver.",
+        "C": "pancreas.",
+        "D": "lungs."
+      },
+      "answer": "A",
+      "solution": "The skin is the body’s largest organ and removes water, salts and small amounts of urea in sweat."
+    },
+    {
+      "number": 47,
+      "section": "Objective",
+      "prompt": "A flower with both stamens and carpels is said to be",
+      "options": {
+        "A": "dioecious.",
+        "B": "irregular.",
+        "C": "a hermaphrodite.",
+        "D": "monoecious."
+      },
+      "answer": "C",
+      "solution": "A flower containing both stamens and carpels is hermaphroditic."
+    },
+    {
+      "number": 48,
+      "section": "Objective",
+      "prompt": "The material used for propagating cassava is the",
+      "options": {
+        "A": "root tuber.",
+        "B": "stem cutting.",
+        "C": "seed.",
+        "D": "sucker."
+      },
+      "answer": "B",
+      "solution": "Cassava is propagated vegetatively from stem cuttings."
+    },
+    {
+      "number": 49,
+      "section": "Objective",
+      "prompt": "An example of a corm is",
+      "options": {
+        "A": "cocoyam.",
+        "B": "yam.",
+        "C": "onion.",
+        "D": "ginger."
+      },
+      "answer": "A",
+      "solution": "Cocoyam is a corm; yam is a tuber, onion a bulb and ginger a rhizome."
+    },
+    {
+      "number": 50,
+      "section": "Objective",
+      "prompt": "An electric appliance is rated 60 W. This means the appliance",
+      "options": {
+        "A": "uses 60 J of energy every second.",
+        "B": "has a resistance of 60 W.",
+        "C": "runs on a main voltage of 60 V.",
+        "D": "uses a current of 60 A per second."
+      },
+      "answer": "A",
+      "solution": "A 60 W appliance uses 60 joules of energy each second."
+    }
+  ]
+}

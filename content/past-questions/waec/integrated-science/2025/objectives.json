@@ -1,0 +1,659 @@
+{
+  "title": "WASSCE Integrated Science 2025 — Objective Test",
+  "instructions": "Answer all questions. Choose the correct option, A, B, C or D.",
+  "sections": {
+    "Objective": {
+      "title": "Objective Test",
+      "instructions": "Answer all questions. Choose the correct option, A, B, C or D."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "Objective",
+      "prompt": "A body has a mass of 70 kg. What is the force due to the earth acting on it? [g = 10 m s^-2]",
+      "options": {
+        "A": "700 N",
+        "B": "70 N",
+        "C": "7000 N",
+        "D": "3500 N"
+      },
+      "answer": "A",
+      "solution": "Weight = mass × g = 70 × 10 = 700 N."
+    },
+    {
+      "number": 2,
+      "section": "Objective",
+      "prompt": "The main practice which is carried out in the nursery just before seedlings are transplanted is",
+      "options": {
+        "A": "shading.",
+        "B": "hardening-off.",
+        "C": "pricking-out.",
+        "D": "thinning."
+      },
+      "answer": "B",
+      "solution": "Hardening off gradually exposes seedlings to outdoor conditions before transplanting."
+    },
+    {
+      "number": 3,
+      "section": "Objective",
+      "prompt": "The diagram below is an electrical circuit showing two resistors connected in parallel. Determine the effective resistance of the combination.",
+      "options": {
+        "A": "6.00 Ω",
+        "B": "1.20 Ω",
+        "C": "0.83 Ω",
+        "D": "5.00 Ω"
+      },
+      "solution": "The resistor diagram values are not present in the text extract. Use the parallel formula 1/Rₑq = 1/R₁ + 1/R₂ once the two resistor values are read from the diagram."
+    },
+    {
+      "number": 4,
+      "section": "Objective",
+      "prompt": "The following statements are examples of application of biotechnology in Agriculture except",
+      "options": {
+        "A": "development of pest-resistant crops.",
+        "B": "improving upon colour and size of a flower.",
+        "C": "introduction of foreign genes into livestock.",
+        "D": "crossing animals with desired characteristics."
+      },
+      "answer": "D",
+      "solution": "Crossing animals with desired characteristics is selective breeding, not biotechnology; the other choices describe biotechnology uses."
+    },
+    {
+      "number": 5,
+      "section": "Objective",
+      "prompt": "The movement of water into root hairs is by",
+      "options": {
+        "A": "transpiration.",
+        "B": "diffusion.",
+        "C": "capillarity.",
+        "D": "osmosis."
+      },
+      "answer": "D",
+      "solution": "Water enters root hairs through a selectively permeable membrane by osmosis."
+    },
+    {
+      "number": 6,
+      "section": "Objective",
+      "prompt": "An example of soil micronutrient is",
+      "options": {
+        "A": "iron.",
+        "B": "nitrogen.",
+        "C": "sulphur.",
+        "D": "calcium."
+      },
+      "answer": "A",
+      "solution": "Iron is a plant micronutrient; nitrogen, sulphur and calcium are needed in larger quantities."
+    },
+    {
+      "number": 7,
+      "section": "Objective",
+      "prompt": "Which of the following systems in the human body is directly affected when carbon monoxide is inhaled?",
+      "options": {
+        "A": "Excretory",
+        "B": "Endocrine",
+        "C": "Circulatory",
+        "D": "Respiratory"
+      },
+      "answer": "C",
+      "solution": "Carbon monoxide binds haemoglobin and reduces oxygen transport in the circulatory system."
+    },
+    {
+      "number": 8,
+      "section": "Objective",
+      "prompt": "The part of the human brain that controls body temperature is",
+      "options": {
+        "A": "cerebellum.",
+        "B": "medulla oblongata.",
+        "C": "hypothalamus.",
+        "D": "cortex."
+      },
+      "answer": "C",
+      "solution": "The hypothalamus regulates body temperature."
+    },
+    {
+      "number": 9,
+      "section": "Objective",
+      "prompt": "How many moles of HCl is contained in 14.6 g of HCl? [H = 1, Cl = 35.5]",
+      "options": {
+        "A": "0.04 mol",
+        "B": "4.0 mol",
+        "C": "0.004 mol",
+        "D": "0.4 mol"
+      },
+      "answer": "D",
+      "solution": "Molar mass HCl = 36.5 g mol⁻¹; 14.6 ÷ 36.5 = 0.4 mol."
+    },
+    {
+      "number": 10,
+      "section": "Objective",
+      "prompt": "In which of the following blood vessels is the pressure highest?",
+      "options": {
+        "A": "Dorsal aorta",
+        "B": "Vena cava",
+        "C": "Hepatic artery",
+        "D": "Renal artery"
+      },
+      "answer": "A",
+      "solution": "The dorsal aorta carries blood directly from the heart under the highest pressure."
+    },
+    {
+      "number": 11,
+      "section": "Objective",
+      "prompt": "The functional group for alkanol is",
+      "options": {
+        "A": "—C=C—",
+        "B": "—C(=O)OH",
+        "C": "—C ≡ C—",
+        "D": "—C—OH"
+      },
+      "answer": "D",
+      "solution": "Alkanols contain the hydroxyl group, –OH."
+    },
+    {
+      "number": 12,
+      "section": "Objective",
+      "prompt": "Which of the following statements about magnetic fields are correct? A magnetic field I. has magnetic lines of force. II. is a force field. III. has direction.",
+      "options": {
+        "A": "II and III only",
+        "B": "I and III only",
+        "C": "I and II only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "Magnetic fields have field lines, exert forces and have direction; all three statements are correct."
+    },
+    {
+      "number": 13,
+      "section": "Objective",
+      "prompt": "Substances excreted by the skin of humans include",
+      "options": {
+        "A": "salts and water only.",
+        "B": "salts, urea and water only.",
+        "C": "water and urea only.",
+        "D": "urea and salts only."
+      },
+      "answer": "B",
+      "solution": "Sweat contains water, salts and a small amount of urea."
+    },
+    {
+      "number": 14,
+      "section": "Objective",
+      "prompt": "The type of livestock raised in any area depends mainly on the",
+      "options": {
+        "A": "availability of land.",
+        "B": "inputs available.",
+        "C": "availability of labour.",
+        "D": "type of climate."
+      },
+      "answer": "D",
+      "solution": "Climate, especially temperature and rainfall, strongly determines which livestock can thrive in an area."
+    },
+    {
+      "number": 15,
+      "section": "Objective",
+      "prompt": "The IUPAC name for Na2SO4 is",
+      "options": {
+        "A": "sodium tetraoxosulphate (IV).",
+        "B": "disodium sulphate.",
+        "C": "sodium (II) sulphate.",
+        "D": "sodium tetraoxosulphate (VI)."
+      },
+      "answer": "D",
+      "solution": "Na₂SO₄ is sodium tetraoxosulphate(VI)."
+    },
+    {
+      "number": 16,
+      "section": "Objective",
+      "prompt": "Which of the following vegetables provide the largest amount of roughage in the diet of humans?",
+      "options": {
+        "A": "Carrot",
+        "B": "Cabbage",
+        "C": "Beans",
+        "D": "Pepper"
+      },
+      "answer": "C",
+      "solution": "Beans generally provide more dietary fibre (roughage) than the listed vegetables."
+    },
+    {
+      "number": 17,
+      "section": "Objective",
+      "prompt": "The immunization of children is important because it",
+      "options": {
+        "A": "stimulates the production of antigens.",
+        "B": "increases the production of white blood cells.",
+        "C": "stimulates the production of antibodies.",
+        "D": "destroys pathogens in the body."
+      },
+      "answer": "C",
+      "solution": "Immunization stimulates the body to produce antibodies and memory cells."
+    },
+    {
+      "number": 18,
+      "section": "Objective",
+      "prompt": "What is the kinetic energy of a body of mass 20 kg moving with a velocity of 4 m s^-1?",
+      "options": {
+        "A": "80 J",
+        "B": "320 J",
+        "C": "5 J",
+        "D": "160 J"
+      },
+      "answer": "D",
+      "solution": "Kinetic energy = ½mv² = 0.5 × 20 × 4² = 160 J."
+    },
+    {
+      "number": 19,
+      "section": "Objective",
+      "prompt": "The gas produced when a dilute hydrochloric acid reacts with calcium carbonate is",
+      "options": {
+        "A": "chlorine.",
+        "B": "carbon dioxide.",
+        "C": "carbon monoxide.",
+        "D": "hydrogen."
+      },
+      "answer": "B",
+      "solution": "An acid reacting with a carbonate releases carbon dioxide."
+    },
+    {
+      "number": 20,
+      "section": "Objective",
+      "prompt": "Which of the following statements about the image formed in a pinhole camera are correct? The image is I. inverted. II. upright. III. real.",
+      "options": {
+        "A": "II and III only",
+        "B": "I, II and III",
+        "C": "I and II only",
+        "D": "I and III only"
+      },
+      "answer": "D",
+      "solution": "A pinhole camera forms a real, inverted image; statements I and III are correct."
+    },
+    {
+      "number": 21,
+      "section": "Objective",
+      "prompt": "Which of the following traits in humans is an example of continuous variation?",
+      "options": {
+        "A": "Body mass",
+        "B": "Blood group",
+        "C": "Gender",
+        "D": "Colour blindness"
+      },
+      "answer": "A",
+      "solution": "Body mass varies continuously across a range, unlike blood group or colour blindness categories."
+    },
+    {
+      "number": 22,
+      "section": "Objective",
+      "prompt": "Which of the following chemical equations is balanced?",
+      "options": {
+        "A": "K + O2 →  K2O",
+        "B": "Mg + O2 →  MgO",
+        "C": "Na + Cl2 →  NaCl",
+        "D": "H2 + Cl2 →  2 HCl"
+      },
+      "answer": "D",
+      "solution": "Only H₂ + Cl₂ → 2HCl has equal atom counts on both sides as written."
+    },
+    {
+      "number": 23,
+      "section": "Objective",
+      "prompt": "The instruments used to measure the mass of a body include I. top pan balance. II. spring balance. III. electronic balance.",
+      "options": {
+        "A": "II and III only",
+        "B": "I and III only",
+        "C": "I and II only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "solution": "Top-pan and electronic balances measure mass; a spring balance measures force/weight."
+    },
+    {
+      "number": 24,
+      "section": "Objective",
+      "prompt": "Which of the following animals is a non-ruminant herbivore?",
+      "options": {
+        "A": "Rabbit",
+        "B": "Cattle",
+        "C": "Pig",
+        "D": "Poultry"
+      },
+      "answer": "A",
+      "solution": "Rabbit is a non-ruminant herbivore."
+    },
+    {
+      "number": 25,
+      "section": "Objective",
+      "prompt": "The energy needed for natural cycles to operate is obtained from",
+      "options": {
+        "A": "decomposers.",
+        "B": "the air.",
+        "C": "the sun.",
+        "D": "fossils."
+      },
+      "answer": "C",
+      "solution": "Solar energy drives natural cycles such as the water cycle."
+    },
+    {
+      "number": 26,
+      "section": "Objective",
+      "prompt": "Ectoparasites of farm animals are effectively controlled by",
+      "options": {
+        "A": "quarantine.",
+        "B": "dipping.",
+        "C": "drenching.",
+        "D": "handpicking."
+      },
+      "answer": "B",
+      "solution": "Dipping immerses livestock in insecticide solution to control ectoparasites."
+    },
+    {
+      "number": 27,
+      "section": "Objective",
+      "prompt": "A device which converts chemical energy to electrical energy is",
+      "options": {
+        "A": "voltmeter.",
+        "B": "bulb.",
+        "C": "cell.",
+        "D": "resistor."
+      },
+      "answer": "C",
+      "solution": "A cell converts chemical energy into electrical energy."
+    },
+    {
+      "number": 28,
+      "section": "Objective",
+      "prompt": "A flowering plant with poorly developed roots, yellow buds and yellowing new leaves is likely to be deficient in",
+      "options": {
+        "A": "manganese.",
+        "B": "copper.",
+        "C": "boron.",
+        "D": "sulphur."
+      },
+      "solution": "Boron deficiency can damage growing points and roots and cause yellowing or abnormal young growth.",
+      "answer": "C"
+    },
+    {
+      "number": 29,
+      "section": "Objective",
+      "prompt": "Water is not suitable as a thermometric liquid because it I. is opaque. II. wets glass. III. expands abnormally.",
+      "options": {
+        "A": "II and III only",
+        "B": "I, II, and III",
+        "C": "I and II only",
+        "D": "I and III only"
+      },
+      "answer": "A",
+      "solution": "Water wets glass and expands abnormally, so II and III are correct; it is not opaque."
+    },
+    {
+      "number": 30,
+      "section": "Objective",
+      "prompt": "Conversion of nitrites to nitrates in the nitrogen cycle is caused by",
+      "options": {
+        "A": "Azotobacter.",
+        "B": "Nitrobacter.",
+        "C": "Nitrosomonas.",
+        "D": "Rhizobium."
+      },
+      "answer": "B",
+      "solution": "Nitrobacter converts nitrites into nitrates."
+    },
+    {
+      "number": 31,
+      "section": "Objective",
+      "prompt": "In the control of malaria, the main aim of spraying stagnant water bodies is to",
+      "options": {
+        "A": "prevent the laying of eggs by the mosquitoes.",
+        "B": "make the water unsuitable for egg development.",
+        "C": "prevent the larvae from breathing in air.",
+        "D": "ensure that the adult mosquitoes have no hiding place."
+      },
+      "answer": "C",
+      "solution": "Oil on stagnant water prevents mosquito larvae from breathing at the surface."
+    },
+    {
+      "number": 32,
+      "section": "Objective",
+      "prompt": "Aluminium does not corrode easily because it",
+      "options": {
+        "A": "forms aluminium oxide on its surface.",
+        "B": "forms aluminium hydroxide on its surface.",
+        "C": "is hard.",
+        "D": "is a strong metal."
+      },
+      "answer": "A",
+      "solution": "Aluminium forms a thin, protective aluminium oxide coating."
+    },
+    {
+      "number": 33,
+      "section": "Objective",
+      "prompt": "In which part of the leaf is the amount of glucose produced during photosynthesis the least?",
+      "options": {
+        "A": "Upper epidermis",
+        "B": "Guard cell",
+        "C": "Palisade mesophyll",
+        "D": "Spongy mesophyll"
+      },
+      "answer": "A",
+      "solution": "The upper epidermis has little photosynthesis because it has few chloroplasts."
+    },
+    {
+      "number": 34,
+      "section": "Objective",
+      "prompt": "Which of the following physical properties of water are correct? I. It is tasteless. II. It has a pH of 7. III. It is colourless.",
+      "options": {
+        "A": "I, II and III",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I and II only"
+      },
+      "answer": "A",
+      "solution": "Pure water is colourless, tasteless and approximately neutral (pH 7); all three statements are correct."
+    },
+    {
+      "number": 35,
+      "section": "Objective",
+      "prompt": "During rusting, iron reacts with oxygen to form",
+      "options": {
+        "A": "iron (III) oxide.",
+        "B": "iron (IV) oxide.",
+        "C": "iron (II) oxide.",
+        "D": "iron (V) oxide."
+      },
+      "answer": "A",
+      "solution": "Rust is hydrated iron(III) oxide; iron(III) oxide is the intended option."
+    },
+    {
+      "number": 36,
+      "section": "Objective",
+      "prompt": "Members of the same species living at the same place at the same time make a/an",
+      "options": {
+        "A": "trophic level.",
+        "B": "community.",
+        "C": "ecosystem.",
+        "D": "population."
+      },
+      "answer": "D",
+      "solution": "A population is members of one species living in the same place at the same time."
+    },
+    {
+      "number": 37,
+      "section": "Objective",
+      "prompt": "The westerlies are winds that blow",
+      "options": {
+        "A": "towards the equator.",
+        "B": "towards the poles.",
+        "C": "from the equator.",
+        "D": "from the poles."
+      },
+      "solution": "Westerlies generally flow poleward in mid-latitudes and from west to east; B is the closest offered direction.",
+      "answer": "B"
+    },
+    {
+      "number": 38,
+      "section": "Objective",
+      "prompt": "The P–N junction diode has",
+      "options": {
+        "A": "more electrons than holes.",
+        "B": "no electrons.",
+        "C": "no holes.",
+        "D": "equal number of holes and electrons."
+      },
+      "solution": "A p–n junction contains both electrons and holes in its n-type and p-type regions; the options do not state a fully precise general property."
+    },
+    {
+      "number": 39,
+      "section": "Objective",
+      "prompt": "The correct sequence of the arrangement of vertebrae in a mammal is",
+      "options": {
+        "A": "thoracic, caudal, lumbar, cervical.",
+        "B": "cervical, lumbar, thoracic, caudal.",
+        "C": "thoracic, cervical, lumbar, caudal.",
+        "D": "cervical, thoracic, lumbar, caudal."
+      },
+      "answer": "D",
+      "solution": "Vertebrae are arranged cervical, thoracic, lumbar, then caudal."
+    },
+    {
+      "number": 40,
+      "section": "Objective",
+      "prompt": "Which of the following structures is present in animal cells only?",
+      "options": {
+        "A": "Ribosome",
+        "B": "Mitochondrion",
+        "C": "Lysosomes",
+        "D": "Golgi body"
+      },
+      "answer": "C",
+      "solution": "Lysosomes are treated as animal-cell structures in this school-level comparison."
+    },
+    {
+      "number": 41,
+      "section": "Objective",
+      "prompt": "Loss of appetite and poor growth in humans are due to the deficiency of",
+      "options": {
+        "A": "sodium.",
+        "B": "iodine.",
+        "C": "copper.",
+        "D": "zinc."
+      },
+      "answer": "D",
+      "solution": "Zinc deficiency can cause poor growth and loss of appetite."
+    },
+    {
+      "number": 42,
+      "section": "Objective",
+      "prompt": "Nucleons refer to the sum of",
+      "options": {
+        "A": "electrons and neutrons in an atom.",
+        "B": "electrons and molecules in an atom.",
+        "C": "protons and electrons in an atom.",
+        "D": "protons and neutrons in an atom."
+      },
+      "answer": "D",
+      "solution": "Nucleons are the protons and neutrons in an atom’s nucleus."
+    },
+    {
+      "number": 43,
+      "section": "Objective",
+      "prompt": "Which of the following statements are correct? I. Green house effect can be reduced by afforestation. II. One effect of ozone layer depletion is global warming. III. Green house effect is reduced by bush burning.",
+      "options": {
+        "A": "II and III only",
+        "B": "I, II and III",
+        "C": "I and II only",
+        "D": "I and III only"
+      },
+      "solution": "Afforestation reduces greenhouse gases, but ozone depletion is not the same process as global warming and bush burning increases emissions; the listed combination is scientifically flawed."
+    },
+    {
+      "number": 44,
+      "section": "Objective",
+      "prompt": "The nuclide 226/88 Ra undergoes alpha decay. The mass number and atomic number of the daughter nuclide are respectively",
+      "options": {
+        "A": "230, 90.",
+        "B": "226, 89.",
+        "C": "226, 88.",
+        "D": "222, 86."
+      },
+      "answer": "D",
+      "solution": "Alpha decay lowers mass number by 4 and atomic number by 2: ²²⁶₈₈Ra becomes ²²²₈₆Rn."
+    },
+    {
+      "number": 45,
+      "section": "Objective",
+      "prompt": "Ash from cocoa pod tastes bitter because it contains",
+      "options": {
+        "A": "alkali.",
+        "B": "soap.",
+        "C": "acid.",
+        "D": "alcohol."
+      },
+      "answer": "A",
+      "solution": "Ash from cocoa pod contains alkaline substances, which taste bitter."
+    },
+    {
+      "number": 46,
+      "section": "Objective",
+      "prompt": "A musical note is sound with a definite",
+      "options": {
+        "A": "intensity.",
+        "B": "velocity.",
+        "C": "amplitude.",
+        "D": "frequency."
+      },
+      "answer": "D",
+      "solution": "A musical note has a definite frequency."
+    },
+    {
+      "number": 47,
+      "section": "Objective",
+      "prompt": "Hydrological cycle is the system by which water continuously circulates through the",
+      "options": {
+        "A": "mesosphere.",
+        "B": "troposphere.",
+        "C": "biosphere.",
+        "D": "atmosphere."
+      },
+      "answer": "D",
+      "solution": "The water cycle circulates water through the atmosphere and Earth’s surface systems."
+    },
+    {
+      "number": 48,
+      "section": "Objective",
+      "prompt": "The structure associated with the absorption of fatty acids and glycerol in the small intestines is the",
+      "options": {
+        "A": "lacteals of the villi.",
+        "B": "lymphatic system.",
+        "C": "blood capillaries.",
+        "D": "hepatic portal veins."
+      },
+      "answer": "A",
+      "solution": "Lacteals in intestinal villi absorb fatty acids and glycerol into the lymph."
+    },
+    {
+      "number": 49,
+      "section": "Objective",
+      "prompt": "It is most difficult to detect carbon (II) oxide gas than most poisonous gases because it",
+      "options": {
+        "A": "does not support combustion. More Integrated Science All Integrated Science papers Integrated Science topics All WASSCE subjects Past questions, mock exams and marking schemes for Ghanaian students — on the web, on WhatsApp and Telegram, and offline on your phone.",
+        "B": "is insoluble in water.",
+        "C": "is heavier than air.",
+        "D": "has no smell and colour."
+      },
+      "answer": "D",
+      "solution": "Carbon monoxide is colourless and odourless, making it difficult to detect."
+    },
+    {
+      "number": 50,
+      "section": "Objective",
+      "prompt": "Metamorphic rocks are formed through",
+      "options": {
+        "A": "chemical change caused by heat and pressure.",
+        "B": "combination of igneous and sedimentary rocks.",
+        "C": "physical disintegration of igneous rocks.",
+        "D": "biological change of original rocks."
+      },
+      "answer": "A",
+      "solution": "Heat and pressure alter existing rocks to form metamorphic rocks."
+    }
+  ]
+}

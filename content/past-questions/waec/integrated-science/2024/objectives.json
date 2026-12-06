@@ -1,0 +1,660 @@
+{
+  "title": "WASSCE Integrated Science 2024 — Objective Test",
+  "instructions": "Answer all questions. Choose the correct option, A, B, C or D.",
+  "sections": {
+    "Objective": {
+      "title": "Objective Test",
+      "instructions": "Answer all questions. Choose the correct option, A, B, C or D."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "Objective",
+      "prompt": "The process by which liquid changes into vapour at a particular temperature is known as",
+      "options": {
+        "A": "condensation.",
+        "B": "boiling.",
+        "C": "melting.",
+        "D": "evaporation."
+      },
+      "answer": "B",
+      "solution": "Boiling is vaporization that occurs throughout a liquid at its boiling temperature; evaporation can occur below that temperature."
+    },
+    {
+      "number": 2,
+      "section": "Objective",
+      "prompt": "Which of the following organisms has neither a nucleus nor membrane bound organelles?",
+      "options": {
+        "A": "Paramecium",
+        "B": "Spirogyra",
+        "C": "Bacteria",
+        "D": "Mucor"
+      },
+      "answer": "C",
+      "solution": "Bacteria are prokaryotes and lack a membrane-bound nucleus and organelles."
+    },
+    {
+      "number": 3,
+      "section": "Objective",
+      "prompt": "A dibber is used for",
+      "options": {
+        "A": "pruning.",
+        "B": "planting.",
+        "C": "dehusking.",
+        "D": "thinning."
+      },
+      "answer": "B",
+      "solution": "A dibber makes holes for placing seeds or seedlings, so it is used for planting."
+    },
+    {
+      "number": 4,
+      "section": "Objective",
+      "prompt": "An electric bulb is rated 120 W and 240 V. Determine the current it draws from the mains.",
+      "options": {
+        "A": "0.6 A",
+        "B": "0.5 A",
+        "C": "2.0 A",
+        "D": "1.0 A"
+      },
+      "answer": "B",
+      "solution": "Current = power ÷ voltage = 120 ÷ 240 = 0.5 A."
+    },
+    {
+      "number": 5,
+      "section": "Objective",
+      "prompt": "The layer of the atmosphere in which air travel is most convenient is",
+      "options": {
+        "A": "thermosphere.",
+        "B": "troposphere.",
+        "C": "mesosphere.",
+        "D": "stratosphere."
+      },
+      "answer": "D",
+      "solution": "The stratosphere is relatively stable and has little vertical turbulence, making it suitable for high-altitude air travel."
+    },
+    {
+      "number": 6,
+      "section": "Objective",
+      "prompt": "An agricultural system in which crops and animals are produced on the same piece of land at the same time is termed",
+      "options": {
+        "A": "Mixed cropping.",
+        "B": "continuous cropping.",
+        "C": "pastoral farming.",
+        "D": "mixed farming."
+      },
+      "answer": "D",
+      "solution": "Producing crops and rearing animals on the same land at the same time is mixed farming."
+    },
+    {
+      "number": 7,
+      "section": "Objective",
+      "prompt": "Cowpea plants are used in crop rotation system of farming so that",
+      "options": {
+        "A": "soil erosion could be checked.",
+        "B": "grazing animals would not destroy the crops.",
+        "C": "weeds would be suppressed.",
+        "D": "nitrates would be added to the soil."
+      },
+      "answer": "D",
+      "solution": "Cowpea is a legume; nitrogen-fixing bacteria increase soil nitrogen for the next crop."
+    },
+    {
+      "number": 8,
+      "section": "Objective",
+      "prompt": "The angle of reflection of a ray is 40°. Determine the angle between the surface of the mirror and the ray.",
+      "options": {
+        "A": "180°",
+        "B": "40°",
+        "C": "50°",
+        "D": "80°"
+      },
+      "answer": "C",
+      "solution": "The reflected ray is 40° to the normal, so it is 90° − 40° = 50° to the mirror surface."
+    },
+    {
+      "number": 9,
+      "section": "Objective",
+      "prompt": "Fluid consists of",
+      "options": {
+        "A": "gas and solid only.",
+        "B": "liquid and gas only.",
+        "C": "solid and liquid only.",
+        "D": "liquid, solid and gas."
+      },
+      "answer": "B",
+      "solution": "Fluids are substances that flow: liquids and gases."
+    },
+    {
+      "number": 10,
+      "section": "Objective",
+      "prompt": "Which of the following compounds is a neutral oxide?",
+      "options": {
+        "A": "NO2",
+        "B": "CO",
+        "C": "MgO",
+        "D": "CO2"
+      },
+      "answer": "B",
+      "solution": "Carbon monoxide is a neutral oxide; it is neither acidic nor basic."
+    },
+    {
+      "number": 11,
+      "section": "Objective",
+      "prompt": "For grafting to be successful, the scion and the stock must be of the same",
+      "options": {
+        "A": "length.",
+        "B": "size.",
+        "C": "diameter.",
+        "D": "texture."
+      },
+      "answer": "C",
+      "solution": "A matching diameter helps the scion and stock cambium layers meet for graft union formation."
+    },
+    {
+      "number": 12,
+      "section": "Objective",
+      "prompt": "A gas that gives a pop sound with a flame is",
+      "options": {
+        "A": "nitrogen.",
+        "B": "ammonia.",
+        "C": "hydrogen.",
+        "D": "carbon (IV) oxide."
+      },
+      "answer": "C",
+      "solution": "Hydrogen burns with a characteristic pop when tested with a flame."
+    },
+    {
+      "number": 13,
+      "section": "Objective",
+      "prompt": "Fifteen children from a class of 45 roll tongues. What percentage of the class are rollers?",
+      "options": {
+        "A": "33.30%",
+        "B": "35.30%",
+        "C": "75.30%",
+        "D": "25.30%"
+      },
+      "answer": "A",
+      "solution": "15 ÷ 45 × 100 = 33.3%."
+    },
+    {
+      "number": 14,
+      "section": "Objective",
+      "prompt": "The major cause of pest harvest loss of stored millet in Ghana is",
+      "options": {
+        "A": "high humidity.",
+        "B": "mechanical injury.",
+        "C": "insect attack.",
+        "D": "bird attack."
+      },
+      "answer": "C",
+      "solution": "Insect attack is the main pest cause of stored millet losses."
+    },
+    {
+      "number": 15,
+      "section": "Objective",
+      "prompt": "Examples of plants with rhizome are",
+      "options": {
+        "A": "onion and ginger.",
+        "B": "ginger and fern.",
+        "C": "onion and fern.",
+        "D": "yam and Irish potato."
+      },
+      "answer": "B",
+      "solution": "Ginger and fern spread by rhizomes."
+    },
+    {
+      "number": 16,
+      "section": "Objective",
+      "prompt": "The management practice which makes the transport of farm animals easy is",
+      "options": {
+        "A": "dehorning.",
+        "B": "castration.",
+        "C": "quarantine.",
+        "D": "identification."
+      },
+      "answer": "A",
+      "solution": "Dehorning prevents injuries and makes handling and transport of farm animals safer."
+    },
+    {
+      "number": 17,
+      "section": "Objective",
+      "prompt": "Breeds of fowl which are reared for the purpose of producing meat are called",
+      "options": {
+        "A": "layers.",
+        "B": "hens.",
+        "C": "chicks.",
+        "D": "broilers."
+      },
+      "answer": "D",
+      "solution": "Broilers are poultry breeds reared primarily for meat."
+    },
+    {
+      "number": 18,
+      "section": "Objective",
+      "prompt": "The set-up used to separate water from ethanol should include",
+      "options": {
+        "A": "separating funnel.",
+        "B": "burette.",
+        "C": "condenser.",
+        "D": "volumetric flask."
+      },
+      "answer": "C",
+      "solution": "A condenser cools vapour back into liquid during distillation of ethanol and water."
+    },
+    {
+      "number": 19,
+      "section": "Objective",
+      "prompt": "Which of the following statements about sea breeze are correct? Sea breeze occurs I. during the day. II. during the night. III. as a result of convection currents.",
+      "options": {
+        "A": "I and III only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "solution": "Sea breezes occur during the day because land heats faster; convection creates the onshore flow, so I and III are correct."
+    },
+    {
+      "number": 20,
+      "section": "Objective",
+      "prompt": "Mineral salts from the soil pass into the root hair cells by",
+      "options": {
+        "A": "osmosis",
+        "B": "tugor pressure",
+        "C": "active transport",
+        "D": "capillarity"
+      },
+      "answer": "C",
+      "solution": "Mineral ions enter root hairs mainly by active transport against concentration gradients."
+    },
+    {
+      "number": 21,
+      "section": "Objective",
+      "prompt": "Which of the following salts can cause temporary hardness in water?",
+      "options": {
+        "A": "CaSO ₄",
+        "B": "Fe ₂ (SO ₄ ) ₃",
+        "C": "MgCl ₂",
+        "D": "Mg(HCO ₃ ) ₂"
+      },
+      "answer": "D",
+      "solution": "Magnesium hydrogencarbonate causes temporary hardness; boiling can remove it."
+    },
+    {
+      "number": 22,
+      "section": "Objective",
+      "prompt": "An example of inorganic fertilizer is",
+      "options": {
+        "A": "compost.",
+        "B": "farmyard manure.",
+        "C": "urea.",
+        "D": "green manure."
+      },
+      "answer": "C",
+      "solution": "Urea is a manufactured inorganic nitrogen fertilizer."
+    },
+    {
+      "number": 23,
+      "section": "Objective",
+      "prompt": "Two resistors each 5 Ω are connected in parallel. Determine their effective resistance.",
+      "options": {
+        "A": "6.4 Ω",
+        "B": "2.5 Ω",
+        "C": "10.0 Ω",
+        "D": "25.0 Ω"
+      },
+      "answer": "B",
+      "solution": "For equal 5 Ω resistors in parallel, 1/R = 1/5 + 1/5, so R = 2.5 Ω."
+    },
+    {
+      "number": 24,
+      "section": "Objective",
+      "prompt": "A person who suffers from myopia",
+      "options": {
+        "A": "wears a converging lens for correction.",
+        "B": "cannot see at all.",
+        "C": "can see clearly from far.",
+        "D": "can see clearly objects closer."
+      },
+      "answer": "D",
+      "solution": "Myopia affects distant vision; a person with myopia can generally see nearby objects more clearly."
+    },
+    {
+      "number": 25,
+      "section": "Objective",
+      "prompt": "An example of a wind instrument is",
+      "options": {
+        "A": "xylophone.",
+        "B": "flute.",
+        "C": "guitar.",
+        "D": "violin."
+      },
+      "answer": "B",
+      "solution": "A flute produces sound by vibrating an air column."
+    },
+    {
+      "number": 26,
+      "section": "Objective",
+      "prompt": "Which of the following statements about compounds are correct I. They are products of chemical combination. II. Their constituents are present in fixed ratio by mass III. Their constituents keep their individual properties",
+      "options": {
+        "A": "I and II only",
+        "B": "I, II and III",
+        "C": "II and III only",
+        "D": "I and III only"
+      },
+      "answer": "A",
+      "solution": "Compounds form by chemical combination and have fixed mass ratios; their elements do not retain their original properties."
+    },
+    {
+      "number": 27,
+      "section": "Objective",
+      "prompt": "The equivalent of 161 K in degree celcius is",
+      "options": {
+        "A": "-112 °C",
+        "B": "161 °C",
+        "C": "112 °C",
+        "D": "-161 °C"
+      },
+      "answer": "A",
+      "solution": "161 K − 273 = −112 °C."
+    },
+    {
+      "number": 28,
+      "section": "Objective",
+      "prompt": "Which of the following processes uses solar energy? I. Drying materials, II. Generation of electricity, III. Heating of food substances.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and II only",
+        "C": "I and III only",
+        "D": "II and III only"
+      },
+      "answer": "A",
+      "solution": "Sunlight dries materials, can generate electricity and can heat food; all three use solar energy."
+    },
+    {
+      "number": 29,
+      "section": "Objective",
+      "prompt": "Turgidity in plants is the result of",
+      "options": {
+        "A": "water entering the cells.",
+        "B": "diffusion of materials into the cells.",
+        "C": "the withdrawal of cytoplasm from the cell wall.",
+        "D": "water leaving the cells."
+      },
+      "answer": "A",
+      "solution": "Water enters plant cells by osmosis, making them turgid."
+    },
+    {
+      "number": 30,
+      "section": "Objective",
+      "prompt": "Which of the following non-metals conduct electricity?",
+      "options": {
+        "A": "Graphite",
+        "B": "Vanadium",
+        "C": "Silicon",
+        "D": "Diamond"
+      },
+      "answer": "A",
+      "solution": "Graphite conducts electricity because it has delocalized electrons."
+    },
+    {
+      "number": 31,
+      "section": "Objective",
+      "prompt": "The main function of ileum in mammals is",
+      "options": {
+        "A": "digestion and assimilation.",
+        "B": "ingestion and digestion.",
+        "C": "digestion and absorption.",
+        "D": "assimilation and absorption."
+      },
+      "answer": "C",
+      "solution": "The ileum completes digestion and absorbs soluble nutrients."
+    },
+    {
+      "number": 32,
+      "section": "Objective",
+      "prompt": "Living organisms which help to modify the physical and chemical composition of the soil are I. earthworms. II. lichens. III. bacteria.",
+      "options": {
+        "A": "I and III only",
+        "B": "I, II and III",
+        "C": "II and III only",
+        "D": "I and II only"
+      },
+      "answer": "B",
+      "solution": "Earthworms, lichens and bacteria all help change soil structure or composition."
+    },
+    {
+      "number": 33,
+      "section": "Objective",
+      "prompt": "The IUPAC name of the compound whose structural formula is illustrated below is **Diagram will be provided**",
+      "options": {
+        "A": "2-chloro-3-methylbut-2-ene.",
+        "B": "2-methyl-2-chlorobut-2-ene.",
+        "C": "2-chloro-3-methyl-2-butane.",
+        "D": "2-methyl-2-chloro-2-butyne."
+      },
+      "solution": "The structural formula is missing from the supplied text, so the compound cannot be named reliably from this question alone."
+    },
+    {
+      "number": 34,
+      "section": "Objective",
+      "prompt": "Organic compounds are mostly",
+      "options": {
+        "A": "soluble in water.",
+        "B": "ionic.",
+        "C": "covalent.",
+        "D": "not inflammable."
+      },
+      "answer": "C",
+      "solution": "Most organic compounds are covalent molecular compounds."
+    },
+    {
+      "number": 35,
+      "section": "Objective",
+      "prompt": "Which of the following compounds of the electromagnetic spectrum has the highest frequency?",
+      "options": {
+        "A": "Ultraviolet radiations",
+        "B": "Gamma rays",
+        "C": "Microwave",
+        "D": "Infra-red radiations"
+      },
+      "answer": "B",
+      "solution": "Gamma rays have the highest frequency in the electromagnetic spectrum."
+    },
+    {
+      "number": 36,
+      "section": "Objective",
+      "prompt": "In mammals, the organ which deaminates excess amino acid to form urea is the",
+      "options": {
+        "A": "pancreas",
+        "B": "liver",
+        "C": "spleen",
+        "D": "kidney"
+      },
+      "answer": "B",
+      "solution": "The liver deaminates excess amino acids and forms urea."
+    },
+    {
+      "number": 37,
+      "section": "Objective",
+      "prompt": "Maintenance ration provides farm animals with nutrients required for",
+      "options": {
+        "A": "egg production.",
+        "B": "vital body processes.",
+        "C": "growth and development.",
+        "D": "development and maturity."
+      },
+      "answer": "B",
+      "solution": "Maintenance ration supplies nutrients for basic body functions, not growth or production."
+    },
+    {
+      "number": 38,
+      "section": "Objective",
+      "prompt": "Which of the following compounds is a hydrocarbon?",
+      "options": {
+        "A": "C ₆ H ₁₂ O ₆",
+        "B": "CH ₃ COCH ₃",
+        "C": "CH ₃ CH ₂ OH",
+        "D": "C ₅ H ₈"
+      },
+      "answer": "D",
+      "solution": "C₅H₈ contains only carbon and hydrogen, so it is a hydrocarbon."
+    },
+    {
+      "number": 39,
+      "section": "Objective",
+      "prompt": "A characteristics feature of metamorphic and sedimentary rocks is that they are",
+      "options": {
+        "A": "crystalline in structure.",
+        "B": "non-crystalline in structure.",
+        "C": "glassy in appearance.",
+        "D": "metallic in appearance."
+      },
+      "answer": "A",
+      "solution": "The keyed choice is crystalline structure, a feature shared by many metamorphic and sedimentary rocks."
+    },
+    {
+      "number": 40,
+      "section": "Objective",
+      "prompt": "An example of naturally occurring weak acid is",
+      "options": {
+        "A": "ammonia.",
+        "B": "citric acid.",
+        "C": "hydrochloric acid.",
+        "D": "nitric acid."
+      },
+      "answer": "B",
+      "solution": "Citric acid occurs naturally in citrus fruits and is a weak acid."
+    },
+    {
+      "number": 41,
+      "section": "Objective",
+      "prompt": "The number of electrons present in the outermost shell of an element with atomic number 20 is",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "8",
+        "D": "10"
+      },
+      "answer": "A",
+      "solution": "Atomic number 20 is calcium, with electron arrangement 2,8,8,2; it has two outer electrons."
+    },
+    {
+      "number": 42,
+      "section": "Objective",
+      "prompt": "The neutrons and protons in the nucleus of an atom are collectively called",
+      "options": {
+        "A": "atomic number.",
+        "B": "nucleons.",
+        "C": "neutrons.",
+        "D": "mass number."
+      },
+      "answer": "B",
+      "solution": "Protons and neutrons together are called nucleons."
+    },
+    {
+      "number": 43,
+      "section": "Objective",
+      "prompt": "Energy output in a device is equal to work done",
+      "options": {
+        "A": "on the load.",
+        "B": "on the effort.",
+        "C": "by the effort.",
+        "D": "by the load."
+      },
+      "answer": "A",
+      "solution": "Useful output work is the work done on the load."
+    },
+    {
+      "number": 44,
+      "section": "Objective",
+      "prompt": "The shape of the lens of the human eye is varied by the action of the",
+      "options": {
+        "A": "suspensory ligament.",
+        "B": "iris.",
+        "C": "pupil.",
+        "D": "ciliary muscle."
+      },
+      "answer": "D",
+      "solution": "Ciliary muscles change lens curvature for focusing."
+    },
+    {
+      "number": 45,
+      "section": "Objective",
+      "prompt": "Which of the following organelles is the site for protein synthesis?",
+      "options": {
+        "A": "Mitochondrion",
+        "B": "Ribosome",
+        "C": "Nucleus",
+        "D": "Golgi body"
+      },
+      "answer": "B",
+      "solution": "Ribosomes are the sites of protein synthesis."
+    },
+    {
+      "number": 46,
+      "section": "Objective",
+      "prompt": "Fehling's solution is used in the laboratory to test for the presence of",
+      "options": {
+        "A": "fatty acids.",
+        "B": "fats.",
+        "C": "starch.",
+        "D": "reducing sugars."
+      },
+      "answer": "D",
+      "solution": "Fehling’s solution detects reducing sugars by forming a brick-red precipitate on heating."
+    },
+    {
+      "number": 47,
+      "section": "Objective",
+      "prompt": "Which of the following quantities have both magnitude and direction? I. Displacement II. Speed III. Momentum",
+      "options": {
+        "A": "I , II and III",
+        "B": "I and II only",
+        "C": "I and III only",
+        "D": "II and III only"
+      },
+      "answer": "C",
+      "solution": "Displacement and momentum are vectors; speed is a scalar, so I and III are correct."
+    },
+    {
+      "number": 48,
+      "section": "Objective",
+      "prompt": "Group of organs which form part of the central nervous system are the",
+      "options": {
+        "A": "brain, the eyes and the ears.",
+        "B": "brain and the spinal cord.",
+        "C": "brain, the ears and the spinal cord.",
+        "D": "eyes and the spinal cord."
+      },
+      "answer": "B",
+      "solution": "The central nervous system consists of the brain and spinal cord."
+    },
+    {
+      "number": 49,
+      "section": "Objective",
+      "prompt": "Proteins are usually made up of",
+      "options": {
+        "A": "carbon, hydrogen and nitrogen.",
+        "B": "oxygen, carbon and sulphur.",
+        "C": "carbon, hydrogen and oxygen.",
+        "D": "sulphur, carbon and nitrogen."
+      },
+      "solution": "The listed composition choices are incomplete for proteins, which usually contain C, H, O and N (sometimes S); A is only the closest listed choice."
+    },
+    {
+      "number": 50,
+      "section": "Objective",
+      "prompt": "Which of the following characteristics are correct about dairy cattle? They have I. large udder, II. long logs, III. wedged body.",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "Dairy cattle characteristically have a large udder and wedge-shaped body; the paper’s “long logs” wording is unclear."
+    }
+  ]
+}
