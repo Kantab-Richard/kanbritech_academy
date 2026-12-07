@@ -1,0 +1,373 @@
+{
+  "title": "WASSCE Economics 2026 - Paper 2 (Theory)",
+  "instructions": "Follow the instructions for each section. Show calculations and working where required.",
+  "sections": {
+    "A": {
+      "title": "Section A - Data Response",
+      "instructions": "Answer one question only from each data-response topic."
+    },
+    "B": {
+      "title": "Section B - Theory",
+      "instructions": "Answer three questions only from this section."
+    }
+  },
+  "contexts": {
+    "excise_duty_figure": {
+      "title": "Excise duty and market equilibrium",
+      "text": "The supplied PDF refers to a before-and-after excise-duty equilibrium diagram, but the diagram itself is missing. Questions 1-7 need the diagram’s prices and quantities for numerical answers."
+    },
+    "total_marginal_utility_table": {
+      "title": "Total and marginal utility table",
+      "text": "Peanuts cost $15 per sachet. Unit 1: TU 30, MU Q; unit 2: TU R, MU 20; unit 3: TU S, MU 18; unit 4: TU 83, MU T; unit 5: TU 83, MU 0; unit 6: TU 78, MU -5."
+    },
+    "xyz_company": {
+      "title": "XYZ Company",
+      "text": "XYZ is a multinational baby-products firm operating in three West African countries. It employs specialist staff and acquired sophisticated equipment in 2020 to diversify into women’s cosmetics."
+    },
+    "economic_plan_scenario": {
+      "title": "Economic planning scenario",
+      "text": "Country P has a five-year plan focused on increasing production and real output. Country Q’s long-term plan targets more equitable income distribution, better healthcare and poverty reduction, but both face obstacles."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "A",
+      "prompt": "Calculate the firm's total revenue before the imposition of excise duty;",
+      "note": "[3 marks]",
+      "topic": "Excise Duty and Market Equilibrium",
+      "context": "excise_duty_figure",
+      "marking_unavailable": "The excise-duty diagram needed to calculate this answer is missing from the supplied PDF."
+    },
+    {
+      "number": 2,
+      "section": "A",
+      "prompt": "Calculate the firm's total revenue after the imposition of excise duty.",
+      "note": "[3 marks]",
+      "topic": "Excise Duty and Market Equilibrium",
+      "context": "excise_duty_figure",
+      "marking_unavailable": "The excise-duty diagram needed to calculate this answer is missing from the supplied PDF."
+    },
+    {
+      "number": 3,
+      "section": "A",
+      "prompt": "What is the percentage increase or decrease in the firm's total revenue after the imposition of the excise duty?",
+      "note": "[2 marks]",
+      "topic": "Excise Duty and Market Equilibrium",
+      "context": "excise_duty_figure",
+      "marking_unavailable": "The excise-duty diagram needed to calculate this answer is missing from the supplied PDF."
+    },
+    {
+      "number": 4,
+      "section": "A",
+      "prompt": "If the excise duty imposed on the good is 20.00 dollars, how much of the excise duty is borne by the producer;",
+      "note": "[3 marks]",
+      "topic": "Excise Duty and Market Equilibrium",
+      "context": "excise_duty_figure",
+      "marking_unavailable": "The excise-duty diagram needed to calculate this answer is missing from the supplied PDF."
+    },
+    {
+      "number": 5,
+      "section": "A",
+      "prompt": "If the excise duty imposed on the good is 20.00 dollars, how much of the excise duty is borne by the buyer?",
+      "note": "[3 marks]",
+      "topic": "Excise Duty and Market Equilibrium",
+      "context": "excise_duty_figure",
+      "marking_unavailable": "The excise-duty diagram needed to calculate this answer is missing from the supplied PDF."
+    },
+    {
+      "number": 6,
+      "section": "A",
+      "prompt": "Calculate the percentage of the excise duty that is borne by the producer;",
+      "note": "[3 marks]",
+      "topic": "Excise Duty and Market Equilibrium",
+      "context": "excise_duty_figure",
+      "marking_unavailable": "The excise-duty diagram needed to calculate this answer is missing from the supplied PDF."
+    },
+    {
+      "number": 7,
+      "section": "A",
+      "prompt": "Calculate the percentage of the excise duty that is borne by the buyer. TOTAL AND MARGINAL UTILITY -- INSTRUCTIONS Answer one question only from this section. Table 1 below shows the total and marginal utilities a consumer receives as her consumption of peanut increases. The peanut is sold for 15 dollars per sachet. Study the table and answer the questions that follow. Unit of Sachet of Peanut | Total Utility (TU) | Marginal Utility (MU) 1 | 30 | Q 2 | R | 20 3 | S | 18 4 | 83 | T 5 | 83 | 0 6 | 78 | -5",
+      "note": "[3 marks]",
+      "topic": "Excise Duty and Market Equilibrium",
+      "context": "excise_duty_figure",
+      "marking_unavailable": "The excise-duty diagram needed to calculate this answer is missing from the supplied PDF."
+    },
+    {
+      "number": 8,
+      "section": "A",
+      "prompt": "Calculate the values represented by Q, R, S and T.",
+      "note": "[8 marks]",
+      "topic": "Total and Marginal Utility",
+      "answer": "Using MU = change in TU: Q = 30 - 0 = 30; R = 30 + 20 = 50; S = 50 + 18 = 68; T = 83 - 68 = 15.",
+      "context": "total_marginal_utility_table"
+    },
+    {
+      "number": 9,
+      "section": "A",
+      "prompt": "From the complete table, identify any two relationships that exist between total utility and marginal utility.",
+      "note": "[2 marks]",
+      "topic": "Total and Marginal Utility",
+      "answer": "Marginal utility is the change in total utility from one more unit. While MU is positive, TU rises; when MU is zero, TU is at its maximum; when MU is negative, TU falls.",
+      "context": "total_marginal_utility_table"
+    },
+    {
+      "number": 10,
+      "section": "A",
+      "prompt": "At what range of consumption is total utility increasing at a decreasing rate?",
+      "note": "[2 marks]",
+      "topic": "Total and Marginal Utility",
+      "answer": "Total utility increases at a decreasing rate from the 1st through the 4th sachet because marginal utility is positive but falls from 30 to 20, then 18 and 15.",
+      "context": "total_marginal_utility_table"
+    },
+    {
+      "number": 11,
+      "section": "A",
+      "prompt": "If the consumer were to be rational, at what unit(s) will she be at equilibrium? Give a reason for your answer;",
+      "note": "[4 marks]",
+      "topic": "Total and Marginal Utility",
+      "answer": "At the 4th sachet, MU is 15, equal to the price of 15 dollars. The consumer is at equilibrium where marginal utility equals price (in money terms).",
+      "context": "total_marginal_utility_table"
+    },
+    {
+      "number": 12,
+      "section": "A",
+      "prompt": "If the consumer were to be rational, state one factor that can cause the consumer to increase consumption beyond the equilibrium level(s).",
+      "note": "[2 marks]",
+      "topic": "Total and Marginal Utility",
+      "answer": "A fall in the sachet price, an increase in income, or a rise in the consumer’s preference for peanuts could encourage consumption beyond the previous equilibrium.",
+      "context": "total_marginal_utility_table"
+    },
+    {
+      "number": 13,
+      "section": "A",
+      "prompt": "Explain the effect of the consumption of the 6th sachet on the consumer.",
+      "note": "[2 marks]",
+      "topic": "Total and Marginal Utility",
+      "answer": "The sixth sachet has marginal utility -5, so it reduces total utility from 83 to 78 and makes the consumer worse off.",
+      "context": "total_marginal_utility_table"
+    },
+    {
+      "number": 14,
+      "section": "B",
+      "prompt": "Differentiate between a free market and a regulated market.",
+      "note": "[4 marks]",
+      "topic": "Market Regulation",
+      "answer": "A free market lets demand and supply mainly determine prices and output. In a regulated market, government rules or price controls influence those outcomes."
+    },
+    {
+      "number": 15,
+      "section": "B",
+      "prompt": "If labour is a major input in the production of hand sanitizer, what will be the effect of a minimum wage increase on the quantity of labour employed;",
+      "note": "[3 marks]",
+      "topic": "Labour Market",
+      "answer": "If the minimum wage rises above the equilibrium wage, labour becomes more costly to firms; the quantity of labour demanded and employment are likely to fall."
+    },
+    {
+      "number": 16,
+      "section": "B",
+      "prompt": "If labour is a major input in the production of hand sanitizer, what will be the effect of a minimum wage increase on the supply of the hand sanitizer;",
+      "note": "[3 marks]",
+      "topic": "Labour Market",
+      "answer": "Higher wage costs raise production costs, reducing the quantity of sanitizer firms are willing to supply at each price; supply shifts left."
+    },
+    {
+      "number": 17,
+      "section": "B",
+      "prompt": "If labour is a major input in the production of hand sanitizer, what will be the effect of a minimum wage increase on the price of the hand sanitizer;",
+      "note": "[3 marks]",
+      "topic": "Labour Market",
+      "answer": "With higher unit costs and lower supply, the market price of hand sanitizer is likely to rise, other things equal."
+    },
+    {
+      "number": 18,
+      "section": "B",
+      "prompt": "If labour is a major input in the production of hand sanitizer, what will be the effect of a minimum wage increase on the price of its substitute in the long-run?",
+      "note": "[3 marks]",
+      "topic": "Labour Market",
+      "answer": "If sanitizer becomes more expensive, demand for its substitute rises. With substitute supply unchanged, its market price tends to rise in the long run."
+    },
+    {
+      "number": 19,
+      "section": "B",
+      "prompt": "State any two effects of maximum price regulation. SCALE OF PRODUCTION - XYZ COMPANY -- INSTRUCTIONS Answer three questions only from this section. XYZ company is a multinational firm that sells baby products and has its presence in three West African countries. It employs high-skilled specialists in different departments of the firm. In 2020, it acquired highly sophisticated equipment to diversify into production of women's cosmetics. Using the information above,",
+      "note": "[4 marks]",
+      "topic": "Market Regulation",
+      "answer": "A maximum price below equilibrium can make the good more affordable to consumers, but it can also create shortages and black-market trading."
+    },
+    {
+      "number": 20,
+      "section": "B",
+      "prompt": "Identify the scale of production XYZ company is operating;",
+      "note": "[2 marks]",
+      "topic": "Scale of Production",
+      "answer": "XYZ operates on a large scale (and as a multinational enterprise), because it operates across several countries and uses specialist staff and sophisticated equipment.",
+      "context": "xyz_company"
+    },
+    {
+      "number": 21,
+      "section": "B",
+      "prompt": "Identify two reasons for classifying the scale of production XYZ company is operating.",
+      "note": "[2 marks]",
+      "topic": "Scale of Production",
+      "answer": "Two indicators are its operations in three West African countries and its investment in specialized workers and advanced equipment; product diversification is further evidence of scale.",
+      "context": "xyz_company"
+    },
+    {
+      "number": 22,
+      "section": "B",
+      "prompt": "Explain any four benefits that XYZ company may enjoy because of its scale of production. DIVISION AND SPECIALIZATION OF LABOUR -- INSTRUCTIONS Answer three questions only from this section.",
+      "note": "[12 marks]",
+      "topic": "Scale of Production",
+      "answer": "Four benefits are technical economies from specialized machinery, managerial economies from specialist staff, purchasing and marketing economies from large volumes, and financial economies from better access to finance.",
+      "context": "xyz_company"
+    },
+    {
+      "number": 23,
+      "section": "B",
+      "prompt": "Differentiate between division of labour and specialization of labour. REVENUE AND MARKET STRUCTURES -- INSTRUCTIONS Answer three questions only from this section.",
+      "note": "[4 marks]",
+      "topic": "Division and Specialization of Labour",
+      "answer": "Division of labour breaks a production process into separate tasks shared among workers. Specialization means a worker or firm concentrates on a particular task, skill or product."
+    },
+    {
+      "number": 24,
+      "section": "B",
+      "prompt": "Distinguish between the revenue of a firm and government revenue.",
+      "note": "[4 marks]",
+      "topic": "Revenue and Market Structures",
+      "answer": "A firm’s revenue is income from selling its output (for example, price x quantity). Government revenue is public income from taxes and non-tax sources such as fees, royalties and state-enterprise profits."
+    },
+    {
+      "number": 25,
+      "section": "B",
+      "prompt": "With the aid of formula, show the relationship between average revenue and price in a perfect market.",
+      "note": "[4 marks]",
+      "topic": "Revenue and Market Structures",
+      "answer": "Average revenue (AR) = total revenue (TR) / quantity sold (Q). In perfect competition, each unit sells at the market price P, so TR = P x Q and AR = (P x Q)/Q = P."
+    },
+    {
+      "number": 26,
+      "section": "B",
+      "prompt": "Explain the reason the marginal revenue of a monopolist is usually lower than its price.",
+      "note": "[4 marks]",
+      "topic": "Revenue and Market Structures",
+      "answer": "A monopolist faces a downward-sloping demand curve. To sell an additional unit it usually lowers the price, including on earlier units, so the extra revenue (MR) is below the price of that unit."
+    },
+    {
+      "number": 27,
+      "section": "B",
+      "prompt": "Outline any four sources of governments' non-tax revenue. NATIONAL INCOME -- INSTRUCTIONS Answer three questions only from this section.",
+      "note": "[8 marks]",
+      "topic": "Revenue and Market Structures",
+      "answer": "Four non-tax sources are fees and licence charges, fines and penalties, royalties or rents from public assets, and profits or dividends from state-owned enterprises."
+    },
+    {
+      "number": 28,
+      "section": "B",
+      "prompt": "Define national income.",
+      "note": "[2 marks]",
+      "topic": "National Income",
+      "answer": "National income is the total income earned by a country’s factors of production from producing goods and services during a specified period, usually one year."
+    },
+    {
+      "number": 29,
+      "section": "B",
+      "prompt": "With an example, explain the national income concept: value added;",
+      "note": "[3 marks]",
+      "topic": "National Income",
+      "answer": "Value added is a producer’s output value minus the value of intermediate inputs bought from others. For example, if a baker sells bread for 100 and used flour worth 60, the baker adds 40 of value."
+    },
+    {
+      "number": 30,
+      "section": "B",
+      "prompt": "With an example, explain the national income concept: transfer payment;",
+      "note": "[3 marks]",
+      "topic": "National Income",
+      "answer": "A transfer payment is money paid without receiving a current good or productive service in return, such as a pension or unemployment benefit. It is excluded from national income as current production."
+    },
+    {
+      "number": 31,
+      "section": "B",
+      "prompt": "With an example, explain the national income concept: per capita income.",
+      "note": "[3 marks]",
+      "topic": "National Income",
+      "answer": "Per capita income = national income / population. If national income is 100 billion and population is 10 million, per capita income is 10,000 per person."
+    },
+    {
+      "number": 32,
+      "section": "B",
+      "prompt": "Explain how Net National Product at factor cost (NNPfc) is obtained from Gross Domestic Product at market prices (GDPmp) BARTER TRADE AND DEMAND FOR MONEY -- INSTRUCTIONS Answer three questions only from this section.",
+      "note": "[9 marks]",
+      "topic": "National Income",
+      "answer": "Start with GDP at market prices. Add net factor income from abroad to obtain GNP at market prices; subtract depreciation to get NNP at market prices; subtract indirect taxes and add subsidies to obtain NNP at factor cost. Formula: NNPfc = GDPmp + NFIA - depreciation - indirect taxes + subsidies."
+    },
+    {
+      "number": 33,
+      "section": "B",
+      "prompt": "Define barter trade.",
+      "note": "[2 marks]",
+      "topic": "Barter Trade and Demand for Money",
+      "answer": "Barter is the direct exchange of goods or services for other goods or services without using money."
+    },
+    {
+      "number": 34,
+      "section": "B",
+      "prompt": "Explain any three problems associated with barter trade.",
+      "note": "[9 marks]",
+      "topic": "Barter Trade and Demand for Money",
+      "answer": "Barter requires a double coincidence of wants, making it hard to find trading partners; many goods are indivisible; there is no common unit to compare values; and goods can be difficult to store as wealth."
+    },
+    {
+      "number": 35,
+      "section": "B",
+      "prompt": "Describe how the following factor will affect the transactions demand for money: the individual's level of income;",
+      "note": "[3 marks]",
+      "topic": "Barter Trade and Demand for Money",
+      "answer": "Higher income usually increases transactions demand for money because a person makes more purchases and pays more bills."
+    },
+    {
+      "number": 36,
+      "section": "B",
+      "prompt": "Describe how the following factor will affect the transactions demand for money: the interval between pay days;",
+      "note": "[3 marks]",
+      "topic": "Barter Trade and Demand for Money",
+      "answer": "A longer interval between paydays means a person must hold more money to cover spending until the next payday; a shorter interval reduces the amount needed."
+    },
+    {
+      "number": 37,
+      "section": "B",
+      "prompt": "Describe how the following factor will affect the transactions demand for money: the general level of prices. ECONOMIC PLANNING, GROWTH AND DEVELOPMENT -- INSTRUCTIONS Answer three questions only from this section. In Country P, the government introduced a five-year economic plan focusing on increasing production and real output. In contrast, Country Q's government is focusing on equitable income distribution, improving health care and reducing poverty as part of its long-term economic plan. Despite both countries' efforts, numerous challenges arose that hindered them from achieving these economic goals. In the light of the above statement, answer the following questions.",
+      "note": "[3 marks]",
+      "topic": "Barter Trade and Demand for Money",
+      "answer": "A higher general price level means more money is needed to buy the same quantity of goods and services, so nominal transactions demand rises."
+    },
+    {
+      "number": 38,
+      "section": "B",
+      "prompt": "Define an economic plan.",
+      "note": "[2 marks]",
+      "topic": "Economic Planning, Growth and Development",
+      "answer": "An economic plan is a coordinated set of targets, policies and resource allocations prepared by government for achieving specified economic goals over a period.",
+      "context": "economic_plan_scenario"
+    },
+    {
+      "number": 39,
+      "section": "B",
+      "prompt": "State three ways through which Country P can achieve its economic goal.",
+      "note": "[6 marks]",
+      "topic": "Economic Planning, Growth and Development",
+      "answer": "Country P can raise real output by increasing investment in productive capital, improving workers’ skills and technology, and expanding infrastructure and productive industries.",
+      "context": "economic_plan_scenario"
+    },
+    {
+      "number": 40,
+      "section": "B",
+      "prompt": "Explain any four factors that can hinder Country Q from achieving its main economic goal.",
+      "note": "[12 marks]",
+      "topic": "Economic Planning, Growth and Development",
+      "answer": "Four obstacles include corruption that diverts public funds, unemployment and low productivity that limit incomes, inadequate funding and health infrastructure, and unequal access to education, healthcare and jobs. These reduce service quality and make poverty reduction and fairer income distribution harder.",
+      "context": "economic_plan_scenario"
+    }
+  ]
+}

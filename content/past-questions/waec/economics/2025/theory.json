@@ -1,0 +1,321 @@
+{
+  "title": "WASSCE Economics 2025 - Paper 2 (Theory)",
+  "instructions": "Use the data supplied with each question. Show working for calculations and label diagrams clearly.",
+  "sections": {
+    "A": {
+      "title": "Section A",
+      "instructions": "Questions 1-11 cover tax revenue and population data."
+    },
+    "B": {
+      "title": "Section B",
+      "instructions": "Answer the required questions and show calculations or diagrams where requested."
+    }
+  },
+  "contexts": {
+    "tax_revenue_chart": {
+      "title": "Tax revenue chart data",
+      "text": "The chart covers 2010-2015 and reports tax revenue in USD millions. Readings: 2010 indirect 60, direct 40; 2011 indirect 70, direct 40; 2012 indirect 60, direct 20; 2013 indirect 50, direct 40; 2014 indirect 70, direct 50; 2015 indirect 60, direct 30."
+    },
+    "population_table": {
+      "title": "Population distribution",
+      "text": "Total population: 40 million. Birth rate: 0.8%. Age distribution: ages 0-10, 5%; 11-18, 4%; 19-45, 25%; 46-60, 20%; 61-70, 25%; 71 and above, 21%."
+    },
+    "output_labor_diagram": {
+      "title": "Output and labour diagram",
+      "text": "The question describes a graph of total output against labour input; the diagram image was not included in the supplied PDF."
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "section": "A",
+      "prompt": "Calculate the total direct tax.",
+      "note": "[4 marks]",
+      "topic": "Tax Revenue",
+      "answer": "Total direct tax = 40 + 40 + 20 + 40 + 50 + 30 = USD 220 million.",
+      "context": "tax_revenue_chart"
+    },
+    {
+      "number": 2,
+      "section": "A",
+      "prompt": "Calculate the total indirect tax.",
+      "note": "[4 marks]",
+      "topic": "Tax Revenue",
+      "answer": "Total indirect tax = 60 + 70 + 60 + 50 + 70 + 60 = USD 370 million.",
+      "context": "tax_revenue_chart"
+    },
+    {
+      "number": 3,
+      "section": "A",
+      "prompt": "Which year recorded the highest amount of direct tax? Explain your answer.",
+      "note": "[2 marks]",
+      "topic": "Tax Revenue",
+      "answer": "2014 recorded the highest direct tax, USD 50 million, from the chart.",
+      "context": "tax_revenue_chart"
+    },
+    {
+      "number": 4,
+      "section": "A",
+      "prompt": "Express the total amount of direct tax collected as a percentage of total tax revenue for the entire period.",
+      "note": "[6 marks]",
+      "topic": "Tax Revenue",
+      "answer": "Total tax revenue = 220 + 370 = USD 590 million. Direct-tax share = (220/590) x 100 = 37.29% (about 37.3%).",
+      "context": "tax_revenue_chart"
+    },
+    {
+      "number": 5,
+      "section": "A",
+      "prompt": "Differentiate between a direct tax and an indirect tax.",
+      "note": "[4 marks]",
+      "topic": "Tax Revenue",
+      "answer": "Direct tax is paid directly by the person or business on whom it is imposed and generally cannot be shifted. Indirect tax is imposed on spending or goods and can be passed to consumers through higher prices.",
+      "context": "tax_revenue_chart"
+    },
+    {
+      "number": 6,
+      "section": "A",
+      "prompt": "Calculate the total number of youthful population;",
+      "note": "[4 marks]",
+      "topic": "Population",
+      "answer": "Youthful population = ages 0-18 = 5% + 4% = 9% of 40 million = 3.6 million people.",
+      "context": "population_table"
+    },
+    {
+      "number": 7,
+      "section": "A",
+      "prompt": "Calculate the total number of working population;",
+      "note": "[4 marks]",
+      "topic": "Population",
+      "answer": "Working population = ages 19-60 = 25% + 20% = 45% of 40 million = 18 million people.",
+      "context": "population_table"
+    },
+    {
+      "number": 8,
+      "section": "A",
+      "prompt": "Calculate the total number of aged population;",
+      "note": "[4 marks]",
+      "topic": "Population",
+      "answer": "Aged population = ages 61 and above = 25% + 21% = 46% of 40 million = 18.4 million people.",
+      "context": "population_table"
+    },
+    {
+      "number": 9,
+      "section": "A",
+      "prompt": "Calculate the total number of births.",
+      "note": "[3 marks]",
+      "topic": "Population",
+      "answer": "Births = 0.8% x 40,000,000 = 320,000 births.",
+      "context": "population_table"
+    },
+    {
+      "number": 10,
+      "section": "A",
+      "prompt": "If 60 % of the working population decides to emigrate, what will be the number of the working population left in the country?",
+      "note": "[3 marks]",
+      "topic": "Population",
+      "answer": "If 60% leave, 40% remain: 0.40 x 18,000,000 = 7,200,000 people.",
+      "context": "population_table"
+    },
+    {
+      "number": 11,
+      "section": "A",
+      "prompt": "If the total number of births in 2021 is 500,000, calculate the new birth rate in the country.",
+      "note": "[2 marks]",
+      "topic": "Population",
+      "answer": "Birth rate = (500,000/40,000,000) x 100 = 1.25%, equivalent to 12.5 births per 1,000 people.",
+      "context": "population_table"
+    },
+    {
+      "number": 12,
+      "section": "B",
+      "prompt": "Define production possibility curve.",
+      "note": "[3 marks]",
+      "topic": "Production Possibility Curve",
+      "answer": "A production possibility curve shows the maximum attainable combinations of two goods that can be produced with given resources and technology when resources are fully and efficiently used."
+    },
+    {
+      "number": 13,
+      "section": "B",
+      "prompt": "Using the graph sheet, draw a production possibility curve and indicate one point each where resources are: fully utilised (point M);",
+      "note": "[4 marks]",
+      "topic": "Production Possibility Curve",
+      "answer": "Place M on the production possibility frontier; points on the frontier show full and efficient use of available resources."
+    },
+    {
+      "number": 14,
+      "section": "B",
+      "prompt": "Using the graph sheet, draw a production possibility curve and indicate one point each where resources are: underutilized (point Q);",
+      "note": "[3 marks]",
+      "topic": "Production Possibility Curve",
+      "answer": "Place Q inside the frontier; an interior point represents underused or unemployed resources."
+    },
+    {
+      "number": 15,
+      "section": "B",
+      "prompt": "Using the graph sheet, draw a production possibility curve and indicate one point each where resources are: unattainable (point T).",
+      "note": "[3 marks]",
+      "topic": "Production Possibility Curve",
+      "answer": "Place T outside the frontier; with current resources and technology, an outside point is unattainable."
+    },
+    {
+      "number": 16,
+      "section": "B",
+      "prompt": "Using the diagram in 3(b), draw a curve to show an increase in the production of both goods.",
+      "note": "[2 marks]",
+      "topic": "Production Possibility Curve",
+      "answer": "Draw a second production possibility frontier shifted outward from the origin. The outward shift shows increased productive capacity for both goods."
+    },
+    {
+      "number": 17,
+      "section": "B",
+      "prompt": "Explain why the production possibility curve has a negative slope.",
+      "note": "[5 marks]",
+      "topic": "Production Possibility Curve",
+      "answer": "The curve slopes down because resources are scarce. Producing more of one good requires transferring resources from the other, so output of that good must fall; this is opportunity cost."
+    },
+    {
+      "number": 18,
+      "section": "B",
+      "prompt": "Define wholesalers;",
+      "note": "[2 marks]",
+      "topic": "Distribution",
+      "answer": "A wholesaler buys goods in large quantities from producers and resells them, usually in smaller lots, to retailers."
+    },
+    {
+      "number": 19,
+      "section": "B",
+      "prompt": "Define retailers.",
+      "note": "[2 marks]",
+      "topic": "Distribution",
+      "answer": "A retailer buys goods from wholesalers or producers and sells them in small quantities to final consumers."
+    },
+    {
+      "number": 20,
+      "section": "B",
+      "prompt": "Explain four problems associated with the distribution of goods in your country.",
+      "note": "[12 marks]",
+      "topic": "Distribution",
+      "answer": "Four problems include poor roads and high transport costs, inadequate warehouses or cold storage, insufficient capital for traders, and long chains of middlemen that raise prices and delay delivery."
+    },
+    {
+      "number": 21,
+      "section": "B",
+      "prompt": "Suggest solutions to any two of the problems identified in 4(b).",
+      "note": "[4 marks]",
+      "topic": "Distribution",
+      "answer": "Improve roads and transport links to reduce delivery time and cost. Provide affordable credit and storage facilities so traders can move and preserve goods efficiently."
+    },
+    {
+      "number": 22,
+      "section": "B",
+      "prompt": "Explain the effect on the demand curve for good X when the price of a complementary good Y increases.",
+      "note": "[4 marks]",
+      "topic": "Demand Shifts",
+      "answer": "When the price of complementary good Y rises, consumers buy less of Y and therefore need less of X; demand for X falls and its curve shifts left."
+    },
+    {
+      "number": 23,
+      "section": "B",
+      "prompt": "Explain the effect on the demand curve for good X when tastes of consumers are in favour of good X;",
+      "note": "[4 marks]",
+      "topic": "Demand Shifts",
+      "answer": "Favourable tastes make consumers more willing to buy X at every price; demand rises and the curve shifts right."
+    },
+    {
+      "number": 24,
+      "section": "B",
+      "prompt": "Explain the effect on the demand curve for good X when incomes fall and good X is an inferior good;",
+      "note": "[4 marks]",
+      "topic": "Demand Shifts",
+      "answer": "For an inferior good, a fall in income increases demand as consumers switch toward the cheaper good; the demand curve shifts right."
+    },
+    {
+      "number": 25,
+      "section": "B",
+      "prompt": "Explain the effect on the demand curve for good X when consumers anticipate that the price of good X will fall in the near future;",
+      "note": "[4 marks]",
+      "topic": "Demand Shifts",
+      "answer": "If consumers expect X to be cheaper soon, they postpone current purchases; current demand falls and the curve shifts left."
+    },
+    {
+      "number": 26,
+      "section": "B",
+      "prompt": "Explain the effect on the demand curve for good X when the price of a substitute good P increases.",
+      "note": "[4 marks]",
+      "topic": "Demand Shifts",
+      "answer": "When substitute P becomes more expensive, consumers switch to X; demand for X rises and the curve shifts right."
+    },
+    {
+      "number": 27,
+      "section": "B",
+      "prompt": "Define price elasticity of supply.",
+      "note": "[2 marks]",
+      "topic": "Supply Elasticity",
+      "answer": "Price elasticity of supply measures how responsive quantity supplied is to a change in price: PES = percentage change in quantity supplied / percentage change in price."
+    },
+    {
+      "number": 28,
+      "section": "B",
+      "prompt": "With the aid of diagrams, distinguish between elastic supply and inelastic supply.",
+      "note": "[12 marks]",
+      "topic": "Supply Elasticity",
+      "answer": "Elastic supply has PES greater than 1: a given percentage price change causes a larger percentage quantity change, so its curve is relatively flatter. Inelastic supply has PES below 1: quantity changes by a smaller percentage, so its curve is relatively steeper."
+    },
+    {
+      "number": 29,
+      "section": "B",
+      "prompt": "State any three factors that can influence the elasticity of supply of a product.",
+      "note": "[6 marks]",
+      "topic": "Supply Elasticity",
+      "answer": "Factors include time available to adjust production, spare production capacity, mobility and availability of inputs, and whether output can be stored or production expanded quickly."
+    },
+    {
+      "number": 30,
+      "section": "B",
+      "prompt": "Define subsistence farming.",
+      "note": "[2 marks]",
+      "topic": "Agriculture",
+      "answer": "Subsistence farming is small-scale farming mainly intended to provide food for the farmer’s household, with little surplus for sale."
+    },
+    {
+      "number": 31,
+      "section": "B",
+      "prompt": "Outline three roles of agriculture in the socio-economic development of your country.",
+      "note": "[9 marks]",
+      "topic": "Agriculture",
+      "answer": "Agriculture supplies food, provides raw materials to local industries, creates employment and incomes, and earns foreign exchange through exports."
+    },
+    {
+      "number": 32,
+      "section": "B",
+      "prompt": "Explain three problems faced by commercial farmers in your country.",
+      "note": "[9 marks]",
+      "topic": "Agriculture",
+      "answer": "Commercial farmers may face high start-up and input costs, limited access to credit, pests and diseases, unreliable rainfall or climate shocks, and inadequate roads or storage."
+    },
+    {
+      "number": 33,
+      "section": "B",
+      "prompt": "State any two roles of the International Monetary Fund (IMF).",
+      "note": "[4 marks]",
+      "topic": "International Organisations",
+      "answer": "The IMF lends to members facing balance-of-payments difficulties and provides policy advice, surveillance and technical assistance to support monetary and financial stability."
+    },
+    {
+      "number": 34,
+      "section": "B",
+      "prompt": "Explain any four achievements of the Organization of Petroleum Exporting Countries (OPEC).",
+      "note": "[8 marks]",
+      "topic": "International Organisations",
+      "answer": "OPEC has increased members’ influence in oil markets by coordinating petroleum policies, supporting producer control over resources, negotiating collectively with buyers, and seeking more stable oil revenues and supply."
+    },
+    {
+      "number": 35,
+      "section": "B",
+      "prompt": "Identify any four problems confronting the Organization of Petroleum Exporting Countries (OPEC).",
+      "note": "[8 marks]",
+      "topic": "International Organisations",
+      "answer": "OPEC faces differing national interests, members’ reliance on oil revenue, competition from non-member producers, and difficulty enforcing production quotas; these can weaken coordination and destabilize prices."
+    }
+  ]
+}

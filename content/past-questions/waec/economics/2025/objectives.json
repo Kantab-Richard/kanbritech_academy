@@ -1,0 +1,607 @@
+{
+  "title": "WASSCE 2025 Economics - Objectives",
+  "instructions": "Choose one answer, A, B, C or D, for each question.",
+  "source_note": "WASSCE Economics Paper 1, 2025.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Frictional unemployment occurs as a result of",
+      "options": {
+        "A": "change in taste and fashion.",
+        "B": "physical disability.",
+        "C": "economic depression.",
+        "D": "individuals changing jobs."
+      },
+      "answer": "D",
+      "solution": "Frictional unemployment occurs when people leave one job and take time to find another."
+    },
+    {
+      "number": 2,
+      "prompt": "Roads, bridges and electricity provided by the government constitute",
+      "options": {
+        "A": "human capital.",
+        "B": "social capital.",
+        "C": "money capital.",
+        "D": "working capital."
+      },
+      "answer": "B",
+      "solution": "Roads, bridges and electricity are social or economic infrastructure that support production and public activity."
+    },
+    {
+      "number": 3,
+      "prompt": "A country experiencing persistent balance of payments deficit can solve the problem by",
+      "options": {
+        "A": "increasing loans given to foreign countries.",
+        "B": "importing more consumer goods.",
+        "C": "encouraging more production for exports.",
+        "D": "liberalising trade with other countries."
+      },
+      "answer": "C",
+      "solution": "Increasing export production earns foreign exchange and helps reduce a persistent balance-of-payments deficit."
+    },
+    {
+      "number": 4,
+      "prompt": "If the supply of tomatoes increases in the market, ceteris paribus,",
+      "options": {
+        "A": "equilibrium price will fall and equilibrium quantity will increase.",
+        "B": "both equilibrium price and quantity will fall.",
+        "C": "equilibrium price will increase and equilibrium quantity will fall.",
+        "D": "both equilibrium price and quantity will increase."
+      },
+      "answer": "A",
+      "solution": "Greater supply shifts the supply curve right, lowering equilibrium price and raising equilibrium quantity."
+    },
+    {
+      "number": 5,
+      "prompt": "A commercial bank differs from a development bank in that, traditionally, only the former",
+      "options": {
+        "A": "does not sell foreign exchange.",
+        "B": "is usually government owned.",
+        "C": "accepts demand deposits.",
+        "D": "provides medium-term loan."
+      },
+      "answer": "C",
+      "solution": "Commercial banks traditionally accept demand deposits that customers can withdraw on demand."
+    },
+    {
+      "number": 6,
+      "prompt": "The main function of the price mechanism is to",
+      "options": {
+        "A": "optimize the demands of consumers.",
+        "B": "ensure the existence of consumer sovereignty.",
+        "C": "allocate resources among competing ends.",
+        "D": "enable producers maximize profits."
+      },
+      "answer": "C",
+      "solution": "The price mechanism uses prices to allocate scarce resources among competing uses."
+    },
+    {
+      "number": 7,
+      "prompt": "Preference shareholders in a business",
+      "options": {
+        "A": "vote in annual general meetings.",
+        "B": "receive dividends after ordinary shareholders are paid.",
+        "C": "are the real owners of a business.",
+        "D": "receive a fixed percentage of dividends."
+      },
+      "answer": "D",
+      "solution": "Preference shareholders normally receive a fixed dividend rate before ordinary shareholders receive dividends."
+    },
+    {
+      "number": 8,
+      "prompt": "If a tax burden will fall wholly on the seller, then demand for the good must be",
+      "options": {
+        "A": "perfectly elastic.",
+        "B": "fairly elastic.",
+        "C": "perfectly inelastic.",
+        "D": "relatively inelastic."
+      },
+      "answer": "A",
+      "solution": "With perfectly elastic demand, the market price cannot be raised without losing buyers, so the seller bears the tax."
+    },
+    {
+      "number": 9,
+      "prompt": "Rice and bread are in competitive demand. If the price of rice falls, then the",
+      "options": {
+        "A": "demand for bread will remain the same.",
+        "B": "quantity demanded of bread will increase.",
+        "C": "demand curve for bread will shift to the left.",
+        "D": "quantity demanded of bread will decrease."
+      },
+      "answer": "C",
+      "solution": "Rice and bread are substitutes; cheaper rice makes consumers switch away from bread, shifting bread demand left."
+    },
+    {
+      "number": 10,
+      "prompt": "One consequence of rural-urban drift in developing countries is the",
+      "options": {
+        "A": "development of slums in urban areas.",
+        "B": "rapid population growth in developing countries.",
+        "C": "abundance of highly skilled labour in cities.",
+        "D": "concentration of industries in rural areas."
+      },
+      "answer": "A",
+      "solution": "Rapid movement into cities can outpace housing and services, leading to informal settlements and slums."
+    },
+    {
+      "number": 11,
+      "prompt": "An ad valorem tax is a",
+      "options": {
+        "A": "special tax on company profits.",
+        "B": "tax on locally produced goods.",
+        "C": "specific tax on imported goods.",
+        "D": "tax based on the value of the good."
+      },
+      "answer": "D",
+      "solution": "An ad valorem tax is calculated as a percentage of a good’s value."
+    },
+    {
+      "number": 12,
+      "prompt": "The opportunity cost to a nation of training relatively more engineers is the",
+      "options": {
+        "A": "cost of purchasing engineering equipment.",
+        "B": "huge amount spent on training engineering students.",
+        "C": "lower expenses on importing technical equipment.",
+        "D": "number of other professionals that will not be trained."
+      },
+      "answer": "D",
+      "solution": "The opportunity cost is the other professionals whose training is forgone when more resources go to engineers."
+    },
+    {
+      "number": 13,
+      "prompt": "The factor which has the least influence on transactions demand for money is the",
+      "options": {
+        "A": "size of worker's family.",
+        "B": "level of interest rate.",
+        "C": "interval between pay days.",
+        "D": "size of worker's income."
+      },
+      "answer": "B",
+      "solution": "Interest rates have little direct effect on the money people need for routine transactions."
+    },
+    {
+      "number": 14,
+      "prompt": "Which of the following groups would be protected if government fixes price above equilibrium?",
+      "options": {
+        "A": "Consumers",
+        "B": "Hawkers",
+        "C": "Producers",
+        "D": "Wholesalers"
+      },
+      "answer": "C",
+      "solution": "A price fixed above equilibrium is a price floor that supports producers by guaranteeing a higher selling price."
+    },
+    {
+      "number": 15,
+      "prompt": "The item that will be recorded on the capital account of a country's balance of payments account is",
+      "options": {
+        "A": "expenditure by tourists in a country.",
+        "B": "purchase of a presidential jet.",
+        "C": "payment for shipping services.",
+        "D": "repayment of loans to the International Monetary Fund (IMF)."
+      },
+      "answer": "D",
+      "solution": "Loan repayments to the IMF are financial flows recorded in the capital/financial account under the paper’s classification."
+    },
+    {
+      "number": 16,
+      "prompt": "In production, increasing returns to scale means that as",
+      "options": {
+        "A": "inputs used increase, output increases by a larger proportion.",
+        "B": "output falls, profit increases by a larger proportion.",
+        "C": "output increases, profit increases by a larger proportion.",
+        "D": "inputs used increase, output increases by the same proportion."
+      },
+      "answer": "A",
+      "solution": "Increasing returns to scale means output rises by a greater proportion than the increase in all inputs."
+    },
+    {
+      "number": 17,
+      "prompt": "It is economical to locate an industry near consumers when the finished products",
+      "options": {
+        "A": "are delicate and easily perishable.",
+        "B": "are small in size and relatively durable.",
+        "C": "are lighter in weight than the raw materials.",
+        "D": "contain a high percentage of imported chemicals."
+      },
+      "answer": "A",
+      "solution": "Perishable or delicate goods are cheaper to distribute when production is close to consumers."
+    },
+    {
+      "number": 18,
+      "prompt": "Supply is said to be fairly elastic if",
+      "options": {
+        "A": "the percentage increase in quantity supplied equals that of price.",
+        "B": "quantity supplied is the same at all prices.",
+        "C": "the percentage increase in price is greater than that of quantity supplied.",
+        "D": "a small increase in price results in a larger increase in quantity supplied."
+      },
+      "answer": "D",
+      "solution": "Elastic supply has elasticity above one: quantity supplied changes by a greater percentage than price."
+    },
+    {
+      "number": 19,
+      "prompt": "A country's national income statistics is used to measure the",
+      "options": {
+        "A": "rate of population growth.",
+        "B": "value of transfer payments.",
+        "C": "level of rural-urban migration.",
+        "D": "rate of economic growth."
+      },
+      "answer": "D",
+      "solution": "Comparing national income over time is used to assess economic growth."
+    },
+    {
+      "number": 20,
+      "prompt": "In order to increase government tax revenue, goods to be taxed should have",
+      "options": {
+        "A": "infinitely elastic demand.",
+        "B": "elastic demand.",
+        "C": "inelastic demand.",
+        "D": "unit elastic demand."
+      },
+      "answer": "C",
+      "solution": "With inelastic demand, buyers continue purchasing most of the good after a tax, helping government raise revenue."
+    },
+    {
+      "number": 21,
+      "prompt": "Net National Product at factor cost is obtained as",
+      "options": {
+        "A": "Gross National Product at market prices + depreciation - indirect taxes - subsidies.",
+        "B": "Gross National Product at market prices - depreciation + indirect taxes - subsidies.",
+        "C": "Gross National Product at market prices - depreciation - indirect taxes + subsidies.",
+        "D": "Gross National Product at market prices + depreciation + indirect taxes - subsidies."
+      },
+      "answer": "C",
+      "solution": "NNP at factor cost is GNP at market prices minus depreciation and indirect taxes, plus subsidies."
+    },
+    {
+      "number": 22,
+      "prompt": "For a development plan to be useful to a country it should",
+      "options": {
+        "A": "be comprehensive and have funding available.",
+        "B": "attract only foreign investors.",
+        "C": "be ambitious and partial to a sector of the economy.",
+        "D": "attract only domestic investors."
+      },
+      "answer": "A",
+      "solution": "A useful plan must cover the relevant economy and have resources available to carry it out."
+    },
+    {
+      "number": 23,
+      "prompt": "Which of the following is usually true of marginal utility when total utility is rising?",
+      "options": {
+        "A": "It always increases as quantity consumed increases.",
+        "B": "It is positive.",
+        "C": "Its curve has a positive slope.",
+        "D": "It is negative."
+      },
+      "answer": "B",
+      "solution": "Total utility can still rise while marginal utility remains positive, even if marginal utility is falling."
+    },
+    {
+      "number": 24,
+      "prompt": "When all factor inputs in a country increase by 50%, the production possibility curve will",
+      "options": {
+        "A": "shift to the left.",
+        "B": "move inwards.",
+        "C": "shift to the right.",
+        "D": "remain unchanged."
+      },
+      "answer": "C",
+      "solution": "More productive factor inputs expand the economy’s potential output, shifting the production possibility curve outward."
+    },
+    {
+      "number": 25,
+      "prompt": "The African Development Bank performs the following functions except",
+      "options": {
+        "A": "provision of technical assistance to members.",
+        "B": "financing balance of payments problems of countries.",
+        "C": "promotion of industrial development.",
+        "D": "financing projects aimed at socio-economic development."
+      },
+      "answer": "B",
+      "solution": "The African Development Bank finances development projects; balance-of-payments support is principally an IMF function."
+    },
+    {
+      "number": 26,
+      "prompt": "The total value of cash crops exported in a country was USD 500 million. If the value of cocoa exports is represented by a pie chart sector of 60 degrees, the value of cocoa exports is",
+      "options": {
+        "A": "USD 138.88 million.",
+        "B": "USD 3,000.00 million.",
+        "C": "USD 300.00 million.",
+        "D": "USD 83.33 million."
+      },
+      "answer": "D",
+      "solution": "Cocoa’s share is 60/360 of total exports: (60/360) x USD 500 million = USD 83.33 million."
+    },
+    {
+      "number": 27,
+      "prompt": "Other things being equal, the size of a country's population will increase as a result of",
+      "options": {
+        "A": "a higher rate of immigration.",
+        "B": "a reduction in fertility rate.",
+        "C": "an increase in mortality rate.",
+        "D": "a higher rate of emigration."
+      },
+      "answer": "A",
+      "solution": "Immigration adds people to a country’s population, other things being equal."
+    },
+    {
+      "number": 28,
+      "prompt": "Use the described diagram showing output against labour to identify the curve shown.",
+      "options": {
+        "A": "a total product curve.",
+        "B": "a production possibility curve.",
+        "C": "a marginal cost curve.",
+        "D": "an average product curve."
+      },
+      "answer": "A",
+      "solution": "An output-versus-labour graph represents total product: it shows total output produced at each labour input."
+    },
+    {
+      "number": 29,
+      "prompt": "A bank note is said to be a legal tender because it is",
+      "options": {
+        "A": "signed by the minister of finance.",
+        "B": "a measure of value.",
+        "C": "backed by law.",
+        "D": "printed by commercial banks."
+      },
+      "answer": "C",
+      "solution": "Legal tender is money that the law recognizes as valid for settling debts and payments."
+    },
+    {
+      "number": 30,
+      "prompt": "A fall in the demand for rice may occur if there is",
+      "options": {
+        "A": "an increase in income of buyers.",
+        "B": "an anticipated decrease in its price.",
+        "C": "an appreciation in its price.",
+        "D": "a decrease in tax on rice production."
+      },
+      "answer": "B",
+      "solution": "If buyers expect rice to become cheaper soon, some postpone purchases, reducing current demand."
+    },
+    {
+      "number": 31,
+      "prompt": "A country with a declining population has a",
+      "options": {
+        "A": "low dependency ratio.",
+        "B": "high savings rate.",
+        "C": "large proportion of young people.",
+        "D": "large proportion of aged persons."
+      },
+      "answer": "D",
+      "solution": "A declining population commonly has a greater proportion of older people."
+    },
+    {
+      "number": 32,
+      "prompt": "Encouraging citizens to assume more control of the domestic economy is termed",
+      "options": {
+        "A": "nationalization.",
+        "B": "indigenization.",
+        "C": "industrialization.",
+        "D": "socialization."
+      },
+      "answer": "B",
+      "solution": "Indigenization increases citizens’ participation and ownership in the domestic economy."
+    },
+    {
+      "number": 33,
+      "prompt": "Scale of preference is necessary because",
+      "options": {
+        "A": "goods are in excess supply.",
+        "B": "individuals want to consume all goods.",
+        "C": "resources are scarce in the society.",
+        "D": "wants of consumers are limited."
+      },
+      "answer": "C",
+      "solution": "Scale of preference helps people choose because resources are scarce while wants are numerous."
+    },
+    {
+      "number": 34,
+      "prompt": "The variable cost of producing 50 units of a commodity is USD 1,500. If the fixed cost is USD 500, the average total cost of producing one unit is",
+      "options": {
+        "A": "USD 40.",
+        "B": "USD 60.",
+        "C": "USD 30.",
+        "D": "USD 50."
+      },
+      "answer": "A",
+      "solution": "Total cost is USD 1,500 + USD 500 = USD 2,000; average total cost is USD 2,000/50 = USD 40."
+    },
+    {
+      "number": 35,
+      "prompt": "The development plan that can be revised and adjusted to cater for changes in the economy is the",
+      "options": {
+        "A": "medium-term plan.",
+        "B": "rolling plan.",
+        "C": "short-term plan.",
+        "D": "perspective plan."
+      },
+      "answer": "B",
+      "solution": "A rolling plan is reviewed and updated regularly as economic conditions change."
+    },
+    {
+      "number": 36,
+      "prompt": "When the demand curve for a good is horizontal, its coefficient of price elasticity is",
+      "options": {
+        "A": "equal to infinity.",
+        "B": "less than unity.",
+        "C": "zero.",
+        "D": "one."
+      },
+      "answer": "A",
+      "solution": "A horizontal demand curve is perfectly elastic, so its elasticity coefficient is infinite."
+    },
+    {
+      "number": 37,
+      "prompt": "Farmers in most West African countries do not benefit from extension services mainly because",
+      "options": {
+        "A": "agricultural technology is constant.",
+        "B": "the services are rendered at a high cost.",
+        "C": "they are more skilled than extension workers.",
+        "D": "they prefer using existing methods of production."
+      },
+      "answer": "B",
+      "solution": "High delivery costs and limited reach make extension services difficult for many small farmers to access."
+    },
+    {
+      "number": 38,
+      "prompt": "An increase in the tax paid on a commodity by the producer will cause its",
+      "options": {
+        "A": "supply curve to shift to the left.",
+        "B": "supply curve to shift rightward.",
+        "C": "quantity supplied to increase.",
+        "D": "quantity supplied to fall."
+      },
+      "answer": "A",
+      "solution": "A higher production tax raises firms’ costs and shifts the supply curve to the left."
+    },
+    {
+      "number": 39,
+      "prompt": "Interest rates charged by commercial banks on loans are mainly influenced by the",
+      "options": {
+        "A": "bank rate.",
+        "B": "level of consumption.",
+        "C": "wage rate.",
+        "D": "level of savings."
+      },
+      "answer": "A",
+      "solution": "Commercial banks base lending rates partly on the central bank’s policy or bank rate."
+    },
+    {
+      "number": 40,
+      "prompt": "The marginal utility curve of a rational consumer is",
+      "options": {
+        "A": "downward sloping.",
+        "B": "positively sloped.",
+        "C": "U-shaped.",
+        "D": "horizontal."
+      },
+      "answer": "A",
+      "solution": "Diminishing marginal utility means marginal utility falls as consumption rises, producing a downward-sloping curve."
+    },
+    {
+      "number": 41,
+      "prompt": "The large number of retailing businesses in West Africa is mainly as a result of",
+      "options": {
+        "A": "government interest in the business.",
+        "B": "the huge profit supermarkets and departmental stores make.",
+        "C": "the ease of their establishment and management.",
+        "D": "the large number of buyers."
+      },
+      "answer": "C",
+      "solution": "Retailing is easy to start on a small scale, so many small retail businesses operate in the region."
+    },
+    {
+      "number": 42,
+      "prompt": "Which of the following factor inputs matches correctly with its reward?",
+      "options": {
+        "A": "Entrepreneurial ability and profit",
+        "B": "Capital and rental income",
+        "C": "Labour and interest",
+        "D": "Land and wages"
+      },
+      "answer": "A",
+      "solution": "Profit is the reward for entrepreneurial ability."
+    },
+    {
+      "number": 43,
+      "prompt": "One characteristic of fixed cost is that it",
+      "options": {
+        "A": "increases when output increases.",
+        "B": "increases when output is zero.",
+        "C": "is zero when output is maximum.",
+        "D": "equals total cost when output is zero."
+      },
+      "answer": "D",
+      "solution": "Fixed cost remains payable when output is zero; at zero output, total cost equals fixed cost."
+    },
+    {
+      "number": 44,
+      "prompt": "Which of the following factors can lead to cost-push inflation?",
+      "options": {
+        "A": "Rapid increase in emigration.",
+        "B": "High taxes on raw materials.",
+        "C": "Fall in raw material prices.",
+        "D": "High population growth rate."
+      },
+      "answer": "B",
+      "solution": "Taxing raw materials raises production costs and can push prices upward."
+    },
+    {
+      "number": 45,
+      "prompt": "Income tax is usually",
+      "options": {
+        "A": "equal.",
+        "B": "regressive.",
+        "C": "proportional.",
+        "D": "progressive."
+      },
+      "answer": "D",
+      "solution": "Progressive income tax takes a larger percentage as income rises."
+    },
+    {
+      "number": 46,
+      "prompt": "If the government fixes a maximum rent payable for an apartment at USD 200 per month,",
+      "options": {
+        "A": "the demand for apartments will fall.",
+        "B": "there will be an increase in the supply of apartments.",
+        "C": "rent for apartments may illegally increase above the equilibrium.",
+        "D": "the supply of land for building apartments will increase."
+      },
+      "answer": "C",
+      "solution": "A rent ceiling below equilibrium creates excess demand and may encourage illegal payments above the official rent."
+    },
+    {
+      "number": 47,
+      "prompt": "For price discrimination to be possible",
+      "options": {
+        "A": "there must be different elasticities of demand in different markets.",
+        "B": "there must be free entry and exit of firms.",
+        "C": "there must be many buyers and sellers.",
+        "D": "products sold by firms in one market can be resold in other markets."
+      },
+      "answer": "A",
+      "solution": "Price discrimination requires separable markets with different demand elasticities and limited resale between them."
+    },
+    {
+      "number": 48,
+      "prompt": "Which of the following is a feature of a customs union?",
+      "options": {
+        "A": "Free movement of factors of production",
+        "B": "Common external tariffs on imports",
+        "C": "Harmonisation of economic policies",
+        "D": "Existence of a central authority"
+      },
+      "answer": "B",
+      "solution": "A customs union removes internal trade barriers and applies a common external tariff to imports from non-members."
+    },
+    {
+      "number": 49,
+      "prompt": "An example of a transfer payment is",
+      "options": {
+        "A": "rent paid to landlords.",
+        "B": "interest paid on a bank loan.",
+        "C": "dividend earned by shareholders.",
+        "D": "donation made to a school."
+      },
+      "answer": "D",
+      "solution": "A donation is an unrequited transfer; it is not payment for a current productive service."
+    },
+    {
+      "number": 50,
+      "prompt": "An example of an artificial barrier to international trade is",
+      "options": {
+        "A": "distance.",
+        "B": "commercial policy.",
+        "C": "population policy.",
+        "D": "language."
+      },
+      "answer": "B",
+      "solution": "Commercial policies such as tariffs and quotas are deliberate government barriers to trade."
+    }
+  ]
+}

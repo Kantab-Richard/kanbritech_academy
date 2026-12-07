@@ -1,0 +1,487 @@
+{
+  "title": "BECE 2026 English Language - Objectives",
+  "instructions": "Choose the best answer from options A to D.",
+  "source_note": "Transcribed from the supplied BECE 2026 English Language Paper 1 PDF. Suggested answers and concise study explanations are provided; check questionable wording against the official marking scheme.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Your parents are not inferior ........ mine in any way.",
+      "options": {
+        "A": "from",
+        "B": "with",
+        "C": "to",
+        "D": "than"
+      },
+      "answer": "C",
+      "solution": "“to” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 2,
+      "prompt": "2. After the quarrel, Awo refused to reconcile ........ her brother.",
+      "options": {
+        "A": "with",
+        "B": "by",
+        "C": "for",
+        "D": "to"
+      },
+      "answer": "A",
+      "solution": "“with” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 3,
+      "prompt": "3. The students will ........ the entrance examination next year.",
+      "options": {
+        "A": "sitting",
+        "B": "seat",
+        "C": "set",
+        "D": "sit"
+      },
+      "answer": "D",
+      "solution": "“sit” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 4,
+      "prompt": "4. I wish the driver ........ earlier.",
+      "options": {
+        "A": "returns",
+        "B": "has returned",
+        "C": "is returning",
+        "D": "returned"
+      },
+      "answer": "D",
+      "solution": "“returned” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 5,
+      "prompt": "5. May I have ........ sugar in my porridge?",
+      "options": {
+        "A": "few more",
+        "B": "a few more",
+        "C": "a little more",
+        "D": "little more"
+      },
+      "answer": "C",
+      "solution": "“a little more” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 6,
+      "prompt": "6. Nobody will live on this earth forever, ........?",
+      "options": {
+        "A": "do they",
+        "B": "won't they",
+        "C": "will they",
+        "D": "don't they"
+      },
+      "answer": "C",
+      "solution": "“will they” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 7,
+      "prompt": "7. The oxen ........ in the field since morning.",
+      "options": {
+        "A": "have been grazing",
+        "B": "are being grazed",
+        "C": "has been grazing",
+        "D": "is being grazed"
+      },
+      "answer": "A",
+      "solution": "“have been grazing” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 8,
+      "prompt": "8. The neighbour's dog ........ in our kitchen last night.",
+      "options": {
+        "A": "lied",
+        "B": "laid",
+        "C": "lay",
+        "D": "lain"
+      },
+      "answer": "C",
+      "solution": "“lay” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 9,
+      "prompt": "9. Most people now enjoy ........ by air.",
+      "options": {
+        "A": "traveling",
+        "B": "travelling",
+        "C": "travelled",
+        "D": "to travel"
+      },
+      "answer": "B",
+      "solution": "“travelling” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 10,
+      "prompt": "10. It turned ........ that he was the Pastor's son.",
+      "options": {
+        "A": "up",
+        "B": "out",
+        "C": "down",
+        "D": "around"
+      },
+      "answer": "B",
+      "solution": "“out” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 11,
+      "prompt": "11. He received a prize ........",
+      "options": {
+        "A": "the very first for the time",
+        "B": "first for the very time",
+        "C": "for the very first time",
+        "D": "very first for the time"
+      },
+      "answer": "C",
+      "solution": "“for the very first time” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 12,
+      "prompt": "12. ........ he came late, he was admitted.",
+      "options": {
+        "A": "As",
+        "B": "Though",
+        "C": "Since",
+        "D": "Even"
+      },
+      "answer": "B",
+      "solution": "“Though” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 13,
+      "prompt": "13. A crying baby does not allow its parents ........ enough sleep.",
+      "options": {
+        "A": "have",
+        "B": "to have had",
+        "C": "to have",
+        "D": "had"
+      },
+      "answer": "C",
+      "solution": "“to have” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 14,
+      "prompt": "14. The teacher gave the pupils their marked books.",
+      "options": {
+        "A": "Their marked books had been given to the pupils by the teacher",
+        "B": "Their marked books have been given to the pupils by the teacher",
+        "C": "The pupils are given their marked books by the teacher",
+        "D": "The pupils were given their marked books by the teacher"
+      },
+      "answer": "D",
+      "solution": "“The pupils were given their marked books by the teacher” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 15,
+      "prompt": "15. Afua informed Ayuba that she couldn't help ........",
+      "options": {
+        "A": "him now but would call him later",
+        "B": "you now but will call you later",
+        "C": "you then but would call you later",
+        "D": "him then but would call him later"
+      },
+      "answer": "D",
+      "solution": "“him then but would call him later” completes the sentence using the required standard English grammar construction."
+    },
+    {
+      "number": 16,
+      "prompt": "16. The followers vehemently protested against their leader's arrest.",
+      "options": {
+        "A": "loudly",
+        "B": "angrily",
+        "C": "dangerously",
+        "D": "forcefully"
+      },
+      "answer": "D",
+      "solution": "In this sentence, “forcefully” is the closest match to the tested word’s meaning."
+    },
+    {
+      "number": 17,
+      "prompt": "17. The agitated workers have planned to hold a meeting tomorrow.",
+      "options": {
+        "A": "excited",
+        "B": "upset",
+        "C": "tired",
+        "D": "suffering"
+      },
+      "answer": "B",
+      "solution": "In this sentence, “upset” is the closest match to the tested word’s meaning."
+    },
+    {
+      "number": 18,
+      "prompt": "18. It is my ambition to become the President of Ghana one day.",
+      "options": {
+        "A": "career",
+        "B": "decision",
+        "C": "calling",
+        "D": "aspiration"
+      },
+      "answer": "D",
+      "solution": "In this sentence, “aspiration” is the closest match to the tested word’s meaning."
+    },
+    {
+      "number": 19,
+      "prompt": "19. Gold trade flourished in ancient Ghana.",
+      "options": {
+        "A": "boomed",
+        "B": "started",
+        "C": "spread",
+        "D": "increased"
+      },
+      "answer": "A",
+      "solution": "In this sentence, “boomed” is the closest match to the tested word’s meaning."
+    },
+    {
+      "number": 20,
+      "prompt": "20. Students should strive to achieve success.",
+      "options": {
+        "A": "steal",
+        "B": "work",
+        "C": "endeavour",
+        "D": "endure"
+      },
+      "answer": "C",
+      "solution": "In this sentence, “endeavour” is the closest match to the tested word’s meaning."
+    },
+    {
+      "number": 21,
+      "prompt": "21. We should not allow anger to have the better of us.",
+      "options": {
+        "A": "divide us",
+        "B": "deceive us",
+        "C": "control us",
+        "D": "keep us sad"
+      },
+      "answer": "C",
+      "solution": "The expression is used figuratively; “control us” gives its intended meaning in context."
+    },
+    {
+      "number": 22,
+      "prompt": "22. The soldiers' visit to the town kept us on our toes.",
+      "options": {
+        "A": "motivated us to work harder",
+        "B": "made us run away",
+        "C": "filled us with excitement",
+        "D": "caused us to be alert"
+      },
+      "answer": "D",
+      "solution": "The expression is used figuratively; “caused us to be alert” gives its intended meaning in context."
+    },
+    {
+      "number": 23,
+      "prompt": "23. The prefect showed his true colours soon after he was elected.",
+      "options": {
+        "A": "revealed his real character",
+        "B": "gave a true victory speech",
+        "C": "began working very hard",
+        "D": "became very proud"
+      },
+      "answer": "A",
+      "solution": "The expression is used figuratively; “revealed his real character” gives its intended meaning in context."
+    },
+    {
+      "number": 24,
+      "prompt": "24. Foli and Asare decided to bury the hatchet.",
+      "options": {
+        "A": "keep their thoughts and plans to themselves",
+        "B": "hide their true feelings for each other",
+        "C": "fight in order to know who was stronger",
+        "D": "end their quarrel and become friends again"
+      },
+      "answer": "D",
+      "solution": "The expression is used figuratively; “end their quarrel and become friends again” gives its intended meaning in context."
+    },
+    {
+      "number": 25,
+      "prompt": "25. Joe is known for always building castles in the air.",
+      "options": {
+        "A": "has goals that are impossible to achieve",
+        "B": "expresses his view openly and frankly",
+        "C": "chooses to travel by plane",
+        "D": "does things that everyone talks about"
+      },
+      "answer": "A",
+      "solution": "The expression is used figuratively; “has goals that are impossible to achieve” gives its intended meaning in context."
+    },
+    {
+      "number": 26,
+      "prompt": "26. The measures put in place by the district assembly have adverse than ........ effects on the traders.",
+      "options": {
+        "A": "profitable",
+        "B": "positive",
+        "C": "harmless",
+        "D": "beneficial"
+      },
+      "answer": "D",
+      "solution": "“Adverse” means harmful; “beneficial” is its clearest opposite and fits the intended comparison. The supplied stem appears to omit a word."
+    },
+    {
+      "number": 27,
+      "prompt": "27. Regions with abundant rainfall are different from those having ........ moisture.",
+      "options": {
+        "A": "uncertain",
+        "B": "scanty",
+        "C": "reduced",
+        "D": "negative"
+      },
+      "answer": "B",
+      "solution": "The question asks for an opposite; “scanty” gives the best contrast with the tested word."
+    },
+    {
+      "number": 28,
+      "prompt": "28. Their father's broken-down vehicle should be disposed of forthwith instead of ........",
+      "options": {
+        "A": "suddenly",
+        "B": "next",
+        "C": "later",
+        "D": "immediately"
+      },
+      "answer": "C",
+      "solution": "The question asks for an opposite; “later” gives the best contrast with the tested word."
+    },
+    {
+      "number": 29,
+      "prompt": "29. It is hard to tell when it began or where it ........",
+      "options": {
+        "A": "resided",
+        "B": "remained",
+        "C": "fell",
+        "D": "ceased"
+      },
+      "answer": "D",
+      "solution": "The question asks for an opposite; “ceased” gives the best contrast with the tested word."
+    },
+    {
+      "number": 30,
+      "prompt": "30. Some exercises may seem easy in theoretical terms but can be really difficult in ........ aspects.",
+      "options": {
+        "A": "practical",
+        "B": "natural",
+        "C": "logical",
+        "D": "actual"
+      },
+      "answer": "A",
+      "solution": "The question asks for an opposite; “practical” gives the best contrast with the tested word."
+    },
+    {
+      "number": 31,
+      "prompt": "31. One --31-- that makes access to social media a reality is the mobile phone.",
+      "options": {
+        "A": "gadget",
+        "B": "tool",
+        "C": "facility",
+        "D": "infrastructure"
+      },
+      "answer": "A",
+      "solution": "“gadget” best fits the passage meaning and the natural word combination."
+    },
+    {
+      "number": 32,
+      "prompt": "32. A common --32-- used in WhatsApp.",
+      "options": {
+        "A": "framework",
+        "B": "basis",
+        "C": "platform",
+        "D": "page"
+      },
+      "answer": "C",
+      "solution": "“platform” best fits the passage meaning and the natural word combination."
+    },
+    {
+      "number": 33,
+      "prompt": "33. One can also watch videos of --33--.",
+      "options": {
+        "A": "jokes",
+        "B": "messages",
+        "C": "reports",
+        "D": "chats"
+      },
+      "answer": "A",
+      "solution": "“jokes” best fits the passage meaning and the natural word combination."
+    },
+    {
+      "number": 34,
+      "prompt": "34. One can send --34-- to friends and family here.",
+      "options": {
+        "A": "adverts",
+        "B": "serials",
+        "C": "games",
+        "D": "events"
+      },
+      "answer": "D",
+      "solution": "“events” best fits the passage meaning and the natural word combination."
+    },
+    {
+      "number": 35,
+      "prompt": "35. One can also watch videos of --35--.",
+      "options": {
+        "A": "bundle",
+        "B": "credit",
+        "C": "units",
+        "D": "internet"
+      },
+      "answer": "D",
+      "solution": "The supplied sentence appears misprinted: the choices fit “have an internet connection,” not “watch videos of internet.” Best intended answer: D, internet; verify against the original exam paper."
+    },
+    {
+      "number": 36,
+      "prompt": "36. The march to the Revolution Square was a slow one.",
+      "options": {
+        "A": "chap",
+        "B": "hut",
+        "C": "heart",
+        "D": "batch"
+      },
+      "answer": "C",
+      "solution": "“heart” shares the tested English sound with the word in the question."
+    },
+    {
+      "number": 37,
+      "prompt": "37. The athletes were fit and ready for the games.",
+      "options": {
+        "A": "whim",
+        "B": "riot",
+        "C": "laid",
+        "D": "heart"
+      },
+      "answer": "A",
+      "solution": "“whim” shares the tested English sound with the word in the question."
+    },
+    {
+      "number": 38,
+      "prompt": "38. Salts of different textures were on display.",
+      "options": {
+        "A": "staffs",
+        "B": "sands",
+        "C": "cults",
+        "D": "carts"
+      },
+      "answer": "C",
+      "solution": "“cults” shares the tested English sound with the word in the question."
+    },
+    {
+      "number": 39,
+      "prompt": "39. Nenyi is good in sprints.",
+      "options": {
+        "A": "skills",
+        "B": "stints",
+        "C": "springs",
+        "D": "shrills"
+      },
+      "answer": "B",
+      "solution": "“stints” shares the tested English sound with the word in the question."
+    },
+    {
+      "number": 40,
+      "prompt": "40. 'He is here.' Which of the following is suggested?",
+      "options": {
+        "A": "Emphasis",
+        "B": "Determination",
+        "C": "Doubt",
+        "D": "Certainty"
+      },
+      "answer": "C",
+      "solution": "“Doubt” shares the tested English sound with the word in the question."
+    }
+  ]
+}
