@@ -199,28 +199,53 @@ body.auth-page {
 }
 
 .social-row {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    justify-content: center;
     gap: 1rem;
 }
 
 .social-btn {
-    display: grid;
-    place-items: center;
-    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    min-height: 44px;
     border-radius: 8px;
-    background: rgba(255, 255, 255, 0.96);
-    color: #244064;
-    font-weight: 700;
-    box-shadow: 0 8px 20px rgba(0, 24, 64, 0.12);
-    transition: transform 0.2s ease;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .social-btn:hover {
-    transform: translateY(-2px);
+    transform: translateY(-1px);
 }
 
-.social-btn.google { color: #ea4335; }
+.social-btn.google {
+    width: 100%;
+    min-width: 0;
+    padding: 0.7rem 1rem;
+    border: 1px solid #dadce0;
+    background: #fff;
+    color: #3c4043;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 1px 2px rgba(60, 64, 67, 0.16);
+}
+
+.social-btn.google:hover {
+    background: #f8faff;
+    border-color: #c8d8f0;
+    box-shadow: 0 2px 5px rgba(60, 64, 67, 0.2);
+}
+
+.google-mark {
+    display: block;
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+}
+
 .social-btn.github { color: #111827; }
 .social-btn.facebook { color: #1877f2; }
 

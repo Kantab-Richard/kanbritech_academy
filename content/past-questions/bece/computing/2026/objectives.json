@@ -1,0 +1,491 @@
+{
+  "title": "BECE Computing 2026 School — Paper 1 (Objectives)",
+  "instructions": "Choose the correct option A–D. Give only one answer to each question. Each question is worth one mark.",
+  "source_note": "2026 BECE Computing school examination.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Some school authorities use passwords on their school's Wi-Fi to prevent",
+      "options": {
+        "A": "access to important information",
+        "B": "data loss",
+        "C": "the use of printers",
+        "D": "unauthorized access"
+      },
+      "answer": "D",
+      "solution": "A Wi-Fi password restricts access to the network by unauthorized users."
+    },
+    {
+      "number": 2,
+      "prompt": "In the construction and operation of a robot, the control system is required to",
+      "options": {
+        "A": "regulate the robot's movement",
+        "B": "make decisions based on artificial intelligence",
+        "C": "supply electrical power to the robot",
+        "D": "detect objects in the robot's environment"
+      },
+      "answer": "A",
+      "solution": "The control system directs and coordinates the robot's actions and movement."
+    },
+    {
+      "number": 3,
+      "prompt": "Use the figure below to answer the question. The device shown is used to",
+      "options": {
+        "A": "store information",
+        "B": "process information",
+        "C": "print information",
+        "D": "scan information"
+      },
+      "answer": "A",
+      "solution": "The pictured portable external storage device stores digital files.",
+      "diagram": {
+        "src": "/assets/images/past-questions/bece/computing/2026/external-storage-device.png",
+        "alt": "A small portable rectangular storage device connected to a cable."
+      }
+    },
+    {
+      "number": 4,
+      "prompt": "A secretary is working on a document in Microsoft Word that contains the dollar sign. The tool to help replace it with the Ghana cedis sign is the",
+      "options": {
+        "A": "symbol tool",
+        "B": "shapes tool",
+        "C": "word tool",
+        "D": "equation tool"
+      },
+      "answer": "A",
+      "solution": "Use Insert Symbol to insert the Ghana cedi sign (GH₵) into a document."
+    },
+    {
+      "number": 5,
+      "prompt": "The Word processing feature that allows a user to bold, italicize or underline selected text is found on the",
+      "options": {
+        "A": "title bar",
+        "B": "standard toolbar",
+        "C": "menu bar",
+        "D": "format toolbar"
+      },
+      "answer": "D",
+      "solution": "Bold, italic and underline are character-formatting commands, traditionally grouped on the formatting toolbar."
+    },
+    {
+      "number": 6,
+      "prompt": "In Microsoft PowerPoint, the purpose of transition effects is to",
+      "options": {
+        "A": "make slides look colourful",
+        "B": "create animations in the slides",
+        "C": "create a smooth flow between slides",
+        "D": "add sounds to slides"
+      },
+      "answer": "C",
+      "solution": "Transitions control how one slide changes to the next, helping the presentation flow."
+    },
+    {
+      "number": 7,
+      "prompt": "To access the location of an event, one can type the GPS address or scan the",
+      "options": {
+        "A": "QR code",
+        "B": "SMS code",
+        "C": "bar code",
+        "D": "pass code"
+      },
+      "answer": "A",
+      "solution": "A QR code can encode a link or location that a phone can open when scanned."
+    },
+    {
+      "number": 8,
+      "prompt": "The use of scientific knowledge to create tools and techniques for solving problems is termed",
+      "options": {
+        "A": "computing",
+        "B": "information",
+        "C": "intelligence",
+        "D": "technology"
+      },
+      "answer": "D",
+      "solution": "Technology applies knowledge and tools to solve practical problems."
+    },
+    {
+      "number": 9,
+      "prompt": "The National Information Technology Authority provides educational resources to schools by using",
+      "options": {
+        "A": "web services",
+        "B": "print services",
+        "C": "mail services",
+        "D": "client services"
+      },
+      "answer": "A",
+      "solution": "Web services make online educational resources available to schools."
+    },
+    {
+      "number": 10,
+      "prompt": "In defining the logic of a program, conditional statements are used to",
+      "options": {
+        "A": "make decisions",
+        "B": "declare variables",
+        "C": "count comments",
+        "D": "create loops"
+      },
+      "answer": "A",
+      "solution": "A condition selects an action based on whether a test is true or false."
+    },
+    {
+      "number": 11,
+      "prompt": "In a school network, the function of a router is to",
+      "options": {
+        "A": "allow users to use the network",
+        "B": "connect multiple networks",
+        "C": "connect devices within the network",
+        "D": "amplify the network signal"
+      },
+      "answer": "B",
+      "solution": "A router forwards traffic between different networks, such as a school LAN and the internet."
+    },
+    {
+      "number": 12,
+      "prompt": "The appropriate software to recommend for preparing a presentation is",
+      "options": {
+        "A": "Excel",
+        "B": "PowerPoint",
+        "C": "Publisher",
+        "D": "Photoshop"
+      },
+      "answer": "B",
+      "solution": "PowerPoint is presentation software for creating and showing slides."
+    },
+    {
+      "number": 13,
+      "prompt": "The desktop-publishing element that helps ensure consistent font styles and sizes for headings and body text is",
+      "options": {
+        "A": "transition",
+        "B": "typography",
+        "C": "animation",
+        "D": "orientation"
+      },
+      "answer": "B",
+      "solution": "Typography concerns the choice and consistent use of typefaces, sizes and text styling."
+    },
+    {
+      "number": 14,
+      "prompt": "An input device connected to a computer is used to",
+      "options": {
+        "A": "move information from the computer",
+        "B": "process information in the computer",
+        "C": "store information on the computer",
+        "D": "send information to the computer"
+      },
+      "answer": "D",
+      "solution": "Input devices send data or instructions into a computer."
+    },
+    {
+      "number": 15,
+      "prompt": "A file name caused an error message when Kofi tried to save it. The file name",
+      "options": {
+        "A": "had special characters or spaces",
+        "B": "described the content of the file",
+        "C": "contained special characters",
+        "D": "used short and meaningful words"
+      },
+      "answer": null,
+      "solution": "Options A and C overlap: a name with special characters satisfies both. The question gives no filename to distinguish them, so it is left unscored."
+    },
+    {
+      "number": 16,
+      "prompt": "Which network device serves as the central connection point for workstations in a typical wired internet café?",
+      "options": {
+        "A": "Modem",
+        "B": "Gateway",
+        "C": "Repeater",
+        "D": "Switch"
+      },
+      "answer": "D",
+      "solution": "A switch connects wired computers and forwards frames to the appropriate device on a local network."
+    },
+    {
+      "number": 17,
+      "prompt": "The primary location to find installed programs on a computer is through the",
+      "options": {
+        "A": "Task View",
+        "B": "notification area",
+        "C": "Start menu",
+        "D": "system tray"
+      },
+      "answer": "C",
+      "solution": "The Start menu provides access to installed applications in common desktop operating systems."
+    },
+    {
+      "number": 18,
+      "prompt": "The fourth generation of computers started around",
+      "options": {
+        "A": "1995",
+        "B": "2006",
+        "C": "1957",
+        "D": "1971"
+      },
+      "answer": "D",
+      "solution": "The fourth generation began with microprocessor-based computers around 1971."
+    },
+    {
+      "number": 19,
+      "prompt": "To place text close to and around an image in a desktop-publishing document, use",
+      "options": {
+        "A": "Send Backward",
+        "B": "Align Middle",
+        "C": "Bring Forward",
+        "D": "Wrap Text"
+      },
+      "answer": "D",
+      "solution": "Wrap Text controls how text flows around an image or object."
+    },
+    {
+      "number": 20,
+      "prompt": "The file extension commonly used for a Microsoft Excel workbook in the listed options is",
+      "options": {
+        "A": ".doc",
+        "B": ".bak",
+        "C": ".xls",
+        "D": ".ppt"
+      },
+      "answer": "C",
+      "solution": ".xls is the legacy Excel workbook extension; newer Excel workbooks commonly use .xlsx."
+    },
+    {
+      "number": 21,
+      "prompt": "The data type that is not valid in programming is",
+      "options": {
+        "A": "Integer",
+        "B": "Circular",
+        "C": "Float",
+        "D": "Boolean"
+      },
+      "answer": "B",
+      "solution": "Integer, float and Boolean are common data types; circular is not a standard data type."
+    },
+    {
+      "number": 22,
+      "prompt": "The following are types of robotic locomotion except",
+      "options": {
+        "A": "floating",
+        "B": "jumping",
+        "C": "rolling",
+        "D": "driving"
+      },
+      "answer": "D",
+      "solution": "Floating, jumping and rolling describe ways a robot can move. Driving names operating a vehicle rather than a locomotion mode."
+    },
+    {
+      "number": 23,
+      "prompt": "A group of interconnected computers and other computing devices connected to share resources is called a",
+      "options": {
+        "A": "hyperlink",
+        "B": "link",
+        "C": "network",
+        "D": "system"
+      },
+      "answer": "C",
+      "solution": "A computer network connects devices so they can communicate and share resources."
+    },
+    {
+      "number": 24,
+      "prompt": "Artificial intelligence limited to a specific area of application is considered",
+      "options": {
+        "A": "weak AI",
+        "B": "strong AI",
+        "C": "super AI",
+        "D": "smart AI"
+      },
+      "answer": "A",
+      "solution": "Weak or narrow AI is designed for particular tasks or domains."
+    },
+    {
+      "number": 25,
+      "prompt": "In Excel, the function that can determine how many candidates passed an examination is",
+      "options": {
+        "A": "IF",
+        "B": "SUMIF",
+        "C": "COUNT",
+        "D": "COUNTIF"
+      },
+      "answer": "D",
+      "solution": "COUNTIF can count scores that meet a pass condition, for example =COUNTIF(B2:B100,\">=50\")."
+    },
+    {
+      "number": 26,
+      "prompt": "A step-by-step procedure or set of instructions for solving a problem is an",
+      "options": {
+        "A": "program",
+        "B": "algorithm",
+        "C": "instruction",
+        "D": "flowchart"
+      },
+      "answer": "B",
+      "solution": "An algorithm is a finite, ordered procedure for solving a problem."
+    },
+    {
+      "number": 27,
+      "prompt": "A partially displayed cell value can be fully displayed by adjusting column width or row height using the",
+      "options": {
+        "A": "Edit menu",
+        "B": "Insert tab",
+        "C": "Format menu",
+        "D": "View tab"
+      },
+      "answer": "C",
+      "solution": "The Format menu contains commands for adjusting row height and column width."
+    },
+    {
+      "number": 28,
+      "prompt": "A small portable, battery-operated projector designed to project content from a smartphone or laptop is a",
+      "options": {
+        "A": "video projector",
+        "B": "multimedia projector",
+        "C": "pico projector",
+        "D": "data projector"
+      },
+      "answer": "C",
+      "solution": "A pico projector is a compact portable projector, often designed to connect to mobile devices."
+    },
+    {
+      "number": 29,
+      "prompt": "A student entered data into a worksheet and noticed an error in a cell. A correct way to edit the cell contents is to",
+      "options": {
+        "A": "tap the Delete key",
+        "B": "right-click on the cell",
+        "C": "click outside the cell",
+        "D": "double-click on the cell"
+      },
+      "answer": "D",
+      "solution": "Double-clicking a cell enters edit mode so its existing contents can be corrected."
+    },
+    {
+      "number": 30,
+      "prompt": "The spreadsheet feature that allows a user to freeze specific rows or columns is",
+      "options": {
+        "A": "Freeze tab",
+        "B": "Freeze Panes",
+        "C": "Freeze Cells",
+        "D": "Freeze Sheets"
+      },
+      "answer": "B",
+      "solution": "Freeze Panes keeps selected rows or columns visible while scrolling."
+    },
+    {
+      "number": 31,
+      "prompt": "The flowchart symbol with one entry point and two exit paths is the",
+      "options": {
+        "A": "rectangle",
+        "B": "parallelogram",
+        "C": "diamond",
+        "D": "oval"
+      },
+      "answer": "C",
+      "solution": "A diamond is a decision symbol, usually with Yes/No or True/False exits."
+    },
+    {
+      "number": 32,
+      "prompt": "Information on the internet can be accessed through a",
+      "options": {
+        "A": "Domain Name Server",
+        "B": "Uniform Resource Locator",
+        "C": "User Datagram Protocol",
+        "D": "Transmission Control Protocol"
+      },
+      "answer": "B",
+      "solution": "A URL identifies the address of an online resource."
+    },
+    {
+      "number": 33,
+      "prompt": "The Windows operating system and graphical user environments are associated with the",
+      "options": {
+        "A": "second generation",
+        "B": "fourth generation",
+        "C": "third generation",
+        "D": "fifth generation"
+      },
+      "answer": "B",
+      "solution": "Personal computers in the fourth generation popularized graphical operating systems such as Microsoft Windows."
+    },
+    {
+      "number": 34,
+      "prompt": "A potential consequence of spending too much time on social media is",
+      "options": {
+        "A": "enhanced physical fitness",
+        "B": "improved concentration",
+        "C": "increased social isolation",
+        "D": "enhanced sleep quality"
+      },
+      "answer": "C",
+      "solution": "Excessive social-media use can reduce face-to-face interaction and contribute to social isolation."
+    },
+    {
+      "number": 35,
+      "prompt": "An application that analyzes a user's listening history to suggest new songs uses",
+      "options": {
+        "A": "Artificial Intelligence",
+        "B": "Augmented Reality",
+        "C": "Perceptual Computing",
+        "D": "Virtual Reality"
+      },
+      "answer": "A",
+      "solution": "Recommendation systems use AI techniques to identify patterns in user preferences."
+    },
+    {
+      "number": 36,
+      "prompt": "A computer screen is glaring most likely because",
+      "options": {
+        "A": "the computer is overheated",
+        "B": "the computer runs too many programs",
+        "C": "the screen is too small",
+        "D": "too much light is reflecting off the screen"
+      },
+      "answer": "D",
+      "solution": "Glare is caused by reflected light on the display."
+    },
+    {
+      "number": 37,
+      "prompt": "The PowerPoint tab used to apply a consistent colour scheme to slides is the",
+      "options": {
+        "A": "Insert tab",
+        "B": "Review tab",
+        "C": "Design tab",
+        "D": "Animation tab"
+      },
+      "answer": "C",
+      "solution": "Themes and coordinated colour variants are available on the Design tab."
+    },
+    {
+      "number": 38,
+      "prompt": "Software should be updated regularly because updates can",
+      "options": {
+        "A": "make the computer run faster",
+        "B": "change the appearance of the interface",
+        "C": "improve software performance",
+        "D": "delete unnecessary files"
+      },
+      "answer": "C",
+      "solution": "Updates can fix bugs, improve compatibility and performance, and address security issues."
+    },
+    {
+      "number": 39,
+      "prompt": "The purpose of a hashtag (#) on social media is to",
+      "options": {
+        "A": "categorize and group content",
+        "B": "hide important text",
+        "C": "provide suggestions to users",
+        "D": "process searches on the site"
+      },
+      "answer": "A",
+      "solution": "Hashtags label posts so related content can be found together."
+    },
+    {
+      "number": 40,
+      "prompt": "The IF function in a spreadsheet is used to",
+      "options": {
+        "A": "multiply two numbers",
+        "B": "perform conditional testing",
+        "C": "add a range of cells",
+        "D": "count cells in a range"
+      },
+      "answer": "B",
+      "solution": "IF tests a condition and returns one result when it is true and another when it is false."
+    }
+  ]
+}

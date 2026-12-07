@@ -1,0 +1,482 @@
+{
+  "title": "BECE General Science 2021 School — Paper 1 (Objectives)",
+  "instructions": "Choose the best answer for each question. Attempt each item, then open its solution to review the answer and explanation.",
+  "source_note": "Questions and choices transcribed from the supplied 2021 BECE Science Paper 1 PDF. A few source questions omit diagrams, statements or a valid answer choice and are therefore left unscored.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Which of the following substances is a compound?",
+      "options": {
+        "A": "Oxygen",
+        "B": "Magnesium",
+        "C": "Water",
+        "D": "Sodium"
+      },
+      "answer": "C",
+      "solution": "Water is a compound: hydrogen and oxygen atoms are chemically combined in a fixed ratio."
+    },
+    {
+      "number": 2,
+      "prompt": "An atom of an element has a neutral charge because the",
+      "options": {
+        "A": "Protons and electrons are the same particles. Download 2021 BECE Science Questions & Answers (PDF)",
+        "B": "Proton number and electron number are the same.",
+        "C": "Neutron number and proton number are equal.",
+        "D": "Electron number and neutron number are equal."
+      },
+      "answer": "B",
+      "solution": "A neutral atom has equal numbers of positive protons and negative electrons, so their charges cancel."
+    },
+    {
+      "number": 3,
+      "prompt": "Which of the following organisms is an ecto-parasite of animals?",
+      "options": {
+        "A": "Fleas",
+        "B": "Tapeworm",
+        "C": "Liver fluke",
+        "D": "Roundworm Download 2021 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "A",
+      "solution": "Fleas live on the outside of an animal host and feed there; they are ectoparasites."
+    },
+    {
+      "number": 4,
+      "prompt": "An atom has 20 nucleons and 9 protons. What is its neutron number?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "12"
+      },
+      "answer": "C",
+      "solution": "Neutrons = nucleons − protons = 20 − 9 = 11."
+    },
+    {
+      "number": 5,
+      "prompt": "Which of the following statements about aerobic and anaerobic respiration is not correct?",
+      "options": {
+        "A": "Water is produced as a by-product in anaerobic respiration.",
+        "B": "Alcohol or lactic acid is produced in anaerobic respiration.",
+        "C": "No oxygen is required in anaerobic respiration",
+        "D": "Very little energy is released in anaerobic respiration."
+      },
+      "answer": "A",
+      "solution": "Anaerobic respiration occurs without oxygen and yields little energy; water is not its usual stated end product."
+    },
+    {
+      "number": 6,
+      "prompt": "An aluminium cube of side 2 m has a mass 24 kg. Determine the density of the aluminium.",
+      "options": {
+        "A": "3 kg m-3",
+        "B": "12 kg m-3",
+        "C": "24 kg m-3",
+        "D": "48 kg m-3"
+      },
+      "answer": "A",
+      "solution": "Cube volume = 2³ = 8 m³; density = 24 kg ÷ 8 m³ = 3 kg m⁻³."
+    },
+    {
+      "number": 7,
+      "prompt": "An example of the process of osmosis is",
+      "options": {
+        "A": "Selective reabsorption",
+        "B": "Absorption of digested food",
+        "C": "The spread of petrol scent",
+        "D": "Gaseous exchange in living things"
+      },
+      "answer": "A",
+      "solution": "Osmosis is water moving through a selectively permeable membrane; kidney selective reabsorption uses this process."
+    },
+    {
+      "number": 8,
+      "prompt": "What is the systematic name of the compound CO?",
+      "options": {
+        "A": "Carbon (I) oxide",
+        "B": "Carbon (II) oxide",
+        "C": "Carbon dioxide Download 2021 BECE Science Questions & Answers (PDF)",
+        "D": "Carbon (IV) oxide"
+      },
+      "answer": "B",
+      "solution": "In CO, carbon has oxidation state +2, so its systematic name is carbon(II) oxide."
+    },
+    {
+      "number": 9,
+      "prompt": "Which of the following methods can be used to prevent iron from rusting?",
+      "options": {
+        "A": "I and II only",
+        "B": "II and IV only",
+        "C": "I, II and III only",
+        "D": "II, III and IV only"
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 10,
+      "prompt": "The proper way of maintaining soil structure and fertility is termed as soil",
+      "options": {
+        "A": "conservation",
+        "B": "depletion",
+        "C": "profile",
+        "D": "erosion Download 2021 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "A",
+      "solution": "Soil conservation protects soil structure and fertility from depletion and erosion."
+    },
+    {
+      "number": 11,
+      "prompt": "The instrument that can be used to measure accurately the mass of a substance is",
+      "options": {
+        "A": "bean balance",
+        "B": "spring balance",
+        "C": "eureka can",
+        "D": "measuring cylinder"
+      },
+      "answer": "A",
+      "solution": "A beam balance compares an unknown mass with standard masses. A spring balance measures force/weight."
+    },
+    {
+      "number": 12,
+      "prompt": "Which of the following chemical symbols can be used to remove permanent hardness of water?",
+      "options": {
+        "A": "NaHCO3",
+        "B": "Na2CO3",
+        "C": "Ca(HCO3)2",
+        "D": "CaCO3"
+      },
+      "answer": "B",
+      "solution": "Sodium carbonate removes permanent hardness by precipitating calcium and magnesium ions as insoluble carbonates."
+    },
+    {
+      "number": 13,
+      "prompt": "Which of the following chemical symbols is that of an element with seven electrons in the outermost shell?",
+      "options": {
+        "A": "20Ca",
+        "B": "17Cl",
+        "C": "10Ne",
+        "D": "16S"
+      },
+      "answer": "B",
+      "solution": "Chlorine has atomic number 17 and electron arrangement 2,8,7, giving seven outer-shell electrons."
+    },
+    {
+      "number": 14,
+      "prompt": "Which of the following statements about the base of a transistor are correct? The base is",
+      "options": {
+        "A": "I and III only",
+        "B": "II and IV only",
+        "C": "I, III and IV only",
+        "D": "II, III and IV only"
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 15,
+      "prompt": "Which of the following instruments is connected in parallel across a resistor in an electrical circuit?",
+      "options": {
+        "A": "Ammeter",
+        "B": "Voltmeter Download 2021 BECE Science Questions & Answers (PDF)",
+        "C": "Ohmmeter",
+        "D": "Galvanometer"
+      },
+      "answer": "B",
+      "solution": "A voltmeter measures potential difference and is connected in parallel across a component."
+    },
+    {
+      "number": 16,
+      "prompt": "Which of the following fruits is dispersed by water?",
+      "options": {
+        "A": "Coconut",
+        "B": "Mango",
+        "C": "Maize",
+        "D": "Cocoa"
+      },
+      "answer": "A",
+      "solution": "Coconut fruits can float because of their fibrous husk and are dispersed by water."
+    },
+    {
+      "number": 17,
+      "prompt": "A farming system which involves the growing of rice and the rearing of fowls is known as",
+      "options": {
+        "A": "crop rotation",
+        "B": "mixed farming",
+        "C": "mixed cropping",
+        "D": "organic farming Download 2021 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "B",
+      "solution": "Mixed farming combines crop cultivation with livestock rearing on the same farm."
+    },
+    {
+      "number": 18,
+      "prompt": "Which of the following activities are cultural practices in vegetable production?",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 19,
+      "prompt": "The function of the white blood cells in humans is to",
+      "options": {
+        "A": "produce haemoglobin.",
+        "B": "ensure blood clot during an injury.",
+        "C": "produce antibodies to engulf disease-causing organisms.",
+        "D": "produce digestive enzymes."
+      },
+      "answer": "C",
+      "solution": "White blood cells defend the body; some engulf pathogens and others produce antibodies."
+    },
+    {
+      "number": 20,
+      "prompt": "Mosquito pupa breathes through tubes called",
+      "options": {
+        "A": "trachea Download 2021 BECE Science Questions & Answers (PDF)",
+        "B": "siphon",
+        "C": "lungs",
+        "D": "gills"
+      },
+      "answer": "B",
+      "solution": "Mosquito pupae take air at the water surface through respiratory trumpets/siphons."
+    },
+    {
+      "number": 21,
+      "prompt": "An advantage of practicing organic farming is that it",
+      "options": {
+        "A": "increases soil fertility.",
+        "B": "reduces pest infestation.",
+        "C": "reduces toxicity levels in plants.",
+        "D": "increases resistance to plant disease. Download 2021 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "C",
+      "solution": "Organic production avoids or reduces synthetic chemical residues, lowering toxicity in crops."
+    },
+    {
+      "number": 22,
+      "prompt": "Which of the following planets is at the center of the solar system?",
+      "options": {
+        "A": "Earth",
+        "B": "Venus",
+        "C": "Mars",
+        "D": "Sun"
+      },
+      "answer": "D",
+      "solution": "The Sun is the star at the centre of the solar system; planets orbit it."
+    },
+    {
+      "number": 23,
+      "prompt": "Determine the potential energy of a block of mass 2 kg placed on a building 10 m tall. [g = 10 ms-2]",
+      "options": {
+        "A": "20 J",
+        "B": "50 J",
+        "C": "100 J",
+        "D": "200 J"
+      },
+      "answer": "D",
+      "solution": "Gravitational potential energy = mgh = 2 × 10 × 10 = 200 J."
+    },
+    {
+      "number": 24,
+      "prompt": "Which of the following organisms attacks crops in storage?",
+      "options": {
+        "A": "Crickets Download 2021 BECE Science Questions & Answers (PDF)",
+        "B": "Grasshoppers",
+        "C": "Millipedes",
+        "D": "Weevils"
+      },
+      "answer": "D",
+      "solution": "Weevils infest and damage stored grains and other harvested crops."
+    },
+    {
+      "number": 25,
+      "prompt": "One of the properties of acids is that they",
+      "options": {
+        "A": "turn wet blue litmus paper red.",
+        "B": "have no effect on blue litmus paper.",
+        "C": "turn wet red litmus paper blue.",
+        "D": "are neutral to litmus paper. Download 2021 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "A",
+      "solution": "Acids turn moist blue litmus paper red."
+    },
+    {
+      "number": 26,
+      "prompt": "The instrument used to measure potential difference across a resistor is",
+      "options": {
+        "A": "ammeter",
+        "B": "barometer",
+        "C": "hydrometer",
+        "D": "voltmeter"
+      },
+      "answer": "D",
+      "solution": "A voltmeter is used to measure potential difference across a resistor."
+    },
+    {
+      "number": 27,
+      "prompt": "A machine lifts a load of 100 N through a vertical distance of 2 m in 10s. What is the work done by the machine?",
+      "options": {
+        "A": "50 J",
+        "B": "100 J",
+        "C": "200 J",
+        "D": "400 J"
+      },
+      "answer": "C",
+      "solution": "Work = force × distance = 100 N × 2 m = 200 J."
+    },
+    {
+      "number": 28,
+      "prompt": "A machine lifts a load of 100 N through a vertical distance of 2 m in 10s. What is the power of the machine?",
+      "options": {
+        "A": "50 W",
+        "B": "20 W",
+        "C": "10 W",
+        "D": "2 W"
+      },
+      "answer": "B",
+      "solution": "Power = work ÷ time. The work is 200 J, so power = 200 ÷ 10 = 20 W."
+    },
+    {
+      "number": 29,
+      "prompt": "Which of the following elements is a macro-nutrient of plants?",
+      "options": {
+        "A": "Copper",
+        "B": "Manganese",
+        "C": "Molybdenum",
+        "D": "Sulphur"
+      },
+      "answer": "D",
+      "solution": "Sulphur is a plant macronutrient; plants require it in larger amounts than micronutrients such as copper."
+    },
+    {
+      "number": 30,
+      "prompt": "When an atom loses an electron, the ion formed is called",
+      "options": {
+        "A": "an anion",
+        "B": "a cation",
+        "C": "a molecule Download 2021 BECE Science Questions & Answers (PDF)",
+        "D": "a compound"
+      },
+      "answer": "B",
+      "solution": "Losing a negatively charged electron leaves the atom with a net positive charge: a cation."
+    },
+    {
+      "number": 31,
+      "prompt": "Which of the following chemical equations is balanced?",
+      "options": {
+        "A": "H2 + Cl2 → HCl",
+        "B": "K2O → K + O2",
+        "C": "Mg + O2 → MgO",
+        "D": "2Na + Cl2 → 2NaCl"
+      },
+      "answer": "D",
+      "solution": "There are two sodium atoms and two chlorine atoms on each side of 2Na + Cl₂ → 2NaCl."
+    },
+    {
+      "number": 32,
+      "prompt": "Purple colouration of leaves of plant is a major symptom of deficiency in",
+      "options": {
+        "A": "Calcium",
+        "B": "Nitrogen",
+        "C": "Potassium",
+        "D": "Phosphorus"
+      },
+      "answer": "D",
+      "solution": "Phosphorus deficiency can cause purplish leaves because it disrupts normal growth and pigment balance."
+    },
+    {
+      "number": 33,
+      "prompt": "Which of the following diseases is not a deficiency diseases?",
+      "options": {
+        "A": "Scurvy",
+        "B": "Cholera",
+        "C": "Beriberi",
+        "D": "Goiter"
+      },
+      "answer": "B",
+      "solution": "Cholera is an infectious disease, not a nutrient-deficiency disease."
+    },
+    {
+      "number": 34,
+      "prompt": "In an experiment to determine the various particle sizes of soil sedimentation, the particle above clay suspension are",
+      "options": {
+        "A": "Loam",
+        "B": "Organic",
+        "C": "Gravels",
+        "D": "Silt"
+      },
+      "answer": "D",
+      "solution": "In settled soil, silt particles remain above the finer clay layer."
+    },
+    {
+      "number": 35,
+      "prompt": "A person urinates more often in the rainy season than in the dry season because",
+      "options": {
+        "A": "more sweat evaporates from the skin. Download 2021 BECE Science Questions & Answers (PDF)",
+        "B": "less sweat evaporates from the skin.",
+        "C": "his kidney works faster",
+        "D": "he drinks less water."
+      },
+      "answer": "B",
+      "solution": "Cool rainy-season conditions cause less sweating, so less water is lost through the skin and more is excreted as urine."
+    },
+    {
+      "number": 36,
+      "prompt": "Heat from the sun by",
+      "options": {
+        "A": "I only",
+        "B": "II only",
+        "C": "III only",
+        "D": "I, II and III Download 2021 BECE Science Questions & Answers (PDF)"
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 37,
+      "prompt": "Which of the following machines are complex machines?",
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 38,
+      "prompt": "Calcium oxide and water reacts to form calcium hydroxide. The formula for the product is",
+      "options": {
+        "A": "Ca2OH",
+        "B": "Ca(OH)2",
+        "C": "CaH2O",
+        "D": "Ca(H2O)2"
+      },
+      "answer": "B",
+      "solution": "Calcium oxide reacts with water to form Ca(OH)₂; one Ca balances two hydroxide groups."
+    },
+    {
+      "number": 39,
+      "prompt": "The current flowing through a resistor of resistance 10 ohms is 2.5 A. What is the potential difference between the two terminals of the resistor?",
+      "options": {
+        "A": "4V",
+        "B": "12.5 V",
+        "C": "25 V",
+        "D": "50 V"
+      },
+      "answer": "C",
+      "solution": "Ohm’s law: V = IR = 2.5 A × 10 Ω = 25 V."
+    },
+    {
+      "number": 40,
+      "prompt": "If a soil is smooth and sticky, it means that the soil has a large amount of",
+      "options": {
+        "A": "Clay",
+        "B": "Loam",
+        "C": "Sand",
+        "D": "Silt Science topics All BECE subjects Download 2021 BECE Science Questions & Answers (PDF) PLATFORM Leaderboard Download the apps WhatsApp bot Telegram bot Start free WhatsApp: 025 766 6419 · Telegram: @GhLearnerBot"
+      },
+      "answer": "A",
+      "solution": "Clay is fine-grained; moist clay feels smooth and sticky."
+    }
+  ]
+}

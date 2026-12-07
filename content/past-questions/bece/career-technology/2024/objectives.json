@@ -1,0 +1,487 @@
+{
+  "title": "BECE Career Technology 2024 School — Paper 1 (Objectives)",
+  "instructions": "Choose the correct option A–D. Give only one answer to each question. Each question is worth one mark.",
+  "source_note": "Questions transcribed from the supplied 2024 BECE Career Technology Paper 1 PDF. Answers and explanations are independently prepared for study; no official answer key was included.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "An important factor in meal planning is choosing foods in season because",
+      "options": {
+        "A": "cooking time is reduced",
+        "B": "they reduce cost",
+        "C": "they are readily available",
+        "D": "they can easily be preserved"
+      },
+      "answer": "B",
+      "solution": "Seasonal foods are usually more abundant and less expensive."
+    },
+    {
+      "number": 2,
+      "prompt": "To obtain the correct texture in rock buns, it is appropriate to",
+      "options": {
+        "A": "increase sugar",
+        "B": "decrease fat",
+        "C": "measure ingredients correctly",
+        "D": "add more diluted milk"
+      },
+      "answer": "C",
+      "solution": "Accurate proportions help produce the intended texture."
+    },
+    {
+      "number": 3,
+      "prompt": "Marinating fresh tilapia before grilling enhances its",
+      "options": {
+        "A": "colour and taste",
+        "B": "shape and colour",
+        "C": "taste and texture",
+        "D": "texture and shape"
+      },
+      "answer": "C",
+      "solution": "Marinade adds flavour and can tenderize the fish."
+    },
+    {
+      "number": 4,
+      "prompt": "The main reason people should frequently drink water is to",
+      "options": {
+        "A": "enhance perspiration",
+        "B": "hydrate the body",
+        "C": "gain weight",
+        "D": "feel satisfied"
+      },
+      "answer": "B",
+      "solution": "Water replaces fluid lost by the body and maintains hydration."
+    },
+    {
+      "number": 5,
+      "prompt": "The best kitchen knife for peeling oranges is a",
+      "options": {
+        "A": "butcher's knife",
+        "B": "cook's knife",
+        "C": "paring knife",
+        "D": "serrated knife"
+      },
+      "answer": "C",
+      "solution": "A small paring knife is suited to peeling and trimming fruit."
+    },
+    {
+      "number": 6,
+      "prompt": "A restaurant menu with individually priced dishes is called",
+      "options": {
+        "A": "table d'hôte",
+        "B": "special party menu",
+        "C": "ethnic menu",
+        "D": "à la carte"
+      },
+      "answer": "D",
+      "solution": "À la carte dishes are selected and priced individually."
+    },
+    {
+      "number": 7,
+      "prompt": "Proper arrangement of food-laboratory tools enables a worker to",
+      "options": {
+        "A": "stay healthy",
+        "B": "work sequentially",
+        "C": "save energy and time",
+        "D": "keep the laboratory clean"
+      },
+      "answer": "C",
+      "solution": "Organized tools reduce unnecessary movement and save time and effort."
+    },
+    {
+      "number": 8,
+      "prompt": "A tight-fitting lid is used when steaming yakayake to",
+      "options": {
+        "A": "enhance flavour",
+        "B": "increase water temperature",
+        "C": "prevent food breaking",
+        "D": "maintain temperature"
+      },
+      "answer": "D",
+      "solution": "A tight lid retains heat and steam during cooking."
+    },
+    {
+      "number": 9,
+      "prompt": "A buffet service is suitable for a graduating-student party because the",
+      "options": {
+        "A": "crockery is limited",
+        "B": "space is limited",
+        "C": "time is minimal",
+        "D": "number of guests is large"
+      },
+      "answer": "D",
+      "solution": "Buffet service can serve many guests efficiently."
+    },
+    {
+      "number": 10,
+      "prompt": "For an outfit to wear to a wedding, the most important fabric choice factor is",
+      "options": {
+        "A": "colour",
+        "B": "motifs",
+        "C": "quantity",
+        "D": "texture"
+      },
+      "answer": "A",
+      "solution": "Colour should suit the formal occasion and the wearer's preference."
+    },
+    {
+      "number": 11,
+      "prompt": "An example of kitchen hygiene is",
+      "options": {
+        "A": "cleaning food before use",
+        "B": "washing utensils before use",
+        "C": "washing hands before handling food",
+        "D": "wearing clean clothes"
+      },
+      "answer": "C",
+      "solution": "Handwashing prevents transfer of germs to food."
+    },
+    {
+      "number": 12,
+      "prompt": "An entrepreneur who researches ways to improve products and skills is",
+      "options": {
+        "A": "confident",
+        "B": "dedicated",
+        "C": "determined",
+        "D": "innovative"
+      },
+      "answer": "D",
+      "solution": "Innovation involves seeking and applying improvements and new ideas."
+    },
+    {
+      "number": 13,
+      "prompt": "A dressmaker takes body measurements to ensure the",
+      "options": {
+        "A": "garment drapes well",
+        "B": "garment fits well",
+        "C": "patterns match",
+        "D": "sewing is easy"
+      },
+      "answer": "B",
+      "solution": "Measurements allow garment pieces to fit the intended wearer."
+    },
+    {
+      "number": 14,
+      "prompt": "Assigning specific roles to workers in a business",
+      "options": {
+        "A": "helps manage the business well",
+        "B": "makes them punctual",
+        "C": "makes them regular",
+        "D": "always makes them responsible"
+      },
+      "answer": "A",
+      "solution": "Clear roles organize work and help management coordinate tasks."
+    },
+    {
+      "number": 15,
+      "prompt": "The basic ingredients for a pouring batter for fish fillet are",
+      "options": {
+        "A": "diluted milk, sugar and flour",
+        "B": "flour, egg and diluted milk",
+        "C": "oil, egg and flour",
+        "D": "sugar, flour and milk"
+      },
+      "answer": "B",
+      "solution": "Flour, egg and milk form a basic coating batter."
+    },
+    {
+      "number": 16,
+      "prompt": "The best way to maintain kitchen knives is to",
+      "options": {
+        "A": "store them in a drawer",
+        "B": "wash frequently",
+        "C": "wash and wipe before storage",
+        "D": "sharpen regularly"
+      },
+      "answer": "D",
+      "solution": "Regular sharpening keeps the cutting edge efficient; clean and store safely too."
+    },
+    {
+      "number": 17,
+      "prompt": "Small colourful pieces of food used to make cooked food appealing are",
+      "options": {
+        "A": "decorators",
+        "B": "garnishes",
+        "C": "preserves",
+        "D": "enhancers"
+      },
+      "answer": "B",
+      "solution": "Garnishes add colour and visual appeal to a dish."
+    },
+    {
+      "number": 18,
+      "prompt": "A suitable tool for neatening a raw open seam on denim is",
+      "options": {
+        "A": "pinking shears",
+        "B": "cutting shears",
+        "C": "trimming scissors",
+        "D": "embroidery scissors"
+      },
+      "answer": "A",
+      "solution": "Pinking shears cut a zigzag edge that helps reduce fraying."
+    },
+    {
+      "number": 19,
+      "prompt": "The major equipment used to assemble garment parts is the",
+      "options": {
+        "A": "neatening machine",
+        "B": "embroidery machine",
+        "C": "sewing machine",
+        "D": "quilting machine"
+      },
+      "answer": "C",
+      "solution": "A sewing machine joins garment pieces with stitches."
+    },
+    {
+      "number": 20,
+      "prompt": "Eating well, sleeping enough, maintaining posture and caring for the body describe a",
+      "options": {
+        "A": "personal hygiene routine",
+        "B": "good manners",
+        "C": "healthy lifestyle",
+        "D": "good grooming"
+      },
+      "answer": "C",
+      "solution": "These habits together support a healthy lifestyle."
+    },
+    {
+      "number": 21,
+      "prompt": "Which workshop practice must not be encouraged?",
+      "options": {
+        "A": "replace broken tool parts",
+        "B": "report frayed electrical flexes",
+        "C": "tag faulty equipment",
+        "D": "use a chisel with a mushroomed head"
+      },
+      "answer": "D",
+      "solution": "A mushroomed chisel head can chip and cause injury; it should be repaired or replaced."
+    },
+    {
+      "number": 22,
+      "prompt": "The most appropriate equipment to protect a welder's eyes is",
+      "options": {
+        "A": "contact lenses",
+        "B": "face mask",
+        "C": "goggles",
+        "D": "spectacles"
+      },
+      "answer": "C",
+      "solution": "Welding goggles or a proper welding face shield protects eyes from sparks and intense radiation."
+    },
+    {
+      "number": 23,
+      "prompt": "Materials with consistent and predictable properties are classified as",
+      "options": {
+        "A": "compliant",
+        "B": "modern",
+        "C": "resistant",
+        "D": "smart"
+      },
+      "answer": "C",
+      "solution": "Resistant materials such as wood and metals have established properties that can be relied on."
+    },
+    {
+      "number": 24,
+      "prompt": "Wood is suitable for a frying-pan handle because it is a",
+      "options": {
+        "A": "good electrical conductor",
+        "B": "good heat conductor",
+        "C": "poor electrical conductor",
+        "D": "poor heat conductor"
+      },
+      "answer": "D",
+      "solution": "Wood conducts heat poorly, helping keep the handle cooler."
+    },
+    {
+      "number": 25,
+      "prompt": "Modern materials are used for sportswear because they",
+      "options": {
+        "A": "are intelligent",
+        "B": "are responsive",
+        "C": "absorb heat easily",
+        "D": "have improved properties"
+      },
+      "answer": "D",
+      "solution": "Modern materials are engineered to provide improved performance properties."
+    },
+    {
+      "number": 26,
+      "prompt": "The most appropriate tool for marking a circular pattern on sheet metal is",
+      "options": {
+        "A": "compasses",
+        "B": "dividers",
+        "C": "marking gauge",
+        "D": "inside caliper"
+      },
+      "answer": "A",
+      "solution": "A compass can draw a circle of a chosen radius."
+    },
+    {
+      "number": 27,
+      "prompt": "The most suitable material for a container exposed to the open environment is",
+      "options": {
+        "A": "mild steel",
+        "B": "odum",
+        "C": "polyvinyl chloride",
+        "D": "wawa"
+      },
+      "answer": "C",
+      "solution": "PVC resists moisture and weathering and does not rust like mild steel."
+    },
+    {
+      "number": 28,
+      "prompt": "A suitable mechanism for opening and closing a container lid is a",
+      "options": {
+        "A": "lever",
+        "B": "linkage",
+        "C": "rack and pinion",
+        "D": "screw mechanism"
+      },
+      "answer": "A",
+      "solution": "A lever can provide a simple pivoting action for lifting a lid."
+    },
+    {
+      "number": 29,
+      "prompt": "Accurate measurement of chair parts before cutting helps to",
+      "options": {
+        "A": "avoid material wastage",
+        "B": "improve beauty",
+        "C": "make it strong",
+        "D": "obtain a unique design"
+      },
+      "answer": "A",
+      "solution": "Accurate measuring prevents cutting errors and wasted stock."
+    },
+    {
+      "number": 30,
+      "prompt": "The correct steps for cutting a piece of wood into two are to",
+      "options": {
+        "A": "gauge and rip-saw",
+        "B": "mark, pare grooves and cross-cut",
+        "C": "measure, gauge along grain and rip-saw",
+        "D": "measure and mark, square the line around, then cross-cut"
+      },
+      "answer": "D",
+      "solution": "Measure and mark accurately, square the cut line, then saw across the grain."
+    },
+    {
+      "number": 31,
+      "prompt": "The most suitable method of assembling a butcher's-knife handle is",
+      "options": {
+        "A": "brazing",
+        "B": "gluing",
+        "C": "riveting",
+        "D": "soldering"
+      },
+      "answer": "C",
+      "solution": "Rivets secure the handle scales firmly to the knife tang."
+    },
+    {
+      "number": 32,
+      "prompt": "The material used to prepare a wooden chair surface for final finishing is",
+      "options": {
+        "A": "abrasive",
+        "B": "adhesive",
+        "C": "aggregate",
+        "D": "paint"
+      },
+      "answer": "A",
+      "solution": "Abrasive paper smooths the surface before applying the finish."
+    },
+    {
+      "number": 33,
+      "prompt": "Pillars in a building are required to resist",
+      "options": {
+        "A": "compression",
+        "B": "tension",
+        "C": "torsion",
+        "D": "twisting"
+      },
+      "answer": "A",
+      "solution": "Pillars carry loads that press down on them, producing compression."
+    },
+    {
+      "number": 34,
+      "prompt": "To show the plan above the front elevation, use",
+      "options": {
+        "A": "First Angle Projection",
+        "B": "Isometric Projection",
+        "C": "Oblique Projection",
+        "D": "Third Angle Orthographic Projection"
+      },
+      "answer": "D",
+      "solution": "In third-angle projection, the plan is positioned above the front view."
+    },
+    {
+      "number": 35,
+      "prompt": "Choosing joints for a wooden bookshelf concerns the design aspect of",
+      "options": {
+        "A": "construction",
+        "B": "ergonomics",
+        "C": "function",
+        "D": "safety"
+      },
+      "answer": "A",
+      "solution": "Selecting joints is part of planning how the product will be constructed."
+    },
+    {
+      "number": 36,
+      "prompt": "Writing short notes on design ideas helps to",
+      "options": {
+        "A": "develop the selected idea",
+        "B": "record reasons for accepting or rejecting ideas",
+        "C": "reject the first idea",
+        "D": "sketch the final pictorial view"
+      },
+      "answer": "B",
+      "solution": "Notes explain the advantages and disadvantages used to evaluate ideas."
+    },
+    {
+      "number": 37,
+      "prompt": "The most suitable instruments for drawing an inclined line are a",
+      "options": {
+        "A": "compass and rule",
+        "B": "protractor and set square",
+        "C": "rule and T-square",
+        "D": "T-square and set square"
+      },
+      "answer": "D",
+      "solution": "A set square guided by a T-square draws accurate inclined lines."
+    },
+    {
+      "number": 38,
+      "prompt": "The first step in designing and making a bottle opener is to",
+      "options": {
+        "A": "cut metal to size",
+        "B": "identify safety measures",
+        "C": "obtain materials",
+        "D": "prepare working drawings"
+      },
+      "answer": "D",
+      "solution": "Working drawings define the design and dimensions before manufacture begins."
+    },
+    {
+      "number": 39,
+      "prompt": "The most appropriate source of start-up capital for two friends starting a small money-box business is",
+      "options": {
+        "A": "bank loans",
+        "B": "loans from potential customers",
+        "C": "personal savings",
+        "D": "a savings-and-loans company"
+      },
+      "answer": "C",
+      "solution": "Personal savings provide accessible start-up capital without immediate loan obligations."
+    },
+    {
+      "number": 40,
+      "prompt": "The first step before establishing a small-scale metal-fabrication business is",
+      "options": {
+        "A": "advertising",
+        "B": "market research",
+        "C": "hiring employees",
+        "D": "renting an office"
+      },
+      "answer": "B",
+      "solution": "Market research identifies demand, customers and competitors before investment."
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "title": "BECE Computing 2025 School — Paper 1 (Objectives)",
+  "instructions": "Choose the correct option A–D. Give only one answer to each question. Each question is worth one mark.",
+  "source_note": "2025 BECE Computing school examination.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "A programmer indents code. The purpose is to",
+      "options": {
+        "A": "make code difficult to read",
+        "B": "hide code",
+        "C": "create bugs",
+        "D": "show the start and end of a conditional statement"
+      },
+      "answer": "D",
+      "solution": "Indentation makes the structure and scope of code blocks easier to see."
+    },
+    {
+      "number": 2,
+      "prompt": "Kofi connects to the internet without a cable; Akua connects using a cable. Akua's connection type is",
+      "options": {
+        "A": "infrared",
+        "B": "Bluetooth",
+        "C": "Wi-Fi adapter",
+        "D": "Ethernet adapter"
+      },
+      "answer": "D",
+      "solution": "An Ethernet adapter connects a device to a wired network."
+    },
+    {
+      "number": 3,
+      "prompt": "To insert an online video into a PowerPoint slide, first click the",
+      "options": {
+        "A": "Insert tab",
+        "B": "Design tab",
+        "C": "Online Video",
+        "D": "Download Video"
+      },
+      "answer": "A",
+      "solution": "Open the Insert tab, then choose the online video command."
+    },
+    {
+      "number": 4,
+      "prompt": "The most appropriate chart for showing how property is divided in a ratio is a",
+      "options": {
+        "A": "pie chart",
+        "B": "bar chart",
+        "C": "line chart",
+        "D": "scatter chart"
+      },
+      "answer": "A",
+      "solution": "A pie chart shows parts as proportions of a whole."
+    },
+    {
+      "number": 5,
+      "prompt": "The robot component that acts like the human brain is the",
+      "options": {
+        "A": "motors",
+        "B": "sensors",
+        "C": "batteries",
+        "D": "controllers"
+      },
+      "answer": "D",
+      "solution": "The controller processes inputs and directs the robot's actions."
+    },
+    {
+      "number": 6,
+      "prompt": "A good algorithm is characterized by the following except",
+      "options": {
+        "A": "efficiency",
+        "B": "simplicity",
+        "C": "correctness",
+        "D": "complexity"
+      },
+      "answer": "D",
+      "solution": "Correctness, clarity and efficiency are desirable; unnecessary complexity is not."
+    },
+    {
+      "number": 7,
+      "prompt": "Pseudocode is",
+      "options": {
+        "A": "compiled programming code",
+        "B": "programming symbols",
+        "C": "flowchart decisions",
+        "D": "a step-by-step outline of a program in informal language"
+      },
+      "answer": "D",
+      "solution": "Pseudocode describes algorithm steps in structured, human-readable language."
+    },
+    {
+      "number": 8,
+      "prompt": "Which statement best justifies entrepreneurial opportunities from studying networking?",
+      "options": {
+        "A": "offering consulting services",
+        "B": "developing video games",
+        "C": "creating social-media platforms",
+        "D": "designing smartphone apps"
+      },
+      "answer": "A",
+      "solution": "Networking knowledge can be used to consult on network design, setup and support."
+    },
+    {
+      "number": 9,
+      "prompt": "Gaining unauthorized access to an organization's computer system is",
+      "options": {
+        "A": "hacking",
+        "B": "encryption",
+        "C": "cyberbullying",
+        "D": "authentication"
+      },
+      "answer": "A",
+      "solution": "Hacking is unauthorized access to or manipulation of computer systems."
+    },
+    {
+      "number": 10,
+      "prompt": "To show diagrams, images and videos to a whole class, a teacher should use a",
+      "options": {
+        "A": "printer",
+        "B": "plotter",
+        "C": "monitor",
+        "D": "projector"
+      },
+      "answer": "D",
+      "solution": "A projector displays a computer's output on a large screen for a class."
+    },
+    {
+      "number": 11,
+      "prompt": "A graphic tablet is used to capture",
+      "options": {
+        "A": "RFID signals",
+        "B": "QR-code scans",
+        "C": "magnetic-card data",
+        "D": "handwriting, drawings and other input"
+      },
+      "answer": "D",
+      "solution": "A graphics tablet captures pen or stylus movements as digital input."
+    },
+    {
+      "number": 12,
+      "prompt": "The email feature used to save and organize contacts is the",
+      "options": {
+        "A": "Drafts",
+        "B": "Folders",
+        "C": "Attach Files",
+        "D": "Address Book"
+      },
+      "answer": "D",
+      "solution": "An address book stores and organizes contact details."
+    },
+    {
+      "number": 13,
+      "prompt": "Which of these is a text-formatting option in a word processor?",
+      "options": {
+        "A": "subscript",
+        "B": "underline",
+        "C": "superscript",
+        "D": "strikethrough"
+      },
+      "answer": null,
+      "solution": "All four listed options are text-formatting features, so this item has no unique correct option."
+    },
+    {
+      "number": 14,
+      "prompt": "To practice a presentation and record the time spent on each slide, use",
+      "options": {
+        "A": "Presenter Notes",
+        "B": "Presenter feature",
+        "C": "Rehearse feature",
+        "D": "Rehearse Timings"
+      },
+      "answer": "D",
+      "solution": "Rehearse Timings records the time spent on each slide during practice."
+    },
+    {
+      "number": 15,
+      "prompt": "Which terminology is associated with computer networks?",
+      "options": {
+        "A": "Junk",
+        "B": "Trojan",
+        "C": "Firewall",
+        "D": "Defragmenter"
+      },
+      "answer": "C",
+      "solution": "A firewall filters network traffic to help block unauthorized access."
+    },
+    {
+      "number": 16,
+      "prompt": "What value does =COUNT(A1:A10) return?",
+      "options": {
+        "A": "1",
+        "B": "9",
+        "C": "10",
+        "D": "11"
+      },
+      "answer": null,
+      "solution": "COUNT returns how many cells in A1:A10 contain numbers. The paper gives no cell contents, so the exact result cannot be determined."
+    },
+    {
+      "number": 17,
+      "prompt": "A multimedia feature in a word-processing application can",
+      "options": {
+        "A": "convert text to audio",
+        "B": "translate text",
+        "C": "remove images",
+        "D": "add interactive elements such as buttons and links"
+      },
+      "answer": "D",
+      "solution": "Interactive links and controls can be embedded in multimedia-enabled documents."
+    },
+    {
+      "number": 18,
+      "prompt": "A desktop-publishing project has more text than can be displayed. This is called",
+      "options": {
+        "A": "layout",
+        "B": "template",
+        "C": "overflow",
+        "D": "alignment"
+      },
+      "answer": "C",
+      "solution": "Text overflow occurs when a text box cannot display all of its content."
+    },
+    {
+      "number": 19,
+      "prompt": "A desktop-publishing template helps to",
+      "options": {
+        "A": "create every document uniquely",
+        "B": "provide a starting point for document design",
+        "C": "decorate a document for distribution",
+        "D": "print a user's work"
+      },
+      "answer": "B",
+      "solution": "A template supplies a ready-made starting layout that can be customized."
+    },
+    {
+      "number": 20,
+      "prompt": "The Recent folder contains documents",
+      "options": {
+        "A": "just printed",
+        "B": "to be saved",
+        "C": "recently worked on",
+        "D": "to be worked on"
+      },
+      "answer": "C",
+      "solution": "Recent lists files opened or edited recently."
+    },
+    {
+      "number": 21,
+      "prompt": "The role of neural networks in AI is to",
+      "options": {
+        "A": "control robots for work and safety",
+        "B": "increase internet speed",
+        "C": "create computer viruses",
+        "D": "simulate brain-like learning and problem-solving"
+      },
+      "answer": "D",
+      "solution": "Neural networks learn patterns from data using interconnected computational units."
+    },
+    {
+      "number": 22,
+      "prompt": "An example of robots being applied in society is",
+      "options": {
+        "A": "virtual reality",
+        "B": "machine learning",
+        "C": "artificial intelligence",
+        "D": "autonomous vehicles"
+      },
+      "answer": "D",
+      "solution": "Autonomous vehicles use robotic sensing and control to navigate."
+    },
+    {
+      "number": 23,
+      "prompt": "An ergonomic chair is used because it",
+      "options": {
+        "A": "ensures proper sitting arrangements",
+        "B": "makes a workplace attractive",
+        "C": "aligns chairs with a workstation",
+        "D": "promotes proper body alignment and support"
+      },
+      "answer": "D",
+      "solution": "Ergonomic chairs support posture and reduce strain during work."
+    },
+    {
+      "number": 24,
+      "prompt": "A blog entry containing text, images or multimedia is called a",
+      "options": {
+        "A": "post",
+        "B": "name",
+        "C": "status",
+        "D": "account"
+      },
+      "answer": "A",
+      "solution": "A blog post is an individual published entry."
+    },
+    {
+      "number": 25,
+      "prompt": "Convert hexadecimal A2 to binary.",
+      "options": {
+        "A": "10000110",
+        "B": "10100010",
+        "C": "10010001",
+        "D": "10001010"
+      },
+      "answer": "B",
+      "solution": "A is 1010 and 2 is 0010 in binary, so A2₁₆ = 10100010₂."
+    },
+    {
+      "number": 26,
+      "prompt": "The account type needed to make changes to all Windows system settings is",
+      "options": {
+        "A": "Guest",
+        "B": "Remote",
+        "C": "Standard",
+        "D": "Administrator"
+      },
+      "answer": "D",
+      "solution": "An administrator account has elevated permissions to change system settings."
+    },
+    {
+      "number": 27,
+      "prompt": "To create and customize diagrams in PowerPoint, use",
+      "options": {
+        "A": "Charts",
+        "B": "Shapes",
+        "C": "WordArt",
+        "D": "SmartArt"
+      },
+      "answer": "D",
+      "solution": "SmartArt creates and formats structured diagrams such as processes and hierarchies."
+    },
+    {
+      "number": 28,
+      "prompt": "Search engines are designed to help users find",
+      "options": {
+        "A": "information on the internet",
+        "B": "information in email messages",
+        "C": "information on a hard drive",
+        "D": "files and folders on a computer"
+      },
+      "answer": "A",
+      "solution": "Search engines index and retrieve online information."
+    },
+    {
+      "number": 29,
+      "prompt": "The purpose of Excel's IF function is to",
+      "options": {
+        "A": "calculate an average",
+        "B": "combine text",
+        "C": "perform a logical test and return a result for a condition",
+        "D": "look up a row-column intersection"
+      },
+      "answer": "C",
+      "solution": "IF tests a condition and returns one value if true and another if false."
+    },
+    {
+      "number": 30,
+      "prompt": "Posting pictures and location details publicly can expose a user to",
+      "options": {
+        "A": "identity theft",
+        "B": "learning difficulties",
+        "C": "stronger friendships",
+        "D": "a professional network"
+      },
+      "answer": "A",
+      "solution": "Public personal details can help criminals impersonate or target a person."
+    },
+    {
+      "number": 31,
+      "prompt": "Computers became smaller, faster and more reliable through microprocessors in the",
+      "options": {
+        "A": "second generation",
+        "B": "third generation",
+        "C": "fourth generation",
+        "D": "fifth generation"
+      },
+      "answer": "C",
+      "solution": "Microprocessors define the fourth generation of computers."
+    },
+    {
+      "number": 32,
+      "prompt": "To colour spreadsheet cells based on specified conditions, use",
+      "options": {
+        "A": "Conditional Sorting",
+        "B": "Conditional Filtering",
+        "C": "Conditional Validation",
+        "D": "Conditional Formatting"
+      },
+      "answer": "D",
+      "solution": "Conditional Formatting changes cell appearance when rules are met."
+    },
+    {
+      "number": 33,
+      "prompt": "To refer to a worksheet cell, use its cell",
+      "options": {
+        "A": "value",
+        "B": "address",
+        "C": "content",
+        "D": "function"
+      },
+      "answer": "B",
+      "solution": "A cell address, such as C5, identifies its column and row."
+    },
+    {
+      "number": 34,
+      "prompt": "A comment in program code is used to",
+      "options": {
+        "A": "explain portions of the code",
+        "B": "make the program faster",
+        "C": "change the output",
+        "D": "temporarily remove a line"
+      },
+      "answer": "A",
+      "solution": "Comments document code for people and are ignored during execution in many languages."
+    },
+    {
+      "number": 35,
+      "prompt": "A good first activity when creating a school blog is to",
+      "options": {
+        "A": "choose the blog name and niche",
+        "B": "advertise the blog",
+        "C": "offer consulting services",
+        "D": "choose products to sell"
+      },
+      "answer": "A",
+      "solution": "Decide the blog's purpose and subject area before designing its content."
+    },
+    {
+      "number": 36,
+      "prompt": "The fifth generation is associated with the use of",
+      "options": {
+        "A": "vacuum tubes",
+        "B": "integrated circuits",
+        "C": "VLSI microprocessors",
+        "D": "ULSI microprocessors"
+      },
+      "answer": "D",
+      "solution": "Fifth-generation computers are commonly associated with ULSI and AI-oriented systems."
+    },
+    {
+      "number": 37,
+      "prompt": "The purpose of a storage device is",
+      "options": {
+        "A": "to keep and retrieve data",
+        "B": "to display graphics",
+        "C": "to execute programs",
+        "D": "to connect to the internet"
+      },
+      "answer": "A",
+      "solution": "Storage devices retain data and make it available for later retrieval."
+    },
+    {
+      "number": 38,
+      "prompt": "A suitable tool for storing electronic artifacts for a virtual museum is",
+      "options": {
+        "A": "cloud computing",
+        "B": "social networking",
+        "C": "augmented reality",
+        "D": "artificial intelligence"
+      },
+      "answer": "A",
+      "solution": "Cloud storage can hold digital artifacts and make them accessible online."
+    },
+    {
+      "number": 39,
+      "prompt": "Which is the correct general syntax for Excel's IF function?",
+      "options": {
+        "A": "=IF(logical_test, [value_if_true], [value_if_false])",
+        "B": "=IF(logical_test, [value_if_true])",
+        "C": "=IF(logical_test, ([value_if_true]), ([value_if_false]))",
+        "D": "=IF(logical_test; [value_if_true]; [value_if_false])"
+      },
+      "answer": "A",
+      "solution": "The general syntax is IF(logical_test, value_if_true, value_if_false) in comma-separated locales."
+    },
+    {
+      "number": 40,
+      "prompt": "To send pictures by email, use the feature",
+      "options": {
+        "A": "Compose",
+        "B": "Categorize",
+        "C": "Attach Files",
+        "D": "Draft Messages"
+      },
+      "answer": "C",
+      "solution": "Attach Files adds image files to an outgoing email."
+    }
+  ]
+}

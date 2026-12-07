@@ -1,0 +1,87 @@
+{
+  "title": "BECE Computing 2026 School — Paper 2 (Theory)",
+  "instructions": "Answer all questions. Show clear steps where a process, calculation, algorithm or flowchart is required.",
+  "source_note": "2026 BECE Computing school examination.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "1. Your school is organizing a Technology Awareness Day. (a)(i) Name the type of computer network suitable for sharing project files between three computers in different classrooms. (ii) List two hardware components required. (b) List two PowerPoint features that would make a presentation engaging. (c) Suggest two visual elements for an event flyer made in Publisher. (d) Write pseudocode for setting up a projector. (e) Draw a flowchart for serving a snack: if a visitor donates more than GH¢200, serve meat pie and malt; otherwise serve biscuit and water. (f) State one function each of robot gears, grippers and motors.",
+      "answer": "(a)(i) A Local Area Network (LAN), because the computers are within one school site. (ii) Any two: network interface cards, Ethernet cables, a switch, or a wireless access point/router. (b) Any two: slide transitions, relevant animations, audio/video, diagrams or charts, and a consistent theme. (c) Any two: a clear event title and readable typography; attractive relevant images/illustrations; a consistent colour scheme; school/event logo, date and venue. (d) Example: START; place projector securely; connect power cable; connect projector to computer; switch on projector; switch on computer; select the correct input source; focus and adjust image; IF image is not displayed THEN check cable/input and retry; END. (e) Flow: Start → Input donation → Decision “donation > GH¢200?” → Yes: serve meat pie and malt → End; No: serve biscuit and water → End. Use a parallelogram for input/output, a diamond for the decision, and arrows to show the two branches. (f) Gears transmit motion and can change speed/torque; grippers hold or release objects; motors convert electrical energy into mechanical movement."
+    },
+    {
+      "number": 2,
+      "prompt": "2. (a) Describe the term generation of computers.",
+      "answer": "A computer generation is a period in the development of computers characterized by the main technology used and the resulting changes in size, speed, cost, reliability and capabilities."
+    },
+    {
+      "number": 3,
+      "prompt": "2. (b) List three file-management practices Dan should use to organize photos, reports and spreadsheets.",
+      "answer": "Create clearly named folders and subfolders; use descriptive, consistent filenames; save each file in the appropriate folder and organize by subject or date. Regular backups are also good practice."
+    },
+    {
+      "number": 4,
+      "prompt": "2. (c) A student plays a computer game for five hours each night and experiences headaches, dry eyes and blurred vision. (i) Name the likely computer-related disorder. (ii) Explain it.",
+      "answer": "(i) Computer Vision Syndrome (CVS), also called digital eye strain. (ii) It is a group of eye and vision problems caused or worsened by prolonged viewing of screens, especially without breaks. Symptoms can include dry or irritated eyes, blurred vision and headaches."
+    },
+    {
+      "number": 5,
+      "prompt": "2. (d) Give the most appropriate output device for: (i) printing a detailed architectural blueprint; (ii) presenting a movie to the whole class; (iii) sharing a short animation on a tablet with friends.",
+      "answer": "(i) A large-format plotter. (ii) A multimedia projector. (iii) The tablet's display screen."
+    },
+    {
+      "number": 6,
+      "prompt": "3. (a) A student typed BASIC EDUCATION CERTIFICATE EXAMINATION with Caps Lock on and wants it to read Basic Education Certificate Examination without retyping. (i) Name the PowerPoint feature. (ii) Outline the steps.",
+      "answer": "(i) Change Case (Capitalize Each Word). (ii) Select the text; open the Home tab; in the Font group choose Change Case (Aa); select Capitalize Each Word. The selected title changes to “Basic Education Certificate Examination.”"
+    },
+    {
+      "number": 7,
+      "prompt": "3. (b) State two advantages of using a pre-designed desktop-publishing template for a flyer.",
+      "answer": "It saves time because the page layout and design are already prepared; it helps produce a consistent, professional-looking layout. Templates can also be customized with the user's own text, images and colours."
+    },
+    {
+      "number": 8,
+      "prompt": "3. (c) A student's marks are in cells A2 (85), B2 (90) and C2 (95). (i) Write an Excel formula for the total. (ii) Write a function for the average. (iii) Give the symbol that begins every formula or function.",
+      "answer": "(i) =SUM(A2:C2) (or =A2+B2+C2). (ii) =AVERAGE(A2:C2). (iii) The equals sign (=)."
+    },
+    {
+      "number": 9,
+      "prompt": "4. (a) In the scenario with a laptop, wireless headset and home Wi-Fi connecting a TV and desktop, list the two main network types.",
+      "answer": "A Personal Area Network (PAN) connects the laptop to the nearby wireless headset. A Wireless Local Area Network (WLAN), a type of LAN, connects devices through the home Wi-Fi."
+    },
+    {
+      "number": 10,
+      "prompt": "4. (b) The Art Club wants to share photos and artwork, create a discussion forum and publish an event page. (i) Name a suitable social-media platform type. (ii) Give three reasons.",
+      "answer": "(i) A social-networking platform, such as a private Facebook group/page. (ii) It supports sharing photos and other media; members can discuss and comment; and groups/pages can publish event details and notify members, parents and teachers."
+    },
+    {
+      "number": 11,
+      "prompt": "4. (c) List two methods of protecting data against threats.",
+      "answer": "Keep secure backups in a separate location; use strong passwords and access controls. Other valid methods include encryption, updated anti-malware software and a firewall."
+    },
+    {
+      "number": 12,
+      "prompt": "4. (d) A search for “sharks” returns unrelated results. State two specific actions to improve the search.",
+      "answer": "Use more precise keywords, such as “shark biology ocean research,” or put an exact phrase in quotation marks. Apply search filters or search a credible source/domain, such as a university or marine-science organization, and check the relevance and reliability of results."
+    },
+    {
+      "number": 13,
+      "prompt": "5. (a) The code “repeat (2) move (5) steps end” makes a robot walk ten steps. What is the programming term for this code structure?",
+      "answer": "A repetition structure (loop), specifically a repeat loop."
+    },
+    {
+      "number": 14,
+      "prompt": "5. (b) Calculate the party expenses using operator precedence: Total_Expenses = 12 × GH¢200.00 + GH¢150.00 + 7 × GH¢23.00.",
+      "answer": "Perform the multiplications first: 12 × GH¢200.00 = GH¢2,400.00 and 7 × GH¢23.00 = GH¢161.00. Then add GH¢2,400.00 + GH¢150.00 + GH¢161.00 = GH¢2,711.00."
+    },
+    {
+      "number": 15,
+      "prompt": "5. (c) A robotic arm can lift a heavy metal box but crushes a delicate light bulb. Name two components to improve or add so it can handle both safely.",
+      "answer": "Add a force/pressure sensor to detect contact and grip force, and use an adaptive or soft gripper whose grip can be adjusted. The controller can use the sensor feedback to reduce pressure for fragile objects and increase it for heavy objects."
+    },
+    {
+      "number": 16,
+      "prompt": "5. (d) (i) Explain Artificial Intelligence. (ii) List two application areas.",
+      "answer": "(i) Artificial Intelligence (AI) is the capability of computer systems to perform tasks that typically require human-like abilities such as learning, recognizing patterns, understanding language or making decisions. (ii) Any two: healthcare, education, agriculture, transport, finance, manufacturing, robotics or recommendation systems."
+    }
+  ]
+}

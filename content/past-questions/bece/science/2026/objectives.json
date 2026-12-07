@@ -1,0 +1,487 @@
+{
+  "title": "BECE General Science 2026 School — Paper 1 (Objectives)",
+  "instructions": "Each question is followed by four options lettered A to D. Choose the correct option. Give only one answer to each question.",
+  "source_note": "Questions transcribed from the supplied 2026 BECE Science Paper 1 PDF. Suggested answers and explanations were independently prepared. Questions 7 and 11 have flawed or ambiguous printed options and are left unscored with an explanation.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The stage of development between childhood and adulthood in humans is known as",
+      "options": {
+        "A": "puberty.",
+        "B": "infancy.",
+        "C": "adolescence.",
+        "D": "teenage."
+      },
+      "answer": "C",
+      "solution": "Adolescence is the stage between childhood and adulthood. Puberty is the period of physical and sexual changes that usually occurs during adolescence."
+    },
+    {
+      "number": 2,
+      "prompt": "Oxygen gas is represented by the chemical symbol O₂. This symbol represents two",
+      "options": {
+        "A": "atoms of oxygen.",
+        "B": "elements of oxygen.",
+        "C": "moles of oxygen.",
+        "D": "molecules of oxygen."
+      },
+      "answer": "D",
+      "solution": "O₂ is one molecule made of two oxygen atoms. The symbol represents two atoms bonded together in a molecule."
+    },
+    {
+      "number": 3,
+      "prompt": "Use the food chain Cassava → Rat → Snake → Hawk. The primary consumer is the",
+      "options": {
+        "A": "snake.",
+        "B": "rat.",
+        "C": "cassava.",
+        "D": "hawk."
+      },
+      "answer": "B",
+      "solution": "The rat feeds directly on the producer (cassava), so it is the primary consumer."
+    },
+    {
+      "number": 4,
+      "prompt": "Which of the following planets are closer to the Sun than the Earth?",
+      "options": {
+        "A": "Venus and Mercury",
+        "B": "Venus and Mars",
+        "C": "Venus and Saturn",
+        "D": "Mercury and Mars"
+      },
+      "answer": "A",
+      "solution": "Mercury and Venus orbit between the Sun and Earth, so both are closer to the Sun than Earth."
+    },
+    {
+      "number": 5,
+      "prompt": "The chemical component of milk of magnesia is",
+      "options": {
+        "A": "magnesium hydroxide.",
+        "B": "potassium hydroxide.",
+        "C": "calcium hydroxide.",
+        "D": "sodium hydroxide."
+      },
+      "answer": "A",
+      "solution": "Milk of magnesia is a suspension of magnesium hydroxide, Mg(OH)₂, in water."
+    },
+    {
+      "number": 6,
+      "prompt": "The ways of conserving electrical energy include: I. switching off electrical appliances when not in use; II. ironing clothes one at a time; III. ironing clothes in bulk.",
+      "options": {
+        "A": "I only",
+        "B": "II only",
+        "C": "I and III only",
+        "D": "II and III only"
+      },
+      "answer": "C",
+      "solution": "Switching off unused appliances saves electricity. Ironing clothes in bulk avoids repeatedly heating the iron, so I and III conserve energy."
+    },
+    {
+      "number": 7,
+      "prompt": "Which of the following methods are used in making magnets? I. Induction; II. Stroking; III. Hitting.",
+      "options": {
+        "A": "II and III only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "solution": "Magnetisation can be done by induction and by stroking, so the correct combination is I and II only. That combination is missing from the printed options; none of A–D can be marked as correct.",
+      "marking_unavailable": "The printed options omit the scientifically correct combination (I and II only)."
+    },
+    {
+      "number": 8,
+      "prompt": "Which of the following practices is not a cultural practice in crop production?",
+      "options": {
+        "A": "Pest control",
+        "B": "Nursing",
+        "C": "Weeding",
+        "D": "Mulching"
+      },
+      "answer": "A",
+      "solution": "Nursing, weeding and mulching are common cultural practices. Pest control is a broader crop-protection activity and is the expected answer here."
+    },
+    {
+      "number": 9,
+      "prompt": "The linear sequence of feeding relationship among living things is called",
+      "options": {
+        "A": "ecology.",
+        "B": "food chain.",
+        "C": "food web.",
+        "D": "ecosystem."
+      },
+      "answer": "B",
+      "solution": "A food chain shows a linear sequence in which organisms feed on one another."
+    },
+    {
+      "number": 10,
+      "prompt": "What is formed when the path of light rays is blocked by an opaque object?",
+      "options": {
+        "A": "Umbra",
+        "B": "Echo",
+        "C": "Shadow",
+        "D": "Penumbra"
+      },
+      "answer": "C",
+      "solution": "An opaque object blocks light and forms a shadow. The umbra and penumbra are regions within a shadow."
+    },
+    {
+      "number": 11,
+      "prompt": "Which of the following statements about photosynthesis is not true? A. Oxygen is the main product. B. Leaves without chlorophyll are able to photosynthesize. C. Plants obtain water from the atmosphere to make food. D. It occurs in the presence of light energy.",
+      "options": {
+        "A": "Oxygen is the main product.",
+        "B": "Leaves without chlorophyll are able to photosynthesize.",
+        "C": "Plants obtain water from the atmosphere to make food.",
+        "D": "It occurs in the presence of light energy."
+      },
+      "solution": "This item has no unique correct option as printed. B is false because photosynthesis requires chlorophyll in the photosynthesising tissue. C is false because plants mainly absorb water through their roots from the soil. A is also imprecise: glucose is the food product, while oxygen is released. D is true.",
+      "marking_unavailable": "More than one printed statement is false or imprecise, so this question cannot be scored reliably."
+    },
+    {
+      "number": 12,
+      "prompt": "The force that opposes motion is",
+      "options": {
+        "A": "electrostatic force.",
+        "B": "gravitational force.",
+        "C": "magnetic force.",
+        "D": "frictional force."
+      },
+      "answer": "D",
+      "solution": "Friction acts between surfaces in contact and opposes their relative motion."
+    },
+    {
+      "number": 13,
+      "prompt": "The transistor in an electronic device is used: I. as a switch; II. for amplifying alternating signals; III. in preventing overheating in electric irons.",
+      "options": {
+        "A": "I and II only",
+        "B": "I only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "solution": "Transistors can act as electronic switches and amplify signals. Preventing overheating in an electric iron is the function of its thermostat, not a transistor."
+    },
+    {
+      "number": 14,
+      "prompt": "A hazardous substance that may be emitted from car exhaust fumes is",
+      "options": {
+        "A": "H₂O",
+        "B": "CO",
+        "C": "CO₂",
+        "D": "H₂"
+      },
+      "answer": "B",
+      "solution": "Incomplete combustion of fuel can produce carbon monoxide (CO), a poisonous gas."
+    },
+    {
+      "number": 15,
+      "prompt": "In order to maintain soil fertility, a farmer should not practice",
+      "options": {
+        "A": "continuous cropping.",
+        "B": "crop rotation.",
+        "C": "consistent manuring.",
+        "D": "fertilizer application."
+      },
+      "answer": "A",
+      "solution": "Continuous cropping can deplete soil nutrients. Crop rotation, manuring and appropriate fertiliser use help maintain fertility."
+    },
+    {
+      "number": 16,
+      "prompt": "Green plants have the ability to make their own food; hence they are known as",
+      "options": {
+        "A": "consumers.",
+        "B": "parasites.",
+        "C": "producers.",
+        "D": "decomposers."
+      },
+      "answer": "C",
+      "solution": "Green plants make organic food through photosynthesis and are producers in a food chain."
+    },
+    {
+      "number": 17,
+      "prompt": "The energy transformation that takes place in an electric pressing iron is",
+      "options": {
+        "A": "electrical energy → sound energy.",
+        "B": "electrical energy → heat energy.",
+        "C": "electrical energy → chemical energy.",
+        "D": "electrical energy → potential energy."
+      },
+      "answer": "B",
+      "solution": "The iron converts electrical energy mainly into thermal (heat) energy."
+    },
+    {
+      "number": 18,
+      "prompt": "Mosquitoes cannot breed in a",
+      "options": {
+        "A": "pool.",
+        "B": "pond.",
+        "C": "river.",
+        "D": "swamp."
+      },
+      "answer": "C",
+      "solution": "Mosquitoes lay eggs in still or stagnant water. A flowing river is generally unsuitable for their breeding."
+    },
+    {
+      "number": 19,
+      "prompt": "Which of the following foods contains the greatest amount of protein?",
+      "options": {
+        "A": "Yam",
+        "B": "Cheese",
+        "C": "Mushroom",
+        "D": "Plantain"
+      },
+      "answer": "B",
+      "solution": "Among these choices, cheese is the most concentrated source of protein."
+    },
+    {
+      "number": 20,
+      "prompt": "Which of the following statements is true of anions? They contain",
+      "options": {
+        "A": "more protons than electrons.",
+        "B": "more protons than neutrons.",
+        "C": "the same number of protons and neutrons.",
+        "D": "less protons than electrons."
+      },
+      "answer": "D",
+      "solution": "An anion is negatively charged because it has gained electrons, so it has more electrons than protons."
+    },
+    {
+      "number": 21,
+      "prompt": "The combining powers of sodium and oxygen atoms are 1 and 2 respectively. The chemical formula of a stable compound formed between them is",
+      "options": {
+        "A": "Na₂O",
+        "B": "Na₂O₂",
+        "C": "NaO₂",
+        "D": "NaO"
+      },
+      "answer": "A",
+      "solution": "Two sodium atoms (valency 1 each) combine with one oxygen atom (valency 2), giving Na₂O."
+    },
+    {
+      "number": 22,
+      "prompt": "The appropriate apparatus for the separation of a mixture of water and kerosene is",
+      "options": {
+        "A": "evaporating dish.",
+        "B": "filter funnel.",
+        "C": "separating funnel.",
+        "D": "condenser."
+      },
+      "answer": "C",
+      "solution": "Water and kerosene are immiscible liquids with different densities, so a separating funnel is suitable."
+    },
+    {
+      "number": 23,
+      "prompt": "The most suitable tool for transplanting vegetable seedlings is the",
+      "options": {
+        "A": "cutlass.",
+        "B": "hoe.",
+        "C": "hand trowel.",
+        "D": "hand fork."
+      },
+      "answer": "C",
+      "solution": "A hand trowel can lift and place seedlings while disturbing their roots as little as possible."
+    },
+    {
+      "number": 24,
+      "prompt": "The hardest part of the tooth is the",
+      "options": {
+        "A": "pulp.",
+        "B": "dentine.",
+        "C": "enamel.",
+        "D": "cement."
+      },
+      "answer": "C",
+      "solution": "Enamel is the hard outer covering of the crown of a tooth."
+    },
+    {
+      "number": 25,
+      "prompt": "Hand trowel is used in farming to",
+      "options": {
+        "A": "remove weeds.",
+        "B": "level soil surface.",
+        "C": "turn manure during compost making.",
+        "D": "transplant seedlings."
+      },
+      "answer": "D",
+      "solution": "A hand trowel is commonly used to transplant seedlings and for other small digging tasks."
+    },
+    {
+      "number": 26,
+      "prompt": "Which of the following methods could conserve soil water on a farm? I. Adequate spacing; II. Disease control; III. Cover cropping.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and III only",
+        "C": "I and II only",
+        "D": "II and III only"
+      },
+      "answer": "B",
+      "solution": "Appropriate spacing reduces unnecessary competition for water, while cover crops shade the soil and reduce evaporation. Disease control is useful but is not directly a soil-water conservation method here."
+    },
+    {
+      "number": 27,
+      "prompt": "An example of a simple lever which has its effort at the centre is",
+      "options": {
+        "A": "a pair of scissors.",
+        "B": "a bottle opener.",
+        "C": "the beam balance.",
+        "D": "a pair of forceps."
+      },
+      "answer": "D",
+      "solution": "Forceps are a third-class lever: the effort is applied between the fulcrum and the load."
+    },
+    {
+      "number": 28,
+      "prompt": "A student who was accidentally trapped in a cupboard died because",
+      "options": {
+        "A": "all the air in the cupboard was used up.",
+        "B": "the greater part of oxygen in the cupboard was used up.",
+        "C": "only nitrogen was left in the cupboard.",
+        "D": "carbon dioxide rose up in the cupboard."
+      },
+      "answer": "B",
+      "solution": "The student used oxygen for respiration. The oxygen level fell and carbon dioxide accumulated; the air itself was not all used up."
+    },
+    {
+      "number": 29,
+      "prompt": "Which of the following statements about noble gases is correct? They are",
+      "options": {
+        "A": "monatomic molecules.",
+        "B": "charged gases.",
+        "C": "very reactive.",
+        "D": "diatomic molecules."
+      },
+      "answer": "A",
+      "solution": "Noble gases generally exist as single, unbonded atoms (monatomic particles) because their outer electron shells are stable."
+    },
+    {
+      "number": 30,
+      "prompt": "The bottom of a pool of water appears closer to the surface than it is. Which property accounts for this observation?",
+      "options": {
+        "A": "Transparency of water",
+        "B": "Reflection",
+        "C": "Rectilinear propagation",
+        "D": "Refraction"
+      },
+      "answer": "D",
+      "solution": "Light bends as it passes from water into air. This refraction makes the pool bottom appear shallower."
+    },
+    {
+      "number": 31,
+      "prompt": "In which of the following systems does the farmer rely on animals in case of crop failure?",
+      "options": {
+        "A": "Mixed farming",
+        "B": "Mixed cropping",
+        "C": "Organic farming",
+        "D": "Crop rotation"
+      },
+      "answer": "A",
+      "solution": "Mixed farming combines crop production with livestock rearing, so animals can provide another source of food or income if crops fail."
+    },
+    {
+      "number": 32,
+      "prompt": "Two atoms of the same element with symbols ¹²₆X and ¹⁴₆X differ by their",
+      "options": {
+        "A": "neutron numbers.",
+        "B": "proton numbers.",
+        "C": "electron numbers.",
+        "D": "atomic numbers."
+      },
+      "answer": "A",
+      "solution": "Both atoms have atomic number 6 and therefore the same number of protons. Their mass numbers differ by 2, so their neutron numbers differ."
+    },
+    {
+      "number": 33,
+      "prompt": "The best method of preventing teenage pregnancy is to",
+      "options": {
+        "A": "avoid having sex.",
+        "B": "have only one sexual partner.",
+        "C": "practise safe sex.",
+        "D": "use a pill."
+      },
+      "answer": "A",
+      "solution": "Abstinence (avoiding sexual intercourse) is the only option listed that completely prevents pregnancy."
+    },
+    {
+      "number": 34,
+      "prompt": "An example of an inclined plane is a",
+      "options": {
+        "A": "see-saw.",
+        "B": "path of a hill.",
+        "C": "pulley.",
+        "D": "flat road surface."
+      },
+      "answer": "B",
+      "solution": "A sloping hill path is an inclined plane, a slanted surface that helps move objects between different heights."
+    },
+    {
+      "number": 35,
+      "prompt": "Which of the following substances contains a natural acid?",
+      "options": {
+        "A": "Wood ash",
+        "B": "Vinegar",
+        "C": "Soap",
+        "D": "Bile"
+      },
+      "answer": "B",
+      "solution": "Vinegar contains acetic acid."
+    },
+    {
+      "number": 36,
+      "prompt": "The gas evolved when a small piece of sodium is dropped into a beaker containing water is",
+      "options": {
+        "A": "hydrogen.",
+        "B": "carbon dioxide.",
+        "C": "chlorine.",
+        "D": "oxygen."
+      },
+      "answer": "A",
+      "solution": "Sodium reacts with water to form sodium hydroxide and hydrogen gas: 2Na + 2H₂O → 2NaOH + H₂."
+    },
+    {
+      "number": 37,
+      "prompt": "Which type of human teeth is used for biting food?",
+      "options": {
+        "A": "Canines",
+        "B": "Incisors",
+        "C": "Molars",
+        "D": "Premolars"
+      },
+      "answer": "B",
+      "solution": "Incisors are the front teeth used to cut or bite food."
+    },
+    {
+      "number": 38,
+      "prompt": "Which human activity maintains the balance of nature?",
+      "options": {
+        "A": "Pollution",
+        "B": "Deforestation",
+        "C": "Mining",
+        "D": "Afforestation"
+      },
+      "answer": "D",
+      "solution": "Afforestation increases tree cover and helps conserve habitats, soil and the water cycle."
+    },
+    {
+      "number": 39,
+      "prompt": "The recommended floor space per bird in a poultry house is 0.6 m². Determine the number of layers that would occupy a poultry house with an area of 72 m².",
+      "options": {
+        "A": "72",
+        "B": "40",
+        "C": "360",
+        "D": "120"
+      },
+      "answer": "D",
+      "solution": "Number of birds = total floor area ÷ space per bird = 72 ÷ 0.6 = 120 layers."
+    },
+    {
+      "number": 40,
+      "prompt": "The force that results when a comb is rubbed through dry hair is",
+      "options": {
+        "A": "frictional force.",
+        "B": "electrostatic force.",
+        "C": "gravitational force.",
+        "D": "magnetic force."
+      },
+      "answer": "B",
+      "solution": "Rubbing transfers electric charge between the comb and hair. The resulting force is electrostatic."
+    }
+  ]
+}

@@ -27,7 +27,7 @@ if ($currentUser !== null) {
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/auth.css">
+    <link rel="stylesheet" href="/assets/css/auth.css?v=google-button-20261207">
 </head>
 <body class="auth-page">
     <div class="auth-scene auth-scene-register">
@@ -81,8 +81,8 @@ if ($currentUser !== null) {
                     </form>
 
                     <?php if ($googleAuthEnabled): ?>
-                        <p class="auth-divider">or continue with</p>
-                        <div class="social-row"><a href="<?= htmlspecialchars($googleAuthUrl, ENT_QUOTES, 'UTF-8'); ?>" class="social-btn google" aria-label="Continue with Google">G</a></div>
+                        <p class="auth-divider">or sign up with</p>
+                        <div class="social-row"><a href="<?= htmlspecialchars($googleAuthUrl, ENT_QUOTES, 'UTF-8'); ?>" class="social-btn google"><svg class="google-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.99.66-2.25 1.06-3.71 1.06-2.85 0-5.26-1.92-6.12-4.5H2.19v2.84C4.01 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.88 13.07a6.96 6.96 0 0 1 0-4.14V6.09H2.19a11 11 0 0 0 0 9.82l3.69-2.84z"/><path fill="#EA4335" d="M12 4.36c1.62 0 3.08.56 4.23 1.67l3.17-3.17C17.45 1.09 14.97 0 12 0 7.7 0 4.01 2.47 2.19 6.09l3.69 2.84c.86-2.58 3.27-4.57 6.12-4.57z"/></svg><span>Sign up with Google</span></a></div>
                     <?php endif; ?>
 
                     <p class="auth-footer">Already have an account? <a href="login">Sign in here</a></p>

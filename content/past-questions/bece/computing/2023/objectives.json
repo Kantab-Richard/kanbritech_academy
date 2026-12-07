@@ -1,0 +1,487 @@
+{
+  "title": "BECE Computing 2023 School — Paper 1 (Objectives)",
+  "instructions": "Choose the correct option A–D. Give only one answer to each question. Each question is worth one mark.",
+  "source_note": "2023 BECE Computing school examination.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The Start button is located on the",
+      "options": {
+        "A": "taskbar",
+        "B": "menu bar",
+        "C": "toolbar",
+        "D": "status bar"
+      },
+      "answer": "A",
+      "solution": "The Start button is part of the Windows taskbar."
+    },
+    {
+      "number": 2,
+      "prompt": "An application window can be exited using an option on the",
+      "options": {
+        "A": "dialogue box",
+        "B": "status bar",
+        "C": "control box",
+        "D": "scroll bar"
+      },
+      "answer": "C",
+      "solution": "The control box/title-bar controls include the Close button."
+    },
+    {
+      "number": 3,
+      "prompt": "In a spreadsheet, pressing Tab moves the cursor",
+      "options": {
+        "A": "below the active cell",
+        "B": "above the active cell",
+        "C": "to the left of the active cell",
+        "D": "to the right of the active cell"
+      },
+      "answer": "D",
+      "solution": "Tab normally moves the selection one cell to the right."
+    },
+    {
+      "number": 4,
+      "prompt": "Alignment that makes both left and right text margins straight is called",
+      "options": {
+        "A": "justify",
+        "B": "center",
+        "C": "right align",
+        "D": "left align"
+      },
+      "answer": "A",
+      "solution": "Justified text is aligned to both margins by adjusting spacing."
+    },
+    {
+      "number": 5,
+      "prompt": "Using someone else's intellectual property and presenting it as your own is",
+      "options": {
+        "A": "copyright infringement",
+        "B": "copyright law",
+        "C": "copyright ethics",
+        "D": "copyright protection"
+      },
+      "answer": "A",
+      "solution": "Copying or presenting protected work without permission or attribution can infringe copyright."
+    },
+    {
+      "number": 6,
+      "prompt": "A computer virus can also be classified as computer",
+      "options": {
+        "A": "firmware",
+        "B": "liveware",
+        "C": "software",
+        "D": "hardware"
+      },
+      "answer": "C",
+      "solution": "A virus is a malicious software program."
+    },
+    {
+      "number": 7,
+      "prompt": "Using two or more keyboard keys together to perform an action is a",
+      "options": {
+        "A": "keyboard skill",
+        "B": "keyboard technology",
+        "C": "keyboard shortcut",
+        "D": "keyboard selection"
+      },
+      "answer": "C",
+      "solution": "A keyboard shortcut uses a key combination to invoke a command."
+    },
+    {
+      "number": 8,
+      "prompt": "Wrongly typed text in a word-processing document can be detected by the",
+      "options": {
+        "A": "Find and Replace",
+        "B": "Grammar Checker",
+        "C": "AutoCorrect",
+        "D": "Spell Checker"
+      },
+      "answer": "D",
+      "solution": "Spell Check flags words that may be misspelled."
+    },
+    {
+      "number": 9,
+      "prompt": "Which is not a hardware component of a computer system?",
+      "options": {
+        "A": "input devices",
+        "B": "processing devices",
+        "C": "operating system",
+        "D": "storage devices"
+      },
+      "answer": "C",
+      "solution": "An operating system is software, while the other choices are hardware categories."
+    },
+    {
+      "number": 10,
+      "prompt": "A cut file is temporarily sent to the",
+      "options": {
+        "A": "Clipboard",
+        "B": "scissors",
+        "C": "folder",
+        "D": "Recycle Bin"
+      },
+      "answer": "A",
+      "solution": "Cut places the selected item on the Clipboard until it is pasted or replaced."
+    },
+    {
+      "number": 11,
+      "prompt": "Which device provides a pointing function on the screen?",
+      "options": {
+        "A": "digitizer",
+        "B": "bar-code reader",
+        "C": "microphone",
+        "D": "touchpad"
+      },
+      "answer": "D",
+      "solution": "A touchpad controls the pointer and supports clicking and gestures."
+    },
+    {
+      "number": 12,
+      "prompt": "Numbering and bulleting tools in a word processor are located on the",
+      "options": {
+        "A": "View menu",
+        "B": "Edit menu",
+        "C": "Insert menu",
+        "D": "Format menu"
+      },
+      "answer": "D",
+      "solution": "Lists are paragraph formatting, traditionally accessed through the Format menu."
+    },
+    {
+      "number": 13,
+      "prompt": "Information displayed when an incorrect spreadsheet formula is entered is an",
+      "options": {
+        "A": "user message",
+        "B": "error message",
+        "C": "notification message",
+        "D": "system message"
+      },
+      "answer": "B",
+      "solution": "A spreadsheet displays an error when a formula cannot be evaluated."
+    },
+    {
+      "number": 14,
+      "prompt": "Which is not a data-storage unit in computing?",
+      "options": {
+        "A": "DB",
+        "B": "GB",
+        "C": "MB",
+        "D": "KB"
+      },
+      "answer": "A",
+      "solution": "GB, MB and KB are storage-size units; DB is not a standard unit."
+    },
+    {
+      "number": 15,
+      "prompt": "Selecting text in a word processor can also be called text",
+      "options": {
+        "A": "highlighting",
+        "B": "copying",
+        "C": "formatting",
+        "D": "editing"
+      },
+      "answer": "A",
+      "solution": "Selected text is commonly shown with highlighting."
+    },
+    {
+      "number": 16,
+      "prompt": "The platform provided by an operating system for user interaction is the",
+      "options": {
+        "A": "data interface",
+        "B": "computer interface",
+        "C": "image user interface",
+        "D": "graphical user interface"
+      },
+      "answer": "D",
+      "solution": "A GUI uses visual elements such as windows, icons and menus."
+    },
+    {
+      "number": 17,
+      "prompt": "Digital data can be transferred over telephone lines with the help of",
+      "options": {
+        "A": "an adapter",
+        "B": "a Wi-Fi device",
+        "C": "a transformer",
+        "D": "a modem"
+      },
+      "answer": "D",
+      "solution": "A modem modulates and demodulates signals for data transmission over communication lines."
+    },
+    {
+      "number": 18,
+      "prompt": "Document view modes in word-processing applications can be found on the",
+      "options": {
+        "A": "title bar",
+        "B": "taskbar",
+        "C": "status bar",
+        "D": "scroll bar"
+      },
+      "answer": "C",
+      "solution": "Many word processors provide view shortcuts on the status bar."
+    },
+    {
+      "number": 19,
+      "prompt": "A hard disk drive and a floppy disk drive are examples of",
+      "options": {
+        "A": "input devices",
+        "B": "storage devices",
+        "C": "storage media",
+        "D": "output devices"
+      },
+      "answer": "B",
+      "solution": "The drives are devices that read and write storage media."
+    },
+    {
+      "number": 20,
+      "prompt": "The importance of an email password is to",
+      "options": {
+        "A": "secure access to the email account",
+        "B": "verify the type of email being sent",
+        "C": "provide another way to sign in",
+        "D": "hide the account from others"
+      },
+      "answer": "A",
+      "solution": "A password helps prevent unauthorized access to an email account."
+    },
+    {
+      "number": 21,
+      "prompt": "To print selected pages, page numbers are commonly separated with a",
+      "options": {
+        "A": "comma",
+        "B": "full stop",
+        "C": "question mark",
+        "D": "dash"
+      },
+      "answer": "A",
+      "solution": "Commas separate non-consecutive page numbers, for example 1, 3, 5."
+    },
+    {
+      "number": 22,
+      "prompt": "Which of the following is an input device?",
+      "options": {
+        "A": "printer",
+        "B": "monitor",
+        "C": "stylus",
+        "D": "projector"
+      },
+      "answer": "C",
+      "solution": "A stylus sends drawing or selection input to a compatible device."
+    },
+    {
+      "number": 23,
+      "prompt": "Which finger is usually placed on the spacebar during typing?",
+      "options": {
+        "A": "index",
+        "B": "thumb",
+        "C": "little",
+        "D": "middle"
+      },
+      "answer": "B",
+      "solution": "The thumb is used to press the spacebar in touch typing."
+    },
+    {
+      "number": 24,
+      "prompt": "Clicking the Start button displays",
+      "options": {
+        "A": "deleted applications",
+        "B": "opened applications",
+        "C": "installed applications",
+        "D": "running applications"
+      },
+      "answer": "C",
+      "solution": "The Start menu provides access to installed applications."
+    },
+    {
+      "number": 25,
+      "prompt": "Working with a computer at the office can make a user more",
+      "options": {
+        "A": "attentive",
+        "B": "creative",
+        "C": "active",
+        "D": "productive"
+      },
+      "answer": "D",
+      "solution": "Computers can automate tasks and help users work more efficiently."
+    },
+    {
+      "number": 26,
+      "prompt": "Saving a webpage address for easy future access is called",
+      "options": {
+        "A": "history",
+        "B": "download",
+        "C": "bookmark",
+        "D": "session"
+      },
+      "answer": "C",
+      "solution": "A bookmark saves a page's address for quick access later."
+    },
+    {
+      "number": 27,
+      "prompt": "Step-by-step instructions that tell a computer what to do are",
+      "options": {
+        "A": "data",
+        "B": "software",
+        "C": "information",
+        "D": "hardware"
+      },
+      "answer": "B",
+      "solution": "Software is a set of programs and instructions executed by a computer."
+    },
+    {
+      "number": 28,
+      "prompt": "Personal images from a mobile phone or digital camera are best stored in",
+      "options": {
+        "A": "My Pictures",
+        "B": "My Downloads",
+        "C": "My Computer",
+        "D": "My Documents"
+      },
+      "answer": "A",
+      "solution": "My Pictures is the traditional folder for image files."
+    },
+    {
+      "number": 29,
+      "prompt": "For a computer to be useful, hardware must work together with the",
+      "options": {
+        "A": "liveware components",
+        "B": "application software",
+        "C": "operating system",
+        "D": "peripheral devices"
+      },
+      "answer": "C",
+      "solution": "The operating system manages hardware and provides services for applications."
+    },
+    {
+      "number": 30,
+      "prompt": "Gaining unauthorized access to a computer system is called",
+      "options": {
+        "A": "hacking",
+        "B": "unauthorized entry",
+        "C": "stealing",
+        "D": "unlawful access"
+      },
+      "answer": "A",
+      "solution": "Hacking is unauthorized access to or manipulation of a computer system."
+    },
+    {
+      "number": 31,
+      "prompt": "To browse through webpages means to",
+      "options": {
+        "A": "move through webpages for information",
+        "B": "locate webpages for information",
+        "C": "select webpages for information",
+        "D": "save webpages for information"
+      },
+      "answer": "A",
+      "solution": "Browsing means navigating through web pages and content."
+    },
+    {
+      "number": 32,
+      "prompt": "Which feature displays the contents of the active cell in a spreadsheet?",
+      "options": {
+        "A": "Formula Bar",
+        "B": "cell address",
+        "C": "Name Box",
+        "D": "column header"
+      },
+      "answer": "A",
+      "solution": "The Formula Bar displays or lets users edit the active cell's contents."
+    },
+    {
+      "number": 33,
+      "prompt": "A joystick is generally used to control",
+      "options": {
+        "A": "the screen",
+        "B": "video games",
+        "C": "audio games",
+        "D": "the monitor"
+      },
+      "answer": "B",
+      "solution": "A joystick is commonly used as a game controller."
+    },
+    {
+      "number": 34,
+      "prompt": "Which option is not a valid spreadsheet data type?",
+      "options": {
+        "A": "Word",
+        "B": "Currency",
+        "C": "Number",
+        "D": "WordText"
+      },
+      "answer": null,
+      "solution": "Both “Word” and “WordText” are not standard spreadsheet data types; the options do not give one unique answer."
+    },
+    {
+      "number": 35,
+      "prompt": "Which application makes teaching and learning easier and more interesting?",
+      "options": {
+        "A": "word processor",
+        "B": "Facebook",
+        "C": "spreadsheet",
+        "D": "educational software"
+      },
+      "answer": "D",
+      "solution": "Educational software is designed to support teaching and learning."
+    },
+    {
+      "number": 36,
+      "prompt": "Information in a computer is represented in",
+      "options": {
+        "A": "straight format",
+        "B": "analogue format",
+        "C": "digital format",
+        "D": "continuous format"
+      },
+      "answer": "C",
+      "solution": "Computers represent and process information using digital states, commonly binary."
+    },
+    {
+      "number": 37,
+      "prompt": "Email messages are sent through an",
+      "options": {
+        "A": "email account",
+        "B": "email address",
+        "C": "email password",
+        "D": "email username"
+      },
+      "answer": "A",
+      "solution": "A user sends and receives messages through an email account."
+    },
+    {
+      "number": 38,
+      "prompt": "A DVD is mostly used in a computer as a type of",
+      "options": {
+        "A": "magnetic disc",
+        "B": "optical disc",
+        "C": "optical drive",
+        "D": "magnetic drive"
+      },
+      "answer": "B",
+      "solution": "A DVD stores data optically and is read by a laser."
+    },
+    {
+      "number": 39,
+      "prompt": "Which symbol is not part of a website address?",
+      "options": {
+        "A": ":",
+        "B": "quotation marks",
+        "C": "=",
+        "D": "/"
+      },
+      "answer": "B",
+      "solution": "Quotation marks are not normally part of a URL address."
+    },
+    {
+      "number": 40,
+      "prompt": "Pressing and releasing the default mouse button once is called",
+      "options": {
+        "A": "selecting",
+        "B": "clicking",
+        "C": "pointing",
+        "D": "dragging"
+      },
+      "answer": "B",
+      "solution": "A click is one press and release of a mouse button."
+    }
+  ]
+}

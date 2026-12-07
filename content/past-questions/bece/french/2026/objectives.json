@@ -1,0 +1,487 @@
+{
+  "title": "BECE French 2026 School — Paper 1 (Objectives)",
+  "instructions": "Lisez les textes et complétez les phrases. Choisissez une seule réponse A–D pour chaque question.",
+  "source_note": "2026 BECE French school examination.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Texte 1 — Nana Kwame parle de sa famille à sa nouvelle correspondante sur Instagram. « Je m'appelle Nana Kwame. Je suis d'une famille nombreuse. Nous sommes cinq frères et deux sœurs. Mes frères s'appellent Kojo, Kwamena, Fiifi et Yaw. Mes sœurs sont Selina et Rosaline, la cadette, qui est née juste après moi. Elles sont toutes les deux infirmières. Les trois premiers frères sont tous hommes d'affaires. Yaw et moi sommes étudiants. Mes parents viennent de Mampong, près de Kumasi. Mais nous habitons à Winneba. Mon père, M. Tandoh, est médecin comme mon grand-père maternel. Ma mère, Mme Tandoh, est avocate à Swedru. »\n\n1. Il y a ............ membres dans la famille Tandoh.",
+      "options": {
+        "A": "9",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      },
+      "answer": "A",
+      "solution": "Le foyer compte sept enfants (cinq garçons et deux filles) et deux parents : 7 + 2 = 9 membres."
+    },
+    {
+      "number": 2,
+      "prompt": "Texte 1 — Nana Kwame parle de sa famille à sa nouvelle correspondante sur Instagram. « Je m'appelle Nana Kwame. Je suis d'une famille nombreuse. Nous sommes cinq frères et deux sœurs. Mes frères s'appellent Kojo, Kwamena, Fiifi et Yaw. Mes sœurs sont Selina et Rosaline, la cadette, qui est née juste après moi. Elles sont toutes les deux infirmières. Les trois premiers frères sont tous hommes d'affaires. Yaw et moi sommes étudiants. Mes parents viennent de Mampong, près de Kumasi. Mais nous habitons à Winneba. Mon père, M. Tandoh, est médecin comme mon grand-père maternel. Ma mère, Mme Tandoh, est avocate à Swedru. »\n\n2. Nana Kwame est le ............ enfant.",
+      "options": {
+        "A": "sixième",
+        "B": "troisième",
+        "C": "quatrième",
+        "D": "septième"
+      },
+      "answer": "A",
+      "solution": "Rosaline est la plus jeune et est née juste après Nana; Nana est donc l'avant-dernier, le sixième enfant."
+    },
+    {
+      "number": 3,
+      "prompt": "Texte 1 — Nana Kwame parle de sa famille à sa nouvelle correspondante sur Instagram. « Je m'appelle Nana Kwame. Je suis d'une famille nombreuse. Nous sommes cinq frères et deux sœurs. Mes frères s'appellent Kojo, Kwamena, Fiifi et Yaw. Mes sœurs sont Selina et Rosaline, la cadette, qui est née juste après moi. Elles sont toutes les deux infirmières. Les trois premiers frères sont tous hommes d'affaires. Yaw et moi sommes étudiants. Mes parents viennent de Mampong, près de Kumasi. Mais nous habitons à Winneba. Mon père, M. Tandoh, est médecin comme mon grand-père maternel. Ma mère, Mme Tandoh, est avocate à Swedru. »\n\n3. Les sœurs de Nana Kwame travaillent ............",
+      "options": {
+        "A": "à l'hôpital",
+        "B": "au tribunal",
+        "C": "au marché",
+        "D": "à l'université"
+      },
+      "answer": "A",
+      "solution": "Elles sont infirmières; elles travaillent donc à l'hôpital."
+    },
+    {
+      "number": 4,
+      "prompt": "Texte 1 — Nana Kwame parle de sa famille à sa nouvelle correspondante sur Instagram. « Je m'appelle Nana Kwame. Je suis d'une famille nombreuse. Nous sommes cinq frères et deux sœurs. Mes frères s'appellent Kojo, Kwamena, Fiifi et Yaw. Mes sœurs sont Selina et Rosaline, la cadette, qui est née juste après moi. Elles sont toutes les deux infirmières. Les trois premiers frères sont tous hommes d'affaires. Yaw et moi sommes étudiants. Mes parents viennent de Mampong, près de Kumasi. Mais nous habitons à Winneba. Mon père, M. Tandoh, est médecin comme mon grand-père maternel. Ma mère, Mme Tandoh, est avocate à Swedru. »\n\n4. La ville natale de la famille Tandoh est ............",
+      "options": {
+        "A": "Kumasi",
+        "B": "Winneba",
+        "C": "Swedru",
+        "D": "Mampong"
+      },
+      "answer": "D",
+      "solution": "Les parents viennent de Mampong, près de Kumasi; Winneba est leur lieu de résidence."
+    },
+    {
+      "number": 5,
+      "prompt": "Texte 1 — Nana Kwame parle de sa famille à sa nouvelle correspondante sur Instagram. « Je m'appelle Nana Kwame. Je suis d'une famille nombreuse. Nous sommes cinq frères et deux sœurs. Mes frères s'appellent Kojo, Kwamena, Fiifi et Yaw. Mes sœurs sont Selina et Rosaline, la cadette, qui est née juste après moi. Elles sont toutes les deux infirmières. Les trois premiers frères sont tous hommes d'affaires. Yaw et moi sommes étudiants. Mes parents viennent de Mampong, près de Kumasi. Mais nous habitons à Winneba. Mon père, M. Tandoh, est médecin comme mon grand-père maternel. Ma mère, Mme Tandoh, est avocate à Swedru. »\n\n5. Le père de Mme Tandoh est ............",
+      "options": {
+        "A": "avocat",
+        "B": "infirmier",
+        "C": "médecin",
+        "D": "professeur"
+      },
+      "answer": "C",
+      "solution": "Le père de Mme Tandoh est le grand-père maternel de Nana, médecin comme M. Tandoh."
+    },
+    {
+      "number": 6,
+      "prompt": "Texte 2 — Dialogue entre Pierre et Rebecca. Pierre : Allo, Rebecca ! Rebecca : Allo, Pierre ! Comment ça va ? Pierre : Je me porte bien. Et toi ? Rebecca : Ça va bien. Pierre : Tu es libre ce samedi ? Rebecca : Non, je dois aller au marché, et après au cinéma le soir. Pierre : Je voulais t'inviter au terrain de sport. Rebecca : Pour faire quoi ? Pierre : Jouer au volley-ball, au basket-ball ou au badminton. Rebecca : Mais je n'aime pas le sport. Pierre : Pourtant tu joues au tennis. Rebecca : Non, c'est ma sœur Anastasia qui joue au tennis. Moi, j'aime plutôt écouter de la musique et danser. Je danse la salsa avec Joujou tous les week-ends. Pierre : Ah bon ! Moi, je n'aime pas danser. Alors, à la prochaine !\n\n6. Pierre invite son amie ............",
+      "options": {
+        "A": "au cinéma",
+        "B": "au marché",
+        "C": "à faire du sport",
+        "D": "à danser la salsa"
+      },
+      "answer": "C",
+      "solution": "Pierre l'invite au terrain de sport pour jouer au volley-ball, au basket-ball ou au badminton."
+    },
+    {
+      "number": 7,
+      "prompt": "Texte 2 — Dialogue entre Pierre et Rebecca. Pierre : Allo, Rebecca ! Rebecca : Allo, Pierre ! Comment ça va ? Pierre : Je me porte bien. Et toi ? Rebecca : Ça va bien. Pierre : Tu es libre ce samedi ? Rebecca : Non, je dois aller au marché, et après au cinéma le soir. Pierre : Je voulais t'inviter au terrain de sport. Rebecca : Pour faire quoi ? Pierre : Jouer au volley-ball, au basket-ball ou au badminton. Rebecca : Mais je n'aime pas le sport. Pierre : Pourtant tu joues au tennis. Rebecca : Non, c'est ma sœur Anastasia qui joue au tennis. Moi, j'aime plutôt écouter de la musique et danser. Je danse la salsa avec Joujou tous les week-ends. Pierre : Ah bon ! Moi, je n'aime pas danser. Alors, à la prochaine !\n\n7. Que fait Rebecca les samedis ?",
+      "options": {
+        "A": "Elle fait des courses.",
+        "B": "Elle regarde la télévision.",
+        "C": "Elle joue au tennis.",
+        "D": "Elle danse avec Pierre."
+      },
+      "answer": "A",
+      "solution": "Rebecca dit qu'elle doit aller au marché samedi; faire des courses correspond à cette activité."
+    },
+    {
+      "number": 8,
+      "prompt": "Texte 2 — Dialogue entre Pierre et Rebecca. Pierre : Allo, Rebecca ! Rebecca : Allo, Pierre ! Comment ça va ? Pierre : Je me porte bien. Et toi ? Rebecca : Ça va bien. Pierre : Tu es libre ce samedi ? Rebecca : Non, je dois aller au marché, et après au cinéma le soir. Pierre : Je voulais t'inviter au terrain de sport. Rebecca : Pour faire quoi ? Pierre : Jouer au volley-ball, au basket-ball ou au badminton. Rebecca : Mais je n'aime pas le sport. Pierre : Pourtant tu joues au tennis. Rebecca : Non, c'est ma sœur Anastasia qui joue au tennis. Moi, j'aime plutôt écouter de la musique et danser. Je danse la salsa avec Joujou tous les week-ends. Pierre : Ah bon ! Moi, je n'aime pas danser. Alors, à la prochaine !\n\n8. Pierre aime ............",
+      "options": {
+        "A": "écouter de la musique",
+        "B": "regarder le sport",
+        "C": "faire du sport",
+        "D": "danser à la musique"
+      },
+      "answer": "C",
+      "solution": "Il propose plusieurs sports à Rebecca, ce qui indique qu'il aime faire du sport; il dit qu'il n'aime pas danser."
+    },
+    {
+      "number": 9,
+      "prompt": "Texte 2 — Dialogue entre Pierre et Rebecca. Pierre : Allo, Rebecca ! Rebecca : Allo, Pierre ! Comment ça va ? Pierre : Je me porte bien. Et toi ? Rebecca : Ça va bien. Pierre : Tu es libre ce samedi ? Rebecca : Non, je dois aller au marché, et après au cinéma le soir. Pierre : Je voulais t'inviter au terrain de sport. Rebecca : Pour faire quoi ? Pierre : Jouer au volley-ball, au basket-ball ou au badminton. Rebecca : Mais je n'aime pas le sport. Pierre : Pourtant tu joues au tennis. Rebecca : Non, c'est ma sœur Anastasia qui joue au tennis. Moi, j'aime plutôt écouter de la musique et danser. Je danse la salsa avec Joujou tous les week-ends. Pierre : Ah bon ! Moi, je n'aime pas danser. Alors, à la prochaine !\n\n9. Qui aime la danse ?",
+      "options": {
+        "A": "Pierre et Joujou",
+        "B": "Anastasia et Rebecca",
+        "C": "Rebecca et Joujou",
+        "D": "Pierre et Rebecca"
+      },
+      "answer": "C",
+      "solution": "Rebecca dit qu'elle danse la salsa avec Joujou chaque week-end."
+    },
+    {
+      "number": 10,
+      "prompt": "Texte 2 — Dialogue entre Pierre et Rebecca. Pierre : Allo, Rebecca ! Rebecca : Allo, Pierre ! Comment ça va ? Pierre : Je me porte bien. Et toi ? Rebecca : Ça va bien. Pierre : Tu es libre ce samedi ? Rebecca : Non, je dois aller au marché, et après au cinéma le soir. Pierre : Je voulais t'inviter au terrain de sport. Rebecca : Pour faire quoi ? Pierre : Jouer au volley-ball, au basket-ball ou au badminton. Rebecca : Mais je n'aime pas le sport. Pierre : Pourtant tu joues au tennis. Rebecca : Non, c'est ma sœur Anastasia qui joue au tennis. Moi, j'aime plutôt écouter de la musique et danser. Je danse la salsa avec Joujou tous les week-ends. Pierre : Ah bon ! Moi, je n'aime pas danser. Alors, à la prochaine !\n\n10. Selon le passage, ............",
+      "options": {
+        "A": "Anastasia aime le tennis.",
+        "B": "Joujou aime chanter.",
+        "C": "Pierre aime chanter.",
+        "D": "Rebecca aime le sport."
+      },
+      "answer": "A",
+      "solution": "Rebecca précise que c'est sa sœur Anastasia qui joue au tennis."
+    },
+    {
+      "number": 11,
+      "prompt": "Texte 3 — Atsu explique pourquoi il est toujours en retard aux cours. « C'est vrai que je suis toujours en retard au cours. Voici pourquoi. Je me lève de bonne heure. À cinq heures, je balaie la cour et le salon. À six heures moins le quart, je vais chercher de l'eau à la rivière. Puis, je fais la vaisselle. Ensuite, je lave mon petit frère avant de me laver. Vers sept heures, nous prenons le petit déjeuner. À sept heures et demie, j'emmène mon petit frère à son école avant d'arriver à l'école à pied. »\n\n11. Atsu se lève ............",
+      "options": {
+        "A": "tard",
+        "B": "avant l'heure",
+        "C": "après l'heure",
+        "D": "tôt"
+      },
+      "answer": "D",
+      "solution": "« De bonne heure » signifie « tôt »; Atsu se lève tôt."
+    },
+    {
+      "number": 12,
+      "prompt": "Texte 3 — Atsu explique pourquoi il est toujours en retard aux cours. « C'est vrai que je suis toujours en retard au cours. Voici pourquoi. Je me lève de bonne heure. À cinq heures, je balaie la cour et le salon. À six heures moins le quart, je vais chercher de l'eau à la rivière. Puis, je fais la vaisselle. Ensuite, je lave mon petit frère avant de me laver. Vers sept heures, nous prenons le petit déjeuner. À sept heures et demie, j'emmène mon petit frère à son école avant d'arriver à l'école à pied. »\n\n12. À cinq heures, Atsu ............ dans le salon.",
+      "options": {
+        "A": "court",
+        "B": "étudie",
+        "C": "travaille",
+        "D": "mange"
+      },
+      "answer": "C",
+      "solution": "Atsu balaie la cour et le salon; il y fait donc une tâche ménagère (il travaille)."
+    },
+    {
+      "number": 13,
+      "prompt": "Texte 3 — Atsu explique pourquoi il est toujours en retard aux cours. « C'est vrai que je suis toujours en retard au cours. Voici pourquoi. Je me lève de bonne heure. À cinq heures, je balaie la cour et le salon. À six heures moins le quart, je vais chercher de l'eau à la rivière. Puis, je fais la vaisselle. Ensuite, je lave mon petit frère avant de me laver. Vers sept heures, nous prenons le petit déjeuner. À sept heures et demie, j'emmène mon petit frère à son école avant d'arriver à l'école à pied. »\n\n13. À ............, Atsu cherche de l'eau à la rivière.",
+      "options": {
+        "A": "5 h 15",
+        "B": "6 h 45",
+        "C": "6 h 15",
+        "D": "5 h 45"
+      },
+      "answer": "D",
+      "solution": "« Six heures moins le quart » correspond à 5 h 45."
+    },
+    {
+      "number": 14,
+      "prompt": "Texte 3 — Atsu explique pourquoi il est toujours en retard aux cours. « C'est vrai que je suis toujours en retard au cours. Voici pourquoi. Je me lève de bonne heure. À cinq heures, je balaie la cour et le salon. À six heures moins le quart, je vais chercher de l'eau à la rivière. Puis, je fais la vaisselle. Ensuite, je lave mon petit frère avant de me laver. Vers sept heures, nous prenons le petit déjeuner. À sept heures et demie, j'emmène mon petit frère à son école avant d'arriver à l'école à pied. »\n\n14. Juste après son retour de la rivière, Atsu ............",
+      "options": {
+        "A": "fait la lessive",
+        "B": "balaie la cour",
+        "C": "lave les assiettes",
+        "D": "prend son repas"
+      },
+      "answer": "C",
+      "solution": "Après avoir cherché de l'eau, il fait la vaisselle, c'est-à-dire qu'il lave les assiettes."
+    },
+    {
+      "number": 15,
+      "prompt": "Texte 3 — Atsu explique pourquoi il est toujours en retard aux cours. « C'est vrai que je suis toujours en retard au cours. Voici pourquoi. Je me lève de bonne heure. À cinq heures, je balaie la cour et le salon. À six heures moins le quart, je vais chercher de l'eau à la rivière. Puis, je fais la vaisselle. Ensuite, je lave mon petit frère avant de me laver. Vers sept heures, nous prenons le petit déjeuner. À sept heures et demie, j'emmène mon petit frère à son école avant d'arriver à l'école à pied. »\n\n15. Comment Atsu va-t-il à l'école ?",
+      "options": {
+        "A": "En bus",
+        "B": "À vélo",
+        "C": "À pied",
+        "D": "En voiture"
+      },
+      "answer": "C",
+      "solution": "Le texte précise qu'Atsu arrive à l'école à pied."
+    },
+    {
+      "number": 16,
+      "prompt": "Texte 4 — Le jour de la rentrée. « Après les vacances, les élèves sont tristes quand ils retournent à l'école. C'est fini, le temps passé à jouer toute la journée avec des amis. Ils quittent leurs parents et amis pour aller à l'école. Le jour de la rentrée, certains élèves prennent le bus. D'autres arrivent en taxi. Ceux qui habitent près de l'école arrivent un peu fatigués, à vélo ou à pied. Tous les apprenants sont contents de se retrouver pour continuer les études. Alors, ils s'embrassent et se racontent des histoires drôles tout en riant. »\n\n16. Le jour de la rentrée, c'est ............",
+      "options": {
+        "A": "le jour où les élèves quittent la maison",
+        "B": "le dernier jour de l'année scolaire",
+        "C": "le premier jour de l'année scolaire",
+        "D": "le jour où les élèves vont à l'école"
+      },
+      "answer": "C",
+      "solution": "La rentrée désigne le début de l'année scolaire, quand les élèves reprennent les cours."
+    },
+    {
+      "number": 17,
+      "prompt": "Texte 4 — Le jour de la rentrée. « Après les vacances, les élèves sont tristes quand ils retournent à l'école. C'est fini, le temps passé à jouer toute la journée avec des amis. Ils quittent leurs parents et amis pour aller à l'école. Le jour de la rentrée, certains élèves prennent le bus. D'autres arrivent en taxi. Ceux qui habitent près de l'école arrivent un peu fatigués, à vélo ou à pied. Tous les apprenants sont contents de se retrouver pour continuer les études. Alors, ils s'embrassent et se racontent des histoires drôles tout en riant. »\n\n17. Selon le texte, les élèves sont tristes parce qu'ils ............",
+      "options": {
+        "A": "s'embrassent",
+        "B": "quittent leurs parents et amis",
+        "C": "se retrouvent",
+        "D": "se racontent des histoires"
+      },
+      "answer": "B",
+      "solution": "Le texte dit qu'ils quittent leurs parents et amis pour aller à l'école."
+    },
+    {
+      "number": 18,
+      "prompt": "Texte 4 — Le jour de la rentrée. « Après les vacances, les élèves sont tristes quand ils retournent à l'école. C'est fini, le temps passé à jouer toute la journée avec des amis. Ils quittent leurs parents et amis pour aller à l'école. Le jour de la rentrée, certains élèves prennent le bus. D'autres arrivent en taxi. Ceux qui habitent près de l'école arrivent un peu fatigués, à vélo ou à pied. Tous les apprenants sont contents de se retrouver pour continuer les études. Alors, ils s'embrassent et se racontent des histoires drôles tout en riant. »\n\n18. Certains élèves qui habitent loin de l'école arrivent ............",
+      "options": {
+        "A": "en taxi",
+        "B": "à pied",
+        "C": "à vélo",
+        "D": "en riant"
+      },
+      "answer": "A",
+      "solution": "Le texte oppose les élèves qui habitent près de l'école et viennent à pied ou à vélo à ceux qui prennent des transports; parmi les choix proposés, le taxi correspond."
+    },
+    {
+      "number": 19,
+      "prompt": "Texte 4 — Le jour de la rentrée. « Après les vacances, les élèves sont tristes quand ils retournent à l'école. C'est fini, le temps passé à jouer toute la journée avec des amis. Ils quittent leurs parents et amis pour aller à l'école. Le jour de la rentrée, certains élèves prennent le bus. D'autres arrivent en taxi. Ceux qui habitent près de l'école arrivent un peu fatigués, à vélo ou à pied. Tous les apprenants sont contents de se retrouver pour continuer les études. Alors, ils s'embrassent et se racontent des histoires drôles tout en riant. »\n\n19. Selon le passage, ............",
+      "options": {
+        "A": "chaque élève arrive à l'école à pied",
+        "B": "chaque élève arrive à l'école en taxi",
+        "C": "tous les élèves habitent loin de l'école",
+        "D": "quelques élèves habitent loin de l'école"
+      },
+      "answer": "D",
+      "solution": "Le texte distingue les élèves qui habitent près de l'école des autres; il ne dit pas que tous habitent loin."
+    },
+    {
+      "number": 20,
+      "prompt": "Texte 4 — Le jour de la rentrée. « Après les vacances, les élèves sont tristes quand ils retournent à l'école. C'est fini, le temps passé à jouer toute la journée avec des amis. Ils quittent leurs parents et amis pour aller à l'école. Le jour de la rentrée, certains élèves prennent le bus. D'autres arrivent en taxi. Ceux qui habitent près de l'école arrivent un peu fatigués, à vélo ou à pied. Tous les apprenants sont contents de se retrouver pour continuer les études. Alors, ils s'embrassent et se racontent des histoires drôles tout en riant. »\n\n20. Les élèves se racontent des histoires drôles en riant parce qu'ils sont ............",
+      "options": {
+        "A": "tristes",
+        "B": "mécontents",
+        "C": "fatigués",
+        "D": "heureux"
+      },
+      "answer": "D",
+      "solution": "Ils sont contents de se retrouver; ils rient et se racontent des histoires."
+    },
+    {
+      "number": 21,
+      "prompt": "21. D'habitude, les élèves ne ............ pas les classes.",
+      "options": {
+        "A": "se lèvent",
+        "B": "se couchent",
+        "C": "s'habillent",
+        "D": "se lavent"
+      },
+      "answer": null,
+      "solution": "Aucune option ne complète correctement cette phrase en français tel qu'elle est écrite. Il faudrait une préposition ou un autre verbe (par exemple « ne se couchent pas en classe »), donc l'item est laissé sans note."
+    },
+    {
+      "number": 22,
+      "prompt": "22. Le moyen de transport le plus rapide pour un voyage du Ghana vers la France est ............",
+      "options": {
+        "A": "l'avion",
+        "B": "le train",
+        "C": "la pirogue",
+        "D": "la voiture"
+      },
+      "answer": "A",
+      "solution": "L'avion est le moyen de transport le plus rapide pour un trajet intercontinental."
+    },
+    {
+      "number": 23,
+      "prompt": "23. Pour se faire couper les cheveux, mon père va chez un ............",
+      "options": {
+        "A": "coiffeur",
+        "B": "tailleur",
+        "C": "chauffeur",
+        "D": "chasseur"
+      },
+      "answer": "A",
+      "solution": "Un coiffeur coupe les cheveux."
+    },
+    {
+      "number": 24,
+      "prompt": "24. Un ............ siffle pendant un match de football.",
+      "options": {
+        "A": "arbitre",
+        "B": "joueur",
+        "C": "gardien",
+        "D": "entraîneur"
+      },
+      "answer": "A",
+      "solution": "L'arbitre dirige le match et utilise un sifflet pour signaler les fautes et arrêts."
+    },
+    {
+      "number": 25,
+      "prompt": "25. Pour féliciter un ami, je lui dis : ............",
+      "options": {
+        "A": "Bravo !",
+        "B": "Bonne chance !",
+        "C": "Du courage !",
+        "D": "Enchanté !"
+      },
+      "answer": "A",
+      "solution": "« Bravo ! » sert à féliciter quelqu'un."
+    },
+    {
+      "number": 26,
+      "prompt": "26. Les apprenants font des dessins avec ............",
+      "options": {
+        "A": "un tableau",
+        "B": "une table",
+        "C": "une chaise",
+        "D": "un crayon"
+      },
+      "answer": "D",
+      "solution": "Un crayon est un outil pour dessiner."
+    },
+    {
+      "number": 27,
+      "prompt": "27. Chaque matin, ............ les nouvelles à la radio.",
+      "options": {
+        "A": "j'étudie",
+        "B": "je suis",
+        "C": "je regarde",
+        "D": "j'achète"
+      },
+      "answer": "B",
+      "solution": "« Suivre les nouvelles » signifie écouter ou suivre l'actualité; « je suis les nouvelles à la radio » convient."
+    },
+    {
+      "number": 28,
+      "prompt": "28. Chantale a peur de l'eau, donc elle ne ............ pas.",
+      "options": {
+        "A": "se lave",
+        "B": "boit",
+        "C": "nage",
+        "D": "s'habille"
+      },
+      "answer": "C",
+      "solution": "Une personne qui a peur de l'eau ne nage pas."
+    },
+    {
+      "number": 29,
+      "prompt": "29. Pour protéger son corps contre le froid, Amina porte ............",
+      "options": {
+        "A": "une culotte",
+        "B": "un manteau",
+        "C": "un maillot",
+        "D": "une chemise"
+      },
+      "answer": "B",
+      "solution": "Un manteau protège du froid."
+    },
+    {
+      "number": 30,
+      "prompt": "30. Ce matin, Simon a un rendez-vous avec son oncle, c'est-à-dire avec ............",
+      "options": {
+        "A": "le père de son frère",
+        "B": "le frère de son père",
+        "C": "le père de sa mère",
+        "D": "le frère de sa sœur"
+      },
+      "answer": "B",
+      "solution": "Le frère de son père est son oncle paternel."
+    },
+    {
+      "number": 31,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n31. Korley est un garçon qui ............ une école primaire ............ beaucoup de parents envoient leurs enfants.",
+      "options": {
+        "A": "va",
+        "B": "marche",
+        "C": "attend",
+        "D": "fréquente"
+      },
+      "answer": "D",
+      "solution": "« Fréquenter une école » signifie y être élève ou y aller régulièrement."
+    },
+    {
+      "number": 32,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n32. Korley fréquente une école primaire ............ beaucoup de parents envoient leurs enfants.",
+      "options": {
+        "A": "où",
+        "B": "qui",
+        "C": "dont",
+        "D": "que"
+      },
+      "answer": "A",
+      "solution": "« Où » renvoie au lieu : une école où les parents envoient leurs enfants."
+    },
+    {
+      "number": 33,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n33. Korley veut toujours arriver ............ avance à l'école.",
+      "options": {
+        "A": "en",
+        "B": "d'",
+        "C": "à",
+        "D": "l'"
+      },
+      "answer": "A",
+      "solution": "L'expression correcte est « arriver en avance » (arriver tôt)."
+    },
+    {
+      "number": 34,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n34. Tous les jours, il se lève tôt ............ faire le nettoyage.",
+      "options": {
+        "A": "avant",
+        "B": "pour",
+        "C": "de",
+        "D": "à"
+      },
+      "answer": "B",
+      "solution": "« Pour faire » exprime le but : il se lève tôt afin de nettoyer."
+    },
+    {
+      "number": 35,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n35. Il fait le nettoyage ............ son frère.",
+      "options": {
+        "A": "pourtant",
+        "B": "et",
+        "C": "puis",
+        "D": "avec"
+      },
+      "answer": "D",
+      "solution": "« Avec son frère » signifie qu'il fait le ménage en compagnie de son frère."
+    },
+    {
+      "number": 36,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n36. ............, il se prépare et après le petit déjeuner, il quitte la maison.",
+      "options": {
+        "A": "Aussitôt que",
+        "B": "Quand",
+        "C": "Ensuite",
+        "D": "Pendant que"
+      },
+      "answer": "C",
+      "solution": "« Ensuite » marque l'étape suivante dans une succession d'actions."
+    },
+    {
+      "number": 37,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n37. « Jima, tu ............ là ? »",
+      "options": {
+        "A": "es",
+        "B": "as",
+        "C": "a",
+        "D": "est"
+      },
+      "answer": "A",
+      "solution": "Avec le sujet « tu », le verbe être se conjugue « tu es »."
+    },
+    {
+      "number": 38,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n38. « Oui, et je suis prêt », ............ Jima.",
+      "options": {
+        "A": "répondre",
+        "B": "réponds",
+        "C": "répond",
+        "D": "répondez"
+      },
+      "answer": "C",
+      "solution": "Dans une narration au présent, avec « Jima » (il), on écrit « répond Jima »."
+    },
+    {
+      "number": 39,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n39. Après les cours, quand ............ ouvre la bibliothèque, Korley et Jima y vont.",
+      "options": {
+        "A": "leur",
+        "B": "on",
+        "C": "ils",
+        "D": "lui"
+      },
+      "answer": "B",
+      "solution": "Le pronom impersonnel « on » signifie ici « people/someone»: quand on ouvre la bibliothèque."
+    },
+    {
+      "number": 40,
+      "prompt": "Texte à compléter — « Korley est un garçon qui [31] une école primaire [32] beaucoup de parents envoient leurs enfants. Korley veut toujours arriver [33] avance à l'école. Tous les jours, il se lève tôt [34] faire le nettoyage [35] son frère. [36], il se prépare et après le petit déjeuner, il quitte la maison. En route, il appelle son ami. “Jima, tu [37] là ?” “Oui, et je suis prêt”, [38] Jima. Le moment de sortir et les deux marchent vers l'arrêt. Après les cours, quand [39] ouvre la bibliothèque, Korley et Jima, les deux meilleurs élèves [40] la classe y vont. Là-bas, ils font leurs devoirs avant de rentrer. »\n\n40. Korley et Jima, les deux meilleurs élèves ............ la classe y vont.",
+      "options": {
+        "A": "dans",
+        "B": "à",
+        "C": "de",
+        "D": "en"
+      },
+      "answer": "C",
+      "solution": "On dit « les meilleurs élèves de la classe »."
+    }
+  ]
+}

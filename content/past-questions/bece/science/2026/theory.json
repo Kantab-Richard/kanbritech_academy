@@ -1,0 +1,128 @@
+{
+  "title": "BECE General Science 2026 School — Paper 2 (Theory)",
+  "instructions": "The paper contains questions from Sections 1–5. Read each question carefully and use the suggested answers to review your work.",
+  "source_note": "Questions transcribed from the supplied 2026 BECE Science Paper 2 PDF. Model answers and explanations were prepared for study. Four diagrams from the question paper are included with the relevant questions.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "1. (a) Figure 1(a) shows three domestic farm animals labelled A, B and C. (i) Mention one type of feed given to each animal. (ii) Name one nutrient from each feed. (iii) Give one function of each nutrient. (iv) Which animal is a ruminant?",
+      "diagram": {
+        "src": "/assets/images/past-questions/bece/science/2026/farm-animals.png",
+        "alt": "A cow labelled A, a rabbit labelled B and a chicken labelled C."
+      },
+      "answer": "(i) A (cow): grass or other forage. B (rabbit): leafy vegetables or grass. C (chicken): maize grain or poultry feed. (ii) Grass and maize provide carbohydrates; leafy vegetables provide vitamins and minerals. (iii) Carbohydrates provide energy; vitamins and minerals support healthy growth and body processes. (iv) A, the cow, is the ruminant because it has a multi-compartment stomach and regurgitates cud."
+    },
+    {
+      "number": 2,
+      "prompt": "1. (b) Figure 1(b) shows the human respiratory system. (i) Name the parts labelled I, II, III, IV and V. (ii) Give one function each of III and V. (iii) Name the main gas used by the body and the gas brought out during respiration.",
+      "diagram": {
+        "src": "/assets/images/past-questions/bece/science/2026/respiratory-system.png",
+        "alt": "Human respiratory system with labels I to V pointing to the larynx, trachea, bronchus, lung and diaphragm."
+      },
+      "answer": "(i) I: larynx (voice box); II: trachea (windpipe); III: bronchus; IV: lung; V: diaphragm. (ii) III (bronchus): conducts air between the trachea and the lungs. V (diaphragm): contracts and flattens to increase chest volume during inhalation, then relaxes and domes upward during exhalation. (iii) Oxygen is taken in and used by the body; carbon dioxide is carried out."
+    },
+    {
+      "number": 3,
+      "prompt": "1. (c) The diagrams show circuit symbols used to investigate the relationship between potential difference and electric current. (i) Name I, III and V. (ii) Describe a circuit using all symbols I–V. (iii) If V reads 5 V and IV reads 1.5 A, determine the value of II in S.I. units.",
+      "diagram": {
+        "src": "/assets/images/past-questions/bece/science/2026/circuit-symbols.png",
+        "alt": "Circuit symbols labelled I: cell, II: resistor, III: switch, IV: voltmeter and V: ammeter."
+      },
+      "answer": "(i) I is a cell, III is a switch, and V is an ammeter. (ii) Connect the cell, switch, resistor and ammeter in series. Connect the voltmeter in parallel across the resistor. (iii) By Ohm’s law, R = V/I = 5/1.5 = 3.33 Ω (approximately). The S.I. unit is the ohm, Ω."
+    },
+    {
+      "number": 4,
+      "prompt": "1. (d) The table shows solutions A–E and their pH/universal-indicator colours: A, 0.1 mol dm⁻³ HCl, red; B, 0.1 mol dm⁻³ CH₃COOH, pH 5, orange; C, 0.1 mol dm⁻³ NaCl; D, 0.1 mol dm⁻³ NH₃, pH 9, blue; E, 0.1 mol dm⁻³ NaOH, violet. (i) Identify the solution with pH (α) 7 and (β) 14. (ii) Identify (α) a strong acid, (β) a neutral solution and (γ) a weak base. (iii) Suggest the pH of A. (iv) Identify two solutions that react to form salt and water. (v) Give the universal-indicator colour of C.",
+      "diagram": {
+        "src": "/assets/images/past-questions/bece/science/2026/ph-indicator-table.png",
+        "alt": "Table of solutions A to E, their contents, pH values and universal-indicator colours."
+      },
+      "answer": "(i) (α) C has pH 7; (β) E has pH 14. (ii) (α) A is the strong acid; (β) C is neutral; (γ) D (ammonia solution) is a weak base. (iii) 0.1 mol dm⁻³ HCl is a strong acid, so its pH is about 1. (iv) A and E react in neutralisation to form sodium chloride and water. B and D can also neutralise one another. (v) C is neutral, so universal indicator turns green."
+    },
+    {
+      "number": 5,
+      "prompt": "2. (a) Give two examples of each type of human disease: (i) fungal disease; (ii) deficiency disease; (iii) non-communicable disease.",
+      "answer": "(i) Fungal: ringworm and athlete’s foot. (ii) Deficiency: scurvy (vitamin C deficiency) and rickets (vitamin D deficiency). (iii) Non-communicable: diabetes and hypertension."
+    },
+    {
+      "number": 6,
+      "prompt": "2. (b) Explain: (i) homogeneous mixture; (ii) heterogeneous mixture.",
+      "answer": "(i) A homogeneous mixture has a uniform composition throughout and appears as one phase; its components are not visibly distinguishable. Example: salt dissolved in water. (ii) A heterogeneous mixture is not uniform throughout; its different components or phases can be distinguished. Example: sand in water."
+    },
+    {
+      "number": 7,
+      "prompt": "2. (c) (i) Explain why dragging an object on a smooth surface is easier than on a rough surface. (ii) Name the S.I. unit of (α) force and (β) work.",
+      "answer": "(i) A smooth surface produces less friction opposing motion than a rough surface, so less force is needed to drag the object. (ii) (α) Force: newton (N). (β) Work: joule (J)."
+    },
+    {
+      "number": 8,
+      "prompt": "2. (d) (i) What is a balanced ration in poultry feed? (ii) Give three effects of malnutrition in poultry.",
+      "answer": "(i) A balanced ration supplies all the nutrients a bird needs, in the right amounts and proportions, for maintenance, growth and production. (ii) Malnutrition can cause slow growth, low egg production, poor body condition/feathering and increased susceptibility to disease. Any three are acceptable."
+    },
+    {
+      "number": 9,
+      "prompt": "3. (a) A simple electric circuit contains a cell, resistor and bulb. (i) State what happens when the number of (α) cells is doubled and (β) bulbs is doubled. (ii) Explain each observation.",
+      "answer": "Assuming the cells and bulbs are connected in series: (i)(α) Doubling the cells increases the potential difference and the bulb glows brighter. (β) Adding identical bulbs increases total resistance, reduces current and makes each bulb dimmer. (ii) More cells provide a larger driving voltage. More bulbs in series share the voltage and increase circuit resistance, so less current flows."
+    },
+    {
+      "number": 10,
+      "prompt": "3. (b) Explain how each factor affects vegetable crop production: (i) soil type; (ii) nearness to a source of water; (iii) nearness to a market.",
+      "answer": "(i) Fertile, well-drained soil with suitable texture supports roots and supplies nutrients; poor or waterlogged soil reduces growth. (ii) A nearby reliable water source makes irrigation easier, especially in dry periods, and reduces watering costs. (iii) A nearby market lowers transport costs and allows vegetables to be sold fresh before they spoil."
+    },
+    {
+      "number": 11,
+      "prompt": "3. (c) Explain the ecosystem interactions: (i) mutualism; (ii) commensalism.",
+      "answer": "(i) Mutualism: both interacting organisms benefit, for example bees obtain nectar while pollinating flowers. (ii) Commensalism: one organism benefits while the other is neither significantly helped nor harmed, for example an epiphyte growing on a tree for support."
+    },
+    {
+      "number": 12,
+      "prompt": "3. (d) (i) Distinguish between (α) an element and a compound; (β) a molecule and an ion. (ii) Write the formula of (α) aluminium fluoride; (β) ammonia.",
+      "answer": "(i)(α) An element contains only one type of atom; a compound contains atoms of two or more different elements chemically combined in a fixed ratio. (β) A molecule is a group of atoms bonded together with no overall charge; an ion is an atom or group of atoms with a net charge because electrons have been lost or gained. (ii)(α) Aluminium fluoride: AlF₃. (β) Ammonia: NH₃."
+    },
+    {
+      "number": 13,
+      "prompt": "4. (a) Name two (i) micronutrients and (ii) macronutrients required by plants.",
+      "answer": "(i) Micronutrients: iron and zinc. (ii) Macronutrients: nitrogen and phosphorus. Micronutrients are needed in small amounts; macronutrients are needed in larger amounts."
+    },
+    {
+      "number": 14,
+      "prompt": "4. (b) Name the component of blood/circulatory system responsible for: (i) transporting nutrients; (ii) protecting the body against infection; (iii) regulating body temperature.",
+      "answer": "(i) Plasma transports dissolved nutrients around the body. (ii) White blood cells defend the body against infection. (iii) Blood helps regulate temperature by distributing heat around the body and changing flow near the skin."
+    },
+    {
+      "number": 15,
+      "prompt": "4. (c) State three effects of poor waste management on human health.",
+      "answer": "Poor waste management can: (1) provide breeding places for disease vectors such as mosquitoes and flies; (2) contaminate water and food, causing illnesses such as cholera and diarrhoea; (3) cause blocked drains and flooding, or produce smoke and foul air that can lead to respiratory problems."
+    },
+    {
+      "number": 16,
+      "prompt": "4. (d) (i) Differentiate between a colloid and a suspension. (ii) Classify (α) groundnut paste and water; (β) milk and water; (γ) sugar and water as solution, colloid or suspension.",
+      "answer": "(i) Colloid particles are intermediate in size, remain dispersed and do not readily settle. Suspension particles are larger, may be seen, settle on standing and can usually be separated by filtration. (ii)(α) Groundnut paste and water: colloid when finely dispersed. (β) Milk and water: colloid. (γ) Sugar and water: solution."
+    },
+    {
+      "number": 17,
+      "prompt": "4. (e) (i) What is work output? (ii) Explain how work output affects machine efficiency if work input is fixed.",
+      "answer": "(i) Work output is the useful work done by a machine on its load. (ii) Efficiency = (useful work output ÷ work input) × 100%. If work input stays fixed, increasing useful work output increases efficiency; decreasing output lowers efficiency."
+    },
+    {
+      "number": 18,
+      "prompt": "5. (a) An atom is represented as ¹⁶₈X. (i) Determine its (α) number of protons, (β) number of electrons and (γ) number of neutrons. (ii) State its (α) group and (β) period in the periodic table.",
+      "answer": "(i)(α) Protons = atomic number = 8. (β) For a neutral atom, electrons = 8. (γ) Neutrons = mass number − atomic number = 16 − 8 = 8. (ii)(α) X is in Group 16 (also called Group VI) because it has six outer-shell electrons. (β) It is in Period 2 because its electrons occupy two shells."
+    },
+    {
+      "number": 19,
+      "prompt": "5. (b) (i) Explain heat transfer by conduction. (ii) Name two other methods of heat transfer.",
+      "answer": "(i) Conduction is the transfer of heat through a substance from a hotter region to a cooler region without bulk movement of the substance. Energy passes between neighbouring particles; in metals, free electrons also carry energy. (ii) Convection and radiation."
+    },
+    {
+      "number": 20,
+      "prompt": "5. (c) (i) Give two examples of water bodies. (ii) State two human practices that destroy water bodies. (iii) State two ways of conserving water bodies.",
+      "answer": "(i) Rivers and lakes. (ii) Dumping refuse or untreated sewage into water; mining/sand-winning or removing vegetation from river banks. (iii) Treat waste before discharge and prevent dumping; protect water catchments and plant vegetation along banks. Any suitable two for each part are acceptable."
+    },
+    {
+      "number": 21,
+      "prompt": "5. (d) (i) State three ways of managing bacterial diseases. (ii) Give one example of a bacterial disease.",
+      "answer": "(i) Seek medical diagnosis and take prescribed antibiotics correctly; maintain good hygiene and sanitation; use available vaccination and follow public-health advice, including isolation when required. (ii) Tuberculosis, cholera or typhoid fever."
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "title": "BECE General Science 2023 School — Paper 1 (Objectives)",
+  "instructions": "Choose the best answer for each question. Attempt each item, then open its solution to review the answer and explanation.",
+  "source_note": "Questions and choices transcribed from the supplied 2023 BECE Science Paper 1 PDF. A few source questions omit diagrams, statements or a valid answer choice and are therefore left unscored.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The very hard greenish-black deposit around the corners of the teeth is known as",
+      "options": {
+        "A": "gum disease",
+        "B": "plaque",
+        "C": "caries",
+        "D": "cavity"
+      },
+      "answer": "B",
+      "solution": "Dental plaque is a hardening deposit of bacteria and food material that builds up on teeth."
+    },
+    {
+      "number": 2,
+      "prompt": "When equal amount of water is poured on dry soil samples, the increase in weight per unit amount of soil would be highest in",
+      "options": {
+        "A": "gravel Download 2023 BECE Science Questions & Answers (PDF)",
+        "B": "clayey soil",
+        "C": "sandy soil",
+        "D": "loamy soil"
+      },
+      "answer": "B",
+      "solution": "Clay has the smallest particles and greatest water retention, so its mass gain per equal soil amount is greatest."
+    },
+    {
+      "number": 3,
+      "prompt": "The following practices are cultural practices in crop production except",
+      "options": {
+        "A": "nursing",
+        "B": "pest control",
+        "C": "mulching",
+        "D": "weeding Download 2023 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "B",
+      "solution": "Pest control is crop protection; nursing, mulching and weeding are cultural practices."
+    },
+    {
+      "number": 4,
+      "prompt": "An example of a mixture is",
+      "options": {
+        "A": "sodium sulphate",
+        "B": "hydrogen chloride",
+        "C": "ammonia",
+        "D": "salt solution"
+      },
+      "answer": "D",
+      "solution": "Salt solution is a mixture because salt is physically dissolved in water."
+    },
+    {
+      "number": 5,
+      "prompt": "Which of the following statements about acids are correct? I. They turn red litmus paper blue. II. They can be neutralized by bases. III. Citrus fruits contains acids.",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "solution": "Acids are neutralised by bases and citrus fruits contain acids; acids do not turn red litmus blue."
+    },
+    {
+      "number": 6,
+      "prompt": "The practice of reducing the number of seedlings per stand for better growth is known as",
+      "options": {
+        "A": "earthing up",
+        "B": "filling in",
+        "C": "pricking out",
+        "D": "thinning out"
+      },
+      "answer": "D",
+      "solution": "Thinning out removes excess seedlings from a stand so the remaining plants have room and resources to grow."
+    },
+    {
+      "number": 7,
+      "prompt": "A herbal mixture has a volume of 200 m3 and a mass of 10,000 kg. Determine the density of the mixture.",
+      "options": {
+        "A": "50 kg m-3",
+        "B": "200 kg m-3",
+        "C": "800 kg m-3",
+        "D": "10,200 kg m-3"
+      },
+      "answer": "A",
+      "solution": "Density = mass ÷ volume = 10,000 kg ÷ 200 m³ = 50 kg m⁻³."
+    },
+    {
+      "number": 8,
+      "prompt": "How many atoms are present in H2O2?",
+      "options": {
+        "A": "5",
+        "B": "4 Download 2023 BECE Science Questions & Answers (PDF)",
+        "C": "3",
+        "D": "2"
+      },
+      "answer": "B",
+      "solution": "H₂O₂ has two hydrogen and two oxygen atoms, four atoms altogether."
+    },
+    {
+      "number": 9,
+      "prompt": "Which of the following electronic components is not made of semi- conductors?",
+      "options": {
+        "A": "Capacitor",
+        "B": "Diode",
+        "C": "LED",
+        "D": "Transistor"
+      },
+      "answer": "A",
+      "solution": "A capacitor is made from conducting plates and an insulating dielectric; diodes, LEDs and transistors use semiconductors."
+    },
+    {
+      "number": 10,
+      "prompt": "Steam changes to liquid by a process called",
+      "options": {
+        "A": "evaporation",
+        "B": "condensation",
+        "C": "melting",
+        "D": "boiling Download 2023 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "B",
+      "solution": "Condensation changes water vapour (steam) into liquid water."
+    },
+    {
+      "number": 11,
+      "prompt": "Which of the following body shapes facilitates movement in a fluid?",
+      "options": {
+        "A": "Rectangular",
+        "B": "Spherical",
+        "C": "Streamline",
+        "D": "Triangular"
+      },
+      "answer": "C",
+      "solution": "A streamlined shape reduces drag and helps an object move through a fluid."
+    },
+    {
+      "number": 12,
+      "prompt": "Stirring of soil on vegetable beds is to I. improve aeration of soil. II. increase activities of soil organisms. III. increase water penetration in the soil. IV. reduce weed growth.",
+      "options": {
+        "A": "I and II only",
+        "B": "I, III and IV only",
+        "C": "II, III and IV only",
+        "D": "I, II and IV only"
+      },
+      "answer": "D",
+      "solution": "Stirring loosens soil for aeration, supports soil organisms and can uproot weeds; the stated water-penetration claim is not the expected purpose here."
+    },
+    {
+      "number": 13,
+      "prompt": "The base of the N-P-N transistor normally",
+      "options": {
+        "A": "is a p-type semi conductor.",
+        "B": "is an n-type semi conductor.",
+        "C": "is undoped semi conductor.",
+        "D": "have electrons as majority charge carriers."
+      },
+      "answer": "A",
+      "solution": "In an NPN transistor, the base is a thin P-type semiconductor between two N-type regions."
+    },
+    {
+      "number": 14,
+      "prompt": "One benefit of technology to industrialization is",
+      "options": {
+        "A": "increase in cost of production.",
+        "B": "reduction in skillful labour.",
+        "C": "provision of machinery.",
+        "D": "environmental pollution."
+      },
+      "answer": "C",
+      "solution": "Technology supplies machinery that increases the scale and efficiency of industrial production."
+    },
+    {
+      "number": 15,
+      "prompt": "Contour ploughing is normally practiced on",
+      "options": {
+        "A": "hard-rocky lands",
+        "B": "muddy lands.",
+        "C": "non-fertile lands. Download 2023 BECE Science Questions & Answers (PDF)",
+        "D": "sloppy lands."
+      },
+      "answer": "D",
+      "solution": "Contour ploughing follows the contour lines of sloping land to slow runoff and erosion."
+    },
+    {
+      "number": 16,
+      "prompt": "A pupil of mass 70 kg climbed a building of height 15 m. Determine the pupils potential energy at the top of the building. [g = 10 m-2]",
+      "options": {
+        "A": "10,500 J",
+        "B": "5,250 J",
+        "C": "1,050 J",
+        "D": "700 J"
+      },
+      "answer": "A",
+      "solution": "Potential energy = mgh = 70 kg × 10 m s⁻² × 15 m = 10,500 J."
+    },
+    {
+      "number": 17,
+      "prompt": "Which of the following pairs of structures are present in animal cells?",
+      "options": {
+        "A": "Mitochondrion and Chloroplast",
+        "B": "Nucleus and chloroplast",
+        "C": "Vacuole and nucleus",
+        "D": "Cell wall and mitochondrion Download 2023 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "C",
+      "solution": "Animal cells have a nucleus and mitochondria; they lack chloroplasts and a cell wall."
+    },
+    {
+      "number": 18,
+      "prompt": "Artificial satellites can be used for I. communication. II. oil and gas exploration. III. meteorological studies.",
+      "options": {
+        "A": "I only",
+        "B": "II only",
+        "C": "I and II only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "Satellites support communication, earth-resource surveys and weather observation."
+    },
+    {
+      "number": 19,
+      "prompt": "The image formed by a plane mirror is always",
+      "options": {
+        "A": "real.",
+        "B": "magnified.",
+        "C": "inverted.",
+        "D": "virtual."
+      },
+      "answer": "D",
+      "solution": "A plane mirror forms a virtual image that appears behind the mirror."
+    },
+    {
+      "number": 20,
+      "prompt": "The following practices are principles in crop production except",
+      "options": {
+        "A": "land selection. Download 2023 BECE Science Questions & Answers (PDF)",
+        "B": "pests and diseases control.",
+        "C": "seed planting.",
+        "D": "harvesting and processing."
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 21,
+      "prompt": "Which of the following pairs of elements is in the same period in the periodic table?",
+      "options": {
+        "A": "5B and 13Al",
+        "B": "1H and 3Li",
+        "C": "4Be and 5B",
+        "D": "11Na and 19K"
+      },
+      "answer": "C",
+      "solution": "Beryllium (atomic number 4) and boron (5) both have two occupied electron shells, so they share a period."
+    },
+    {
+      "number": 22,
+      "prompt": "The daily variation of atmospheric conditions is called",
+      "options": {
+        "A": "climate.",
+        "B": "weather.",
+        "C": "season. Download 2023 BECE Science Questions & Answers (PDF)",
+        "D": "humidity."
+      },
+      "answer": "B",
+      "solution": "Weather is the day-to-day variation of atmospheric conditions; climate is the long-term pattern."
+    },
+    {
+      "number": 23,
+      "prompt": "To test for starch in a green leaf, it is usually boiled to",
+      "options": {
+        "A": "isolate the starch.",
+        "B": "kill the leaf.",
+        "C": "make the leaf soft.",
+        "D": "extract the chlorophyll."
+      },
+      "answer": "D",
+      "solution": "Boiling the leaf in alcohol removes chlorophyll so the iodine colour change for starch can be seen."
+    },
+    {
+      "number": 24,
+      "prompt": "The following effects are as a result of soil erosion except",
+      "options": {
+        "A": "increase in bushfires.",
+        "B": "weakening support of plants.",
+        "C": "loss of important minerals to plants.",
+        "D": "weakening of support of buildings."
+      },
+      "answer": "A",
+      "solution": "Erosion removes topsoil and weakens plant/building support; it does not directly cause bushfires."
+    },
+    {
+      "number": 25,
+      "prompt": "If all the products have equal volumes, which of the product(s) would have the highest density? Given masses: X=0.05 kg, Y=50 mg, Z=500 g, W=0.05 g.",
+      "options": {
+        "A": "X",
+        "B": "Y",
+        "C": "Z",
+        "D": "W and X"
+      },
+      "answer": "C",
+      "solution": "With equal volumes, density is proportional to mass. Z has 500 g, the largest mass, so it is densest."
+    },
+    {
+      "number": 26,
+      "prompt": "Which of the products have the same mass? Given masses: X=0.05 kg, Y=50 mg, Z=500 g, W=0.05 g.",
+      "options": {
+        "A": "Y and W",
+        "B": "X and Y",
+        "C": "Y and Z",
+        "D": "X and W"
+      },
+      "answer": "A",
+      "solution": "0.05 kg = 50 g, 50 mg = 0.05 g, and W = 0.05 g. Therefore Y and W have equal mass."
+    },
+    {
+      "number": 27,
+      "prompt": "Which of the following ions is formed by the loss of 2 electrons?",
+      "options": {
+        "A": "Ca2+ Download 2023 BECE Science Questions & Answers (PDF)",
+        "B": "S2-",
+        "C": "K+",
+        "D": "F-"
+      },
+      "answer": "A",
+      "solution": "A calcium atom loses two electrons to form Ca²⁺; the other ions shown correspond to gaining or losing different numbers."
+    },
+    {
+      "number": 28,
+      "prompt": "The farming system that makes the most effective use of land is",
+      "options": {
+        "A": "crop rotation.",
+        "B": "land rotation.",
+        "C": "mixed cropping.",
+        "D": "mixed farming. Download 2023 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "C",
+      "solution": "Mixed cropping grows different crops together on the same land and uses the available space effectively."
+    },
+    {
+      "number": 29,
+      "prompt": "An example of a natural source of light is",
+      "options": {
+        "A": "lantern.",
+        "B": "moon.",
+        "C": "glow worm.",
+        "D": "torchlight."
+      },
+      "answer": "C",
+      "solution": "A glow-worm produces its own light by bioluminescence; the Moon only reflects light."
+    },
+    {
+      "number": 30,
+      "prompt": "The SI unit that is derived is",
+      "options": {
+        "A": "kg.",
+        "B": "k.",
+        "C": "Pa.",
+        "D": "s."
+      },
+      "answer": "C",
+      "solution": "The pascal (Pa), equal to N m⁻², is a derived SI unit."
+    },
+    {
+      "number": 31,
+      "prompt": "The grouping together of many stars is known as",
+      "options": {
+        "A": "comet. Download 2023 BECE Science Questions & Answers (PDF)",
+        "B": "astronomy.",
+        "C": "solar-system.",
+        "D": "galaxy."
+      },
+      "answer": "D",
+      "solution": "A galaxy is a large system containing many stars, gas and dust."
+    },
+    {
+      "number": 32,
+      "prompt": "The current in a resistor is 3A. If the resistance of the resistor is 4 ohms, determine the potential difference across the resistor.",
+      "options": {
+        "A": "0.75 V",
+        "B": "1.33 V",
+        "C": "7.00 V",
+        "D": "12.00 V"
+      },
+      "answer": "D",
+      "solution": "Ohm’s law: V = IR = 3 A × 4 Ω = 12 V."
+    },
+    {
+      "number": 33,
+      "prompt": "Anemometer is an instrument for measuring.",
+      "options": {
+        "A": "relative humidity.",
+        "B": "rainfall amount.",
+        "C": "wind direction. Download 2023 BECE Science Questions & Answers (PDF)",
+        "D": "wind speed."
+      },
+      "answer": "D",
+      "solution": "An anemometer measures wind speed."
+    },
+    {
+      "number": 34,
+      "prompt": "Which of the following statements distinguishes arteries from veins?",
+      "options": {
+        "A": "Arteries have relatively narrow lumen while veins have relatively wide lumen.",
+        "B": "Arteries transport blood to the heart while veins carry blood away from the heart.",
+        "C": "Arteries carry deoxygenated blood while veins carry oxygenated blood.",
+        "D": "Arteries have valves while veins do not have valves."
+      },
+      "answer": "A",
+      "solution": "Arteries generally have thicker walls and narrower lumens than veins to withstand higher pressure."
+    },
+    {
+      "number": 35,
+      "prompt": "The element used in the manufacturing of electronic components is",
+      "options": {
+        "A": "sodium.",
+        "B": "fluorine.",
+        "C": "silicon.",
+        "D": "neon. Download 2023 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "C",
+      "solution": "Silicon is a semiconductor widely used to manufacture electronic components."
+    },
+    {
+      "number": 36,
+      "prompt": "Which of the following factors has the greatest influence on vegetable crop production?",
+      "options": {
+        "A": "Availability of labour",
+        "B": "Nearness to market",
+        "C": "Source of water",
+        "D": "Presence of pest"
+      },
+      "answer": "C",
+      "solution": "Reliable water is essential for irrigating vegetables, especially through dry periods."
+    },
+    {
+      "number": 37,
+      "prompt": "The brightest of all the planets is",
+      "options": {
+        "A": "Mars.",
+        "B": "Saturn.",
+        "C": "Uranus.",
+        "D": "Venus."
+      },
+      "answer": "D",
+      "solution": "Venus appears brightest from Earth because it is relatively close and reflects sunlight strongly."
+    },
+    {
+      "number": 38,
+      "prompt": "The use of separating funnel is most appropriate for separating which of the following mixtures?",
+      "options": {
+        "A": "Sulphur and water",
+        "B": "Water and sodium chloride",
+        "C": "Vegetable oil and kerosene",
+        "D": "Water and vegetable oil"
+      },
+      "answer": "D",
+      "solution": "Water and vegetable oil are immiscible liquids, so they form layers separable by a separating funnel."
+    },
+    {
+      "number": 39,
+      "prompt": "When a ray of light travels from a dense medium into a denser medium, it",
+      "options": {
+        "A": "bends towards the normal.",
+        "B": "bends away from the normal.",
+        "C": "is parallel to the incident ray.",
+        "D": "is perpendicular to the incident ray."
+      },
+      "answer": "A",
+      "solution": "Light entering a denser medium slows and bends toward the normal."
+    },
+    {
+      "number": 40,
+      "prompt": "The two main particles in the nucleus of an atom are",
+      "options": {
+        "A": "neutrons and protons.",
+        "B": "neutrons and electrons. Download 2023 BECE Science Questions & Answers (PDF)",
+        "C": "shells and neutrons.",
+        "D": "electrons and protons. Science topics All BECE subjects PLATFORM Leaderboard Download the apps WhatsApp bot Telegram bot Start free Download 2023 BECE Science Questions & Answers (PDF) WhatsApp: 025 766 6419 · Telegram: @GhLearnerBot"
+      },
+      "answer": "A",
+      "solution": "The nucleus contains protons and neutrons; electrons occupy the surrounding shells."
+    }
+  ]
+}

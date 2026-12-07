@@ -1,0 +1,487 @@
+{
+  "title": "BECE General Science 2024 School — Paper 1 (Objectives)",
+  "instructions": "Choose the best answer for each question. Attempt each item, then open its solution to review the answer and explanation.",
+  "source_note": "Questions and choices transcribed from the supplied 2024 BECE Science Paper 1 PDF. A few source questions omit diagrams, statements or a valid answer choice and are therefore left unscored.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Which of the following sources of energy is non-renewable? I. Coal II. Solar III. Wind IV. Uranium-236",
+      "options": {
+        "A": "I, II and III only",
+        "B": "II, III and IV only",
+        "C": "I and IV only",
+        "D": "II and III only"
+      },
+      "answer": "C",
+      "solution": "Coal and uranium are finite fuels; solar and wind are replenished naturally."
+    },
+    {
+      "number": 2,
+      "prompt": "The building block of a material with the smallest unit of matter that retains the properties of an element is",
+      "options": {
+        "A": "an ion. Download 2024 BECE Science Questions & Answers (PDF)",
+        "B": "an atom.",
+        "C": "a molecule.",
+        "D": "a proton."
+      },
+      "answer": "B",
+      "solution": "An atom is the smallest unit of an element that retains that element’s chemical properties."
+    },
+    {
+      "number": 3,
+      "prompt": "Oil from a mechanic workshop accidentally spilled into a pool of water which was breeding mosquitoes. After sometime, the pool of water was no longer breeding mosquitoes. Which control method may have been deployed?",
+      "options": {
+        "A": "Biological control",
+        "B": "Chemical control",
+        "C": "Environmental control",
+        "D": "Genetic control"
+      },
+      "answer": "C",
+      "solution": "Adding oil changes the breeding environment at the pool surface, an environmental control method."
+    },
+    {
+      "number": 4,
+      "prompt": "Grasshopper management is crucial because of all the following reasons except",
+      "options": {
+        "A": "damage to crops.",
+        "B": "incomplete metamorphosis. Download 2024 BECE Science Questions & Answers (PDF)",
+        "C": "ecosystem disruption.",
+        "D": "livestock harm."
+      },
+      "answer": "D",
+      "solution": "Grasshoppers damage crops and can disrupt ecosystems; they are not typically a direct livestock pest in this context."
+    },
+    {
+      "number": 5,
+      "prompt": "A hunter experiences a backward force upon firing a gun. Which of the Newton's laws of motion is demonstrated in the situation?",
+      "options": {
+        "A": "First law",
+        "B": "Second law",
+        "C": "Third law",
+        "D": "Law of inertia"
+      },
+      "answer": "C",
+      "solution": "The gun pushes the bullet forward and the bullet exerts an equal, opposite force on the gun: Newton’s third law."
+    },
+    {
+      "number": 6,
+      "prompt": "Which of the following sets of devices operate on the principle of magnetism?",
+      "options": {
+        "A": "Loudspeakers, compass, alarms",
+        "B": "Loudspeakers, alarms, LCD TV",
+        "C": "Compass, loudspeakers, LCD TV",
+        "D": "Compass, loudspeakers, LCD TV Download 2024 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "A",
+      "solution": "A compass responds to magnetic fields, loudspeakers use magnets, and alarm devices commonly use electromagnets."
+    },
+    {
+      "number": 7,
+      "prompt": "Which of the following elements has four electron shells?",
+      "options": {
+        "A": "19K",
+        "B": "13Al",
+        "C": "15P",
+        "D": "5B"
+      },
+      "answer": "A",
+      "solution": "Potassium (atomic number 19) has electron arrangement 2,8,8,1: four occupied shells."
+    },
+    {
+      "number": 8,
+      "prompt": "A livestock farmer wants to achieve good health for animals being reared. Which of the following activities should be undertaken by the farmer? I. Have vaccination schedules for the animals II. Provide balanced ration to the animals III. Provide good sanitation for the animals",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "Vaccination, balanced feed and clean housing all support livestock health."
+    },
+    {
+      "number": 9,
+      "prompt": "Canned foods and drinks have expiry dates on them. The hazard involved in taking an expired drink is",
+      "options": {
+        "A": "food poisoning.",
+        "B": "impaired hearing.",
+        "C": "poor circulation of blood.",
+        "D": "suffocation."
+      },
+      "answer": "A",
+      "solution": "Expired drinks may contain harmful microbes or toxins and cause food poisoning."
+    },
+    {
+      "number": 10,
+      "prompt": "Two unknown solutions labelled A and B were brought to a JHS 3 class. It was observed that in solution A, red litmus paper changed colour to blue, whiles in solution B, red litmus paper retained its colour. What could be the content of solution A?",
+      "options": {
+        "A": "Car battery fluid",
+        "B": "Salt solution",
+        "C": "Baking soda",
+        "D": "Orange juice"
+      },
+      "answer": "C",
+      "solution": "Baking soda is alkaline and turns red litmus blue."
+    },
+    {
+      "number": 11,
+      "prompt": "A student who complained of stomach upset was given first aid with Mg(OH)2 boldly written on it. What could be the common name of the first aid the student was given?",
+      "options": {
+        "A": "Milk of aluminium",
+        "B": "Milk of magnesia",
+        "C": "Trisilicate",
+        "D": "Martins liver salt"
+      },
+      "answer": "B",
+      "solution": "Mg(OH)₂ is magnesium hydroxide, commonly called milk of magnesia, an antacid."
+    },
+    {
+      "number": 12,
+      "prompt": "A bowl of water on a gas stove was initially cold. It became warm after sometime. What was the mode of heat transfer in the water?",
+      "options": {
+        "A": "Convection",
+        "B": "Radiation",
+        "C": "Emission",
+        "D": "Conduction"
+      },
+      "answer": "A",
+      "solution": "Warm water rises and cool water sinks, carrying heat through convection currents."
+    },
+    {
+      "number": 13,
+      "prompt": "The portion of air which acts as a solvent is",
+      "options": {
+        "A": "oxygen.",
+        "B": "carbon (IV) oxide. Download 2024 BECE Science Questions & Answers (PDF)",
+        "C": "nitrogen.",
+        "D": "an inert gas."
+      },
+      "answer": "C",
+      "solution": "Nitrogen is the largest component of air; other gases are mixed into it."
+    },
+    {
+      "number": 14,
+      "prompt": "A natural phenomenon that illustrates the dispersal of light is",
+      "options": {
+        "A": "a rainbow.",
+        "B": "an eclipse.",
+        "C": "a rainfall.",
+        "D": "an echo."
+      },
+      "answer": "A",
+      "solution": "A rainbow separates white sunlight into colours by refraction, reflection and dispersion in water droplets."
+    },
+    {
+      "number": 15,
+      "prompt": "When a stick is dipped into a pool of water, it appears to",
+      "options": {
+        "A": "be longer than its length.",
+        "B": "ben away from the surface.",
+        "C": "be seen straight in the water.",
+        "D": "bend towards the surface. Download 2024 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "D",
+      "solution": "Refraction makes the submerged part appear displaced upward, so the stick seems bent toward the surface."
+    },
+    {
+      "number": 16,
+      "prompt": "Which of the following electrical appliances can convert electrical energy to heat energy? I. Electric iron II. Kettle III. Water heater",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I and II only"
+      },
+      "answer": "A",
+      "solution": "An iron, kettle and water heater all use electrical resistance to produce heat."
+    },
+    {
+      "number": 17,
+      "prompt": "The consequences of the greenhouse effect on humans include I. flooding of coastal cities II. desertification of fertile areas III. increased number of storms IV. increased use of fossil fuels",
+      "options": {
+        "A": "I, II, III and IV",
+        "B": "II and III only",
+        "C": "I, II and III only",
+        "D": "I and II only"
+      },
+      "answer": "C",
+      "solution": "Coastal flooding, desertification and stronger storms can follow climate change; increased fossil-fuel use is a cause, not an effect."
+    },
+    {
+      "number": 18,
+      "prompt": "Cockroaches in a cupboard were killed after an insecticide had been sprayed. The insecticide reached the cockroaches by the process of",
+      "options": {
+        "A": "osmosis.",
+        "B": "absorption.",
+        "C": "diffusion.",
+        "D": "radiation."
+      },
+      "answer": "C",
+      "solution": "Insecticide vapour spreads through air from higher to lower concentration by diffusion."
+    },
+    {
+      "number": 19,
+      "prompt": "Which of the following nursery beds is suitable for a flood prone area?",
+      "options": {
+        "A": "Plain bed",
+        "B": "Sunken bed",
+        "C": "Raised bed",
+        "D": "Flat bed"
+      },
+      "answer": "C",
+      "solution": "Raised beds improve drainage and keep seedlings above flood water."
+    },
+    {
+      "number": 20,
+      "prompt": "Which of the following natural cycles directly involves the sun? I. Carbon cycle II. Water cycle III. Nitrogen cycle",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and II only Download 2024 BECE Science Questions & Answers (PDF)",
+        "C": "II and III only",
+        "D": "I only"
+      },
+      "answer": "B",
+      "solution": "The carbon cycle and water cycle are driven in part by solar energy; the nitrogen cycle is not directly solar-driven."
+    },
+    {
+      "number": 21,
+      "prompt": "The primary purpose of respiration in man is to I. take in oxygen. II. release carbon dioxide. III. regulate body temperature.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I and II only"
+      },
+      "answer": "D",
+      "solution": "Respiration uses oxygen to release energy and produces carbon dioxide; temperature regulation is not its primary purpose."
+    },
+    {
+      "number": 22,
+      "prompt": "Nitrogen deficiency in soils causes",
+      "options": {
+        "A": "poor seed formation.",
+        "B": "yellowing of leaves.",
+        "C": "purple colouration.",
+        "D": "fruit drop. Download 2024 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "B",
+      "solution": "Nitrogen is needed for chlorophyll and proteins; deficiency commonly causes yellowing (chlorosis) of leaves."
+    },
+    {
+      "number": 23,
+      "prompt": "An electric bulb is rated 0.5 A, 120 V. Determine the power produced when the bulb is turned on.",
+      "options": {
+        "A": "60 kW",
+        "B": "60 W",
+        "C": "30 kW",
+        "D": "30 W"
+      },
+      "answer": "B",
+      "solution": "Power P = VI = 120 V × 0.5 A = 60 W."
+    },
+    {
+      "number": 24,
+      "prompt": "The following processes are chemical changes except",
+      "options": {
+        "A": "crumpling of paper.",
+        "B": "burning of wood.",
+        "C": "mixing of an acid and a base.",
+        "D": "rusting of iron."
+      },
+      "answer": "A",
+      "solution": "Crumpling changes only the shape of paper; it produces no new substance, so it is a physical change."
+    },
+    {
+      "number": 25,
+      "prompt": "Which of the following statements best describes the term green economy? It includes",
+      "options": {
+        "A": "reduced ecological services.",
+        "B": "loss of biodiversity.",
+        "C": "reduced carbon emissions.",
+        "D": "degrading the environment."
+      },
+      "answer": "C",
+      "solution": "A green economy aims for sustainable growth with lower pollution and carbon emissions."
+    },
+    {
+      "number": 26,
+      "prompt": "The energy transformation that occurs when sodium hydroxide is dissolved in water is",
+      "options": {
+        "A": "heat to potential energy.",
+        "B": "chemical to light energy.",
+        "C": "chemical to heat energy.",
+        "D": "heat to kinetic energy."
+      },
+      "answer": "C",
+      "solution": "Dissolving sodium hydroxide releases heat; the chemical energy change appears as thermal energy."
+    },
+    {
+      "number": 27,
+      "prompt": "Digestion of rice in humans starts from the",
+      "options": {
+        "A": "stomach.",
+        "B": "gullet. Download 2024 BECE Science Questions & Answers (PDF)",
+        "C": "mouth.",
+        "D": "colon."
+      },
+      "answer": "C",
+      "solution": "Rice starch begins chemical digestion in the mouth through salivary amylase."
+    },
+    {
+      "number": 28,
+      "prompt": "A substance that could be used in large scale treatment of domestic water is",
+      "options": {
+        "A": "Nitrogen.",
+        "B": "Hydrogen sulphide.",
+        "C": "Carbon dioxide.",
+        "D": "Chlorine."
+      },
+      "answer": "D",
+      "solution": "Chlorine disinfects large volumes of domestic water by killing disease-causing microorganisms."
+    },
+    {
+      "number": 29,
+      "prompt": "Chlorophyll helps plants absorb energy from the sun as they undergo the process of photosynthesis. It is located in a structure called",
+      "options": {
+        "A": "chloroplast.",
+        "B": "mitochondrion.",
+        "C": "vacuole.",
+        "D": "nucleus. Download 2024 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "A",
+      "solution": "Chlorophyll is located in chloroplasts, where light energy is captured for photosynthesis."
+    },
+    {
+      "number": 30,
+      "prompt": "An electrical engineer was in your school to replace a 20 W bulb with a 50 W bulb. Use this information to answer the question below The unit inscribed on the bulb measures its",
+      "options": {
+        "A": "energy.",
+        "B": "workdone.",
+        "C": "power.",
+        "D": "electricity."
+      },
+      "answer": "C",
+      "solution": "Watt (W) is the unit of power, the rate of energy transfer."
+    },
+    {
+      "number": 31,
+      "prompt": "An electrical engineer was in your school to replace a 20 W bulb with a 50 W bulb. Use this information to answer the question below The 50 W bulb is likely to I. increase the brightness in the room. II. increase the amount of electricity consumed. III. destroy the habitat of pests.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I and II only"
+      },
+      "answer": "D",
+      "solution": "A higher-wattage bulb generally gives more light and uses more electrical energy per unit time; statement III is unrelated."
+    },
+    {
+      "number": 32,
+      "prompt": "The following devices work based on the principle of pressure in fluids except",
+      "options": {
+        "A": "siphons.",
+        "B": "flutes.",
+        "C": "drinking straws.",
+        "D": "water pumps."
+      },
+      "answer": "B",
+      "solution": "Flutes produce sound by vibrating air; the other examples involve pressure differences in fluids."
+    },
+    {
+      "number": 33,
+      "prompt": "In making ornaments and jewellery, non-reactive metals are preferred because they",
+      "options": {
+        "A": "are corrosive.",
+        "B": "are attractive.",
+        "C": "do not retain their lustre.",
+        "D": "do not react with atmospheric oxygen."
+      },
+      "answer": "D",
+      "solution": "Non-reactive metals resist oxidation, so they retain their appearance and lustre."
+    },
+    {
+      "number": 34,
+      "prompt": "A metallic saddle was left in a boiling soup. After sometime, the handle became hot. This is because the particles in the saddle",
+      "options": {
+        "A": "undergo rapid, random motion, Download 2024 BECE Science Questions & Answers (PDF)",
+        "B": "contain free electrons which are able to transfer heat energy.",
+        "C": "are separated by large distances.",
+        "D": "circulate as a result of the temperature differences."
+      },
+      "answer": "B",
+      "solution": "Free electrons in metals carry thermal energy quickly from the hot part to the cooler handle."
+    },
+    {
+      "number": 35,
+      "prompt": "The simplest way of making well water suitable for laundry is by",
+      "options": {
+        "A": "adding copper sulphate.",
+        "B": "filtering.",
+        "C": "boiling .",
+        "D": "adding chlorine."
+      },
+      "answer": "C",
+      "solution": "Boiling can remove temporary hardness caused by bicarbonates, making water more suitable for laundry."
+    },
+    {
+      "number": 36,
+      "prompt": "A poultry farmer observed that the layers were producing thin-shelled eggs. Use this information to answer the question below The defect identified is mostly caused by a deficiency in",
+      "options": {
+        "A": "zinc..",
+        "B": "photospheres..",
+        "C": "magnesium. Download 2024 BECE Science Questions & Answers (PDF)",
+        "D": "calcium."
+      },
+      "answer": "D",
+      "solution": "Calcium is needed to form strong eggshells; deficiency causes thin shells."
+    },
+    {
+      "number": 37,
+      "prompt": "A poultry farmer observed that the layers were producing thin-shelled eggs. Use this information to answer the question below What ingredient could be added to the feed to correct the defect?",
+      "options": {
+        "A": "Maize",
+        "B": "Soya bean meal",
+        "C": "Cowpea",
+        "D": "Oyster shell meal"
+      },
+      "answer": "D",
+      "solution": "Oyster-shell meal supplies calcium for eggshell formation."
+    },
+    {
+      "number": 38,
+      "prompt": "Which of the following pairs of energy sources is environmentally friendly?",
+      "options": {
+        "A": "Coal and thermal energy",
+        "B": "Wind and biogas",
+        "C": "Wind and coal",
+        "D": "Biogas and thermal energy Download 2024 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "B",
+      "solution": "Wind and biogas are renewable sources and generally produce less pollution than coal or fossil-fuel thermal generation."
+    },
+    {
+      "number": 39,
+      "prompt": "A student is to measure 20 cm3 of a sodium hydroxide solution. What instrument could be used?",
+      "options": {
+        "A": "Measuring tape",
+        "B": "Hygrometer",
+        "C": "Measuring cylinder",
+        "D": "Hydrometer"
+      },
+      "answer": "C",
+      "solution": "A measuring cylinder measures a liquid volume such as 20 cm³."
+    },
+    {
+      "number": 40,
+      "prompt": "A mother took her child to the hospital and upon investigation, it was noticed that the child's diet was lacking in zinc. What could this result in? I. Decreased growth in the child II. Anaemia and constipation III. Inability of the body to fight infection",
+      "options": {
+        "A": "I, II and III",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I and II only Download 2024 BECE Science Questions & Answers (PDF) Science topics All BECE subjects PLATFORM Leaderboard Download the apps WhatsApp bot Telegram bot Start free WhatsApp: 025 766 6419 · Telegram: @GhLearnerBot"
+      },
+      "answer": "B",
+      "solution": "Zinc supports normal growth and immune function; the keyed statements I and III describe common effects of deficiency."
+    }
+  ]
+}

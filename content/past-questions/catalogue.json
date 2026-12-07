@@ -58,6 +58,20 @@
           "icon": "MA",
           "color": "#2563eb",
           "years": {
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/mathematics/2021/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/mathematics/2022/objectives.json"
+                }
+              }
+            },
             "2024": {
               "school": {
                 "objectives": {
@@ -89,32 +103,206 @@
           "title": "General Science",
           "icon": "SC",
           "color": "#059669",
-          "years": {},
+          "years": {
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/science/2021/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/science/2022/objectives.json"
+                }
+              }
+            },
+            "2023": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/science/2023/objectives.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/science/2024/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/science/2025/objectives.json"
+                }
+              }
+            },
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/science/2026/objectives.json"
+                },
+                "theory": {
+                  "questions_file": "bece/science/2026/theory.json"
+                }
+              }
+            }
+          },
           "group": "Core Subjects"
         },
         "social-studies": {
           "title": "Social Studies",
           "icon": "SS",
           "color": "#c2410c",
-          "years": {},
+          "years": {
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/social-studies/2025/objectives.json"
+                }
+              }
+            },
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/social-studies/2026/objectives.json"
+                },
+                "theory": {
+                  "questions_file": "bece/social-studies/2026/theory.json"
+                }
+              }
+            },
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/social-studies/2021/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/social-studies/2022/objectives.json"
+                }
+              }
+            },
+            "2023": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/social-studies/2023/objectives.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/social-studies/2024/objectives.json"
+                }
+              }
+            }
+          },
           "group": "Core Subjects"
         },
         "religious-and-moral-education": {
-          "years": {},
+          "years": {
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/religious-and-moral-education/2026/objectives.json"
+                },
+                "theory": {
+                  "questions_file": "bece/religious-and-moral-education/2026/theory.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/religious-and-moral-education/2024/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/religious-and-moral-education/2025/objectives.json"
+                }
+              }
+            },
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/religious-and-moral-education/2021/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/religious-and-moral-education/2022/objectives.json"
+                }
+              }
+            },
+            "2023": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/religious-and-moral-education/2023/objectives.json"
+                }
+              }
+            }
+          },
           "title": "Religious and Moral Education (RME)",
           "icon": "RM",
           "color": "#9333ea",
           "group": "Core Subjects"
         },
         "career-technology": {
-          "years": {},
+          "years": {
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/career-technology/2026/objectives.json"
+                },
+                "theory": {
+                  "questions_file": "bece/career-technology/2026/theory.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/career-technology/2024/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/career-technology/2025/objectives.json"
+                }
+              }
+            }
+          },
           "title": "Career Technology",
           "icon": "CT",
           "color": "#0369a1",
           "group": "Core Subjects"
         },
         "creative-arts-and-design": {
-          "years": {},
+          "years": {
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/creative-arts-and-design/2026/objectives.json"
+                },
+                "theory": {
+                  "questions_file": "bece/creative-arts-and-design/2026/theory.json"
+                }
+              }
+            }
+          },
           "title": "Creative Arts and Design",
           "icon": "CA",
           "color": "#db2777",
@@ -201,11 +389,65 @@
           "title": "Computing",
           "icon": "CO",
           "color": "#0891b2",
-          "years": {},
+          "years": {
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/computing/2026/objectives.json"
+                },
+                "theory": {
+                  "questions_file": "bece/computing/2026/theory.json"
+                }
+              }
+            },
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/computing/2021/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/computing/2022/objectives.json"
+                }
+              }
+            },
+            "2023": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/computing/2023/objectives.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/computing/2024/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/computing/2025/objectives.json"
+                }
+              }
+            }
+          },
           "group": "Optional Subjects"
         },
         "french": {
-          "years": {},
+          "years": {
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "bece/french/2026/objectives.json"
+                }
+              }
+            }
+          },
           "title": "French",
           "icon": "FR",
           "color": "#4f46e5",
@@ -228,34 +470,10 @@
           "icon": "EN",
           "color": "#2563eb",
           "years": {
-            "2026": {
+            "2021": {
               "school": {
                 "objectives": {
-                  "questions_file": "waec/english/2026/objectives.json"
-                },
-                "theory": {
-                  "questions_file": "waec/english/2026/theory.json"
-                }
-              }
-            },
-            "2025": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/english/2025/objectives.json"
-                }
-              }
-            },
-            "2024": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/english/2024/objectives.json"
-                }
-              }
-            },
-            "2023": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/english/2023/objectives.json"
+                  "questions_file": "waec/english/2021/objectives.json"
                 }
               }
             },
@@ -266,10 +484,34 @@
                 }
               }
             },
-            "2021": {
+            "2023": {
               "school": {
                 "objectives": {
-                  "questions_file": "waec/english/2021/objectives.json"
+                  "questions_file": "waec/english/2023/objectives.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/english/2024/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/english/2025/objectives.json"
+                }
+              }
+            },
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/english/2026/objectives.json"
+                },
+                "theory": {
+                  "questions_file": "waec/english/2026/theory.json"
                 }
               }
             }
@@ -281,10 +523,39 @@
           "icon": "MC",
           "color": "#2563eb",
           "years": {
-            "2026": {
+            "2020": {
               "school": {
                 "objectives": {
-                  "questions_file": "waec/mathematics/2026/objectives.json"
+                  "questions_file": "waec/mathematics/2020/objectives.json"
+                }
+              }
+            },
+            "2021": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/mathematics/2021/objectives.json"
+                }
+              }
+            },
+            "2022": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/mathematics/2022/objectives.json"
+                }
+              }
+            },
+            "2023": {
+              "school": {
+                "theory": {
+                  "questions_file": "waec/mathematics/2023/theory.json",
+                  "is_active": true
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/mathematics/2024/objectives.json"
                 }
               }
             },
@@ -298,39 +569,10 @@
                 }
               }
             },
-            "2024": {
+            "2026": {
               "school": {
                 "objectives": {
-                  "questions_file": "waec/mathematics/2024/objectives.json"
-                }
-              }
-            },
-            "2023": {
-              "school": {
-                "theory": {
-                  "questions_file": "waec/mathematics/2023/theory.json",
-                  "is_active": true
-                }
-              }
-            },
-            "2022": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/mathematics/2022/objectives.json"
-                }
-              }
-            },
-            "2021": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/mathematics/2021/objectives.json"
-                }
-              }
-            },
-            "2020": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/mathematics/2020/objectives.json"
+                  "questions_file": "waec/mathematics/2026/objectives.json"
                 }
               }
             }
@@ -342,27 +584,6 @@
           "icon": "IS",
           "color": "#2563eb",
           "years": {
-            "2026": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/integrated-science/2026/objectives.json"
-                }
-              }
-            },
-            "2024": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/integrated-science/2024/objectives.json"
-                }
-              }
-            },
-            "2025": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/integrated-science/2025/objectives.json"
-                }
-              }
-            },
             "2021": {
               "school": {
                 "objectives": {
@@ -383,6 +604,27 @@
                   "questions_file": "waec/integrated-science/2023/objectives.json"
                 }
               }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2024/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2025/objectives.json"
+                }
+              }
+            },
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/integrated-science/2026/objectives.json"
+                }
+              }
             }
           },
           "group": "Core Subjects"
@@ -392,31 +634,10 @@
           "icon": "SS",
           "color": "#2563eb",
           "years": {
-            "2026": {
+            "2021": {
               "school": {
                 "objectives": {
-                  "questions_file": "waec/social-studies/2026/objectives.json"
-                }
-              }
-            },
-            "2025": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/social-studies/2025/objectives.json"
-                }
-              }
-            },
-            "2024": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/social-studies/2024/objectives.json"
-                }
-              }
-            },
-            "2023": {
-              "school": {
-                "objectives": {
-                  "questions_file": "waec/social-studies/2023/objectives.json"
+                  "questions_file": "waec/social-studies/2021/objectives.json"
                 }
               }
             },
@@ -427,10 +648,31 @@
                 }
               }
             },
-            "2021": {
+            "2023": {
               "school": {
                 "objectives": {
-                  "questions_file": "waec/social-studies/2021/objectives.json"
+                  "questions_file": "waec/social-studies/2023/objectives.json"
+                }
+              }
+            },
+            "2024": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/social-studies/2024/objectives.json"
+                }
+              }
+            },
+            "2025": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/social-studies/2025/objectives.json"
+                }
+              }
+            },
+            "2026": {
+              "school": {
+                "objectives": {
+                  "questions_file": "waec/social-studies/2026/objectives.json"
                 }
               }
             }

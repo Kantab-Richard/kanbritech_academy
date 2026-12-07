@@ -1,0 +1,487 @@
+{
+  "title": "BECE Career Technology 2025 School — Paper 1 (Objectives)",
+  "instructions": "Choose the correct option A–D. Give only one answer to each question. Each question is worth one mark.",
+  "source_note": "Questions transcribed from the supplied 2025 BECE Career Technology Paper 1 PDF. Answers and explanations are independently prepared for study; no official answer key was included. Questions 6, 30 and 31 are left unscored: Question 6 has two valid micronutrient choices, and Questions 30–31 refer to a structure figure missing from the supplied PDF.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "A major factor when selecting a sewing machine for an apprentice dressmaker is",
+      "options": {
+        "A": "facilities available",
+        "B": "type of sewing work",
+        "C": "maintenance facilities",
+        "D": "the user's skill"
+      },
+      "answer": "D",
+      "solution": "The machine should suit the user's current skill and experience."
+    },
+    {
+      "number": 2,
+      "prompt": "The suitable cloth for drying crockery is a",
+      "options": {
+        "A": "tea towel",
+        "B": "cotton napkin",
+        "C": "muslin cloth",
+        "D": "dish cloth"
+      },
+      "answer": "A",
+      "solution": "A clean, absorbent tea towel is intended for drying dishes and crockery."
+    },
+    {
+      "number": 3,
+      "prompt": "Symptoms of iron deficiency include",
+      "options": {
+        "A": "weight loss and muscle cramps",
+        "B": "nerve dysfunction",
+        "C": "inability of blood to clot",
+        "D": "fatigue and loss of appetite"
+      },
+      "answer": "D",
+      "solution": "Iron deficiency can cause anaemia, fatigue and reduced appetite."
+    },
+    {
+      "number": 4,
+      "prompt": "Proper washing-up of food-laboratory utensils after work mainly helps",
+      "options": {
+        "A": "keep the family healthy",
+        "B": "prevent accidents",
+        "C": "remove pests",
+        "D": "increase equipment lifespan"
+      },
+      "answer": "A",
+      "solution": "Clean utensils reduce contamination and help protect people's health."
+    },
+    {
+      "number": 5,
+      "prompt": "A major cause of cholera in communities is",
+      "options": {
+        "A": "improper disposal of pollutants",
+        "B": "open defecation",
+        "C": "drinking water contaminated with pollutants",
+        "D": "household refuse disposal"
+      },
+      "answer": "C",
+      "solution": "Cholera spreads through water or food contaminated with the bacterium."
+    },
+    {
+      "number": 6,
+      "prompt": "Which nutrient is needed in very small quantities?",
+      "options": {
+        "A": "vitamins",
+        "B": "protein",
+        "C": "mineral elements",
+        "D": "fats and oils"
+      },
+      "answer": null,
+      "solution": "Both vitamins and minerals are micronutrients required in small amounts, so options A and C are both defensible; the item is left unscored."
+    },
+    {
+      "number": 7,
+      "prompt": "A continuous-wrap opening is most suitable for",
+      "options": {
+        "A": "children's clothes",
+        "B": "women's blouses",
+        "C": "trousers",
+        "D": "children's slacks"
+      },
+      "answer": "B",
+      "solution": "A continuous-wrap placket is commonly used for blouse or sleeve openings."
+    },
+    {
+      "number": 8,
+      "prompt": "To help children avoid illnesses, a mother should encourage them to",
+      "options": {
+        "A": "maintain good personal hygiene",
+        "B": "avoid eating outside",
+        "C": "maintain food hygiene",
+        "D": "avoid eating with friends"
+      },
+      "answer": "A",
+      "solution": "Personal hygiene, including handwashing, reduces the spread of infectious disease."
+    },
+    {
+      "number": 9,
+      "prompt": "To obtain a shirt's shoulder length, measure",
+      "options": {
+        "A": "base of neck to top of arm",
+        "B": "across the shoulder between sleeve seams",
+        "C": "across the back and halve it",
+        "D": "around the neck and divide by three"
+      },
+      "answer": "B",
+      "solution": "Shoulder length is measured across the shoulder between the sleeve/shoulder seam points."
+    },
+    {
+      "number": 10,
+      "prompt": "Cotton is attractive for many occasions because it can",
+      "options": {
+        "A": "resist creases and bleach",
+        "B": "absorb different dyes easily",
+        "C": "withstand high temperatures",
+        "D": "be made into different textures"
+      },
+      "answer": "B",
+      "solution": "Cotton fibres absorb dyes well, allowing a wide range of colours."
+    },
+    {
+      "number": 11,
+      "prompt": "The best tool for unpicking unwanted stitches is a",
+      "options": {
+        "A": "safety pin",
+        "B": "dressmaker's pin",
+        "C": "seam ripper",
+        "D": "stiletto"
+      },
+      "answer": "C",
+      "solution": "A seam ripper safely cuts and removes unwanted stitches."
+    },
+    {
+      "number": 12,
+      "prompt": "A decorative stitch that can trim a petticoat hem is",
+      "options": {
+        "A": "French knots",
+        "B": "satin stitch",
+        "C": "lazy daisy",
+        "D": "chain stitch"
+      },
+      "answer": "D",
+      "solution": "Chain stitch can form a continuous decorative line along a hem."
+    },
+    {
+      "number": 13,
+      "prompt": "The cooking method easiest for a beginner to handle is",
+      "options": {
+        "A": "steaming",
+        "B": "roasting",
+        "C": "boiling",
+        "D": "grilling"
+      },
+      "answer": "C",
+      "solution": "Boiling is a straightforward method with simple equipment and steps."
+    },
+    {
+      "number": 14,
+      "prompt": "A dish that can be served as both a snack and dessert is",
+      "options": {
+        "A": "jam rolls",
+        "B": "pancake",
+        "C": "ice cream",
+        "D": "chocolate"
+      },
+      "answer": "A",
+      "solution": "Jam rolls can be served as a light snack or sweet dessert."
+    },
+    {
+      "number": 15,
+      "prompt": "A business owned and controlled by the people who use its services is a",
+      "options": {
+        "A": "sole proprietorship",
+        "B": "co-operative",
+        "C": "limited liability company",
+        "D": "partnership"
+      },
+      "answer": "B",
+      "solution": "A co-operative is owned and governed by its member-users."
+    },
+    {
+      "number": 16,
+      "prompt": "Conditions favourable to microorganism growth in food include",
+      "options": {
+        "A": "food, moisture and warmth",
+        "B": "moisture, temperature and warmth",
+        "C": "warmth and air",
+        "D": "food and temperature"
+      },
+      "answer": "A",
+      "solution": "Microorganisms commonly grow when food, moisture and warmth are available."
+    },
+    {
+      "number": 17,
+      "prompt": "Uncooked ingredients used to prepare different dishes are generally called",
+      "options": {
+        "A": "perishable foods",
+        "B": "convenience foods",
+        "C": "non-perishable foods",
+        "D": "food commodities"
+      },
+      "answer": "D",
+      "solution": "Food commodities are raw ingredients or goods traded for food preparation."
+    },
+    {
+      "number": 18,
+      "prompt": "An important food-laboratory safety rule is to",
+      "options": {
+        "A": "avoid carrying small tools in pockets",
+        "B": "ensure good lighting and ventilation",
+        "C": "avoid long sleeves",
+        "D": "cut away from the body"
+      },
+      "answer": "D",
+      "solution": "Cutting away from the body reduces the risk of cutting oneself if the tool slips."
+    },
+    {
+      "number": 19,
+      "prompt": "Cereals, fats and oils provide energy, while fruits and vegetables provide",
+      "options": {
+        "A": "growth",
+        "B": "safety",
+        "C": "repair",
+        "D": "protection"
+      },
+      "answer": "D",
+      "solution": "Fruits and vegetables provide protective vitamins, minerals and fibre."
+    },
+    {
+      "number": 20,
+      "prompt": "Which appliance is used to make pawpaw puree?",
+      "options": {
+        "A": "juicer",
+        "B": "blender",
+        "C": "mixer",
+        "D": "toaster"
+      },
+      "answer": "B",
+      "solution": "A blender breaks soft fruit into a smooth puree."
+    },
+    {
+      "number": 21,
+      "prompt": "To obtain safe edges after cutting and filing metal,",
+      "options": {
+        "A": "brush chips off",
+        "B": "knurl the sides",
+        "C": "oil the sides",
+        "D": "remove burrs"
+      },
+      "answer": "D",
+      "solution": "Removing burrs eliminates sharp projections left by cutting or filing."
+    },
+    {
+      "number": 22,
+      "prompt": "The appropriate solvent for oil paint is",
+      "options": {
+        "A": "kerosene",
+        "B": "thinner",
+        "C": "turpentine",
+        "D": "water"
+      },
+      "answer": "C",
+      "solution": "Turpentine is commonly used to thin oil-based paint."
+    },
+    {
+      "number": 23,
+      "prompt": "The most appropriate tool for measuring concrete materials by volume is a",
+      "options": {
+        "A": "gauge box",
+        "B": "mould box",
+        "C": "shovel",
+        "D": "wheelbarrow"
+      },
+      "answer": "A",
+      "solution": "A gauge box measures consistent volumes of concrete ingredients."
+    },
+    {
+      "number": 24,
+      "prompt": "Non-ferrous alloys are used for plumbing fittings because they",
+      "options": {
+        "A": "break under force",
+        "B": "bend with little pressure",
+        "C": "resist corrosion",
+        "D": "melt at low heat"
+      },
+      "answer": "C",
+      "solution": "Many non-ferrous alloys resist rust and corrosion in plumbing environments."
+    },
+    {
+      "number": 25,
+      "prompt": "A major reason children's furniture becomes weak is",
+      "options": {
+        "A": "broken tongue",
+        "B": "lack of paint",
+        "C": "lack of polish",
+        "D": "shrinkage of timber"
+      },
+      "answer": "D",
+      "solution": "Timber shrinkage can loosen joints and weaken furniture."
+    },
+    {
+      "number": 26,
+      "prompt": "Active zinc-chloride flux must be washed off after soldering because it is",
+      "options": {
+        "A": "difficult to clean",
+        "B": "indelible",
+        "C": "mild on metals",
+        "D": "very corrosive"
+      },
+      "answer": "D",
+      "solution": "Residue can corrode the metal if it is not removed."
+    },
+    {
+      "number": 27,
+      "prompt": "Preventing accidents in a construction workshop helps ensure a",
+      "options": {
+        "A": "complex artefact",
+        "B": "portable artefact",
+        "C": "reliable evaluation",
+        "D": "safe environment"
+      },
+      "answer": "D",
+      "solution": "Accident prevention protects workers and creates a safe workplace."
+    },
+    {
+      "number": 28,
+      "prompt": "The property of cardboard that suits it for greeting cards is",
+      "options": {
+        "A": "elasticity",
+        "B": "flexibility",
+        "C": "softness",
+        "D": "stiffness"
+      },
+      "answer": "D",
+      "solution": "Stiffness allows a card to hold its shape."
+    },
+    {
+      "number": 29,
+      "prompt": "Thermochromic material changes colour when exposed to",
+      "options": {
+        "A": "dust",
+        "B": "heat",
+        "C": "light",
+        "D": "moisture"
+      },
+      "answer": "B",
+      "solution": "Thermochromic materials respond to temperature changes."
+    },
+    {
+      "number": 30,
+      "prompt": "The structure shown helps to",
+      "options": {
+        "A": "reduce weight",
+        "B": "increase stability",
+        "C": "make the unit attractive",
+        "D": "make handling easier"
+      },
+      "answer": null,
+      "solution": "The referenced structure figure is missing from the supplied PDF, so the intended answer cannot be confirmed. Likely B if the diagram shows bracing; left unscored pending the figure."
+    },
+    {
+      "number": 31,
+      "prompt": "The member labelled P helps to create",
+      "options": {
+        "A": "linkage",
+        "B": "strut",
+        "C": "tie",
+        "D": "triangulation"
+      },
+      "answer": null,
+      "solution": "The referenced labelled structure figure is missing from the supplied PDF, so P cannot be identified reliably; left unscored pending the figure."
+    },
+    {
+      "number": 32,
+      "prompt": "Preparing a sequence of operations in project work is part of",
+      "options": {
+        "A": "construction",
+        "B": "evaluation",
+        "C": "investigation",
+        "D": "specification"
+      },
+      "answer": "D",
+      "solution": "The specification and planning stage sets out requirements and an operational sequence before construction."
+    },
+    {
+      "number": 33,
+      "prompt": "Sawing along the grain of a mahogany board is",
+      "options": {
+        "A": "cross-cutting",
+        "B": "felling",
+        "C": "ripping",
+        "D": "straight-cutting"
+      },
+      "answer": "C",
+      "solution": "Ripping cuts parallel to the grain."
+    },
+    {
+      "number": 34,
+      "prompt": "The best technique for a watertight sheet-metal joint is",
+      "options": {
+        "A": "bolting",
+        "B": "riveting",
+        "C": "screwing",
+        "D": "soldering"
+      },
+      "answer": "D",
+      "solution": "Soldering seals the seam and helps prevent leakage."
+    },
+    {
+      "number": 35,
+      "prompt": "A suitable real-life object for teaching a three-dimensional figure is a",
+      "options": {
+        "A": "football",
+        "B": "map",
+        "C": "paper",
+        "D": "poster"
+      },
+      "answer": "A",
+      "solution": "A football is a tangible 3D object (approximately spherical)."
+    },
+    {
+      "number": 36,
+      "prompt": "Entrepreneurs are often",
+      "options": {
+        "A": "introverts",
+        "B": "outgoing",
+        "C": "outspoken",
+        "D": "risk takers"
+      },
+      "answer": "D",
+      "solution": "Entrepreneurs take calculated risks when starting and developing ventures."
+    },
+    {
+      "number": 37,
+      "prompt": "Questioning a woman candidate's ability to do physically demanding work is",
+      "options": {
+        "A": "cultural bias",
+        "B": "gender bias in recruitment",
+        "C": "recruitment stereotyping",
+        "D": "unequal opportunities"
+      },
+      "answer": "B",
+      "solution": "It is gender-based bias in a hiring decision."
+    },
+    {
+      "number": 38,
+      "prompt": "Before distributing a water-filtering device, students should test its",
+      "options": {
+        "A": "aesthetics",
+        "B": "cost",
+        "C": "functionality",
+        "D": "size"
+      },
+      "answer": "C",
+      "solution": "Testing verifies that the device actually filters water as intended."
+    },
+    {
+      "number": 39,
+      "prompt": "The first operation when making a wooden try-square is",
+      "options": {
+        "A": "cut and fold the workpiece",
+        "B": "mark and dimension the workpiece",
+        "C": "sand and finish the workpiece",
+        "D": "shape the right angle"
+      },
+      "answer": "B",
+      "solution": "Marking dimensions comes before cutting, shaping and finishing."
+    },
+    {
+      "number": 40,
+      "prompt": "Descriptive notes on possible design solutions provide",
+      "options": {
+        "A": "clarity and explanation",
+        "B": "functionality and testing",
+        "C": "quick feedback",
+        "D": "visual representation"
+      },
+      "answer": "A",
+      "solution": "Notes explain the idea and clarify how a proposed solution should work."
+    }
+  ]
+}

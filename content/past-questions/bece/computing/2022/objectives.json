@@ -1,0 +1,487 @@
+{
+  "title": "BECE Computing 2022 School — Paper 1 (Objectives)",
+  "instructions": "Choose the correct option A–D. Give only one answer to each question. Each question is worth one mark.",
+  "source_note": "2022 BECE Computing school examination.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Any hardware device connected to the system unit of a computer is a",
+      "options": {
+        "A": "peripheral device",
+        "B": "output device",
+        "C": "input device",
+        "D": "processing device"
+      },
+      "answer": "A",
+      "solution": "A peripheral is an external or auxiliary device connected to the computer."
+    },
+    {
+      "number": 2,
+      "prompt": "Which component is volatile?",
+      "options": {
+        "A": "Random Access Memory",
+        "B": "flash disk",
+        "C": "hard disk",
+        "D": "Read Only Memory"
+      },
+      "answer": "A",
+      "solution": "RAM loses its stored contents when power is switched off."
+    },
+    {
+      "number": 3,
+      "prompt": "A webcam best feeds the computer with data in the form of",
+      "options": {
+        "A": "number",
+        "B": "image",
+        "C": "audio",
+        "D": "text"
+      },
+      "answer": "B",
+      "solution": "A webcam captures still or moving images."
+    },
+    {
+      "number": 4,
+      "prompt": "The full meaning of DVD is",
+      "options": {
+        "A": "digital video drive",
+        "B": "digital versatile drive",
+        "C": "digital video device",
+        "D": "digital versatile disc"
+      },
+      "answer": "D",
+      "solution": "DVD stands for Digital Versatile Disc."
+    },
+    {
+      "number": 5,
+      "prompt": "The Print command can be issued from the",
+      "options": {
+        "A": "Print menu",
+        "B": "Format menu",
+        "C": "File menu",
+        "D": "Edit menu"
+      },
+      "answer": "C",
+      "solution": "The File menu contains the Print command in traditional desktop applications."
+    },
+    {
+      "number": 6,
+      "prompt": "In a spreadsheet, Ready mode on the status bar means it is ready to",
+      "options": {
+        "A": "print worksheet data",
+        "B": "calculate worksheet values",
+        "C": "accept data onto the worksheet",
+        "D": "display data on the worksheet"
+      },
+      "answer": "C",
+      "solution": "Ready indicates the worksheet is ready for the user to enter or select data."
+    },
+    {
+      "number": 7,
+      "prompt": "The rectangular viewing area of an application on a computer screen is an",
+      "options": {
+        "A": "computer desktop",
+        "B": "desktop icon",
+        "C": "graphical user interface",
+        "D": "application window"
+      },
+      "answer": "D",
+      "solution": "An application window is the on-screen work area for that program."
+    },
+    {
+      "number": 8,
+      "prompt": "Main captions of documents are generally aligned using the",
+      "options": {
+        "A": "Justify command",
+        "B": "Align Right command",
+        "C": "Align Left command",
+        "D": "Center command"
+      },
+      "answer": "D",
+      "solution": "Titles are commonly centered to distinguish them from body text."
+    },
+    {
+      "number": 9,
+      "prompt": "Which menu takes a user to the Symbol dialog box in a word processor?",
+      "options": {
+        "A": "Tools",
+        "B": "Insert",
+        "C": "Table",
+        "D": "Format"
+      },
+      "answer": "B",
+      "solution": "Special characters are inserted from the Insert menu or tab."
+    },
+    {
+      "number": 10,
+      "prompt": "The following are forms of information exchange except",
+      "options": {
+        "A": "messaging",
+        "B": "email",
+        "C": "software",
+        "D": "fax"
+      },
+      "answer": "C",
+      "solution": "Software is a program, not a communication method."
+    },
+    {
+      "number": 11,
+      "prompt": "Which application helps a user access information from the internet?",
+      "options": {
+        "A": "Word",
+        "B": "Explorer",
+        "C": "Excel",
+        "D": "Access"
+      },
+      "answer": "B",
+      "solution": "Internet Explorer (called Explorer in the options) is a web browser."
+    },
+    {
+      "number": 12,
+      "prompt": "The horizontal bar at the top of a window containing its name is the",
+      "options": {
+        "A": "menu bar",
+        "B": "title bar",
+        "C": "vertical scroll bar",
+        "D": "horizontal scroll bar"
+      },
+      "answer": "B",
+      "solution": "The title bar displays the application or document name."
+    },
+    {
+      "number": 13,
+      "prompt": "Information should be stored so users can",
+      "options": {
+        "A": "process the data",
+        "B": "delete the file",
+        "C": "use it in the future",
+        "D": "format the data"
+      },
+      "answer": "C",
+      "solution": "Storage keeps data and information available for later use."
+    },
+    {
+      "number": 14,
+      "prompt": "The basic functions of a computer mouse are",
+      "options": {
+        "A": "clicking, typing and moving",
+        "B": "pointing, typing and dragging",
+        "C": "scrolling, clicking and typing",
+        "D": "clicking, dragging and pointing"
+      },
+      "answer": "D",
+      "solution": "A mouse points, clicks and drags; it does not type text."
+    },
+    {
+      "number": 15,
+      "prompt": "Which option can be used for titles or headings in a worksheet?",
+      "options": {
+        "A": "Value",
+        "B": "Label",
+        "C": "Formula",
+        "D": "Number"
+      },
+      "answer": "B",
+      "solution": "A label is text used for headings and other descriptive entries."
+    },
+    {
+      "number": 16,
+      "prompt": "The default location for saving a text file is",
+      "options": {
+        "A": "My Downloads",
+        "B": "My Computer",
+        "C": "My Pictures",
+        "D": "My Documents"
+      },
+      "answer": "D",
+      "solution": "My Documents is the traditional default folder for user documents."
+    },
+    {
+      "number": 17,
+      "prompt": "An application window that displays a message and requests a response is a",
+      "options": {
+        "A": "dialog box",
+        "B": "window box",
+        "C": "application box",
+        "D": "message box"
+      },
+      "answer": "A",
+      "solution": "A dialog box communicates with the user and may request input or a choice."
+    },
+    {
+      "number": 18,
+      "prompt": "Which bar can be used to move a window on the desktop?",
+      "options": {
+        "A": "menu bar",
+        "B": "scroll bar",
+        "C": "title bar",
+        "D": "status bar"
+      },
+      "answer": "C",
+      "solution": "Dragging a window by its title bar moves the window."
+    },
+    {
+      "number": 19,
+      "prompt": "Which finger is used to type the letter A?",
+      "options": {
+        "A": "left little finger",
+        "B": "right index finger",
+        "C": "right middle finger",
+        "D": "left index finger"
+      },
+      "answer": "A",
+      "solution": "In standard touch typing, A is typed with the left little finger."
+    },
+    {
+      "number": 20,
+      "prompt": "To search for information from a website, enter keywords in the",
+      "options": {
+        "A": "bookmark",
+        "B": "search box",
+        "C": "index page",
+        "D": "browser"
+      },
+      "answer": "B",
+      "solution": "A search box accepts keywords for a web search."
+    },
+    {
+      "number": 21,
+      "prompt": "Which formatting style is usually applied to a document heading?",
+      "options": {
+        "A": "Underline",
+        "B": "Italics",
+        "C": "Strikethrough",
+        "D": "Double underline"
+      },
+      "answer": "A",
+      "solution": "Underlining can distinguish a heading, though modern documents often use heading styles."
+    },
+    {
+      "number": 22,
+      "prompt": "In computing, raw or unprocessed facts are called",
+      "options": {
+        "A": "information",
+        "B": "data",
+        "C": "record",
+        "D": "file"
+      },
+      "answer": "B",
+      "solution": "Data are raw facts before processing gives them meaning as information."
+    },
+    {
+      "number": 23,
+      "prompt": "A search engine is a type of computer",
+      "options": {
+        "A": "virus",
+        "B": "system",
+        "C": "device",
+        "D": "software"
+      },
+      "answer": "D",
+      "solution": "A search engine is software or an online service that indexes and finds information."
+    },
+    {
+      "number": 24,
+      "prompt": "Dragging a file into the Recycle Bin is the same as",
+      "options": {
+        "A": "copying the file",
+        "B": "deleting the file",
+        "C": "moving the file",
+        "D": "pasting the file"
+      },
+      "answer": "B",
+      "solution": "Moving an item to the Recycle Bin marks it for deletion."
+    },
+    {
+      "number": 25,
+      "prompt": "Which item tends to attract heavy investment from most organizations?",
+      "options": {
+        "A": "data",
+        "B": "software",
+        "C": "programming",
+        "D": "information"
+      },
+      "answer": "A",
+      "solution": "Organizations invest heavily in collecting, managing and protecting data as a key asset."
+    },
+    {
+      "number": 26,
+      "prompt": "A computer combining analogue and digital functionality is a",
+      "options": {
+        "A": "special-purpose computer",
+        "B": "complex computer",
+        "C": "multipurpose computer",
+        "D": "hybrid computer"
+      },
+      "answer": "D",
+      "solution": "A hybrid computer combines analogue and digital processing."
+    },
+    {
+      "number": 27,
+      "prompt": "Double-clicking the left mouse button on a word usually",
+      "options": {
+        "A": "selects the word",
+        "B": "bolds the word",
+        "C": "underlines the word",
+        "D": "italicizes the word"
+      },
+      "answer": "A",
+      "solution": "Double-clicking a word selects it in most word-processing applications."
+    },
+    {
+      "number": 28,
+      "prompt": "Double-clicking a spreadsheet cell normally makes the cell ready for",
+      "options": {
+        "A": "expansion",
+        "B": "editing",
+        "C": "deactivation",
+        "D": "increase"
+      },
+      "answer": "B",
+      "solution": "Double-clicking enters edit mode so the cell contents can be changed."
+    },
+    {
+      "number": 29,
+      "prompt": "To provide backup power to a computer during an outage, use an",
+      "options": {
+        "A": "uninterruptible power supply",
+        "B": "step-down transformer",
+        "C": "step-up transformer",
+        "D": "voltage stabilizer"
+      },
+      "answer": "A",
+      "solution": "A UPS supplies temporary battery power during a mains interruption."
+    },
+    {
+      "number": 30,
+      "prompt": "Which of the following is not a pointing device?",
+      "options": {
+        "A": "mouse",
+        "B": "trackball",
+        "C": "stylus",
+        "D": "touchpad"
+      },
+      "answer": null,
+      "solution": "All four listed devices can control a pointer or select items. The source does not provide a valid exception."
+    },
+    {
+      "number": 31,
+      "prompt": "The exclusive legal right that prohibits unauthorized use of intellectual property is",
+      "options": {
+        "A": "civil right",
+        "B": "copyright",
+        "C": "intellectual right",
+        "D": "legal right"
+      },
+      "answer": "B",
+      "solution": "Copyright gives creators legal rights over copying and use of their original work."
+    },
+    {
+      "number": 32,
+      "prompt": "Developers of computer viruses can technically be referred to as computer",
+      "options": {
+        "A": "specialists",
+        "B": "users",
+        "C": "inventors",
+        "D": "programmers"
+      },
+      "answer": "D",
+      "solution": "A virus is written as software code, so its creator is a programmer."
+    },
+    {
+      "number": 33,
+      "prompt": "The electronic application used for financial records is a",
+      "options": {
+        "A": "grid lines",
+        "B": "presentation",
+        "C": "spreadsheet",
+        "D": "accounts book"
+      },
+      "answer": "C",
+      "solution": "Spreadsheets organize financial data and support calculations."
+    },
+    {
+      "number": 34,
+      "prompt": "Which application is suitable for delivering lessons to students?",
+      "options": {
+        "A": "spreadsheet",
+        "B": "word processor",
+        "C": "messaging",
+        "D": "multimedia"
+      },
+      "answer": "D",
+      "solution": "Multimedia combines media such as text, sound, images and video for lesson delivery."
+    },
+    {
+      "number": 35,
+      "prompt": "A webpage feature for accessing frequently visited pages is a",
+      "options": {
+        "A": "bookmark",
+        "B": "history",
+        "C": "tools",
+        "D": "view"
+      },
+      "answer": "A",
+      "solution": "Bookmarks save website addresses for quick return visits."
+    },
+    {
+      "number": 36,
+      "prompt": "The operating-system function that lets users do many activities at once is",
+      "options": {
+        "A": "multiactivity",
+        "B": "multiprocessing",
+        "C": "multitasking",
+        "D": "multiprogramming"
+      },
+      "answer": "C",
+      "solution": "Multitasking allows several applications or tasks to run seemingly at the same time."
+    },
+    {
+      "number": 37,
+      "prompt": "An arrow cursor is basically used to open",
+      "options": {
+        "A": "a hyperlink",
+        "B": "an application",
+        "C": "a folder",
+        "D": "a browser"
+      },
+      "answer": "B",
+      "solution": "The standard arrow pointer selects and opens desktop applications and other items."
+    },
+    {
+      "number": 38,
+      "prompt": "A computer virus is",
+      "options": {
+        "A": "a program that always loads at startup",
+        "B": "software that detects missing files",
+        "C": "a program located on the hard disk",
+        "D": "malicious software that can alter or damage computer data"
+      },
+      "answer": "D",
+      "solution": "A virus is malicious code that can replicate and disrupt or damage data and systems."
+    },
+    {
+      "number": 39,
+      "prompt": "Eight bits can technically be called a",
+      "options": {
+        "A": "word",
+        "B": "byte",
+        "C": "bit",
+        "D": "nibble"
+      },
+      "answer": "B",
+      "solution": "A byte is a group of eight bits."
+    },
+    {
+      "number": 40,
+      "prompt": "In a word processor, header and footer facilities are accessed from the",
+      "options": {
+        "A": "View menu",
+        "B": "Tools menu",
+        "C": "Format menu",
+        "D": "Insert menu"
+      },
+      "answer": "D",
+      "solution": "Headers and footers are inserted from the Insert menu or tab in common word processors."
+    }
+  ]
+}

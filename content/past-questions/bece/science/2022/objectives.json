@@ -1,0 +1,485 @@
+{
+  "title": "BECE General Science 2022 School — Paper 1 (Objectives)",
+  "instructions": "Choose the best answer for each question. Attempt each item, then open its solution to review the answer and explanation.",
+  "source_note": "Questions and choices transcribed from the supplied 2022 BECE Science Paper 1 PDF. A few source questions omit diagrams, statements or a valid answer choice and are therefore left unscored.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The energy transformation that takes place in a solar cell is",
+      "options": {
+        "A": "electrical to light",
+        "B": "light to chemical",
+        "C": "light to electrical",
+        "D": "electrical to heat"
+      },
+      "answer": "C",
+      "solution": "A solar cell converts incoming light energy directly into electrical energy."
+    },
+    {
+      "number": 2,
+      "prompt": "All flowering plants end their life cycle with",
+      "options": {
+        "A": "seed formation Download 2022 BECE Science Questions & Answers (PDF)",
+        "B": "seed germination",
+        "C": "seed dispersal",
+        "D": "seed development"
+      },
+      "answer": "A",
+      "solution": "The flowering-plant life cycle produces seeds, which can disperse and germinate into new plants."
+    },
+    {
+      "number": 3,
+      "prompt": "Soil texture is a term used to describe the",
+      "options": {
+        "A": "mixture of all soil particles",
+        "B": "amount of water soil can hold",
+        "C": "arrangement of soil particles in a given soil",
+        "D": "properties of soil, silt and clay in a sample of soil Download 2022 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "D",
+      "solution": "Soil texture describes the relative proportions of sand, silt and clay particles."
+    },
+    {
+      "number": 4,
+      "prompt": "Which of the following processes is an example of a physical change?",
+      "options": {
+        "A": "Fermentation of food",
+        "B": "Respiration",
+        "C": "Magnetization of iron",
+        "D": "Lighting a match"
+      },
+      "answer": "C",
+      "solution": "Magnetising iron changes its magnetic state without making a new substance, so it is a physical change."
+    },
+    {
+      "number": 5,
+      "prompt": "An example of a storage pest is",
+      "options": {
+        "A": "weevil",
+        "B": "yam beetle",
+        "C": "capsid",
+        "D": "army worm"
+      },
+      "answer": "A",
+      "solution": "Weevils feed on stored grains and are common storage pests."
+    },
+    {
+      "number": 6,
+      "prompt": "The solid component found on the filter paper and the liquid component that flows into a container during filtration are respectively called",
+      "options": {
+        "A": "filtrate and residue Download 2022 BECE Science Questions & Answers (PDF)",
+        "B": "condensate and residue",
+        "C": "residue and filtrate",
+        "D": "residue and condensate"
+      },
+      "answer": "C",
+      "solution": "The solid left on filter paper is the residue; the liquid passing through is the filtrate."
+    },
+    {
+      "number": 7,
+      "prompt": "A capacitor is connected in a series circuit with LED, a battery and a switch. When the circuit is closed, the LED",
+      "options": {
+        "A": "flashes and stays on",
+        "B": "comes on and stays on",
+        "C": "flashes and goes off",
+        "D": "does not come on"
+      },
+      "answer": "C",
+      "solution": "A capacitor charges briefly, then current stops in the series circuit, so the LED flashes and goes off."
+    },
+    {
+      "number": 8,
+      "prompt": "The ion that causes hardness in water is",
+      "options": {
+        "A": "CO ₃ ² ⁻",
+        "B": "Mg² ⁺",
+        "C": "Na ⁺ Download 2022 BECE Science Questions & Answers (PDF)",
+        "D": "OH ⁻"
+      },
+      "answer": "B",
+      "solution": "Magnesium ions (Mg²⁺) are among the dissolved ions that cause water hardness."
+    },
+    {
+      "number": 9,
+      "prompt": "Which of the following substances are matter? I. Hydrogen II. Air III. Stone",
+      "options": {
+        "A": "II and III only",
+        "B": "I and II only",
+        "C": "I and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "Hydrogen, air and stone are matter because each has mass and occupies space."
+    },
+    {
+      "number": 10,
+      "prompt": "The main reason for staking tomato is to ensure",
+      "options": {
+        "A": "that fruits do not get rotten",
+        "B": "bigger fruit development",
+        "C": "air circulation on the farm",
+        "D": "upright growth of the plant Download 2022 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "D",
+      "solution": "Staking supports tomato plants upright, keeping stems and fruit off the ground."
+    },
+    {
+      "number": 11,
+      "prompt": "Which of the following statements about clayey soil is not true? It",
+      "options": {
+        "A": "swells when dry and shrinks when wet",
+        "B": "is compact when dry",
+        "C": "is difficult to plough when dry",
+        "D": "has high water retention"
+      },
+      "answer": "A",
+      "solution": "Clay expands when wet and shrinks on drying; the statement says the reverse, so it is false."
+    },
+    {
+      "number": 12,
+      "prompt": "It is not advisable to use old electrical gadgets because they",
+      "options": {
+        "A": "waste energy",
+        "B": "are not efficient",
+        "C": "are dangerous",
+        "D": "produce sparks"
+      },
+      "answer": "C",
+      "solution": "Old electrical appliances can have damaged insulation or components and create shock or fire hazards."
+    },
+    {
+      "number": 13,
+      "prompt": "Which of the following planets are closer to the sun than the Earth?",
+      "options": {
+        "A": "Venus and Mars Download 2022 BECE Science Questions & Answers (PDF)",
+        "B": "Venus and Mercury",
+        "C": "Mercury and Mars",
+        "D": "Venus and Saturn"
+      },
+      "answer": "B",
+      "solution": "Mercury and Venus orbit inside Earth’s orbit and are closer to the Sun."
+    },
+    {
+      "number": 14,
+      "prompt": "Which of the following statements about pressure in liquids is/are correct? I. Pressure in liquids at the same level acts equally in all directions. II. Pressure in liquids depend on the area of the liquid. III. Pressure in liquids decreases with depth.",
+      "options": {
+        "A": "I, II and III",
+        "B": "I only",
+        "C": "II only",
+        "D": "I and III only"
+      },
+      "answer": "B",
+      "solution": "At a given depth/level, liquid pressure acts equally in every direction. It does not depend on surface area, and it increases with depth; only statement I is correct."
+    },
+    {
+      "number": 15,
+      "prompt": "Soil depletion is not caused by",
+      "options": {
+        "A": "erosion",
+        "B": "afforestation",
+        "C": "leaching Download 2022 BECE Science Questions & Answers (PDF)",
+        "D": "illegal mining"
+      },
+      "answer": "B",
+      "solution": "Afforestation adds trees and helps protect soil; erosion, leaching and mining can deplete it."
+    },
+    {
+      "number": 16,
+      "prompt": "What force makes a ripe mango fall from a tree?",
+      "options": {
+        "A": "Gravitational force",
+        "B": "Force of tension",
+        "C": "Magnetic force",
+        "D": "Electrostatic force"
+      },
+      "answer": "A",
+      "solution": "Gravity pulls the mango toward Earth."
+    },
+    {
+      "number": 17,
+      "prompt": "Urea is a good source of",
+      "options": {
+        "A": "phosphorus in the soil",
+        "B": "nitrogen in the soil",
+        "C": "sodium in the soil",
+        "D": "calcium in the soil"
+      },
+      "answer": "B",
+      "solution": "Urea is a nitrogen-rich fertiliser that supplies nitrogen to soil."
+    },
+    {
+      "number": 18,
+      "prompt": "Which of the following statements are reasons for conserving energy? I. Insufficient production of energy II. Increasing demand of energy III. Limiting production of carbon (IV) oxide",
+      "options": {
+        "A": "I and III only",
+        "B": "II and III only",
+        "C": "I, II and III",
+        "D": "I and II only"
+      },
+      "answer": "C",
+      "solution": "Limited supply, rising demand and reducing carbon-dioxide pollution are all reasons to conserve energy."
+    },
+    {
+      "number": 19,
+      "prompt": "A force meter measures",
+      "options": {
+        "A": "work",
+        "B": "temperature",
+        "C": "weight",
+        "D": "mass"
+      },
+      "answer": "C",
+      "solution": "A force meter measures force; the weight of an object is a force."
+    },
+    {
+      "number": 20,
+      "prompt": "Which of the following bodies are natural sources of light? I. Moon II. Sun III. Glow Worm",
+      "options": {
+        "A": "I and II only Download 2022 BECE Science Questions & Answers (PDF)",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "C",
+      "solution": "The Sun emits its own light and glow-worms produce light biologically. The Moon reflects sunlight."
+    },
+    {
+      "number": 21,
+      "prompt": "Which of the following characteristics is/are of the image formed in a pinhole camera? The image is I. inverted. II. virtual. III. diminished.",
+      "options": {
+        "A": "I only",
+        "B": "I, II and III",
+        "C": "I and III only",
+        "D": "II and III only"
+      },
+      "answer": "C",
+      "solution": "A pinhole camera forms a real, inverted image; it is often diminished. Therefore I and III apply."
+    },
+    {
+      "number": 22,
+      "prompt": "The floor of a room has length 20 m and breadth 15 m. Determine the area of the floor.",
+      "options": {
+        "A": "300 m²",
+        "B": "35 m²",
+        "C": "200 m² Download 2022 BECE Science Questions & Answers (PDF)",
+        "D": "250 m²"
+      },
+      "answer": "A",
+      "solution": "Area = length × breadth = 20 m × 15 m = 300 m²."
+    },
+    {
+      "number": 23,
+      "prompt": "Rainfall is a result of",
+      "options": {
+        "A": "low pressure",
+        "B": "strong wind",
+        "C": "cold wind",
+        "D": "low humidity"
+      },
+      "answer": "A",
+      "solution": "Rising moist air in low-pressure areas cools and condenses, producing clouds and rainfall."
+    },
+    {
+      "number": 24,
+      "prompt": "An example of a first class lever is",
+      "options": {
+        "A": "fishing rod",
+        "B": "bottle opener",
+        "C": "crow bar",
+        "D": "wheel barrow"
+      },
+      "answer": "C",
+      "solution": "A crowbar is a first-class lever because the fulcrum lies between effort and load."
+    },
+    {
+      "number": 25,
+      "prompt": "Green plants have the ability to make their own food hence they are known as",
+      "options": {
+        "A": "producers",
+        "B": "parasites",
+        "C": "consumers",
+        "D": "decomposers"
+      },
+      "answer": "A",
+      "solution": "Green plants make their own food by photosynthesis, so they are producers."
+    },
+    {
+      "number": 26,
+      "prompt": "The periodic table is an arrangement of elements according to increasing",
+      "options": {
+        "A": "neutron number",
+        "B": "atomic number",
+        "C": "mass number",
+        "D": "nucleon number"
+      },
+      "answer": "B",
+      "solution": "The modern periodic table is arranged by increasing atomic number."
+    },
+    {
+      "number": 27,
+      "prompt": "The number required to make the following chemical equation balanced is: H",
+      "options": {
+        "A": "1/2 Download 2022 BECE Science Questions & Answers (PDF)",
+        "B": "1",
+        "C": "1/3",
+        "D": "3"
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 28,
+      "prompt": "The ovary, style and stigma are collectively known as the",
+      "options": {
+        "A": "stem",
+        "B": "stamen",
+        "C": "pistil",
+        "D": "fruit Download 2022 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "C",
+      "solution": "The ovary, style and stigma form the female reproductive part, the pistil/carpel."
+    },
+    {
+      "number": 29,
+      "prompt": "A mixture of alcohol and water can best be separated by",
+      "options": {
+        "A": "filtration",
+        "B": "condensation",
+        "C": "distillation",
+        "D": "evaporation"
+      },
+      "answer": "C",
+      "solution": "Alcohol and water are miscible liquids with different boiling points; distillation separates them."
+    },
+    {
+      "number": 30,
+      "prompt": "An atom ²³ formed is",
+      "options": {
+        "A": "-1",
+        "B": "-2",
+        "C": "1",
+        "D": "2"
+      },
+      "answer": "C",
+      "solution": "A neutral sodium atom loses one electron to form a +1 ion."
+    },
+    {
+      "number": 31,
+      "prompt": "The hard outer surface of a tooth is called",
+      "options": {
+        "A": "enamel Download 2022 BECE Science Questions & Answers (PDF)",
+        "B": "root",
+        "C": "dentine",
+        "D": "cement"
+      },
+      "answer": "A",
+      "solution": "Enamel is the hard outer protective covering of a tooth crown."
+    },
+    {
+      "number": 32,
+      "prompt": "People who travel in space are called",
+      "options": {
+        "A": "geologists",
+        "B": "astronomist",
+        "C": "space shuttlers",
+        "D": "astronauts"
+      },
+      "answer": "D",
+      "solution": "People who travel and work in space are astronauts."
+    },
+    {
+      "number": 33,
+      "prompt": "The practice of growing cowpea and maize on a piece of land at the same time is known as",
+      "options": {
+        "A": "crop rotation",
+        "B": "mixed farming",
+        "C": "mixed cropping Download 2022 BECE Science Questions & Answers (PDF)",
+        "D": "land rotation"
+      },
+      "answer": "C",
+      "solution": "Growing two or more crops together on one piece of land at the same time is mixed cropping."
+    },
+    {
+      "number": 34,
+      "prompt": "A lunar eclipse may occur when the",
+      "options": {
+        "A": "moon is between the earth and the sun",
+        "B": "sun is between the earth and the moon",
+        "C": "earth is between the sun and the moon",
+        "D": "moon is positioned far away from the earth"
+      },
+      "answer": "C",
+      "solution": "A lunar eclipse occurs when Earth lies between the Sun and Moon and casts its shadow on the Moon."
+    },
+    {
+      "number": 35,
+      "prompt": "Which of the following instruments can be used to measure the diameter of a circle?",
+      "options": {
+        "A": "A string",
+        "B": "A metre-rule",
+        "C": "A thermometer",
+        "D": "An ammeter Download 2022 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "A",
+      "solution": "A string can be laid across a circular object’s widest part to measure its diameter, then compared with a scale."
+    },
+    {
+      "number": 36,
+      "prompt": "When gases are heated they",
+      "options": {
+        "A": "melt",
+        "B": "decrease in intermolecular forces",
+        "C": "decrease in volume",
+        "D": "sublime"
+      },
+      "answer": "B",
+      "solution": "Heating makes gas particles move faster and spread farther apart; the printed choice describes weaker intermolecular attraction."
+    },
+    {
+      "number": 37,
+      "prompt": "The shoot system of a flowering plant develops from the",
+      "options": {
+        "A": "radicle",
+        "B": "endosperm",
+        "C": "cotyledon",
+        "D": "plumule"
+      },
+      "answer": "D",
+      "solution": "The plumule is the embryonic shoot that develops into the plant’s shoot system."
+    },
+    {
+      "number": 38,
+      "prompt": "The diagram below is an illustration of a transistor (image will be provided later). The arrow shows the direction of:",
+      "options": {
+        "A": "electron movement Download 2022 BECE Science Questions & Answers (PDF)",
+        "B": "hole movement",
+        "C": "electron and hole movement",
+        "D": "negative charge movement"
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 39,
+      "prompt": "Digestion of protein begins in the stomach and ends in the",
+      "options": {
+        "A": "large intestine",
+        "B": "small intestine",
+        "C": "appendix",
+        "D": "caecum Download 2022 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "B",
+      "solution": "Protein digestion begins in the stomach and continues to completion in the small intestine."
+    },
+    {
+      "number": 40,
+      "prompt": "Which of the following substances is a compound?",
+      "options": {
+        "A": "Copper",
+        "B": "Sulphur",
+        "C": "Sucrose",
+        "D": "Diamond Science topics All BECE subjects PLATFORM Leaderboard Download the apps WhatsApp bot Telegram bot Start free Download 2022 BECE Science Questions & Answers (PDF) WhatsApp: 025 766 6419 · Telegram: @GhLearnerBot"
+      },
+      "answer": "C",
+      "solution": "Sucrose is a compound made from chemically combined carbon, hydrogen and oxygen; copper, sulphur and diamond are elements."
+    }
+  ]
+}

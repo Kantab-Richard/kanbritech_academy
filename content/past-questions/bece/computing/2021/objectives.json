@@ -1,0 +1,487 @@
+{
+  "title": "BECE Computing 2021 School — Paper 1 (Objectives)",
+  "instructions": "Choose the correct option A–D. Give only one answer to each question. Each question is worth one mark.",
+  "source_note": "2021 BECE Computing school examination.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Computers are classified according to the following features except",
+      "options": {
+        "A": "colour",
+        "B": "purpose",
+        "C": "size and capacity",
+        "D": "data transmission"
+      },
+      "answer": "A",
+      "solution": "Colour is not a standard basis for classifying computers."
+    },
+    {
+      "number": 2,
+      "prompt": "Utility software is one of the basic types of",
+      "options": {
+        "A": "system software",
+        "B": "application software",
+        "C": "communication software",
+        "D": "word-processing software"
+      },
+      "answer": "A",
+      "solution": "Utility programs are system software used to maintain or support a computer."
+    },
+    {
+      "number": 3,
+      "prompt": "Information permanently stored in a Read Only Memory chip is called",
+      "options": {
+        "A": "liveware",
+        "B": "malware",
+        "C": "hardware",
+        "D": "firmware"
+      },
+      "answer": "D",
+      "solution": "Firmware is software stored in non-volatile memory such as ROM."
+    },
+    {
+      "number": 4,
+      "prompt": "The computer device used to display information in soft-copy form is the",
+      "options": {
+        "A": "mouse",
+        "B": "printer",
+        "C": "monitor",
+        "D": "scanner"
+      },
+      "answer": "C",
+      "solution": "A monitor displays electronic output that can be viewed on screen."
+    },
+    {
+      "number": 5,
+      "prompt": "Which part of a computer mouse is used for double-clicking?",
+      "options": {
+        "A": "scroll ball",
+        "B": "left button",
+        "C": "right button",
+        "D": "scroll button"
+      },
+      "answer": "B",
+      "solution": "The left mouse button is the usual primary button for selecting and opening items."
+    },
+    {
+      "number": 6,
+      "prompt": "Which of the following items is not a storage medium?",
+      "options": {
+        "A": "plotter",
+        "B": "Zip disk",
+        "C": "hard disk",
+        "D": "memory stick"
+      },
+      "answer": "A",
+      "solution": "A plotter is an output device; the other choices store data."
+    },
+    {
+      "number": 7,
+      "prompt": "One byte of data is equal to",
+      "options": {
+        "A": "4 bits",
+        "B": "8 bits",
+        "C": "16 bits",
+        "D": "24 bits"
+      },
+      "answer": "B",
+      "solution": "One byte contains eight bits."
+    },
+    {
+      "number": 8,
+      "prompt": "A 3.5-inch floppy disk has a storage capacity of",
+      "options": {
+        "A": "1.22 MB",
+        "B": "1.44 MB",
+        "C": "1.88 MB",
+        "D": "2.44 MB"
+      },
+      "answer": "B",
+      "solution": "The common high-density 3.5-inch floppy disk stores 1.44 MB."
+    },
+    {
+      "number": 9,
+      "prompt": "To boot a computer system, the user needs",
+      "options": {
+        "A": "a printer attached",
+        "B": "an operating system",
+        "C": "a virus-checking program",
+        "D": "a word-processing application"
+      },
+      "answer": "B",
+      "solution": "The operating system loads during startup and manages the computer."
+    },
+    {
+      "number": 10,
+      "prompt": "Which button on the Turn Off Computer dialog box leads to a warm boot?",
+      "options": {
+        "A": "Restart",
+        "B": "Log off",
+        "C": "Turn off",
+        "D": "Hibernate"
+      },
+      "answer": "A",
+      "solution": "Restart shuts down and starts the computer again without a full power-off."
+    },
+    {
+      "number": 11,
+      "prompt": "The Start button is found on the",
+      "options": {
+        "A": "taskbar",
+        "B": "scroll bar",
+        "C": "status bar",
+        "D": "system tray"
+      },
+      "answer": "A",
+      "solution": "The Start button is located on the taskbar in classic Windows interfaces."
+    },
+    {
+      "number": 12,
+      "prompt": "Which of the following is not a feature on the computer desktop?",
+      "options": {
+        "A": "icon",
+        "B": "cursor",
+        "C": "wallpaper",
+        "D": "screen saver"
+      },
+      "answer": "D",
+      "solution": "A screen saver is a display setting that activates after inactivity, not a desktop object."
+    },
+    {
+      "number": 13,
+      "prompt": "The desktop feature which contains the Quick Launch button is the",
+      "options": {
+        "A": "icon",
+        "B": "taskbar",
+        "C": "Start button",
+        "D": "control box"
+      },
+      "answer": "B",
+      "solution": "Quick Launch shortcuts appear on the taskbar in classic Windows versions."
+    },
+    {
+      "number": 14,
+      "prompt": "Files that are no longer needed by the user are sent to the",
+      "options": {
+        "A": "Recycle Bin",
+        "B": "My Briefcase",
+        "C": "My Documents",
+        "D": "Recent Documents"
+      },
+      "answer": "A",
+      "solution": "Deleted files are normally placed in the Recycle Bin before permanent removal."
+    },
+    {
+      "number": 15,
+      "prompt": "When files and folders are unintentionally deleted from a hard disk, they can often be restored from the",
+      "options": {
+        "A": "Recycle Bin",
+        "B": "My Pictures",
+        "C": "My Documents",
+        "D": "Recent Documents"
+      },
+      "answer": "A",
+      "solution": "The Recycle Bin can restore items that have not been permanently deleted."
+    },
+    {
+      "number": 16,
+      "prompt": "The two main terms involved in the Information Processing Cycle are",
+      "options": {
+        "A": "raw facts and figures",
+        "B": "data and information",
+        "C": "raw data and RAM",
+        "D": "RAM and ROM"
+      },
+      "answer": "B",
+      "solution": "The cycle transforms data into useful information."
+    },
+    {
+      "number": 17,
+      "prompt": "Which effect may be associated with a computer user as a result of monitor radiation?",
+      "options": {
+        "A": "dizziness",
+        "B": "body pains",
+        "C": "neck pains",
+        "D": "eye irritation"
+      },
+      "answer": "D",
+      "solution": "Prolonged screen use can cause eye irritation or strain; take regular breaks."
+    },
+    {
+      "number": 18,
+      "prompt": "The following are possible health problems associated with long-term ICT use except",
+      "options": {
+        "A": "backache",
+        "B": "toothache",
+        "C": "wrist pain",
+        "D": "blurred vision"
+      },
+      "answer": "B",
+      "solution": "Toothache is not a typical ergonomic or screen-use problem."
+    },
+    {
+      "number": 19,
+      "prompt": "Which activity is a bad practice when using ICT tools?",
+      "options": {
+        "A": "covering the monitor with a dust cover after use",
+        "B": "avoiding phone calls while charging a phone",
+        "C": "unplugging a computer after switching it off",
+        "D": "not following the correct procedure to eject a USB drive"
+      },
+      "answer": "D",
+      "solution": "Use the safe-eject procedure before removing removable storage."
+    },
+    {
+      "number": 20,
+      "prompt": "ICT tools promote positive attitudes in all the following ways except",
+      "options": {
+        "A": "transacting business",
+        "B": "teaching and learning",
+        "C": "sharing pornographic information",
+        "D": "accessing and retrieving information"
+      },
+      "answer": "C",
+      "solution": "Sharing pornography is not a positive or appropriate use of ICT."
+    },
+    {
+      "number": 21,
+      "prompt": "The application of science and scientific knowledge in daily life is termed",
+      "options": {
+        "A": "scientific",
+        "B": "technology",
+        "C": "information",
+        "D": "communication"
+      },
+      "answer": "B",
+      "solution": "Technology applies scientific knowledge to practical needs."
+    },
+    {
+      "number": 22,
+      "prompt": "Navigation keys on a computer keyboard are also called",
+      "options": {
+        "A": "cursor keys",
+        "B": "numeric keys",
+        "C": "function keys",
+        "D": "typewriter keys"
+      },
+      "answer": "A",
+      "solution": "Arrow/navigation keys move the cursor through text and menus."
+    },
+    {
+      "number": 23,
+      "prompt": "Which keyboard key can be used to delete a character?",
+      "options": {
+        "A": "Alt key",
+        "B": "Shift key",
+        "C": "Enter key",
+        "D": "Backspace key"
+      },
+      "answer": "D",
+      "solution": "Backspace removes the character to the left of the cursor."
+    },
+    {
+      "number": 24,
+      "prompt": "During typing lessons, which finger is used to type the letter D?",
+      "options": {
+        "A": "left index finger",
+        "B": "left middle finger",
+        "C": "right index finger",
+        "D": "right middle finger"
+      },
+      "answer": "B",
+      "solution": "In touch typing, D is typed with the left middle finger."
+    },
+    {
+      "number": 25,
+      "prompt": "The commands used to move selected text from one location to another in the same document are",
+      "options": {
+        "A": "cut and copy",
+        "B": "copy and edit",
+        "C": "cut and paste",
+        "D": "copy and paste"
+      },
+      "answer": "C",
+      "solution": "Cut removes the selection and Paste inserts it at the new location."
+    },
+    {
+      "number": 26,
+      "prompt": "Which key is used for multiple selection of non-contiguous text?",
+      "options": {
+        "A": "Alt",
+        "B": "Tab",
+        "C": "Ctrl",
+        "D": "Shift"
+      },
+      "answer": "C",
+      "solution": "Hold Ctrl while selecting separate text ranges or items."
+    },
+    {
+      "number": 27,
+      "prompt": "To create a space while typing in a word processor, use the",
+      "options": {
+        "A": "Shift key",
+        "B": "Caps Lock key",
+        "C": "Space bar",
+        "D": "Backspace key"
+      },
+      "answer": "C",
+      "solution": "The Space bar inserts a blank space."
+    },
+    {
+      "number": 28,
+      "prompt": "The keyboard shortcut to underline selected text in Word is",
+      "options": {
+        "A": "Alt + U",
+        "B": "Tab + U",
+        "C": "Ctrl + U",
+        "D": "Shift + U"
+      },
+      "answer": "C",
+      "solution": "Ctrl+U toggles underlining in Microsoft Word."
+    },
+    {
+      "number": 29,
+      "prompt": "Which option shows the contents of both the standard and formatting toolbars in modern Word?",
+      "options": {
+        "A": "Design",
+        "B": "Home tab",
+        "C": "Page Layout",
+        "D": "Clipboard group"
+      },
+      "answer": "B",
+      "solution": "The Home tab contains common editing and formatting commands."
+    },
+    {
+      "number": 30,
+      "prompt": "To print a document after previewing it, use the",
+      "options": {
+        "A": "Edit command",
+        "B": "Print command",
+        "C": "Open command",
+        "D": "Save command"
+      },
+      "answer": "B",
+      "solution": "The Print command sends the document to a selected printer."
+    },
+    {
+      "number": 31,
+      "prompt": "Which of the following is a valid website address?",
+      "options": {
+        "A": "htpp://waecgh.org",
+        "B": "hppt://waecgh.org",
+        "C": "hhtp://waecgh.org",
+        "D": "http://waecgh.org"
+      },
+      "answer": "D",
+      "solution": "The correct protocol spelling is http://."
+    },
+    {
+      "number": 32,
+      "prompt": "Special software used to access the internet is called a",
+      "options": {
+        "A": "web page",
+        "B": "address bar",
+        "C": "web browser",
+        "D": "search engine"
+      },
+      "answer": "C",
+      "solution": "A web browser opens and displays websites."
+    },
+    {
+      "number": 33,
+      "prompt": "An element or icon linking one document to another, or to another place in the same document, is a",
+      "options": {
+        "A": "pointer",
+        "B": "web page",
+        "C": "hyperlink",
+        "D": "web browser"
+      },
+      "answer": "C",
+      "solution": "A hyperlink connects a selectable text or object to another resource or location."
+    },
+    {
+      "number": 34,
+      "prompt": "Which of the following is a web browser?",
+      "options": {
+        "A": "DOS",
+        "B": "Windows",
+        "C": "Internet Explorer",
+        "D": "operating systems"
+      },
+      "answer": "C",
+      "solution": "Internet Explorer is a web browser; DOS and Windows are operating systems."
+    },
+    {
+      "number": 35,
+      "prompt": "The command button that opens a dialog for composing an email message is the",
+      "options": {
+        "A": "Sent button",
+        "B": "Junk button",
+        "C": "Inbox button",
+        "D": "Create button"
+      },
+      "answer": "D",
+      "solution": "Create or Compose starts a new email message."
+    },
+    {
+      "number": 36,
+      "prompt": "Which browser feature enables a user to access the latest information from a page?",
+      "options": {
+        "A": "Home",
+        "B": "Refresh",
+        "C": "Forward",
+        "D": "Backward"
+      },
+      "answer": "B",
+      "solution": "Refresh reloads the current page from the website."
+    },
+    {
+      "number": 37,
+      "prompt": "Mathematical calculations in a spreadsheet are called",
+      "options": {
+        "A": "labels",
+        "B": "values",
+        "C": "numbers",
+        "D": "formulae"
+      },
+      "answer": "D",
+      "solution": "Formulas perform calculations using cell references, values and operators."
+    },
+    {
+      "number": 38,
+      "prompt": "Which spreadsheet term is identified by a letter and a number?",
+      "options": {
+        "A": "row",
+        "B": "cell",
+        "C": "range",
+        "D": "column"
+      },
+      "answer": "B",
+      "solution": "A cell address such as B4 combines a column letter and row number."
+    },
+    {
+      "number": 39,
+      "prompt": "A selected cell in a spreadsheet is the",
+      "options": {
+        "A": "Name Box",
+        "B": "active cell",
+        "C": "cell address",
+        "D": "Formula Bar"
+      },
+      "answer": "B",
+      "solution": "The selected cell is called the active cell."
+    },
+    {
+      "number": 40,
+      "prompt": "The sign used to indicate that a spreadsheet cell entry is a formula is",
+      "options": {
+        "A": "-",
+        "B": "\\",
+        "C": "/",
+        "D": "="
+      },
+      "answer": "D",
+      "solution": "Spreadsheet formulas begin with an equals sign."
+    }
+  ]
+}

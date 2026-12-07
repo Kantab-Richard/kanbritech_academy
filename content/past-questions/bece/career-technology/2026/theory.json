@@ -1,0 +1,99 @@
+{
+  "title": "BECE Career Technology 2026 School — Paper 2 (Theory)",
+  "instructions": "Answer all questions. Model answers are provided for study; for drawing questions, follow the dimensions and drawing instructions given.",
+  "source_note": "Questions transcribed from the supplied 2026 BECE Career Technology Paper 2 PDF. Figures for Questions 11 and 12 were reviewed from the PDF. Model answers are independently prepared for study.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "1. A group of unemployed mothers asks you to demonstrate making sweet pancakes. Outline the recipe needed.",
+      "answer": "Ingredients: flour, eggs, milk or water, sugar, a pinch of salt, baking powder (optional), vanilla (optional) and a little oil or butter for the pan. Method: (1) sift flour, baking powder, salt and sugar into a bowl; (2) beat eggs and mix with milk/water; (3) gradually add the liquid to the dry ingredients and whisk to a smooth pourable batter; (4) lightly grease and heat a frying pan; (5) pour in a small ladle of batter and spread it; (6) cook until bubbles form and the underside is golden, turn and cook the other side; serve warm."
+    },
+    {
+      "number": 2,
+      "prompt": "2. A couple serves queen cakes and fruit drink to unexpected visitors. Outline three reasons for serving a fruit drink with the cakes.",
+      "answer": "(1) The drink quenches thirst and helps prevent a dry mouth while eating cake. (2) It complements the taste and makes the refreshment more enjoyable. (3) Fruit drink provides fluid and may contribute vitamins, depending on how it is prepared."
+    },
+    {
+      "number": 3,
+      "prompt": "3. Joana is using freehand cutting to sew a shirt. State three preparations before the shirt is ready for sewing.",
+      "answer": "(1) Take and record the wearer's body measurements. (2) Prepare and press the fabric, checking grain, right side and any defects. (3) Fold or lay the fabric correctly on a clean surface, then mark and cut the garment pieces with suitable seam allowances and notches."
+    },
+    {
+      "number": 4,
+      "prompt": "4. Explain any two factors that can influence a school's choice of fabric for its uniform.",
+      "answer": "(1) Durability: the fabric should withstand frequent wearing and washing. (2) Comfort and climate: a breathable, absorbent fabric is more comfortable in warm weather. Other acceptable factors include cost, colourfastness, ease of laundering, availability and modest appearance."
+    },
+    {
+      "number": 5,
+      "prompt": "5. Differentiate between food commodities and food.",
+      "answer": "Food commodities are agricultural or processed products bought and sold as goods, often before preparation or consumption (for example, grains, meat or cooking oil). Food is an edible substance prepared or consumed to nourish the body and provide energy and nutrients."
+    },
+    {
+      "number": 6,
+      "prompt": "6. State two reasons why it is important to set a table.",
+      "answer": "(1) It provides a clean, orderly and convenient place for serving and eating. (2) It makes the meal attractive and helps guests feel welcomed; it can also place the correct utensils within reach."
+    },
+    {
+      "number": 7,
+      "prompt": "7. List any three parts of a sewing machine.",
+      "answer": "Any three: needle, presser foot, feed dog, bobbin, bobbin case, spool pin, hand wheel, stitch regulator, needle bar or thread take-up lever."
+    },
+    {
+      "number": 8,
+      "prompt": "8. List four types of accidents that could occur in a food laboratory.",
+      "answer": "Cuts from knives or broken glass; burns or scalds from hot equipment or liquids; slips and falls on wet or greasy floors; electric shock from faulty appliances. Fires and food poisoning are also acceptable examples."
+    },
+    {
+      "number": 9,
+      "prompt": "9. Explain the first three steps involved in setting up a small-scale business. (i) Step 1 (ii) Step 2 (iii) Step 3.",
+      "answer": "(i) Identify a business opportunity or need in the community and choose a suitable product/service. (ii) Conduct simple market research and prepare a business plan, estimating customers, costs, price and likely income. (iii) Arrange start-up capital, choose a suitable location and obtain any required registration or permits before beginning operations."
+    },
+    {
+      "number": 10,
+      "prompt": "10. In Mr Asare's home, cutting okro delays dinner. State one design brief for the problem of eating late.",
+      "answer": "Design and make a safe, easy-to-use device or method that cuts okro quickly and uniformly, reducing meal-preparation time without injuring the user or wasting the food."
+    },
+    {
+      "number": 11,
+      "prompt": "11. Figure 1 shows two overlapping sheet metals joined with rivets. (a)(i) Identify the joint. (a)(ii) List three tools. (b) Arrange the riveting steps: I hold plates with rivet set; II finish riveting with hammer; III separate plates and remove burrs; IV mark holes and drill; V insert rivet from the back; VI spread the rivet tail with hammer. (c)(i) Give two drilling safety precautions. (c)(ii) Give one reason for choosing riveting.",
+      "answer": "(a)(i) Riveted lap joint. (a)(ii) Any three: scriber, steel rule, centre punch, hammer, drill/drill bit, vice or clamp, rivet set. (b) Correct order: III, IV, V, I, VI, II. First separate and deburr; mark and drill; insert the rivet; support its head with the rivet set; spread the tail; then finish the head. (c)(i) Wear safety goggles; clamp the work securely and keep hands clear of the rotating drill. (c)(ii) Riveting makes a strong permanent joint between sheet metals without needing heat or welding.",
+      "diagram": {
+        "src": "/assets/images/past-questions/bece/career-technology/2026/riveted-lap-joint.png",
+        "alt": "Two overlapping sheet-metal plates joined with three rivets."
+      }
+    },
+    {
+      "number": 12,
+      "prompt": "12. Figure 2 shows the front view of a three-dimensional figure with base diameter 40 mm and height 60 mm. (a)(i) Identify it. (a)(ii) Describe the full-size First Angle Projection front view and plan.",
+      "answer": "(a)(i) A right circular cone. (a)(ii) Front view: draw an isosceles triangle 60 mm high and 40 mm wide at its base, with the apex centred over the base. Plan: draw a circle of 40 mm diameter and indicate its centre. In First Angle Projection, place the plan below the front view. The source asks for drawings; these dimensions and placement describe the required construction.",
+      "diagram": {
+        "src": "/assets/images/past-questions/bece/career-technology/2026/cone-projection.png",
+        "alt": "Front view of a cone, 60 mm high with a 40 mm base diameter."
+      }
+    },
+    {
+      "number": 13,
+      "prompt": "13. Complete the table with one use and one care/maintenance method for each tool: (i) trowel; (ii) spirit level; (iii) float.",
+      "answer": "Trowel — use: spread or apply mortar/plaster; care: scrape off residue, wash, dry and store. Spirit level — use: check whether a surface is horizontal or vertical; care: wipe clean, store safely and avoid dropping it. Float — use: smooth/finish plaster or concrete; care: clean immediately after use, dry and store without damaging its face.",
+      "diagram": {
+        "src": "/assets/images/past-questions/bece/career-technology/2026/tool-table.png",
+        "alt": "Table listing a trowel, spirit level and float for uses and care."
+      }
+    },
+    {
+      "number": 14,
+      "prompt": "14. (a)(i) Sketch a G-clamp and identify its frame and fixed jaw. (a)(ii) State one use.",
+      "answer": "Sketch description: a C-shaped/G-shaped frame with a fixed jaw at one end and a threaded screw ending in a movable pad at the other. Label the rigid C/G-shaped body “frame” and the integral, non-moving contact end “fixed jaw.” Use: hold a workpiece firmly against a bench or another piece while cutting, drilling, gluing or assembling."
+    },
+    {
+      "number": 15,
+      "prompt": "15. (b)(i) Identify two suitable finishes for wooden nursery tables. (b)(ii) List two thinning agents used to dilute finishes.",
+      "answer": "(b)(i) Suitable finishes include water-based varnish and non-toxic water-based paint (or a child-safe clear finish). Use a durable finish suitable for children's furniture and allow it to cure fully. (b)(ii) Turpentine and mineral spirits/white spirit are common thinners for compatible oil-based finishes; water is used for many water-based finishes."
+    },
+    {
+      "number": 16,
+      "prompt": "16. State three factors to consider when choosing a mechanism for a project.",
+      "answer": "Any three: the type and direction of motion required; the load or force the mechanism must handle; the available space and size; cost and availability; strength and durability; ease of manufacture, assembly and maintenance; and safety."
+    }
+  ]
+}

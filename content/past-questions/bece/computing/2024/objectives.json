@@ -1,0 +1,487 @@
+{
+  "title": "BECE Computing 2024 School — Paper 1 (Objectives)",
+  "instructions": "Choose the correct option A–D. Give only one answer to each question. Each question is worth one mark.",
+  "source_note": "2024 BECE Computing school examination.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "To change a typeface's style, size and colour in Microsoft Word, use the",
+      "options": {
+        "A": "Font tool",
+        "B": "Styles tool",
+        "C": "Clipboard",
+        "D": "Paragraph tool"
+      },
+      "answer": "A",
+      "solution": "Font controls typeface, size, colour and character styling."
+    },
+    {
+      "number": 2,
+      "prompt": "While Internet Explorer accesses the internet, Windows File Explorer is used to",
+      "options": {
+        "A": "browse the internet",
+        "B": "edit files in the Explorer window",
+        "C": "manage and organize files and folders",
+        "D": "manage and organize music and videos"
+      },
+      "answer": "C",
+      "solution": "File Explorer is used to browse and manage files and folders."
+    },
+    {
+      "number": 3,
+      "prompt": "An AI system suggesting related information based on a user's browsing is associated with",
+      "options": {
+        "A": "deep learning",
+        "B": "neural networks",
+        "C": "computer vision",
+        "D": "logical reasoning"
+      },
+      "answer": "A",
+      "solution": "Recommendation systems can use deep-learning models to identify patterns and suggest related content."
+    },
+    {
+      "number": 4,
+      "prompt": "The purpose of the comment section of a blog is to",
+      "options": {
+        "A": "share personal information with readers",
+        "B": "promote other blogs",
+        "C": "engage readers and encourage discussion",
+        "D": "sell products and services"
+      },
+      "answer": "C",
+      "solution": "Comments let readers respond and discuss a post."
+    },
+    {
+      "number": 5,
+      "prompt": "A printer that melts dots of wax-based ink to produce an output is a",
+      "options": {
+        "A": "wax heater",
+        "B": "wax printer",
+        "C": "thermal heater",
+        "D": "thermal printer"
+      },
+      "answer": "D",
+      "solution": "A thermal printer forms an image by applying heat to a special medium or wax-based ink."
+    },
+    {
+      "number": 6,
+      "prompt": "A collaborative robot is a category of robot that",
+      "options": {
+        "A": "works alongside humans",
+        "B": "paints pictures commercially",
+        "C": "makes both fast and slow movements",
+        "D": "dances for entertainment"
+      },
+      "answer": "A",
+      "solution": "Collaborative robots are designed to work safely near human workers."
+    },
+    {
+      "number": 7,
+      "prompt": "To adjust brightness and contrast of a picture in PowerPoint, use",
+      "options": {
+        "A": "Picture Size",
+        "B": "Format Picture",
+        "C": "Picture Layout",
+        "D": "Picture Effects"
+      },
+      "answer": "B",
+      "solution": "The picture-formatting tools contain brightness and contrast adjustments."
+    },
+    {
+      "number": 8,
+      "prompt": "When a computer accesses a video from a pen drive, the process is called",
+      "options": {
+        "A": "burning",
+        "B": "caching",
+        "C": "reading",
+        "D": "writing"
+      },
+      "answer": "C",
+      "solution": "Reading retrieves stored information from a device."
+    },
+    {
+      "number": 9,
+      "prompt": "What does =IF(A1>10,\"Pass\",\"Fail\") do?",
+      "options": {
+        "A": "checks if A1 equals 10 and returns Fail",
+        "B": "checks if A1 is less than 10 and returns Pass",
+        "C": "checks if A1 is greater than 10 and returns Fail",
+        "D": "checks if A1 is greater than 10 and returns Pass"
+      },
+      "answer": "D",
+      "solution": "If A1 is greater than 10, the formula returns Pass; otherwise it returns Fail."
+    },
+    {
+      "number": 10,
+      "prompt": "The flowchart symbol used at the processing stage is an",
+      "options": {
+        "A": "oval",
+        "B": "rhombus",
+        "C": "rectangle",
+        "D": "parallelogram"
+      },
+      "answer": "C",
+      "solution": "A rectangle represents a process or instruction."
+    },
+    {
+      "number": 11,
+      "prompt": "User-specific settings and permissions that determine activities on Windows are known as a user",
+      "options": {
+        "A": "log",
+        "B": "account",
+        "C": "customization",
+        "D": "configuration"
+      },
+      "answer": "B",
+      "solution": "A user account stores identity, settings and permissions."
+    },
+    {
+      "number": 12,
+      "prompt": "Why should users take breaks during prolonged computer use?",
+      "options": {
+        "A": "increase productivity",
+        "B": "conserve computer energy",
+        "C": "avoid eye strain and muscle fatigue",
+        "D": "increase screen time"
+      },
+      "answer": "C",
+      "solution": "Breaks reduce eye strain and muscle fatigue from prolonged screen use."
+    },
+    {
+      "number": 13,
+      "prompt": "Which Excel function is valid for summing cells A10 through A17?",
+      "options": {
+        "A": "=SUM(10A:A17)",
+        "B": "=SUM(10A:17A)",
+        "C": "=SUM(A10:A17)",
+        "D": "=SUM(A10:17A)"
+      },
+      "answer": "C",
+      "solution": "A cell address uses the column letter before the row number, so A10:A17 is a valid range."
+    },
+    {
+      "number": 14,
+      "prompt": "To create a PivotTable in Excel, click the",
+      "options": {
+        "A": "Home tab, then PivotTable",
+        "B": "Insert tab, then PivotTable",
+        "C": "Data tab, then PivotTable",
+        "D": "View tab, then PivotTable"
+      },
+      "answer": "B",
+      "solution": "PivotTable insertion is available from the Insert tab in common Excel versions."
+    },
+    {
+      "number": 15,
+      "prompt": "The fifth generation of computers is associated with the use of",
+      "options": {
+        "A": "transistors",
+        "B": "vacuum tubes",
+        "C": "microprocessors",
+        "D": "artificial intelligence"
+      },
+      "answer": "D",
+      "solution": "Fifth-generation computing is commonly associated with AI and advanced parallel processing."
+    },
+    {
+      "number": 16,
+      "prompt": "The social-media platform that lets members post questions and contribute to discussions is",
+      "options": {
+        "A": "forums",
+        "B": "Facebook",
+        "C": "Messenger",
+        "D": "WhatsApp"
+      },
+      "answer": "A",
+      "solution": "Online forums are organized around questions and threaded discussions."
+    },
+    {
+      "number": 17,
+      "prompt": "An ethical concern related to Artificial Intelligence is",
+      "options": {
+        "A": "job creation",
+        "B": "biased algorithms",
+        "C": "improved healthcare",
+        "D": "increased productivity"
+      },
+      "answer": "B",
+      "solution": "Biased training data or design can produce unfair AI outcomes."
+    },
+    {
+      "number": 18,
+      "prompt": "Selecting 4 × 3 in the Word Insert Table grid creates",
+      "options": {
+        "A": "4 tables",
+        "B": "12 tables",
+        "C": "4 rows and 3 columns",
+        "D": "4 columns and 3 rows"
+      },
+      "answer": "D",
+      "solution": "The grid selection gives the number of columns first and rows second."
+    },
+    {
+      "number": 19,
+      "prompt": "PowerPoint's Screenshot feature can insert a screenshot of",
+      "options": {
+        "A": "the active application",
+        "B": "opened applications",
+        "C": "foreground applications",
+        "D": "downloaded applications"
+      },
+      "answer": "B",
+      "solution": "Screenshot lists open application windows that can be captured."
+    },
+    {
+      "number": 20,
+      "prompt": "Which Excel function finds the largest score in a class?",
+      "options": {
+        "A": "AVG",
+        "B": "MIN",
+        "C": "MAX",
+        "D": "SUM"
+      },
+      "answer": "C",
+      "solution": "MAX returns the largest numeric value in a range."
+    },
+    {
+      "number": 21,
+      "prompt": "In pseudocode, FOR indicates a",
+      "options": {
+        "A": "variable or constant",
+        "B": "input/output structure",
+        "C": "decision structure",
+        "D": "loop with a fixed number of iterations"
+      },
+      "answer": "D",
+      "solution": "A FOR loop repeats its body for a specified sequence or number of iterations."
+    },
+    {
+      "number": 22,
+      "prompt": "The central network device that communicates with devices and manages shared resources is a",
+      "options": {
+        "A": "hub",
+        "B": "client",
+        "C": "server",
+        "D": "switch"
+      },
+      "answer": "C",
+      "solution": "A server provides and manages shared network resources and services."
+    },
+    {
+      "number": 23,
+      "prompt": "To apply predefined text formatting styles in PowerPoint, use",
+      "options": {
+        "A": "WordArt",
+        "B": "Text Effects",
+        "C": "Font Colour",
+        "D": "Quick Styles"
+      },
+      "answer": "D",
+      "solution": "Quick Styles apply a coordinated preset appearance to selected text or objects."
+    },
+    {
+      "number": 24,
+      "prompt": "To detect objects around a robot, the most appropriate sensor is a",
+      "options": {
+        "A": "light sensor",
+        "B": "tactile sensor",
+        "C": "torque sensor",
+        "D": "proximity sensor"
+      },
+      "answer": "D",
+      "solution": "A proximity sensor detects nearby objects without needing contact."
+    },
+    {
+      "number": 25,
+      "prompt": "Which Excel function creates a date from year, month and day values?",
+      "options": {
+        "A": "DATE()",
+        "B": "DATEDIF()",
+        "C": "CURDATE()",
+        "D": "DATEVALUE()"
+      },
+      "answer": "A",
+      "solution": "DATE(year,month,day) constructs a date from its components."
+    },
+    {
+      "number": 26,
+      "prompt": "A cybercriminal secretly accessing data while it is being transmitted uses",
+      "options": {
+        "A": "fabrication",
+        "B": "interruption",
+        "C": "interception",
+        "D": "modification"
+      },
+      "answer": "C",
+      "solution": "Interception is unauthorized access to data while it is in transit or stored."
+    },
+    {
+      "number": 27,
+      "prompt": "The protocol used to send email over the internet is",
+      "options": {
+        "A": "FTP",
+        "B": "TCP",
+        "C": "HTTP",
+        "D": "SMTP"
+      },
+      "answer": "D",
+      "solution": "SMTP is the standard protocol for sending email between clients and servers."
+    },
+    {
+      "number": 28,
+      "prompt": "The Merge & Centre button is used to",
+      "options": {
+        "A": "select multiple cells and center content",
+        "B": "create a worksheet and center content",
+        "C": "combine selected cells and center their content",
+        "D": "combine and center the whole worksheet"
+      },
+      "answer": "C",
+      "solution": "Merge & Centre combines selected cells into one and centers the entry."
+    },
+    {
+      "number": 29,
+      "prompt": "The decimal number 20 is represented in binary as",
+      "options": {
+        "A": "10010",
+        "B": "10011",
+        "C": "10100",
+        "D": "11001"
+      },
+      "answer": "C",
+      "solution": "20 = 16 + 4, which is 10100 in binary."
+    },
+    {
+      "number": 30,
+      "prompt": "A URL identifies",
+      "options": {
+        "A": "advertisements on a resource",
+        "B": "the text of a resource",
+        "C": "the address of a web resource",
+        "D": "graphics used in a resource"
+      },
+      "answer": "C",
+      "solution": "A URL is the address of an online resource."
+    },
+    {
+      "number": 31,
+      "prompt": "Which is not a usual way to create a new Publisher document?",
+      "options": {
+        "A": "print publication",
+        "B": "built-in template",
+        "C": "blank publication",
+        "D": "featured template"
+      },
+      "answer": "A",
+      "solution": "Blank publications and templates are standard starting points; “print publication” is not a document-creation option in this list."
+    },
+    {
+      "number": 32,
+      "prompt": "The desktop-publishing feature that helps align objects and text is",
+      "options": {
+        "A": "ruler",
+        "B": "layout",
+        "C": "guides",
+        "D": "margins"
+      },
+      "answer": "C",
+      "solution": "Guides help line up objects and text consistently on a page."
+    },
+    {
+      "number": 33,
+      "prompt": "Continuously sending threatening messages through social media is",
+      "options": {
+        "A": "cyberattack",
+        "B": "cyberstalking",
+        "C": "cybersecurity",
+        "D": "cyberbullying"
+      },
+      "answer": "D",
+      "solution": "Cyberbullying includes repeated online harassment or threats."
+    },
+    {
+      "number": 34,
+      "prompt": "The best item for customizing a school blog is the school's",
+      "options": {
+        "A": "flag",
+        "B": "logo",
+        "C": "crest",
+        "D": "uniform"
+      },
+      "answer": "B",
+      "solution": "A logo provides a recognizable visual identity for the school."
+    },
+    {
+      "number": 35,
+      "prompt": "Integrated circuits characterize the",
+      "options": {
+        "A": "first generation",
+        "B": "second generation",
+        "C": "third generation",
+        "D": "fourth generation"
+      },
+      "answer": "C",
+      "solution": "Third-generation computers used integrated circuits."
+    },
+    {
+      "number": 36,
+      "prompt": "Debugging is a programming technique used to",
+      "options": {
+        "A": "test code",
+        "B": "fix errors in code",
+        "C": "create bugs intentionally",
+        "D": "write games"
+      },
+      "answer": "B",
+      "solution": "Debugging finds and corrects faults in a program."
+    },
+    {
+      "number": 37,
+      "prompt": "Which is an entrepreneurial opportunity in computer networking?",
+      "options": {
+        "A": "teaching desktop publishing",
+        "B": "developing games",
+        "C": "designing websites",
+        "D": "setting up Wi-Fi networks for businesses and schools"
+      },
+      "answer": "D",
+      "solution": "Installing and maintaining networks is a direct networking service."
+    },
+    {
+      "number": 38,
+      "prompt": "The peripheral device shown in Figure 1 is used to capture",
+      "options": {
+        "A": "audio data",
+        "B": "video data",
+        "C": "image data",
+        "D": "textual data"
+      },
+      "answer": null,
+      "solution": "The figure referred to in this question is not present in the supplied PDF, so the device and correct option cannot be identified reliably."
+    },
+    {
+      "number": 39,
+      "prompt": "Using computers and electronic resources in an environmentally responsible manner is",
+      "options": {
+        "A": "ergonomics",
+        "B": "green computing",
+        "C": "safety precautions",
+        "D": "environmental friendliness"
+      },
+      "answer": "B",
+      "solution": "Green computing aims to reduce the environmental impact of computing."
+    },
+    {
+      "number": 40,
+      "prompt": "A social-media privacy setting lets a user",
+      "options": {
+        "A": "make posts visible to everyone",
+        "B": "prevent account use",
+        "C": "automatically share posts with everyone",
+        "D": "control who can see posts and information"
+      },
+      "answer": "D",
+      "solution": "Privacy settings control the audience that can view a user's posts and details."
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "title": "BECE General Science 2025 School — Paper 1 (Objectives)",
+  "instructions": "Choose the best answer for each question. Attempt each item, then open its solution to review the answer and explanation.",
+  "source_note": "Questions and choices transcribed from the supplied 2025 BECE Science Paper 1 PDF. A few source questions omit diagrams, statements or a valid answer choice and are therefore left unscored.",
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "The following factors hinder vegetable production in Ghana except?",
+      "options": {
+        "A": "high cost of agricultural chemicals.",
+        "B": "lack of market for farm produce.",
+        "C": "irregular rainfall pattern.",
+        "D": "availability of sunlight."
+      },
+      "answer": "D",
+      "solution": "Sunlight supports photosynthesis; the other listed factors can limit vegetable production."
+    },
+    {
+      "number": 2,
+      "prompt": "The S.I unit of energy is represented as",
+      "options": {
+        "A": "Joule. Download 2025 BECE Science Questions & Answers (PDF)",
+        "B": "joule.",
+        "C": "j.",
+        "D": "Js."
+      },
+      "answer": "A",
+      "solution": "The SI unit of energy is the joule, symbol J (capital letter)."
+    },
+    {
+      "number": 3,
+      "prompt": "A book is at rest on a table. The net force acting on the book could be described as one that",
+      "options": {
+        "A": "is balanced.",
+        "B": "is unbalanced.",
+        "C": "is due to friction.",
+        "D": "obeys Newton's second law."
+      },
+      "answer": "A",
+      "solution": "An object at rest has zero acceleration, so the forces on it are balanced and net force is zero."
+    },
+    {
+      "number": 4,
+      "prompt": "An example of a communicable disease is",
+      "options": {
+        "A": "asthma.",
+        "B": "diabetes.",
+        "C": "hepatitis. Download 2025 BECE Science Questions & Answers (PDF)",
+        "D": "hypertension."
+      },
+      "answer": "C",
+      "solution": "Hepatitis can be caused by viruses and spread between people; asthma, diabetes and hypertension are not communicable diseases."
+    },
+    {
+      "number": 5,
+      "prompt": "To stop the spread of a disease caused by a dirty environment, one must",
+      "options": {
+        "A": "eat healthy diet.",
+        "B": "ensure regular exercise.",
+        "C": "avoid alcohol.",
+        "D": "practice personal hygiene."
+      },
+      "answer": "D",
+      "solution": "Personal hygiene reduces contact with pathogens and interrupts disease transmission in an unclean environment."
+    },
+    {
+      "number": 6,
+      "prompt": "An animal feed made up of high fibre is most likely to contain",
+      "options": {
+        "A": "maize grain.",
+        "B": "silage.",
+        "C": "soybean.",
+        "D": "wheat grain. Download 2025 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "B",
+      "solution": "Silage is fermented forage with substantial fibre, used as livestock feed."
+    },
+    {
+      "number": 7,
+      "prompt": "Charles Darwin is famous for",
+      "options": {
+        "A": "discovering penicillin.",
+        "B": "his work on the origin of the universe.",
+        "C": "his work in the field of physics.",
+        "D": "his theory of natural selection."
+      },
+      "answer": "D",
+      "solution": "Darwin proposed evolution by natural selection to explain how species change over generations."
+    },
+    {
+      "number": 8,
+      "prompt": "A mango of mass 2 kg hangs 15 m on top of a mango tree. Determine the value of the kinetic energy attained just before it hits the ground. [g = 10 m s-2]",
+      "options": {
+        "A": "30.0 J",
+        "B": "225.0 J",
+        "C": "300.0 J",
+        "D": "3.0 J"
+      },
+      "answer": "C",
+      "solution": "Potential energy becomes kinetic energy: mgh = 2 × 10 × 15 = 300 J just before impact."
+    },
+    {
+      "number": 9,
+      "prompt": "Which of the following Ghanaian scientists is known for promoting Mathematics and Physics?",
+      "options": {
+        "A": "Prof. Anamuah Mensah",
+        "B": "Prof. Ewurama Addy",
+        "C": "Prof. Francis Allotey",
+        "D": "Prof. Osei Anto"
+      },
+      "answer": "C",
+      "solution": "Francis Allotey was a Ghanaian mathematical physicist known for contributions to mathematics and physics."
+    },
+    {
+      "number": 10,
+      "prompt": "An example of a mono-gastric animal is",
+      "options": {
+        "A": "cattle.",
+        "B": "goat.",
+        "C": "sheep.",
+        "D": "rabbit."
+      },
+      "answer": "D",
+      "solution": "Rabbits have a single-chambered stomach and are monogastric; cattle, goats and sheep are ruminants."
+    },
+    {
+      "number": 11,
+      "prompt": "Which of the following statements accurately explains the positions of calcium and magnesium in the periodic table? They all have the same",
+      "options": {
+        "A": "proton number.",
+        "B": "valence electrons. Download 2025 BECE Science Questions & Answers (PDF)",
+        "C": "number of shells.",
+        "D": "atomic structure."
+      },
+      "answer": "B",
+      "solution": "Calcium and magnesium are both in Group 2 and have two valence electrons."
+    },
+    {
+      "number": 12,
+      "prompt": "Which of the following food substances would produce a red precipitate when heated with Millon's reagent?",
+      "options": {
+        "A": "Banana",
+        "B": "Groundnut",
+        "C": "Orange juice",
+        "D": "Pineapple juice"
+      },
+      "answer": "B",
+      "solution": "Millon’s reagent detects proteins; groundnut contains protein and gives the positive reaction."
+    },
+    {
+      "number": 13,
+      "prompt": "The rise in heat waves and floods globally may be due to the effect of",
+      "options": {
+        "A": "climate change.",
+        "B": "greenhouse gases.",
+        "C": "increased drought.",
+        "D": "severe storms. Download 2025 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "A",
+      "solution": "Climate change shifts long-term weather patterns and contributes to more frequent/intense heat and flood events."
+    },
+    {
+      "number": 14,
+      "prompt": "Which of the following waste disposal practices is best for plastic disposal?",
+      "options": {
+        "A": "Burning",
+        "B": "Composting",
+        "C": "Incineration",
+        "D": "Recycling"
+      },
+      "answer": "D",
+      "solution": "Recycling recovers plastic material and avoids the pollution caused by burning or landfilling it."
+    },
+    {
+      "number": 15,
+      "prompt": "The first step in the digestion of fats in the body is that",
+      "options": {
+        "A": "bile breaks down the fat in the gall bladder.",
+        "B": "bile breaks down the fat in the duodenum.",
+        "C": "lipase breaks down the fat in the pancreas.",
+        "D": "lipase breaks down the fat in the ileum."
+      },
+      "answer": "B",
+      "solution": "Bile is released into the duodenum, where it emulsifies fat into smaller droplets before enzyme digestion."
+    },
+    {
+      "number": 16,
+      "prompt": "Which of the following organisms is prokaryotic?",
+      "options": {
+        "A": "Bacteria Download 2025 BECE Science Questions & Answers (PDF)",
+        "B": "Earthworm",
+        "C": "Fungus",
+        "D": "Plant"
+      },
+      "answer": "A",
+      "solution": "Bacteria are prokaryotes because they lack a membrane-bound nucleus."
+    },
+    {
+      "number": 17,
+      "prompt": "Which of the following statements best explains animal feed?",
+      "options": {
+        "A": "Food grown or developed for livestock",
+        "B": "Balanced diet provided to animals",
+        "C": "Breast milk served to a calf",
+        "D": "Grass that is used to feed livestock."
+      },
+      "answer": "A",
+      "solution": "Animal feed is food prepared or grown to provide livestock with nutrients."
+    },
+    {
+      "number": 18,
+      "prompt": "Which of the following activities does not relate to the principles of pressure in the daily lives of humans?",
+      "options": {
+        "A": "Drinking straw in use by the people at a party",
+        "B": "Pumping air into car tyres",
+        "C": "Filling of gallons with air Download 2025 BECE Science Questions & Answers (PDF)",
+        "D": "A person jerking forward when a speeding car suddenly stops."
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 19,
+      "prompt": "A patient has been diagnosed of hypertension. Which of the following readings is most likely the patient's blood pressure?",
+      "options": {
+        "A": "110/85",
+        "B": "120/80",
+        "C": "130/85",
+        "D": "140/90"
+      },
+      "answer": "D",
+      "solution": "A reading around 140/90 mmHg is in the hypertensive range used in this question."
+    },
+    {
+      "number": 20,
+      "prompt": "Which of the following diseases can be classified as a viral disease?",
+      "options": {
+        "A": "Candidiasis",
+        "B": "H1N1",
+        "C": "Meningitis",
+        "D": "Ringworm Download 2025 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "B",
+      "solution": "H1N1 is an influenza virus; candidiasis and ringworm are fungal, while meningitis describes inflammation with several possible causes."
+    },
+    {
+      "number": 21,
+      "prompt": "Which of the following associations between two organisms is always beneficial to both?",
+      "options": {
+        "A": "Commensalism",
+        "B": "Mutualism",
+        "C": "Saprophytism",
+        "D": "Symbiosis"
+      },
+      "answer": "B",
+      "solution": "Mutualism is an association in which both organisms benefit."
+    },
+    {
+      "number": 22,
+      "prompt": "Which of the following substances are major components of human blood? I. Hormones II. Platelets III. Plasma IV. White blood cells",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "III and IV only",
+        "D": "II, III and IV only"
+      },
+      "answer": "D",
+      "solution": "Blood includes platelets, plasma and white blood cells; hormones are carried in blood but are not a formed blood component."
+    },
+    {
+      "number": 23,
+      "prompt": "Combination of science, technology and innovation is needed in Ghana because it",
+      "options": {
+        "A": "equips students to travel abroad and work.",
+        "B": "makes students develop interest in science, technology and innovation.",
+        "C": "makes students understand their environment better.",
+        "D": "promotes national development."
+      },
+      "answer": "D",
+      "solution": "Science, technology and innovation support productivity and national development."
+    },
+    {
+      "number": 24,
+      "prompt": "A rod appears bent when immersed in water. What property of light is demonstrated?",
+      "options": {
+        "A": "Refraction",
+        "B": "Reflection",
+        "C": "Dispersion",
+        "D": "Rectilinear propagation"
+      },
+      "answer": "A",
+      "solution": "Light changes direction when it passes between water and air; this refraction makes the rod appear bent."
+    },
+    {
+      "number": 25,
+      "prompt": "Which of the following heart conditions in humans is caused by plaque deposits in the arteries?",
+      "options": {
+        "A": "Atherosclerosis",
+        "B": "Heart attack Download 2025 BECE Science Questions & Answers (PDF)",
+        "C": "Heart failure",
+        "D": "Stroke"
+      },
+      "answer": "A",
+      "solution": "Atherosclerosis is the build-up of plaque in artery walls."
+    },
+    {
+      "number": 26,
+      "prompt": "A grassland ecosystem that consists of snakes, toads and grasshoppers is most likely to produce a food chain of",
+      "options": {
+        "A": "toad → grass → grasshopper → snake.",
+        "B": "grass → grasshopper → toad → snake.",
+        "C": "grasshopper → grass → toad → snake.",
+        "D": "grass → toad → grasshopper → snake."
+      },
+      "answer": "B",
+      "solution": "The producer grass is eaten by the grasshopper, which is eaten by the toad, then the snake."
+    },
+    {
+      "number": 27,
+      "prompt": "A fruit with sour taste is most likely to have a pH that is",
+      "options": {
+        "A": "less than 7.",
+        "B": "greater than 7.",
+        "C": "equal to 14.",
+        "D": "equal to 7. Download 2025 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "A",
+      "solution": "Acids have pH below 7; many sour fruits contain organic acids."
+    },
+    {
+      "number": 28,
+      "prompt": "Which of the following insect(s) show(s) the egg, nymph and adult stages in its life cycle? I. Grasshopper II. Housefly III. Mosquito",
+      "options": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "solution": "Grasshoppers undergo incomplete metamorphosis: egg, nymph and adult. Houseflies and mosquitoes have larval and pupal stages."
+    },
+    {
+      "number": 29,
+      "prompt": "The term used to describe a rabbit giving birth is",
+      "options": {
+        "A": "culling.",
+        "B": "dubbing.",
+        "C": "kindling.",
+        "D": "weaning."
+      },
+      "answer": "C",
+      "solution": "Kindling is the term for a rabbit giving birth."
+    },
+    {
+      "number": 30,
+      "prompt": "Which of the following statements best explains the term ecosystem? It is",
+      "options": {
+        "A": "a group of organisms of the same species that live in the same place at the same time.",
+        "B": "a group of populations living in the same area at the same time.",
+        "C": "the part of the earth's environment where life exists.",
+        "D": "a community of living and non-living things interacting with each other."
+      },
+      "answer": "D",
+      "solution": "An ecosystem includes living organisms and non-living surroundings interacting in one area."
+    },
+    {
+      "number": 31,
+      "prompt": "Which of the following types of manure is suitable for a vegetable garden?",
+      "options": {
+        "A": "Cow dung",
+        "B": "Dog faecal waste",
+        "C": "Human excreta",
+        "D": "Pig dung"
+      },
+      "answer": "A",
+      "solution": "Well-rotted cow dung adds organic matter and nutrients to a vegetable garden."
+    },
+    {
+      "number": 32,
+      "prompt": "A breeding female pig is called a",
+      "options": {
+        "A": "doe.",
+        "B": "gilt. Download 2025 BECE Science Questions & Answers (PDF)",
+        "C": "heifer.",
+        "D": "sow."
+      },
+      "answer": "D",
+      "solution": "An adult female pig used for breeding is a sow; a gilt is a young female that has not farrowed."
+    },
+    {
+      "number": 33,
+      "prompt": "Which of the following energy sources is/are environmentally friendly? I. Wind II. Hydro III. Biomass",
+      "options": {
+        "A": "I only",
+        "B": "II only",
+        "C": "I and II only",
+        "D": "I, II and III Download 2025 BECE Science Questions & Answers (PDF)"
+      },
+      "answer": "D",
+      "solution": "Wind, hydro and biomass are renewable sources; each can be considered environmentally friendly when managed responsibly."
+    },
+    {
+      "number": 34,
+      "prompt": "Germs that infect the respiratory system are frequently spread through I. mucus. II. air pollution. III. coughs.",
+      "options": {
+        "A": "I only",
+        "B": "II only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "marking_unavailable": "The source PDF omits a diagram, part of the question, or a valid answer choice, so this item is not scored."
+    },
+    {
+      "number": 35,
+      "prompt": "The chemical formula of iron (II) sulphide is",
+      "options": {
+        "A": "FeS2.",
+        "B": "Fe2S.",
+        "C": "FeS.",
+        "D": "Fe2S3."
+      },
+      "answer": "C",
+      "solution": "Iron(II) is Fe²⁺ and sulphide is S²⁻, so they combine in a 1:1 ratio to form FeS."
+    },
+    {
+      "number": 36,
+      "prompt": "The following soil qualities are important for crop production except",
+      "options": {
+        "A": "high salinity. Download 2025 BECE Science Questions & Answers (PDF)",
+        "B": "nutrient availability.",
+        "C": "oxygen availability.",
+        "D": "water-holding capacity."
+      },
+      "answer": "A",
+      "solution": "High salinity harms many crops by making water uptake difficult; nutrient, oxygen and water-holding properties support production."
+    },
+    {
+      "number": 37,
+      "prompt": "Which of the following substances has a definite shape?",
+      "options": {
+        "A": "Air",
+        "B": "Kerosene",
+        "C": "Stone",
+        "D": "Water"
+      },
+      "answer": "C",
+      "solution": "A stone is a solid and retains a definite shape; air, kerosene and water take the shape of their container."
+    },
+    {
+      "number": 38,
+      "prompt": "The characteristics of a fertile soil include good I. aeration, II. texture, III. water-holding capacity.",
+      "options": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "II and III only Download 2025 BECE Science Questions & Answers (PDF)",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": "Fertile soil needs good aeration, suitable texture and adequate water-holding capacity."
+    },
+    {
+      "number": 39,
+      "prompt": "Which of the following statements best explains why gases are more compressible than solids?",
+      "options": {
+        "A": "Particles in gases are smaller than in solids.",
+        "B": "Gases have fixed volume but solids do not.",
+        "C": "Particles in solids have definite shape but gases have no definite shape.",
+        "D": "Particles in gases have wider intermolecular spaces as compared to solids."
+      },
+      "answer": "D",
+      "solution": "Gas particles are far apart, leaving large spaces that can be reduced when pressure is applied."
+    },
+    {
+      "number": 40,
+      "prompt": "An organism that lives on decaying organic matter, contaminates human food, feeds on rotten fruits and transfers germs is most likely a",
+      "options": {
+        "A": "fungus.",
+        "B": "grasshopper.",
+        "C": "housefly.",
+        "D": "mosquito. Download 2025 BECE Science Questions & Answers (PDF) Science topics All BECE subjects PLATFORM Leaderboard Download the apps WhatsApp bot Telegram bot Start free WhatsApp: 025 766 6419 · Telegram: @GhLearnerBot"
+      },
+      "answer": "C",
+      "solution": "Houseflies feed on decaying matter and can carry pathogens from waste to human food."
+    }
+  ]
+}
