@@ -18,7 +18,37 @@ function kb_homepage_slide_clean(array $input, ?array $existing): array
         $fields[$key] = $value;
     }
     if (!preg_match('~^/(?!/)[A-Za-z0-9/_?&=#.%+-]{1,259}$~D', $fields['button_url'])) throw new InvalidArgumentException('Button destination must be a page on this website, starting with /.');
-    return ['id' => $existing['id'] ?? bin2hex(random_bytes(12))] + $fields + ['image' => (string) ($existing['image'] ?? ''), 'active' => !empty($input['active'])];
+    return ['id' => $existing['id'] ?? bin2hex(random_bytes(12))] + $fields + ['image' => (string) ($existing['image'] ?? '/assets/images/home-hero/bece-bg.svg'), 'subject_image' => (string) ($existing['subject_image'] ?? ''), 'active' => !empty($input['active'])];
+}
+
+function kb_homepage_png_has_transparency(string $path): bool
+{
+    $handle = @fopen($path, 'rb');
+    if ($handle === false) return false;
+    try {
+        if (fread($handle, 8) !== "\x89PNG\r\n\x1a\n") return false;
+        for ($i = 0; $i < 256 && !feof($handle); $i++) {
+            $lengthBytes = fread($handle, 4);
+            $type = fread($handle, 4);
+            if (strlen($lengthBytes) !== 4 || strlen($type) !== 4) return false;
+            $length = unpack('Nlength', $lengthBytes)['length'];
+            if ($length > 8 * 1024 * 1024) return false;
+            if ($type === 'tRNS') return true;
+            if ($type === 'IHDR') {
+                $header = fread($handle, 13);
+                if (strlen($header) !== 13) return false;
+                $colorType = ord($header[9]);
+                if (in_array($colorType, [4, 6], true)) return true;
+                if (fseek($handle, $length - 13 + 4, SEEK_CUR) !== 0) return false;
+                continue;
+            }
+            if ($type === 'IEND') return false;
+            if (fseek($handle, $length + 4, SEEK_CUR) !== 0) return false;
+        }
+        return false;
+    } finally {
+        fclose($handle);
+    }
 }
 
 try {
@@ -32,25 +62,27 @@ try {
     $action = (string) ($input['action'] ?? 'save');
     $index = null;
     foreach ($slides as $i => $slide) if (($slide['id'] ?? '') === ($input['id'] ?? '')) $index = $i;
-    $oldImage = $index !== null ? (string) ($slides[$index]['image'] ?? '') : '';
+    $oldImages = $index !== null ? ['image' => (string) ($slides[$index]['image'] ?? ''), 'subject_image' => (string) ($slides[$index]['subject_image'] ?? '')] : [];
     kb_audit_watch('files', 'homepage.slides.' . $action, 'homepage-slides', static fn (): ?array => kb_audit_file_snapshot(kb_homepage_slides_path()));
-    $newImagePath = null;
+    $updatedImageKeys = [];
     if ($action === 'save') {
         $existing = $index === null ? null : $slides[$index];
         $record = kb_homepage_slide_clean($input, $existing);
         if ($index === null && count($slides) >= 20) throw new InvalidArgumentException('You can have up to 20 banner slides.');
-        $upload = $_FILES['image'] ?? null;
-        if (is_array($upload) && ($upload['error'] ?? UPLOAD_ERR_NO_FILE) !== UPLOAD_ERR_NO_FILE) {
+        foreach (['image' => ['image/jpeg' => 'jpg', 'image/png' => 'png', 'image/webp' => 'webp'], 'subject_image' => ['image/png' => 'png']] as $field => $allowedTypes) {
+            $upload = $_FILES[$field] ?? null;
+            if (!is_array($upload) || ($upload['error'] ?? UPLOAD_ERR_NO_FILE) === UPLOAD_ERR_NO_FILE) continue;
             if (($upload['error'] ?? UPLOAD_ERR_OK) !== UPLOAD_ERR_OK || (int) ($upload['size'] ?? 0) > 8 * 1024 * 1024) throw new InvalidArgumentException('Image upload failed or is larger than 8 MB.');
             $mime = (new finfo(FILEINFO_MIME_TYPE))->file((string) $upload['tmp_name']);
-            $extensions = ['image/jpeg' => 'jpg', 'image/png' => 'png', 'image/webp' => 'webp'];
-            if (!isset($extensions[$mime]) || @getimagesize((string) $upload['tmp_name']) === false) throw new InvalidArgumentException('Use a valid JPG, PNG or WebP image.');
+            if (!isset($allowedTypes[$mime]) || @getimagesize((string) $upload['tmp_name']) === false) throw new InvalidArgumentException($field === 'subject_image' ? 'Use a valid transparent PNG for the foreground cutout.' : 'Use a valid JPG, PNG or WebP background image.');
+            if ($field === 'subject_image' && !kb_homepage_png_has_transparency((string) $upload['tmp_name'])) throw new InvalidArgumentException('The foreground PNG must include a transparency channel or transparent palette.');
             kb_ensure_directory(kb_homepage_slide_image_dir());
-            $name = bin2hex(random_bytes(12)) . '.' . $extensions[$mime];
+            $name = bin2hex(random_bytes(12)) . '.' . $allowedTypes[$mime];
             $newImagePath = kb_homepage_slide_image_dir() . DIRECTORY_SEPARATOR . $name;
             if (!move_uploaded_file((string) $upload['tmp_name'], $newImagePath)) throw new RuntimeException('Unable to store the banner image.');
-            $record['image'] = kb_homepage_slide_image_url($name);
-        } elseif ($record['image'] === '') throw new InvalidArgumentException('Choose an image for this slide.');
+            $record[$field] = kb_homepage_slide_image_url($name);
+            $updatedImageKeys[] = $field;
+        }
         if ($index === null) $slides[] = $record; else $slides[$index] = $record;
     } elseif ($action === 'delete') {
         if ($index === null) throw new InvalidArgumentException('Choose a saved slide to delete.');
@@ -70,7 +102,8 @@ try {
     $nextText = json_encode(['slides' => array_values($slides)], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR) . PHP_EOL;
     $temp = tempnam(dirname($path), '.homepage-slides-');
     if ($temp === false || file_put_contents($temp, $nextText, LOCK_EX) === false || !rename($temp, $path)) { if (is_string($temp) && is_file($temp)) @unlink($temp); throw new RuntimeException('Unable to save banner settings.'); }
-    if (in_array($action, ['delete'], true) || ($action === 'save' && $newImagePath !== null)) {
+    foreach ($oldImages as $key => $oldImage) {
+        if ($action !== 'delete' && !in_array($key, $updatedImageKeys, true)) continue;
         kb_homepage_backup_slide_image($oldImage);
         if (preg_match('~/hero-slide-image\?file=([a-f0-9]{24}\.(?:jpg|png|webp))$~', $oldImage, $match)) @unlink(kb_homepage_slide_image_dir() . DIRECTORY_SEPARATOR . $match[1]);
     }

@@ -3,9 +3,9 @@ declare(strict_types=1);
 function kb_homepage_slide_defaults(): array
 {
     return [
-        ['id' => 'starter-coding', 'eyebrow' => 'KANBRITECH ACADEMY', 'title' => 'Discover, Learn, and Grow Smarter.', 'description' => 'Coding, school syllabuses and BECE/WASSCE preparation, all in one place.', 'button_label' => 'Find learning', 'button_url' => '/coding', 'image' => '/assets/images/home-hero/coding.svg', 'active' => true],
+        ['id' => 'starter-coding', 'eyebrow' => 'KANBRITECH ACADEMY', 'title' => 'Discover, Learn, and Grow Smarter.', 'description' => 'Coding, school syllabuses and BECE/WASSCE preparation, all in one place.', 'button_label' => 'Find learning', 'button_url' => '/coding', 'image' => '/assets/images/home-hero/coding.svg', 'subject_image' => '', 'active' => true],
         ['id' => 'starter-bece', 'eyebrow' => 'BECE PREPARATION', 'title' => 'Prepare with confidence for BECE.', 'description' => 'Study school syllabuses and practise with past questions and worked solutions.', 'button_label' => 'Explore BECE practice', 'button_url' => '/past-questions?exam=bece', 'image' => '/assets/images/home-hero/bece-bg.svg', 'subject_image' => '/assets/images/home-hero/bece-learner.png', 'active' => true],
-        ['id' => 'starter-waec', 'eyebrow' => 'WASSCE PREPARATION', 'title' => 'Make every study session count.', 'description' => 'Find WASSCE papers, review key topics and build understanding at your pace.', 'button_label' => 'Explore WASSCE practice', 'button_url' => '/past-questions?exam=waec', 'image' => '/assets/images/home-hero/waec.svg', 'active' => true],
+        ['id' => 'starter-waec', 'eyebrow' => 'WASSCE PREPARATION', 'title' => 'Make every study session count.', 'description' => 'Find WASSCE papers, review key topics and build understanding at your pace.', 'button_label' => 'Explore WASSCE practice', 'button_url' => '/past-questions?exam=waec', 'image' => '/assets/images/home-hero/waec.svg', 'subject_image' => '', 'active' => true],
     ];
 }
 function kb_homepage_slides_path(): string { return kb_storage_path('homepage-slides.json'); }
