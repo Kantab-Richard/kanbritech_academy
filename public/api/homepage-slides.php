@@ -18,7 +18,7 @@ function kb_homepage_slide_clean(array $input, ?array $existing): array
         $fields[$key] = $value;
     }
     if (!preg_match('~^/(?!/)[A-Za-z0-9/_?&=#.%+-]{1,259}$~D', $fields['button_url'])) throw new InvalidArgumentException('Button destination must be a page on this website, starting with /.');
-    return ['id' => $existing['id'] ?? bin2hex(random_bytes(12))] + $fields + ['image' => (string) ($existing['image'] ?? '/assets/images/home-hero/bece-bg.svg'), 'subject_image' => (string) ($existing['subject_image'] ?? ''), 'active' => !empty($input['active'])];
+    return ['id' => $existing['id'] ?? bin2hex(random_bytes(12))] + $fields + ['image' => (string) ($existing['image'] ?? '/assets/images/home-hero/bece-bg.svg'), 'subject_image' => (string) ($existing['subject_image'] ?? ''), 'subject_image_mode' => (string) ($existing['subject_image_mode'] ?? 'cutout'), 'active' => !empty($input['active'])];
 }
 
 function kb_homepage_png_has_transparency(string $path): bool
@@ -81,6 +81,7 @@ try {
             $newImagePath = kb_homepage_slide_image_dir() . DIRECTORY_SEPARATOR . $name;
             if (!move_uploaded_file((string) $upload['tmp_name'], $newImagePath)) throw new RuntimeException('Unable to store the banner image.');
             $record[$field] = kb_homepage_slide_image_url($name);
+            if ($field === 'subject_image') $record['subject_image_mode'] = 'cutout';
             $updatedImageKeys[] = $field;
         }
         if ($index === null) $slides[] = $record; else $slides[$index] = $record;

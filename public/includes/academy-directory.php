@@ -40,9 +40,9 @@ usort($courses, static fn (array $a, array $b): int => ($order[strtolower($a['ca
 <section class="home-hero-carousel" data-home-carousel aria-label="Featured learning at Kanbritech Academy" aria-roledescription="carousel">
     <div class="home-hero-slides">
     <?php foreach ($homeSlides as $index => $slide): ?>
-        <article class="home-hero-slide<?= $index === 0 ? ' is-active' : ''; ?>" data-home-slide aria-roledescription="slide" aria-label="<?= (int) ($index + 1); ?> of <?= count($homeSlides); ?>" aria-hidden="<?= $index === 0 ? 'false' : 'true'; ?>">
+        <article class="home-hero-slide<?= $index === 0 ? ' is-active' : ''; ?>" data-home-slide data-home-slide-id="<?= $escape($slide['id'] ?? (string) $index); ?>" aria-roledescription="slide" aria-label="<?= (int) ($index + 1); ?> of <?= count($homeSlides); ?>" aria-hidden="<?= $index === 0 ? 'false' : 'true'; ?>">
             <img class="home-hero-image" src="<?= $escape($slide['image'] ?? '/assets/images/home-hero/coding.svg'); ?>" alt="<?= $escape(($slide['eyebrow'] ?? 'Kanbritech Academy') . ' learning image'); ?>"<?= $index === 0 ? ' fetchpriority="high"' : ' loading="lazy"'; ?>>
-            <?php if (!empty($slide['subject_image'])): ?><img class="home-hero-subject" src="<?= $escape($slide['subject_image']); ?>" alt="Learner holding books for BECE preparation" loading="lazy"><?php endif; ?>
+            <?php if (!empty($slide['subject_image'])): ?><img class="home-hero-subject<?= ($slide['subject_image_mode'] ?? '') === 'poster' ? ' home-hero-subject--poster' : ''; ?>" src="<?= $escape($slide['subject_image']); ?>" alt="<?= $escape(($slide['eyebrow'] ?? 'Learning') . ' students preparing for exams'); ?>" loading="lazy"><?php endif; ?>
             <div class="home-hero-shade"></div><div class="home-hero-copy">
                 <p class="home-hero-eyebrow"><?= $escape($slide['eyebrow'] ?? 'LEARN · PRACTISE · GROW'); ?></p>
                 <h1><?= $escape($slide['title'] ?? $title); ?></h1>
