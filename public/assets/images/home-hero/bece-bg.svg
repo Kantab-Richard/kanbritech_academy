@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#04202a"/><stop offset=".58" stop-color="#075b52"/><stop offset="1" stop-color="#073a43"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#31b99a" stop-opacity=".35"/><stop offset="1" stop-color="#31b99a" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#93e5d1" opacity=".23"/></pattern>
+  </defs>
+  <rect width="1920" height="720" fill="url(#background)"/>
+  <ellipse cx="1490" cy="330" rx="500" ry="440" fill="url(#glow)"/>
+  <circle cx="1530" cy="350" r="310" fill="none" stroke="#c0a83c" stroke-opacity=".58" stroke-width="3"/>
+  <circle cx="1530" cy="350" r="275" fill="none" stroke="#c0a83c" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M1400 90h520v540h-520z" fill="url(#dots)" opacity=".34"/>
+  <circle cx="130" cy="160" r="115" fill="url(#dots)" opacity=".7"/>
+  <path d="M0 650c330-110 570-30 810 10v60H0zm1280 35c220-120 420-90 640-20v55h-640z" fill="#021922" opacity=".28"/>
+</svg>

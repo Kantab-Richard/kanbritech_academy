@@ -9,11 +9,12 @@
     <link rel="icon" href="<?= $escape(kb_brand_icon_url()); ?>">
     <link rel="stylesheet" href="/assets/css/admin-workspace.css?v=<?= (int) filemtime(__DIR__ . '/../assets/css/admin-workspace.css'); ?>">
     <?php if ($adminView === 'footer'): ?><link rel="stylesheet" href="/assets/css/academy-footer.css?v=<?= (int) filemtime(__DIR__ . '/../assets/css/academy-footer.css'); ?>"><?php endif; ?>
+    <?php if ($adminView === 'homepage'): ?><link rel="stylesheet" href="/assets/css/homepage-slides-admin.css?v=<?= (int) filemtime(__DIR__ . '/../assets/css/homepage-slides-admin.css'); ?>"><?php endif; ?>
     <?php if ($adminView === 'school'): ?><link rel="stylesheet" href="/assets/css/math-diagrams.css?v=<?= (int) filemtime(__DIR__ . '/../assets/css/math-diagrams.css'); ?>"><?php endif; ?>
     <script src="/assets/js/navigation.js" defer></script>
     <?php if ($adminView === 'library'): ?><link rel="stylesheet" href="/assets/css/library-manager.css"><link rel="stylesheet" href="/assets/css/library-reports.css"><?php endif; ?>
     <script type="application/json" id="studio-config"><?= json_encode($adminConfig, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?></script>
-    <?php $adminScript = ['education' => 'education-library', 'school' => 'school-lessons', 'library' => 'library-manager', 'footer' => 'admin-footer', 'activity' => 'admin-activity', 'backups' => 'admin-backups'][$adminView] ?? 'admin-workspace'; ?>
+    <?php $adminScript = ['education' => 'education-library', 'school' => 'school-lessons', 'library' => 'library-manager', 'homepage' => 'homepage-slides-admin', 'footer' => 'admin-footer', 'activity' => 'admin-activity', 'backups' => 'admin-backups'][$adminView] ?? 'admin-workspace'; ?>
     <script src="/assets/js/<?= $escape($adminScript); ?>.js?v=<?= (int) filemtime(__DIR__ . '/../assets/js/' . $adminScript . '.js'); ?>" defer></script>
 </head>
 <body>
@@ -21,7 +22,7 @@
     <aside class="studio-sidebar">
         <a class="studio-brand" href="/admin/"><img src="<?= $escape(kb_brand_icon_url()); ?>" width="36" height="36" alt=""><span>Kanbritech<strong>Studio</strong></span></a>
         <nav aria-label="Administration">
-            <?php foreach (['courses' => '/admin/', 'lessons' => '/admin/lessons', 'school' => '/admin/school-lessons', 'education' => '/admin/education', 'library' => '/admin/library', 'footer' => '/admin/footer', 'users' => '/admin/users', 'enrollments' => '/admin/enrollments', 'activity' => '/admin/activity', 'backups' => '/admin/backups', 'account' => '/admin/account'] as $view => $url): ?>
+            <?php foreach (['courses' => '/admin/', 'lessons' => '/admin/lessons', 'school' => '/admin/school-lessons', 'education' => '/admin/education', 'library' => '/admin/library', 'homepage' => '/admin/homepage', 'footer' => '/admin/footer', 'users' => '/admin/users', 'enrollments' => '/admin/enrollments', 'activity' => '/admin/activity', 'backups' => '/admin/backups', 'account' => '/admin/account'] as $view => $url): ?>
                 <a href="<?= $url; ?>"<?= $view === $adminView ? ' aria-current="page"' : ''; ?>><?= $escape($adminTitles[$view]); ?></a>
             <?php endforeach; ?>
         </nav>
@@ -128,6 +129,8 @@
             <div class="table-scroll"><table><thead><tr><th>Resource</th><th>Section</th><th>File</th><th>Status</th><th>Updated</th><th><span class="sr-only">Actions</span></th></tr></thead><tbody id="library-body"><tr><td colspan="6">Loading resources...</td></tr></tbody></table></div>
             <section class="library-reports"><div class="studio-heading"><h2>Reader reports</h2><button type="button" id="library-reports-reload" aria-label="Refresh reader reports" title="Refresh reader reports">&#8635;</button></div><div class="table-scroll"><table><thead><tr><th>Document</th><th>Reason</th><th>Details</th><th>Reported</th><th>Status</th><th>Action</th></tr></thead><tbody id="library-reports-body"><tr><td colspan="6">Loading reports...</td></tr></tbody></table></div></section>
         </section>
+        <?php elseif ($adminView === 'homepage'): ?>
+        <?php require __DIR__ . '/admin-homepage.php'; ?>
         <?php elseif ($adminView === 'footer'): ?>
         <section class="studio-content footer-manager">
             <div class="studio-heading"><div><p class="eyebrow">SITE NAVIGATION</p><h1>Footer links</h1><p>Manage the links shown across the academy home, coding lessons, school syllabuses, past questions and library.</p></div><button type="button" id="footer-add-link">Add link</button></div>
@@ -154,7 +157,7 @@
         <?php endif; ?>
     </main>
 </div>
-<?php if (!in_array($adminView, ['school', 'education', 'library', 'activity', 'backups'], true)): ?>
+<?php if (!in_array($adminView, ['school', 'education', 'library', 'homepage', 'activity', 'backups'], true)): ?>
 <dialog id="new-course"><form data-action="create_course"><div class="dialog-heading"><h2>New course</h2><button type="button" data-close aria-label="Close">&times;</button></div><label>Title<input name="title" required data-title></label><label>URL name<input name="slug" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" required data-slug></label><label>Category<input name="category" value="Frontend" required></label><label>Description<textarea name="description" rows="3"></textarea></label><div class="dialog-actions"><button type="button" data-close>Cancel</button><button type="submit" class="primary">Create draft</button></div></form></dialog>
 <dialog id="new-lesson"><form data-action="create_topic"><div class="dialog-heading"><h2>New lesson</h2><button type="button" data-close aria-label="Close">&times;</button></div><label>Title<input name="title" required data-title></label><label>URL name<input name="slug" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" required data-slug></label><label>Section<select name="section_slug" id="new-lesson-section"></select></label><label id="new-section-label">New section title<input name="section_title"></label><label>Parent lesson<select name="parent_slug" id="new-lesson-parent"><option value="">None</option></select></label><div class="dialog-actions"><button type="button" data-close>Cancel</button><button type="submit" class="primary">Create lesson</button></div></form></dialog>
 <dialog id="settings"><form data-action="save_course"><div class="dialog-heading"><h2>Course settings</h2><button type="button" data-close aria-label="Close">&times;</button></div><label>Title<input name="title" required></label><label>Category<input name="category" required></label><label>Description<textarea name="description" rows="3"></textarea></label><div class="form-grid"><label>Difficulty<select name="difficulty"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label><label>Estimated hours<input name="estimated_hours" type="number" min="0"></label></div><label class="check"><input name="is_active" type="checkbox"> Published</label><div class="dialog-actions"><button type="button" data-close>Cancel</button><button type="submit" class="primary">Save settings</button></div></form></dialog>
