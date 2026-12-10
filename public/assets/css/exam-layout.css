@@ -28,6 +28,7 @@
     padding-left: 10px;
     padding-right: 10px;
 }
+.exam-mobile-toc { display: none; }
 @media (min-width: 1201px) {
     .exam-learning .kb-course-layout {
         grid-template-columns: 220px minmax(0, 1fr) 320px;
@@ -40,4 +41,64 @@
     .exam-learning .kb-course-rail {
         min-width: 0;
     }
+}
+@media (max-width: 900px) {
+    .exam-subject-navbar {
+        position: sticky;
+        top: var(--kb-main-nav-height, 81px);
+        z-index: 45;
+        border-bottom: 1px solid rgba(148, 163, 184, 0.24);
+        background: #f8fafc;
+    }
+    .dark .exam-subject-navbar { border-bottom-color: rgba(71, 85, 105, 0.55); background: #07111f; }
+    [data-courses-navbar].school-subject-navbar.exam-subject-navbar .school-subject-bar .school-selected-class { display: none; }
+    .exam-subject-navbar .school-subject-scroll { flex: 1 1 auto; min-width: 0; }
+    .exam-mobile-toc {
+        position: sticky;
+        top: calc(var(--kb-main-nav-height, 81px) + var(--kb-subject-nav-height, 60px));
+        z-index: 44;
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.45rem 0.65rem;
+        overflow: hidden;
+        border-bottom: 1px solid rgba(148, 163, 184, 0.24);
+        background: #f8fafc;
+    }
+    .dark .exam-mobile-toc { background: #07111f; border-bottom-color: rgba(71, 85, 105, 0.55); }
+    .exam-mobile-toc-track {
+        display: flex;
+        width: 100%;
+        align-items: center;
+        gap: 0.5rem;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+    .exam-mobile-toc-track::-webkit-scrollbar { display: none; }
+    .exam-mobile-toc-track a {
+        display: inline-flex;
+        min-height: 2.25rem;
+        flex: 0 0 auto;
+        align-items: center;
+        padding: 0 0.85rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 999px;
+        background: #fff;
+        color: #19324e;
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-decoration: none;
+        white-space: nowrap;
+    }
+    .dark .exam-mobile-toc-track a { border-color: #334155; background: #12233a; color: #e2e8f0; }
+    .exam-mobile-toc-track a[aria-current="page"] {
+        border-color: #1684b5;
+        background: #0b4b72;
+        color: #fff;
+        box-shadow: 0 0 0 2px rgba(22, 132, 181, 0.18);
+    }
+    .dark .exam-mobile-toc-track a[aria-current="page"] { border-color: #38bdf8; background: #075985; }
+    .exam-learning .kb-course-sidebar { display: none !important; }
 }

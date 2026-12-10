@@ -1,5 +1,5 @@
 <?php $navEscape = static fn (string $value): string => htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); $examEditions = kb_exam_editions($exam, $subject ?? null); $selectedEdition = $year && $paperVersion ? $year . '|' . $paperVersion : (isset($examEditions[0]) ? $examEditions[0]['year'] . '|' . $examEditions[0]['version'] : ''); ?>
-<nav class="school-subject-navbar" aria-label="<?= $navEscape($exam['title'] . ' subjects'); ?>" data-courses-navbar>
+<nav class="school-subject-navbar exam-subject-navbar" aria-label="<?= $navEscape($exam['title'] . ' subjects'); ?>" data-courses-navbar>
     <div class="school-subject-bar">
         <button type="button" data-scroll-courses-left aria-label="Scroll subjects left"><svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m15 6-6 6 6 6" /></svg></button>
         <form class="school-selected-class" action="<?= $navEscape(kb_app_url('/past-questions')); ?>" method="get">

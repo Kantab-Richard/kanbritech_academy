@@ -172,7 +172,10 @@ function kb_exam_resolve(array $catalogue, array $query): array
 function kb_exam_outline(array $subject): array
 {
     $topics = [];
-    foreach ($subject['years'] as $year => $yearPapers) {
+    $years = array_keys($subject['years']);
+    rsort($years, SORT_NUMERIC);
+    foreach ($years as $year) {
+        $yearPapers = $subject['years'][$year];
         foreach (kb_exam_versions($yearPapers) as $version) {
             $versionPapers = $yearPapers[$version] ?? $yearPapers;
             $paperTopics = [];

@@ -12,6 +12,13 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-class-switcher]').forEach((select) => {
     select.addEventListener('change', () => select.form.requestSubmit());
   });
+  const activeExamEdition = document.querySelector('[data-active-exam-edition]');
+  if (activeExamEdition && window.innerWidth <= 900) {
+    const editionTrack = activeExamEdition.closest('.exam-mobile-toc-track');
+    if (editionTrack) {
+      editionTrack.scrollLeft += activeExamEdition.getBoundingClientRect().left - editionTrack.getBoundingClientRect().left - (editionTrack.clientWidth - activeExamEdition.offsetWidth) / 2;
+    }
+  }
   const schoolTocToggle = document.querySelector('[data-school-toc-toggle]');
   document.querySelectorAll('[data-course-topic-toggle]').forEach((toggle) => {
     const children = document.getElementById(toggle.getAttribute('aria-controls'));

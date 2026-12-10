@@ -51,17 +51,32 @@ if ($subject && $year && $paperType && $paper !== null) {
     <?php endif; ?>
     <?php if ($subject && !$error): ?>
         <link rel="stylesheet" href="assets/css/school-lesson.css">
-        <link rel="stylesheet" href="assets/css/exam-layout.css">
+        <link rel="stylesheet" href="assets/css/exam-layout.css?v=<?= (int) filemtime(__DIR__ . '/assets/css/exam-layout.css'); ?>">
         <link rel="stylesheet" href="assets/css/exam-practice.css">
     <?php endif; ?>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-white">
     <?php require __DIR__ . '/Views/components/navbar.php'; ?>
     <?php if ($exam): require __DIR__ . '/Views/components/exam-navbar.php'; endif; ?>
+    <?php if ($subject && !$error): $mobileEditions = kb_exam_editions($exam, $subject); ?>
+        <nav class="exam-mobile-toc" aria-label="Available past-question years">
+            <div class="exam-mobile-toc-track">
+                <?php foreach ($mobileEditions as $edition):
+                    $editionYear = $edition['year'];
+                    $editionVersion = $edition['version'];
+                    $editionPapers = $subject['years'][$editionYear][$editionVersion] ?? [];
+                    if (!$editionPapers && $editionVersion === 'school') $editionPapers = $subject['years'][$editionYear] ?? [];
+                    $editionPaper = $paperType && isset($editionPapers[$paperType]) ? $paperType : (isset($editionPapers['objectives']) ? 'objectives' : 'theory');
+                    $editionUrl = kb_exam_url($exam['slug'], $subject['slug'], $editionYear, $editionPaper, $editionVersion);
+                    $editionIsCurrent = $year === $editionYear && $paperVersion === $editionVersion;
+                ?>
+                    <a href="<?= $escape($editionUrl); ?>" <?= $editionIsCurrent ? 'aria-current="page" data-active-exam-edition' : ''; ?>><?= $escape($edition['label']); ?></a>
+                <?php endforeach; ?>
+            </div>
+        </nav>
+    <?php endif; ?>
     <main class="<?= $subject && !$error ? 'kb-course-page school-subject-learning exam-learning' : 'school-tutorial-page' . ($showAdRail && !$error ? ' browse-with-ad-rail' : ''); ?>">
         <?php if ($subject && !$error): ?>
-            <div class="kb-course-mobile-toggle-row"><button type="button" class="kb-course-mobile-toggle" data-school-toc-toggle aria-expanded="false" aria-controls="kb-course-sidebar">Table of contents <span aria-hidden="true">&#9662;</span></button></div>
-            <div class="kb-course-mobile-overlay" data-school-toc-overlay data-open="false"></div>
             <div class="kb-course-layout<?= $showAdRail ? '' : ' no-right-rail'; ?>">
             <?php
             $course = ['slug' => $exam['slug'] . '-' . $subject['slug']];
@@ -130,7 +145,7 @@ if ($subject && $year && $paperType && $paper !== null) {
         <?php endif; ?>
     </main>
     <?php require __DIR__ . '/Views/components/academy-footer.php'; ?>
-    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/navigation.js?v=<?= (int) filemtime(__DIR__ . '/assets/js/navigation.js'); ?>"></script>
     <?php if (!empty($paper['question_paper'])): ?><script src="assets/js/exam-practice.js"></script><?php endif; ?>
 </body>
 </html>
